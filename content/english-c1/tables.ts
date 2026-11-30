@@ -266,4 +266,40 @@ export const tables: GrammarTable[] = [
     ],
     note: "Adjective + noun: a sharp rise, a slight fall, a steady increase. Verb + adverb: rose sharply, fell slightly.",
   },
+  // 6.1
+  {
+    name: "nominalization",
+    title: "Nominalization: from actions to ideas",
+    subtitle: "academic style packs verbs and adjectives into nouns",
+    color: "green",
+    columns: ["Everyday style", "Academic style", "How"],
+    rows: [
+      ["We **reduced** emissions.", "**The reduction of** emissions…", "verb → noun + of"],
+      ["The sea **shrank** quickly.", "**The rapid shrinking of** the sea…", "adverb → adjective"],
+      ["People **didn't know** about it.", "**A lack of awareness** of the problem…", "negative → noun phrase"],
+      ["It's **important** that we act.", "**The importance of** action…", "adjective → noun"],
+      ["Because farmers **used** more water,…", "**Owing to the increased use of** water by farmers,…", "a clause → a phrase"],
+      ["a solution that lasts a long time", "**a long-term solution**", "compound adjective before the noun"],
+      ["a belief that many people hold", "**a widely held belief**", "adverb + participle before the noun"],
+    ],
+    note: "Use it in reports, essays and presentations — but not too much: three nominalizations in a row are hard to read.",
+  },
+  // 6.2
+  {
+    name: "cohesion",
+    title: "Cohesion: linking ideas across sentences",
+    subtitle: "point back, point forward, show cause and result",
+    color: "violet",
+    columns: ["Tool", "Example", "Use"],
+    rows: [
+      ["👈 this / these / such + noun", "Cars were banned. **This decision**… **Such measures**…", "refer back to a whole idea"],
+      ["⚖️ the former / the latter", "Paris and Seoul… **The former** chose bikes, **the latter** a river.", "the first / the second of two"],
+      ["🔁 in turn", "Fewer cars meant cleaner air, which **in turn** improved health.", "a chain of results"],
+      ["📌 as such", "It is a pilot project and, **as such**, it may change.", "because it is that kind of thing"],
+      ["🧭 owing to / due to + noun", "**Owing to** heavy traffic, the bus was late.", "cause (formal)"],
+      ["➡️ hence / thus / thereby", "Prices rose; **hence** the protests. It cut traffic, **thereby** reducing noise.", "result (formal); thereby + -ing"],
+      ["🧱 not only… but also", "**Not only** did the air improve, **but** shops **also** gained customers.", "add a stronger point (inversion)"],
+    ],
+    note: "hence + noun (hence the protests), thereby + -ing (thereby reducing noise), owing to + noun (owing to the rain).",
+  },
 ];
