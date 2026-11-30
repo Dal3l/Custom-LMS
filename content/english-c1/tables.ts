@@ -216,4 +216,54 @@ export const tables: GrammarTable[] = [
     ],
     note: "News headlines drop be: Minister to visit Almaty = The minister is to visit Almaty.",
   },
+  // 5.1
+  {
+    name: "subjunctive",
+    title: "The subjunctive: formal recommendations",
+    subtitle: "the base form of the verb — for every person",
+    color: "teal",
+    columns: ["After…", "Example", "Note"],
+    rows: [
+      ["💬 suggest / recommend / propose + that", "The doctor suggested that he **rest** for a week.", "not rests, not rested"],
+      ["📢 insist / demand / request / ask + that", "She insisted that the patient **be** told the truth.", "be — for all persons (passive too)"],
+      ["❗ It's essential / vital / crucial / imperative that…", "It's vital that she **not eat** before the test.", "negative: not + base form"],
+      ["✅ It's advisable / important / recommended that…", "It's advisable that everyone **get** vaccinated.", "formal writing and speech"],
+      ["🇬🇧 should + infinitive (British)", "It's essential that he **should see** a doctor.", "the same meaning, common in the UK"],
+      ["🗣️ everyday alternative", "The doctor told him **to rest**. You'd **better see** a doctor.", "neutral, spoken"],
+    ],
+    note: "The tense of the main verb doesn't matter: I suggest / I suggested that he see a doctor.",
+  },
+  // 5.2
+  {
+    name: "concession",
+    title: "No matter what: -ever words and concession",
+    subtitle: "it doesn't change the result",
+    color: "pink",
+    columns: ["Form", "Example", "Meaning"],
+    rows: [
+      ["🔄 whatever / whoever / wherever / whenever", "**Whatever** happens, I'll support you.", "it doesn't matter what / who / where / when"],
+      ["📏 however + adjective / adverb", "**However hard** I try, I can't relax.", "it doesn't matter how hard"],
+      ["🔁 no matter what / how / who…", "**No matter how** tired she is, she calls her grandmother.", "= however / whatever (more spoken)"],
+      ["💭 much as + clause", "**Much as** I'd like to help, I can't.", "although I'd really like to"],
+      ["💪 try as I might", "**Try as I might**, I couldn't sleep.", "although I tried very hard"],
+      ["🔤 adjective + as / though + clause", "**Tired as** she was, she finished the race.", "although she was tired"],
+      ["⚖️ even so / all the same / nevertheless", "It was hard. **Even so**, I'm glad I did it.", "despite that"],
+    ],
+    note: "Don't add although: ✅ Tired as she was, she… ❌ Although tired as she was…",
+  },
+  // 5.4
+  {
+    name: "trends",
+    title: "Describing trends and data",
+    subtitle: "verbs, nouns and how big the change is",
+    color: "blue",
+    columns: ["", "Up ↗", "Down ↘", "No change / peaks"],
+    rows: [
+      ["verbs", "**rise, increase, grow, climb, soar**", "**fall, drop, decrease, decline, plummet**", "**remain stable, level off, fluctuate, peak at, bottom out**"],
+      ["nouns", "**a rise / an increase in** sales", "**a fall / a drop / a decline in** sales", "**a peak**, **a plateau**, **fluctuations**"],
+      ["how much", "**sharply, dramatically, significantly**", "**steadily, gradually**", "**slightly, marginally**"],
+      ["numbers", "**rose by** 20% (the difference)", "**fell to** 3 000 (the result)", "**stood at** 5 000 (a moment)"],
+    ],
+    note: "Adjective + noun: a sharp rise, a slight fall, a steady increase. Verb + adverb: rose sharply, fell slightly.",
+  },
 ];

@@ -18,6 +18,10 @@ import l41 from "./m04/l1";
 import l42 from "./m04/l2";
 import l43 from "./m04/l3";
 import l44 from "./m04/l4";
+import l51 from "./m05/l1";
+import l52 from "./m05/l2";
+import l53 from "./m05/l3";
+import l54 from "./m05/l4";
 
 export const course: CourseFile = {
   id: "13794922-8171-4daa-a64a-00dab942e840",
@@ -34,5 +38,6 @@ export const course: CourseFile = {
     { title: "Risk and reward", lessons: [l21, l22, l23, l24] },
     { title: "Truth and lies", lessons: [l31, l32, l33, l34] },
     { title: "The future of work", lessons: [l41, l42, l43, l44] },
+    { title: "Mind and body", lessons: [l51, l52, l53, l54] },
   ],
 };
