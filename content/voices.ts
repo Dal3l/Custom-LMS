@@ -80,6 +80,7 @@ export const SPEAKERS: Record<string, string> = {
   Priya: "Jessica",
   Samal: "Sarah",
   Dias: "Roger",
+  "Mr. Akhmetov": "Bill",
   Agent: "Brian",
   Timur: "Will",
   "Speaker 1": "Matilda",
