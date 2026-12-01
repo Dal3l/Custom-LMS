@@ -531,4 +531,38 @@ export const tables: GrammarTable[] = [
     ],
     note: "No new arguments in a reply speech — only weigh what has already been said. Speak about the debate, not the topic.",
   },
+  // 12.1
+  {
+    name: "advanced-linkers",
+    title: "Advanced linkers and concession",
+    subtitle: "admit a point — and keep your argument",
+    color: "blue",
+    columns: ["Linker", "Example", "Register / grammar"],
+    rows: [
+      ["🤝 be that as it may", "The salary is low. **Be that as it may**, the experience is priceless.", "formal; = even if that is true"],
+      ["📜 notwithstanding", "**Notwithstanding** the risks, we decided to go. / The risks **notwithstanding**, …", "very formal; + noun, before or after it"],
+      ["🔹 albeit", "It was a success, **albeit** a small one. She agreed, **albeit** reluctantly.", "formal; + adjective / adverb / noun phrase, not a full clause"],
+      ["⚖️ even so / all the same / that said", "It's risky. **Even so**, I want to try. **That said**, I'll keep my job for now.", "neutral; start a new sentence"],
+      ["🧱 nonetheless / nevertheless", "The plan had flaws; it was, **nonetheless**, the best we had.", "formal; often mid-sentence"],
+      ["✅ granted / admittedly", "**Granted**, it's expensive. But… / **Admittedly**, I was nervous.", "concede first, then argue"],
+      ["🔁 while / whereas", "**While** I understand your concern, I disagree. Leo loves stages, **whereas** Sanzhar prefers studios.", "contrast in one sentence"],
+    ],
+    note: "albeit + phrase (albeit slowly), not a clause: ❌ albeit it was slow. notwithstanding + noun: ❌ notwithstanding it rained.",
+  },
+  // 12.2
+  {
+    name: "c1-writing",
+    title: "C1 Advanced Writing: the five text types",
+    subtitle: "Part 1: essay (compulsory) · Part 2: choose one · 220–260 words each",
+    color: "violet",
+    columns: ["Type", "Reader and purpose", "Strong phrases"],
+    rows: [
+      ["📝 essay (Part 1)", "a teacher; discuss TWO of three points, say which is more important and why", "It could be argued that… · Of the two, … is arguably more significant, since…"],
+      ["💡 proposal", "a boss, a committee; suggest a plan and persuade, with headings", "The aim of this proposal is to… · I would recommend that… · This would enable…"],
+      ["📊 report", "a boss, a committee; describe the situation and evaluate, with headings", "This report examines… · It was found that… · In light of the above, …"],
+      ["⭐ review", "magazine or website readers; describe, evaluate and recommend", "What sets it apart is… · Where it falls short is… · I would wholeheartedly recommend…"],
+      ["✉️ letter / email", "a named person or an organization; formal or informal, with a clear purpose", "I am writing with regard to… · I would be grateful if… · I look forward to…"],
+    ],
+    note: "Assessment: Content · Communicative Achievement (right register and effect on the reader) · Organisation · Language — each 0–5. About 45 minutes per task.",
+  },
 ];
