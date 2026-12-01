@@ -174,13 +174,17 @@ export default lesson("c1-5.4", "Practical: Presenting data", () => [
       "Present a report 💼",
       "Choose a set of figures (or use real ones from your work or school). Present them in **2 minutes**, then answer your teacher's questions.\n\n**A. A language school, students per year:** 2021 — 120 · 2022 — 180 · 2023 — 260 · 2024 — 250 · 2025 — 310. Online students: 10% in 2021 → 45% in 2025.\n\n**B. A café, coffee sold per day:** January 300 · April 420 · July 250 · October 450 · December 600. Price of a coffee: +15% in September.\n\n**C. A mobile app, active users (thousands):** Q1 — 20 · Q2 — 35 · Q3 — 34 · Q4 — 60. Users who leave after one month: from 40% to 25%.\n\nStructure:\n1. 🎯 your one-sentence message\n2. 📈 the main trends (with the right prepositions)\n3. 🔍 one detail or comparison\n4. ⚠️ the awkward figure — and your honest explanation\n5. ✅ your conclusion or recommendation",
     ),
-    order("Put the parts of a short data presentation in order.", [
-      "Today I'd like to show you how our sales changed last year.",
-      "As you can see, sales rose steadily until June.",
-      "If we look at the breakdown by region, the south grew fastest.",
-      "Sales fell slightly in July because we closed for repairs.",
-      "To sum up, it was a strong year, and we recommend opening a new branch.",
-    ]),
+    order(
+      "Put the parts of a short data presentation in order.",
+      [[
+        "Today I'd like to show you how our sales changed last year.",
+        "As you can see, sales rose steadily until June.",
+        "If we look at the breakdown by region, the south grew fastest.",
+        "Sales fell slightly in July because we closed for repairs.",
+        "To sum up, it was a strong year, and we recommend opening a new branch.",
+      ].join("\n")],
+      "lines",
+    ),
     tip("Teacher's role in the questions: play a skeptical manager or investor — ask about the worst number first. Feedback: did the student lead with a message, use precise trend language and handle the awkward question honestly? In a group: each student presents a different set, others ask one question each."),
   ]),
 
