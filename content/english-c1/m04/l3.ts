@@ -19,7 +19,7 @@ import {
   write,
 } from "../../kit";
 
-// 4.3 Is work good for us? — skills lesson: no new grammar; review of future forms and probability (4.1) and be to (4.2). V: meaning and motivation at work (fulfilling, a sense of purpose, burnout, autonomy, intrinsic / extrinsic motivation…). S: "The ideal working week in 20 years". Main format: work facts (true / false) + a long reading (what work gives us besides money, ~830 words) + Dan Pink's TED talk + a long listening (Zarina's podcast: Asel, Ruslan and Kenji on the ideal working week, ~3:30).
+// 4.3 Is work good for us? — skills lesson: no new grammar; review of future forms and probability (4.1) and be to (4.2). V: meaning and motivation at work (a labor of love, disillusioned, soul-destroying, a sense of purpose, autonomy, intrinsic / extrinsic motivation…). S: "The ideal working week in 20 years". Main format: work facts (true / false) + a long reading (what work gives us besides money, ~830 words) + Dan Pink's TED talk + a long listening (Zarina's podcast: Asel, Ruslan and Kenji on the ideal working week, ~3:30).
 // Facts checked: John Maynard Keynes, "Economic Possibilities for our Grandchildren" (1930) — predicted that in about a hundred years people might work around fifteen hours a week; Marie Jahoda, Paul Lazarsfeld & Hans Zeisel, the Marienthal study (published 1933) — an Austrian village after its factory closed: people lost their sense of time, walked more slowly, and social life shrank; Jahoda later described the "latent functions" of work: time structure, social contact, a shared purpose, status / identity and regular activity. YouGov (2015) — 37% of British workers said their job did not make a meaningful contribution to the world; David Graeber, a 2018 book about pointless jobs. Csikszentmihalyi & LeFevre (1989) — people reported "flow" more often at work than in their free time, yet still said they would rather be doing something else ("the paradox of work"). Gallup, State of the Global Workplace (2023) — about 23% of employees worldwide were engaged at work. "Karoshi" — Japanese for death from overwork. "Robot" — from the Czech "robota" (forced labor), first used in Karel Čapek's play R.U.R. (1920).
 // Warm-up format: true / false facts — after a sort in 4.2. Characters: Zarina (her podcast), Asel (two bakeries), Ruslan (mountain safety center), Kenji (tech).
 export default lesson("c1-4.3", "Is work good for us?", () => [
@@ -44,30 +44,30 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
 
   section("Vocabulary: Meaning and motivation", [
     words("Meaning at work", [
-      ["fulfilling", "🌟 making you feel happy and satisfied", "Nursing is hard, but it's incredibly fulfilling."],
+      ["a labor of love", "💗 hard work you do because you love it, not for money", "Restoring the old piano was a labor of love."],
       ["a sense of purpose", "🧭 the feeling that what you do matters"],
-      ["burnout", "🔥 extreme tiredness and stress from working too much"],
+      ["disillusioned", "😞 disappointed because something is not as good as you believed"],
       ["autonomy", "🗽 the freedom to make your own decisions"],
       ["intrinsic motivation", "💛 doing something because you enjoy it or find it meaningful"],
       ["extrinsic motivation", "💰 doing something for a reward, like money or grades"],
       ["a dead-end job", "🧱 a job with no chance of progress"],
-      ["make a difference", "🌍 have a positive effect"],
-      ["job satisfaction", "😊 how happy you are with your job"],
+      ["go the extra mile", "🏃 make more effort than is expected"],
+      ["clock-watching", "⏰ waiting for the working day to end"],
       ["mastery", "🎻 great skill, being very good at something"],
-      ["workaholic", "💼 a person who works too much and can't stop"],
-      ["meaningful", "✨ important, with real value"],
+      ["a cog in the machine", "⚙️ an unimportant person in a large organization"],
+      ["soul-destroying", "🪦 so boring or pointless that it makes you unhappy"],
     ]),
     match("Match the sentences and the words.", [
       ["“I paint because I love it — nobody pays me.”", "intrinsic motivation"],
       ["“I only study for the bonus my parents promised.”", "extrinsic motivation"],
       ["“I've been doing the same thing for ten years. There's no future here.”", "a dead-end job"],
-      ["“After six months of 70-hour weeks, I couldn't get out of bed.”", "burnout"],
+      ["“I joined to help people, but now I just fill in forms all day.”", "disillusioned"],
       ["“My boss lets me decide how and when I work.”", "autonomy"],
-      ["“He checks emails on holiday and at his daughter's birthday.”", "workaholic"],
+      ["“In a company of 40,000, nobody even knows my name.”", "a cog in the machine"],
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. Teachers often say their job is tiring but deeply [fulfilling].\n2. Many people want a job where they can make a [difference].\n3. Research suggests that [autonomy] — freedom to decide — increases motivation.\n4. It takes years of practice to achieve [mastery] in any skill.\n5. Job [satisfaction] depends on more than salary.\n6. Volunteering gave her a strong sense of [purpose].",
+      "1. Her little bookshop doesn't make much money — it's a labor of [love].\n2. Great nurses go the extra [mile] for every patient.\n3. Research suggests that [autonomy] — freedom to decide — increases motivation.\n4. It takes years of practice to achieve [mastery] in any skill.\n5. Copying the same numbers into a spreadsheet all day is [soul-destroying].\n6. Volunteering gave her a strong sense of [purpose].",
     ),
   ]),
 
@@ -182,7 +182,7 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
     quiz("Quick quiz. Choose.", [
       { q: "Which prediction did Keynes make in 1930?", options: ["*a working week of about fifteen hours", "the end of all work", "a seven-day working week"] },
       { q: "Doing something because you enjoy it is ___ motivation.", options: ["*intrinsic", "extrinsic", "latent"] },
-      { q: "Extreme exhaustion from working too much is ___.", options: ["*burnout", "mastery", "autonomy"] },
+      { q: "Waiting all day for work to end is ___.", options: ["*clock-watching", "mastery", "autonomy"] },
       { q: "Pink's three keys to motivation are autonomy, mastery and ___.", options: ["*purpose", "money", "pressure"] },
     ]),
     box(
@@ -198,12 +198,12 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
         "1. Scientists are on the [verge/brink] of a major discovery.\n2. The new bridge is [due] to open next spring.\n3. Prices are [set] to rise again this year.\n4. With his talent, he's [bound] to succeed.\n5. All visitors [are] to sign in at reception.\n6. The concert was to [have] taken place last week, but it was canceled.\n7. By 2030, I will have [been] working here for fifteen years.\n8. If we are [to] finish on time, we need help.",
       ),
       match("Match the words and the meanings.", [
-        ["fulfilling", "making you feel satisfied"],
-        ["burnout", "exhaustion from overwork"],
+        ["a labor of love", "work done for love, not money"],
+        ["disillusioned", "disappointed after believing in something"],
         ["autonomy", "freedom to decide"],
         ["a dead-end job", "a job with no future"],
         ["mastery", "great skill"],
-        ["workaholic", "someone who can't stop working"],
+        ["clock-watching", "waiting for the working day to end"],
       ]),
       trueFalse("Correct or not?", [
         ["We're on the verge of a breakthrough.", true],

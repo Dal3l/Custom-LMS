@@ -20,7 +20,7 @@ import {
   write,
 } from "../../kit";
 
-// 3.1 It would appear that… — G: hedging and distancing: It would appear / seem that…, apparently, seemingly, reportedly, It is said / thought that…, X is said / believed / alleged + (perfect) infinitive, There is thought to be…, may well, could conceivably. V: media and misinformation (misleading, unfounded, debunk…). S: retell a disputed news story carefully. Main format: neutral or clickbait? + a long reading (why false news spreads, ~790 words) + TED-Ed video in class + a long listening (a radio news report and a fact-checker, ~3:30).
+// 3.1 It would appear that… — G: hedging and distancing: It would appear / seem that…, apparently, seemingly, reportedly, It is said / thought that…, X is said / believed / alleged + (perfect) infinitive, There is thought to be…, may well, could conceivably. V: media and misinformation (spurious, unfounded, debunk, scrutinize, a fabrication…). S: retell a disputed news story carefully. Main format: neutral or clickbait? + a long reading (why false news spreads, ~790 words) + TED-Ed video in class + a long listening (a radio news report and a fact-checker, ~3:30).
 // Facts checked: Vosoughi, Roy & Aral, "The spread of true and false news online", Science (2018) — about 126,000 stories shared on Twitter by about 3 million people, 2006–2017; false stories were about 70% more likely to be retweeted; true stories took about six times as long to reach 1,500 people; automated accounts (bots) spread true and false news at about the same rate, so humans were mainly responsible. Hasher, Goldstein & Toppino (1977) — the "illusory truth effect": repeated statements are more likely to be judged true. Roozenbeek & van der Linden (University of Cambridge) — the online game "Bad News" (2018); a 2019 study found that playing it made people rate fake headlines as less reliable ("prebunking", the idea of psychological "inoculation").
 // Warm-up format: sort headlines (neutral or clickbait?) — after a quiz in 2.4. Characters: Dana (an editor), Samal (new — a fact-checker in Almaty).
 export default lesson("c1-3.1", "It would appear that…", () => [
@@ -54,12 +54,12 @@ export default lesson("c1-3.1", "It would appear that…", () => [
 
   section("Vocabulary: Truth, lies and the media", [
     words("Media and misinformation", [
-      ["misleading", "🧭 giving the wrong idea, even if not completely false", "The headline was misleading — the study was only on mice."],
+      ["spurious", "🧭 false or wrong, although it seems genuine", "The article made a spurious link between vaccines and autism."],
       ["unfounded", "🏚️ not based on facts"],
       ["debunk", "🔨 show that a belief or story is false"],
-      ["fact-check", "✔️ check whether information is true"],
-      ["go viral", "🦠 spread very quickly online"],
-      ["a hoax", "🃏 a trick to make people believe something false"],
+      ["scrutinize", "🔎 examine something very carefully"],
+      ["spread like wildfire", "🔥 spread extremely quickly"],
+      ["a fabrication", "🃏 a story or claim that has been invented to deceive"],
       ["take something at face value", "🪞 accept it as it seems, without checking"],
       ["a reliable source", "📚 a person or organization you can trust"],
       ["out of context", "✂️ without the information around it that explains it"],
@@ -70,14 +70,14 @@ export default lesson("c1-3.1", "It would appear that…", () => [
     match("Match the sentences and the words.", [
       ["“The quote is real, but they left out the second half of the sentence.”", "out of context"],
       ["“Two other witnesses confirmed her story.”", "corroborate"],
-      ["“The ‘alien’ in the photo was a balloon.”", "a hoax"],
+      ["“The ‘interview’ never took place — the journalist made it all up.”", "a fabrication"],
       ["“A scientist explained why the claim is false.”", "debunk"],
-      ["“The video had ten million views in a day.”", "go viral"],
+      ["“By the evening, the rumor had reached every phone in the city.”", "spread like wildfire"],
       ["“There is no evidence at all for these rumors.”", "unfounded"],
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. Don't take everything you read online at face [value].\n2. [Disinformation] is false information spread deliberately, often for political reasons.\n3. A good journalist always looks for a [reliable] source.\n4. Many newsrooms now have a team that [fact-checks] stories before publication.\n5. The headline was [sensationalist] — the real story was much less dramatic.\n6. The claim is [misleading]: it's technically true but gives the wrong impression.",
+      "1. Don't take everything you read online at face [value].\n2. [Disinformation] is false information spread deliberately, often for political reasons.\n3. A good journalist always looks for a [reliable] source.\n4. Editors should [scrutinize] every claim before publication.\n5. The headline was [sensationalist] — the real story was much less dramatic.\n6. The link between the two events is [spurious]: they simply happened at the same time.",
     ),
   ]),
 
@@ -195,7 +195,7 @@ export default lesson("c1-3.1", "It would appear that…", () => [
     quiz("Quick quiz. Choose.", [
       { q: "The actor is said ___ married last year.", options: ["*to have got", "to get", "getting"] },
       { q: "___ that the report was wrong.", options: ["*It would appear", "It would appear to", "Would appear"] },
-      { q: "A story that spreads very fast online goes ___.", options: ["*viral", "virus", "virtual"] },
+      { q: "A rumor that spreads extremely fast spreads like ___.", options: ["*wildfire", "water", "wind"] },
       { q: "To show that a story is false is to ___ it.", options: ["*debunk", "debate", "decline"] },
     ]),
     box(
@@ -231,7 +231,7 @@ export default lesson("c1-3.1", "It would appear that…", () => [
         ["The quote was taken out…", "…of context."],
         ["Two witnesses were able to corroborate…", "…her story."],
         ["The fact-checkers quickly debunked…", "…the rumor."],
-        ["The video went…", "…viral overnight."],
+        ["The rumor spread like…", "…wildfire overnight."],
         ["Always look for a reliable…", "…source."],
       ]),
       write(

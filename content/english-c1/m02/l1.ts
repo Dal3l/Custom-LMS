@@ -57,8 +57,8 @@ export default lesson("c1-2.1", "Had I known…", () => [
       ["push your luck", "🍀 take a risk again after already being lucky"],
       ["a leap of faith", "🦘 doing something without being sure it will work"],
       ["err on the side of caution", "🚦 choose the safer option when unsure"],
-      ["weigh up the pros and cons", "⚖️ think about the advantages and disadvantages"],
-      ["a safety net", "🕸️ something that protects you if things go wrong"],
+      ["pay off", "💰 (of a risk or effort) bring a good result"],
+      ["a fallback (option)", "🪂 a plan you can use if your first plan fails"],
       ["the odds are against you", "📉 you probably won't succeed"],
       ["reckless", "💥 doing dangerous things without thinking"],
       ["risk-averse", "🐢 not willing to take risks"],
@@ -67,13 +67,13 @@ export default lesson("c1-2.1", "Had I known…", () => [
       ["“I've wanted to learn to dive for years. I've finally booked a course!”", "take the plunge"],
       ["“You won twice. Stop now before you lose everything.”", "push your luck"],
       ["“I'm not sure the ice is thick enough. Let's not walk on it.”", "err on the side of caution"],
-      ["“I have six months' salary saved, just in case.”", "a safety net"],
+      ["“If the business fails, I can always go back to teaching.”", "a fallback (option)"],
       ["“He drove at 160 km/h on a wet road.”", "reckless"],
       ["“Only one in ten new restaurants survives the first year.”", "the odds are against you"],
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. It wasn't a wild gamble — it was a [calculated] risk.\n2. Before you decide, weigh up the pros and [cons].\n3. Moving abroad without a job was a real leap of [faith].\n4. My parents are very risk-[averse] — they've never borrowed money.\n5. Final exams are high-[stakes] — your whole future depends on them.\n6. I'd rather play it [safe] and book the hotel now.",
+      "1. It wasn't a wild gamble — it was a [calculated] risk.\n2. It was a big risk, but it paid [off]: the café is now full every day.\n3. Moving abroad without a job was a real leap of [faith].\n4. My parents are very risk-[averse] — they've never borrowed money.\n5. Final exams are high-[stakes] — your whole future depends on them.\n6. I'd rather play it [safe] and book the hotel now.",
     ),
   ]),
 
@@ -218,7 +218,7 @@ export default lesson("c1-2.1", "Had I known…", () => [
     [
       match("Match the beginnings and endings.", [
         ["After years of planning, she finally took…", "…the plunge."],
-        ["It's always wise to weigh up…", "…the pros and cons."],
+        ["Always have a fallback…", "…option in case things go wrong."],
         ["When in doubt, err on…", "…the side of caution."],
         ["Moving abroad without a job was a leap…", "…of faith."],
         ["He won twice, then pushed…", "…his luck and lost everything."],

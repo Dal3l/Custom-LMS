@@ -19,7 +19,7 @@ import {
   write,
 } from "../../kit";
 
-// 6.1 The reduction of emissions — G: nominalization (reduce → the reduction of), complex noun phrases (a widely held belief, a long-term solution), academic style. V: the environment at C1 (mitigate, sustainable, carbon footprint…). S: rewrite "everyday" into "academic". Main format: climate facts (quiz) + a long reading (the Aral Sea, ~790 words) + BBC News video in class + a long listening (Dana helps Ruslan rewrite a grant application, ~3:20).
+// 6.1 The reduction of emissions — G: nominalization (reduce → the reduction of), complex noun phrases (a widely held belief, a long-term solution), academic style. V: the environment at C1 (carbon-neutral, offset, greenwashing, decarbonize, desertification…). S: rewrite "everyday" into "academic". Main format: climate facts (quiz) + a long reading (the Aral Sea, ~790 words) + BBC News video in class + a long listening (Dana helps Ruslan rewrite a grant application, ~3:20).
 // Facts checked: the Paris Agreement (2015) — to keep global warming well below 2°C and to pursue efforts to limit it to 1.5°C; Copernicus (January 2025) — 2024 was the first calendar year in which the global average temperature was more than 1.5°C above the pre-industrial level; the Aral Sea — once one of the four largest lakes in the world, fed by the Amu Darya and the Syr Darya; from the 1960s, much of the rivers' water was diverted to irrigate cotton and other crops; by the late 1980s the sea had split into the North (Small) Aral and the South (Large) Aral; the eastern basin of the South Aral dried up completely in 2014 (NASA satellite images); the dry seabed (the Aralkum desert) produces salty dust storms; Kazakhstan built the Kokaral dam (completed in 2005, with World Bank support): the level of the North Aral rose, salinity fell, fish returned and fishing restarted around Aralsk.
 // Warm-up format: quiz (climate facts) — after a match in 5.4. Characters: Ruslan (mountain safety center, "Clean Mountains" project), Dana (an editor).
 export default lesson("c1-6.1", "The reduction of emissions", () => [
@@ -43,30 +43,30 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
 
   section("Vocabulary: The environment", [
     words("The environment", [
-      ["sustainable", "♻️ able to continue without damaging the environment", "We need a sustainable way to use water."],
-      ["carbon footprint", "👣 the amount of CO₂ your activities produce"],
-      ["emissions", "🏭 gases released into the air"],
-      ["mitigate", "🩹 make something bad less serious"],
-      ["adapt to", "🦎 change to fit new conditions"],
+      ["carbon-neutral", "⚖️ adding no extra CO₂ to the atmosphere overall", "The company aims to be carbon-neutral by 2035."],
+      ["offset", "🌳 balance something bad with something good, e.g. emissions with planting trees"],
+      ["greenwashing", "🎭 making a company look more eco-friendly than it really is"],
+      ["decarbonize", "🔌 reduce or remove the CO₂ that something produces"],
+      ["a net-zero target", "🎯 a goal to add no more greenhouse gases than you remove"],
       ["deplete", "📉 use up a resource"],
       ["irrigation", "💧 bringing water to fields through channels"],
-      ["a drought", "🏜️ a long period without rain"],
+      ["desertification", "🏜️ the process of fertile land turning into desert"],
       ["biodiversity", "🦋 the variety of plants and animals in a place"],
-      ["renewable energy", "☀️ energy from sources that don't run out (sun, wind)"],
-      ["fossil fuels", "⛽ coal, oil and gas"],
+      ["water scarcity", "🚱 not having enough clean water for everyone's needs"],
+      ["stave off", "🛡️ prevent something bad from happening, at least for a while"],
       ["irreversible", "🔒 impossible to change back"],
     ]),
     match("Match the sentences and the words.", [
-      ["“There hasn't been any rain for five months.”", "a drought"],
+      ["“Year by year, the fields around the old sea are turning into sand.”", "desertification"],
       ["“Farmers bring river water to their fields through canals.”", "irrigation"],
-      ["“Solar panels and wind turbines.”", "renewable energy"],
+      ["“The airline's ads are full of leaves and blue skies, but it hasn't cut its emissions at all.”", "greenwashing"],
       ["“Some of the damage can never be undone.”", "irreversible"],
-      ["“Flying to Seoul twice a year adds a lot of CO₂.”", "carbon footprint"],
+      ["“I fly to Seoul twice a year, so I pay to plant trees to balance it.”", "offset"],
       ["“This forest is home to 300 species of birds.”", "biodiversity"],
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. Coastal cities must [adapt] to rising sea levels.\n2. Planting trees can help to [mitigate] the effects of heat in cities.\n3. Overfishing has [depleted] the fish stocks in many seas.\n4. Coal, oil and gas are [fossil] fuels.\n5. Many countries have promised to cut their [emissions] by 2030.\n6. Tourism must become more [sustainable].",
+      "1. Many countries have set a net-[zero] target for 2050.\n2. Steel is one of the hardest industries to [decarbonize].\n3. Overfishing has [depleted] the fish stocks in many seas.\n4. In some regions, water [scarcity] is already a daily problem.\n5. New dams helped to stave [off] the crisis for a few years.\n6. The festival claims to be carbon-[neutral], but it's hard to check.",
     ),
   ]),
 
@@ -182,8 +182,8 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
     quiz("Quick quiz. Choose.", [
       { q: "reduce → the ___ of emissions", options: ["*reduction", "reducing", "reduce"] },
       { q: "A belief that many people hold is a ___ belief.", options: ["*widely held", "wide holding", "widely holding"] },
-      { q: "A long period without rain is a ___.", options: ["*drought", "flood", "drain"] },
-      { q: "Damage that can never be undone is ___.", options: ["*irreversible", "sustainable", "renewable"] },
+      { q: "Pretending to be more eco-friendly than you are is ___.", options: ["*greenwashing", "whitewashing", "brainwashing"] },
+      { q: "Damage that can never be undone is ___.", options: ["*irreversible", "carbon-neutral", "renewable"] },
     ]),
     box(
       "Phrase of the day: think globally, act locally",
@@ -214,8 +214,8 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
   homework(
     [
       match("Match the words and the meanings.", [
-        ["sustainable", "able to continue without damage"],
-        ["mitigate", "make less serious"],
+        ["offset", "balance something bad with something good"],
+        ["stave off", "prevent something bad for a while"],
         ["deplete", "use up"],
         ["irrigation", "bringing water to fields"],
         ["biodiversity", "the variety of living things"],

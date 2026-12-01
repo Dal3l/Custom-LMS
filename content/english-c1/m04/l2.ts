@@ -88,7 +88,7 @@ export default lesson("c1-4.2", "You are to report…", () => [
       ["on probation", "🧪 in a trial period at the start of a job"],
       ["onboarding", "🚪 helping a new employee start their job"],
       ["a performance review", "📊 a meeting to discuss how well you do your job"],
-      ["be promoted", "⬆️ get a higher position"],
+      ["be eligible for", "✅ have the right to do or receive something"],
       ["hand in your notice", "✉️ tell your employer you're leaving"],
     ]),
     match("Match the formal and the neutral words.", [

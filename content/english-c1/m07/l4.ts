@@ -58,7 +58,7 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
     words("Leading a discussion", [
       ["facilitate", "🤝 help a discussion or process run smoothly", "Laura facilitated the workshop."],
       ["chair (a meeting)", "🪑 lead a meeting officially"],
-      ["an agenda", "📋 a list of topics to discuss"],
+      ["adjourn", "⏸️ formally stop a meeting, to continue later"],
       ["digress", "🌀 move away from the main subject"],
       ["veer off topic", "↪️ suddenly change direction to something unrelated"],
       ["interject", "✋ say something while someone else is speaking"],
@@ -79,7 +79,7 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
     ]),
     gaps(
       "Complete with a word or phrase from the list above.",
-      "1. After two hours, the committee finally reached a [consensus].\n2. Let's look at the [agenda] — we have four items today.\n3. I'm sorry to [digress], but I have to mention the parking problem.\n4. Who would like to take the [floor] first?\n5. Her job was to [facilitate] the workshop, not to give her own opinions.\n6. Kenji has agreed to [chair] tomorrow's meeting.",
+      "1. After two hours, the committee finally reached a [consensus].\n2. It's getting late — let's [adjourn] and continue on Monday.\n3. I'm sorry to [digress], but I have to mention the parking problem.\n4. Who would like to take the [floor] first?\n5. Her job was to [facilitate] the workshop, not to give her own opinions.\n6. Kenji has agreed to [chair] tomorrow's meeting.",
     ),
   ]),
 
@@ -217,7 +217,7 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
         ["interject", "say something while another person speaks"],
         ["dominate", "control by talking too much"],
         ["sit on the fence", "avoid choosing a side"],
-        ["an agenda", "a list of topics to discuss"],
+        ["adjourn", "formally stop a meeting until later"],
       ]),
     ],
     "Homework: Language",

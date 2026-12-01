@@ -20,7 +20,7 @@ import {
   write,
 } from "../../kit";
 
-// 2.3 Calculated risks — skills lesson and the FIRST OXFORD-STYLE DEBATE of the course: "This house would ban dangerous extreme sports". No new grammar; inverted conditionals and the unreal past in arguments. V: arguing about risk and rules (autonomy, consent, regulate, mitigate, outweigh, a slippery slope…). Main format: sort the arguments + first vote + a long reading (Alex Honnold, ~810 words) + Honnold's TED talk + the Oxford-style format with Points of Information + a long listening (a model debate at Daniyar's debate club in Seoul, ~3:50) + the student's own debate.
+// 2.3 Calculated risks — skills lesson and the FIRST OXFORD-STYLE DEBATE of the course: "This house would ban dangerous extreme sports". No new grammar; inverted conditionals and the unreal past in arguments. V: arguing about risk and rules (self-determination, consent, regulate, mitigate, outweigh, a slippery slope…). Main format: sort the arguments + first vote + a long reading (Alex Honnold, ~810 words) + Honnold's TED talk + the Oxford-style format with Points of Information + a long listening (a model debate at Daniyar's debate club in Seoul, ~3:50) + the student's own debate.
 // Debate rules (see docs/courses/english-c1/program.md, "Дебаты"): motion and first vote → preparation 7–10 min → opening speeches 3 min each with Points of Information (max 15 s, accept or decline) → rebuttal preparation 1 min → rebuttals 2 min each → questions from the floor 2–3 min → reply speeches 2 min each (no new arguments) → second vote, verdict and feedback.
 // Facts checked: Alex Honnold — free solo of El Capitan (Yosemite) by the Freerider route, 3 June 2017, in 3 hours 56 minutes; the wall is about 900 m (around 3,000 feet); in November 2016 he began an attempt and turned back; he had rehearsed the route with ropes many times; the documentary "Free Solo" (Jimmy Chin and Elizabeth Chai Vasarhelyi) won the Academy Award for Best Documentary Feature (2019); the neuroscientist Jane Joseph scanned his brain (fMRI) and found very little amygdala activation to images that usually provoke a strong reaction; Honnold says he does feel fear and works to expand his comfort zone; the Honnold Foundation (2012) supports solar energy projects. Honnold, TED 2018: "How I climbed a 3,000-foot vertical cliff — without ropes".
 // Warm-up format: sort the arguments + vote — after true / false facts in 2.2. Characters: Daniyar, Ji-woo and Lucas (the debate club in Seoul, see English B2), a new Chair.
@@ -55,7 +55,7 @@ export default lesson("c1-2.3", "Calculated risks", () => [
 
   section("Vocabulary: Arguing about risk and rules", [
     words("Risk and rules", [
-      ["autonomy", "🗽 the right to make your own decisions", "Banning it would take away people's autonomy."],
+      ["self-determination", "🗽 the right to make your own decisions about your life", "Banning it would take away people's self-determination."],
       ["consent", "✍️ permission, or agreement to something"],
       ["regulate", "📋 control something with rules"],
       ["mitigate", "🩹 make something less serious or harmful"],
@@ -67,7 +67,7 @@ export default lesson("c1-2.3", "Calculated risks", () => [
       ["the bottom line", "📌 the most important point"],
     ]),
     match("Match the sentences and the words.", [
-      ["“Who decides what's too dangerous for me? I'm an adult!”", "autonomy"],
+      ["“Who decides what's too dangerous for me? I'm an adult!”", "self-determination"],
       ["“First they ban base jumping, then skiing, then cycling…”", "a slippery slope"],
       ["“The benefits are bigger than the risks.”", "outweigh"],
       ["“Helmets and training can reduce the danger.”", "mitigate"],
@@ -209,7 +209,7 @@ export default lesson("c1-2.3", "Calculated risks", () => [
         "1. [Had he slipped], he would have died. (he / slip — inversion)\n2. [Should you change] your mind, let me know. (you / change — inversion)\n3. It's high time the city [built] a proper cycle lane. (build)\n4. I'd rather you [didn't post] that video. (not / post)\n5. He talks about the climb as if he [had done/'d done] it himself. (do)\n6. If I [had trained] harder last year, I'd be in the team now. (train)\n7. [Were it not for] the guide, we'd have got lost. (it / not / be — inversion)\n8. Suppose you [failed] the exam — what would you do? (fail)",
       ),
       match("Match the words and the meanings.", [
-        ["autonomy", "the right to decide for yourself"],
+        ["self-determination", "the right to decide for yourself"],
         ["mitigate", "make less serious"],
         ["outweigh", "be more important than"],
         ["paternalistic", "limiting freedom “for your own good”"],

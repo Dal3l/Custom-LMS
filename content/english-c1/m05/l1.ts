@@ -19,7 +19,7 @@ import {
   write,
 } from "../../kit";
 
-// 5.1 It's essential that he be… — G: the subjunctive after suggest / recommend / insist / demand / request + that, and after It's essential / vital / crucial / imperative / advisable that…; negative "not + base form"; British "should"; neutral alternatives. V: health and medicine at C1 (chronic, alleviate, side effects, adhere to…). S: give formal recommendations. Main format: health myths (true / false) + a long reading (Dr. Omarov on why patients don't follow advice, ~780 words) + a long listening (Ruslan's safety briefing before a hike, ~3:45) + BBC Learning English video at home.
+// 5.1 It's essential that he be… — G: the subjunctive after suggest / recommend / insist / demand / request + that, and after It's essential / vital / crucial / imperative / advisable that…; negative "not + base form"; British "should"; neutral alternatives. V: health and medicine at C1 (chronic, alleviate, exacerbate, a relapse, adhere to…). S: give formal recommendations. Main format: health myths (true / false) + a long reading (Dr. Omarov on why patients don't follow advice, ~780 words) + a long listening (Ruslan's safety briefing before a hike, ~3:45) + BBC Learning English video at home.
 // Facts checked: the "10% of the brain" idea is a myth; Donald Unger cracked the knuckles of only one hand for over 60 years and found no arthritis in either (Ig Nobel prize, 2009), and larger studies found no link with arthritis; antibiotics don't work against viruses; Xie et al. (Science, 2013) — in mice, the brain clears waste products more effectively during sleep; regular exercise can reduce symptoms of depression (many studies and reviews). WHO report "Adherence to long-term therapies" (2003) — in developed countries, adherence to long-term treatment averages about 50%; Kessels (2003) — patients forget 40–80% of medical information almost immediately; the "teach-back" method — the patient explains the instructions in their own words.
 // Warm-up format: true / false (health myths) — after a quiz in 4.4. Characters: Dr. Omarov (a family doctor, see English B2), Ruslan (mountain safety center), Laura, Dana.
 export default lesson("c1-5.1", "It's essential that he be…", () => [
@@ -47,27 +47,27 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
       ["chronic", "⏳ lasting a long time (about an illness)", "Diabetes is a chronic condition."],
       ["acute", "⚡ sudden and serious (about pain or an illness)"],
       ["alleviate", "🩹 make pain or a problem less severe"],
-      ["side effects", "💊 unwanted effects of a medicine"],
+      ["exacerbate", "🔺 make an illness or a problem worse"],
       ["adhere to (a treatment)", "📋 follow it exactly"],
-      ["a dose", "🥄 the amount of medicine taken at one time"],
-      ["a prescription", "📝 a doctor's written order for medicine"],
-      ["a symptom", "🤒 a sign of an illness"],
-      ["a diagnosis", "🔍 identifying what illness someone has"],
-      ["recover from", "🌱 get better after an illness"],
-      ["a check-up", "🩺 a general medical examination"],
-      ["over-the-counter", "🏪 (medicine) you can buy without a prescription"],
+      ["a full course (of treatment)", "📆 the complete period of taking a medicine"],
+      ["a pre-existing condition", "📁 a health problem you had before, e.g. before buying insurance"],
+      ["debilitating", "🦽 so serious that it makes you weak and unable to live normally"],
+      ["a relapse", "↩️ becoming ill again after getting better"],
+      ["be on the mend", "🌱 be getting better after an illness or injury"],
+      ["go into remission", "🕊️ (of a serious illness) become less active, often for a long time"],
+      ["run-down", "🪫 tired and weak, so you get ill easily"],
     ]),
     match("Match the sentences and the words.", [
       ["“My back has hurt every day for three years.”", "chronic"],
       ["“The pain started suddenly last night and it's terrible.”", "acute"],
-      ["“This medicine makes me feel sleepy.”", "side effects"],
-      ["“You can buy it in any pharmacy without a doctor's note.”", "over-the-counter"],
-      ["“Take two tablets, three times a day.”", "a dose"],
-      ["“She finally found out what was wrong with her.”", "a diagnosis"],
+      ["“Stress always makes my headaches worse.”", "exacerbate"],
+      ["“I'm exhausted, and I keep catching every cold.”", "run-down"],
+      ["“He was getting better, then suddenly fell ill again.”", "a relapse"],
+      ["“The pain is so bad that she can't work or even walk.”", "debilitating"],
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. Many patients stop taking their medicine as soon as the [symptoms] disappear.\n2. A warm bath can help to [alleviate] muscle pain.\n3. It took him two months to fully [recover] from the operation.\n4. It's a good idea to have a [check-up] once a year.\n5. You need a [prescription] for these antibiotics.\n6. Patients who [adhere] to their treatment usually recover faster.",
+      "1. Many patients stop taking antibiotics before they finish the full [course].\n2. A warm bath can help to [alleviate] muscle pain.\n3. After two difficult months, he's finally on the [mend].\n4. Her illness has been in [remission] for five years.\n5. Insurance can be expensive if you have a pre-[existing] condition.\n6. Patients who [adhere] to their treatment usually recover faster.",
     ),
   ]),
 
@@ -183,7 +183,7 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
       { q: "The doctor recommended that she ___ more water.", options: ["*drink", "drinks", "to drink"] },
       { q: "It's vital that he ___ told.", options: ["*be", "is", "will be"] },
       { q: "I insist that you ___ drive tonight.", options: ["*not", "don't", "won't"] },
-      { q: "An illness that lasts for years is ___.", options: ["*chronic", "acute", "over-the-counter"] },
+      { q: "An illness that lasts for years is ___.", options: ["*chronic", "acute", "run-down"] },
     ]),
     box(
       "Phrase of the day: an apple a day keeps the doctor away",
@@ -210,10 +210,10 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
       match("Match the words and the meanings.", [
         ["chronic", "lasting a long time"],
         ["alleviate", "make less painful"],
-        ["side effects", "unwanted effects of a medicine"],
+        ["exacerbate", "make an illness worse"],
         ["adhere to", "follow exactly"],
-        ["a prescription", "a doctor's written order"],
-        ["recover", "get better"],
+        ["a relapse", "becoming ill again"],
+        ["be on the mend", "be getting better"],
       ]),
       write(
         "Your company or school wants to improve people's health. Write a report (220–260 words) to the director with formal recommendations: what the problem is, what should be done, and why. Use at least five examples of the subjunctive.",

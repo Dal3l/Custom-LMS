@@ -19,7 +19,7 @@ import {
   write,
 } from "../../kit";
 
-// 4.1 We're on the verge of… — G: the future and probability at C1: be on the verge / brink of, be set to, be due to, be bound to, be (un)likely to, there's every chance that; future continuous and future perfect continuous (active use). V: work and technology (redundant, upskill, the gig economy…). S: a forecast for your own profession. Main format: jobs that disappeared (match) + a long reading (will a robot take your job?, ~790 words) + David Autor's TED talk in class + a long listening (a radio show: Aliya and Laura on AI in design and teaching, ~3:40) + BBC 6 Minute English at home.
+// 4.1 We're on the verge of… — G: the future and probability at C1: be on the verge / brink of, be set to, be due to, be bound to, be (un)likely to, there's every chance that; future continuous and future perfect continuous (active use). V: work and technology (redundant, upskill, displace, precarious, outmoded, the gig economy…). S: a forecast for your own profession. Main format: jobs that disappeared (match) + a long reading (will a robot take your job?, ~790 words) + David Autor's TED talk in class + a long listening (a radio show: Aliya and Laura on AI in design and teaching, ~3:40) + BBC 6 Minute English at home.
 // Facts checked: Carl Benedikt Frey & Michael Osborne (Oxford, 2013) — about 47% of US jobs at high risk of automation; Arntz, Gregory & Zierahn (OECD, 2016) — looking at tasks rather than whole jobs, on average about 9% of jobs in OECD countries were at high risk; ATMs and bank tellers — the number of tellers in the US did not fall as ATMs spread (and grew for a long time), because cheaper branches meant more branches and tellers' work shifted to customer service (James Bessen; also in David Autor's TED talk, 2016). Old jobs: lamplighters (lit gas street lamps), knocker-uppers (woke workers by tapping on windows, in Britain and Ireland, into the 20th century), switchboard operators, "human computers" (people who did calculations, e.g. at NASA), pinsetters (set up bowling pins by hand), ice cutters (cut ice from frozen lakes before refrigerators).
 // Warm-up format: match (old jobs) — after a quiz in 3.4. Characters: Aliya (a designer in Kenji's team), Laura (an English teacher in Almaty), Kenji (the column).
 export default lesson("c1-4.1", "We're on the verge of…", () => [
@@ -45,22 +45,22 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
 
   section("Vocabulary: Work and technology", [
     words("Work and technology", [
-      ["automation", "🤖 using machines or software to do work people used to do", "Automation has changed factories completely."],
+      ["displace", "🔀 take the place of someone or something, e.g. workers", "Machines have displaced thousands of factory workers."],
       ["redundant", "📦 (UK) no longer employed because the job isn't needed"],
       ["be made redundant", "✂️ lose your job for this reason"],
       ["upskill", "📚 learn new skills for your job"],
       ["reskill", "🔄 learn completely new skills for a different job"],
       ["the gig economy", "🛵 work made of short, separate jobs (deliveries, rides, freelance tasks)"],
-      ["obsolete", "🗑️ no longer used because something better exists"],
-      ["job security", "🔒 knowing that you won't lose your job"],
+      ["outmoded", "🗑️ old-fashioned and no longer useful"],
+      ["precarious", "🎢 uncertain and likely to get worse, e.g. a job or income"],
       ["augment", "➕ make something bigger or better by adding to it"],
-      ["a routine task", "🔁 a task that follows the same steps every time"],
-      ["remote work", "🏠 working from home or anywhere outside the office"],
+      ["mundane", "🔁 ordinary, repetitive and boring"],
+      ["a hybrid model", "🏠🏢 a mix of working from home and in the office"],
       ["a side hustle", "💡 extra work you do besides your main job (informal)"],
     ]),
     match("Match the sentences and the words.", [
       ["“The factory closed, and 200 workers lost their jobs.”", "be made redundant"],
-      ["“Nobody uses fax machines any more.”", "obsolete"],
+      ["“Nobody uses fax machines any more.”", "outmoded"],
       ["“She drives for a delivery app in the evenings, job by job.”", "the gig economy"],
       ["“He took a course in data analysis to stay useful in his team.”", "upskill"],
       ["“The software doesn't replace doctors — it helps them see more.”", "augment"],
@@ -68,7 +68,7 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. Many people value job [security] more than a high salary.\n2. Machines are best at [routine] tasks that follow clear steps.\n3. After the factory closed, she decided to [reskill] as a nurse.\n4. [Automation] has already changed farming, banking and manufacturing.\n5. Since 2020, [remote] work has become normal for millions of people.\n6. Some skills become [obsolete] within a few years.",
+      "1. Gig work can be [precarious]: no contract, no sick pay.\n2. Machines are best at [mundane] tasks that follow clear steps.\n3. After the factory closed, she decided to [reskill] as a nurse.\n4. Self-service checkouts have [displaced] many cashiers.\n5. Our office now works on a [hybrid] model: three days in, two at home.\n6. Some teaching methods have become [outmoded].",
     ),
   ]),
 
@@ -185,7 +185,7 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       { q: "We're on the verge ___ a breakthrough.", options: ["*of", "to", "for"] },
       { q: "The train is ___ to arrive at 6:15.", options: ["*due", "bound", "verge"] },
       { q: "With so much rain, the river is ___ to flood.", options: ["*bound", "due", "set for"] },
-      { q: "After the factory closed, 200 workers were made ___.", options: ["*redundant", "obsolete", "remote"] },
+      { q: "After the factory closed, 200 workers were made ___.", options: ["*redundant", "outmoded", "precarious"] },
     ]),
     box(
       "Phrase of the day: future-proof",
@@ -219,10 +219,10 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       match("Match the words and the meanings.", [
         ["redundant", "without a job because it's no longer needed"],
         ["upskill", "learn new skills for your job"],
-        ["obsolete", "no longer used"],
+        ["outmoded", "old-fashioned and no longer useful"],
         ["the gig economy", "work made of short separate jobs"],
         ["augment", "add to and improve"],
-        ["job security", "knowing you'll keep your job"],
+        ["precarious", "uncertain and risky"],
       ]),
       write(
         "Article (220–260 words) for a careers website: “My profession in 2035”. Describe how your job (or a job you'd like) is likely to change, which tasks are bound to be automated, which skills will matter more, and how you plan to prepare.",

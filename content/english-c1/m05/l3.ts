@@ -20,7 +20,7 @@ import {
   write,
 } from "../../kit";
 
-// 5.3 Mind over matter? — skills lesson and an OXFORD-STYLE DEBATE: "This house believes that companies should be responsible for their employees' mental health". No new grammar; review of the subjunctive (5.1) and concession / -ever words (5.2). V: mind and body (placebo, nocebo, wellbeing, a stigma, an employee assistance program…). Main format: guess the results + a long reading (placebo, nocebo and stress, ~750 words) + TED-Ed video + a long listening (a radio discussion: Kenji and Asel on mental health at work, ~4:00) + the debate by the rules of 2.3.
+// 5.3 Mind over matter? — skills lesson and an OXFORD-STYLE DEBATE: "This house believes that companies should be responsible for their employees' mental health". No new grammar; review of the subjunctive (5.1) and concession / -ever words (5.2). V: mind and body (the power of suggestion, a self-fulfilling prophecy, holistic, a stigma, an employee assistance program…). Main format: guess the results + a long reading (placebo, nocebo and stress, ~750 words) + TED-Ed video + a long listening (a radio discussion: Kenji and Asel on mental health at work, ~4:00) + the debate by the rules of 2.3.
 // Facts checked: Henry Beecher, "The Powerful Placebo" (JAMA, 1955) — claimed that about 35% of patients improved with a placebo; later researchers argued that part of this was natural recovery. Kaptchuk et al. (PLoS ONE, 2010) — 80 patients with irritable bowel syndrome; those who knowingly took "placebo pills" reported adequate relief more often after three weeks (59%) than those with no treatment (35%). Nocebo effect — patients given a placebo in trials often report the side effects they were warned about. Kiecolt-Glaser et al. (The Lancet, 1995) — a small wound took about 24% longer (around nine days) to heal in women caring for relatives with dementia than in a control group. WHO (2022, guidelines on mental health at work) — an estimated 12 billion working days are lost every year to depression and anxiety, costing nearly US$1 trillion in lost productivity.
 // Warm-up format: guess the results (quiz) — after an order task in 5.2. Characters: Kenji (no meetings after two), Asel (two bakeries, small business), a radio host.
 export default lesson("c1-5.3", "Mind over matter?", () => [
@@ -44,30 +44,30 @@ export default lesson("c1-5.3", "Mind over matter?", () => [
 
   section("Vocabulary: Mind and body", [
     words("Mind and body", [
-      ["a placebo", "💊 a “medicine” with no active ingredient", "Half the group received a placebo."],
-      ["the nocebo effect", "😟 feeling worse because you expect something to harm you"],
-      ["wellbeing", "🌿 being healthy, happy and comfortable"],
+      ["the power of suggestion", "💭 the ability of words and expectations to change how we feel", "Never underestimate the power of suggestion."],
+      ["a self-fulfilling prophecy", "🔮 an expectation that makes itself come true"],
+      ["holistic", "🌿 treating the whole person — body, mind and lifestyle"],
       ["a stigma", "🏷️ shame or disapproval connected with something"],
       ["psychosomatic", "🧠 (physical symptoms) caused or made worse by the mind"],
-      ["immune system", "🛡️ the body's defense against illness"],
-      ["take a toll on", "💸 slowly damage"],
+      ["susceptible to", "🦠 easily affected or harmed by something"],
+      ["wreak havoc on", "🌪️ cause serious damage or disorder"],
       ["mindfulness", "🧘 paying calm attention to the present moment"],
       ["an employee assistance program", "🤝 free, confidential support a company offers its staff"],
-      ["sick leave", "🛏️ time off work because of illness"],
+      ["work yourself into the ground", "⛏️ work so hard that you become exhausted or ill"],
       ["a duty of care", "⚖️ a legal or moral responsibility to protect people"],
       ["presenteeism", "🪑 working while ill or too exhausted to work well"],
     ]),
     match("Match the sentences and the words.", [
       ["“There's still shame about saying you see a therapist.”", "a stigma"],
       ["“He came to work with a fever and did nothing useful all day.”", "presenteeism"],
-      ["“I read about side effects — and immediately started feeling sick.”", "the nocebo effect"],
+      ["“I was sure I'd fail the interview, so I didn't prepare — and I failed.”", "a self-fulfilling prophecy"],
       ["“The company offers six free sessions with a counselor.”", "an employee assistance program"],
       ["“Employers must keep their staff safe from harm.”", "a duty of care"],
       ["“Her headaches got worse every time she was under pressure.”", "psychosomatic"],
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. Ten minutes of [mindfulness] every morning helps me focus.\n2. Long-term stress can weaken the [immune] system.\n3. She took two weeks of sick [leave] after the operation.\n4. Night shifts can take a [toll] on your health.\n5. Our company now has a manager responsible for staff [wellbeing/well-being].\n6. In the trial, half of the patients received the real drug and half a [placebo].",
+      "1. Ten minutes of [mindfulness] every morning helps me focus.\n2. Long-term stress makes you more [susceptible] to colds.\n3. If you keep working every weekend, you'll work yourself into the [ground].\n4. Night shifts can wreak [havoc] on your sleep.\n5. Our clinic takes a [holistic] approach: body, mind and lifestyle.\n6. Telling patients that a pill is strong can make it work better — that's the power of [suggestion].",
     ),
   ]),
 
@@ -192,7 +192,7 @@ export default lesson("c1-5.3", "Mind over matter?", () => [
   section("Wrap-up", [
     quiz("Quick quiz. Choose.", [
       { q: "A pill with no active ingredient is a ___.", options: ["*placebo", "prescription", "dose"] },
-      { q: "Feeling worse because you expect harm is the ___ effect.", options: ["*nocebo", "placebo", "side"] },
+      { q: "An expectation that makes itself come true is a self-fulfilling ___.", options: ["*prophecy", "promise", "prediction"] },
       { q: "Working while too ill to work well is ___.", options: ["*presenteeism", "absenteeism", "burnout"] },
       { q: "Who wins an Oxford-style debate?", options: ["*the side that changes more minds", "the side with more evidence", "the louder side"] },
     ]),
@@ -209,10 +209,10 @@ export default lesson("c1-5.3", "Mind over matter?", () => [
         "1. The doctor suggested that she [see] a specialist. (see)\n2. It's vital that the patient [not eat] before the operation. (not / eat)\n3. [Whatever] happens, stay calm.\n4. [However] tired you are, take a short walk every day.\n5. Much [as] I'd like to help, I'm too busy.\n6. Try as I [might], I couldn't sleep.\n7. They insisted that the report [be] published. (be)\n8. Strange [as/though] it may seem, I love exams.",
       ),
       match("Match the words and the meanings.", [
-        ["a placebo", "a pill with no active ingredient"],
+        ["the power of suggestion", "the effect of expectations on how we feel"],
         ["a stigma", "shame connected with something"],
         ["presenteeism", "working while too ill to work well"],
-        ["wellbeing", "being healthy and happy"],
+        ["holistic", "treating the whole person"],
         ["a duty of care", "a responsibility to protect people"],
         ["mindfulness", "calm attention to the present"],
       ]),

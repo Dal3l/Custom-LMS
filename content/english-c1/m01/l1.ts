@@ -20,7 +20,7 @@ import {
   write,
 } from "../../kit";
 
-// 1.1 I'd always assumed… — G: perfect forms for looking back from any point (past perfect simple / continuous, future perfect simple / continuous, perfect participle, perfect infinitive, would have done in narrative). V: identity and self-image (self-image, come into your own, a sense of belonging…). S: tell the story of a turning point. Main format: quotes about change + a long reading (the "end of history illusion", ~760 words) + a long listening (Daniyar in Seoul calls his sister Madina, ~3:30) + a TED video in class.
+// 1.1 I'd always assumed… — G: perfect forms for looking back from any point (past perfect simple / continuous, future perfect simple / continuous, perfect participle, perfect infinitive, would have done in narrative). V: identity and self-image (self-image, come into your own, a sense of belonging, a defining moment, a creature of habit…). S: tell the story of a turning point. Main format: quotes about change + a long reading (the "end of history illusion", ~760 words) + a long listening (Daniyar in Seoul calls his sister Madina, ~3:30) + a TED video in class.
 // Facts checked: Quoidbach, Gilbert & Wilson, "The End of History Illusion", Science (2013) — over 19,000 people aged 18 to 68; at every age people underestimated how much they would change in the next ten years; the band question — on average $129 to see their current favorite band in ten years vs $80 to see today the band they loved ten years ago (Dan Gilbert, TED 2014 "The psychology of your future self"); Gilbert's line "Human beings are works in progress that mistakenly think they're finished" (same talk). Quotes: Heraclitus' river (as reported by Plato, Cratylus); "The unexamined life is not worth living" (Socrates in Plato's Apology); "it's no use going back to yesterday, because I was a different person then" (Alice, in Lewis Carroll's Alice's Adventures in Wonderland, 1865, ch. 10); Carl Rogers, "On Becoming a Person" (1961) — "when I accept myself just as I am, then I can change"; "Know thyself" — inscribed at the temple of Apollo at Delphi; "This above all: to thine own self be true" — Polonius, Hamlet. David Bowie's "Changes" — on the album Hunky Dory (1971).
 // Warm-up format: complete the quotes (match). Characters: Dana (works remotely for a Barcelona publisher, lives in Almaty near Asel's bakery), Daniyar (a student in Seoul), his sister Madina (her design studio), their grandmother Saule.
 export default lesson("c1-1.1", "I'd always assumed…", () => [
@@ -50,26 +50,26 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
       ["a sense of belonging", "🏡 the feeling that you are part of a place or group"],
       ["come into your own", "🌱 start to show your real abilities and be successful"],
       ["find your feet", "👣 get used to a new place or situation"],
-      ["a turning point", "🔀 a moment when things start to change"],
-      ["in hindsight", "🔙 looking back now, with what you know today"],
+      ["a defining moment", "🔀 a moment that shows or decides who you really are"],
+      ["a blessing in disguise", "🎁 something that seems bad at first but turns out to be good"],
       ["outgrow", "📏 become too old or mature for something"],
       ["reinvent yourself", "🔄 change your job, style or life completely"],
       ["true to yourself", "🧭 acting according to your own values"],
       ["deep down", "💭 in your real feelings, even if you don't show them"],
-      ["set in your ways", "🧱 not willing to change your habits or opinions"],
+      ["a creature of habit", "🧱 someone who always does the same things in the same way"],
       ["a work in progress", "🚧 something (or someone) still changing and developing"],
     ]),
     match("Match the people and the phrases.", [
       ["“After a year in a new city, I finally know where everything is.”", "find your feet"],
       ["“At forty, she left the bank and opened a bakery.”", "reinvent yourself"],
-      ["“That trip changed everything for me.”", "a turning point"],
-      ["“Grandpa has eaten the same breakfast for fifty years.”", "set in your ways"],
+      ["“Winning that debate showed me who I really was.”", "a defining moment"],
+      ["“Grandpa has eaten the same breakfast for fifty years.”", "a creature of habit"],
       ["“He was quiet at school, but at university he really started to shine.”", "come into your own"],
       ["“I don't like the music I loved at fourteen any more.”", "outgrow"],
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. In [hindsight], leaving that job was the best decision I've ever made.\n2. Deep [down], I always knew I wanted to be a teacher.\n3. Joining the choir gave her a real sense of [belonging].\n4. Don't change for other people — stay [true] to yourself.\n5. I'm not perfect yet. I'm a work in [progress]!\n6. Social media can damage teenagers' self-[image].",
+      "1. Losing that job was a blessing in [disguise] — I found a much better one.\n2. Deep [down], I always knew I wanted to be a teacher.\n3. Joining the choir gave her a real sense of [belonging].\n4. Don't change for other people — stay [true] to yourself.\n5. I'm not perfect yet. I'm a work in [progress]!\n6. Social media can damage teenagers' self-[image].",
     ),
     tip("Pronunciation: *HIND-sight* (stress on the first part), *re-in-VENT*, *out-GROW*. Ask the student to use three phrases about their own life."),
   ]),
@@ -230,10 +230,10 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
     [
       match("Match the beginnings and endings.", [
         ["After a few weeks in the new school, he began to find…", "…his feet."],
-        ["Looking back now, in…", "…hindsight, I should have stayed."],
+        ["Failing the exam was a blessing…", "…in disguise."],
         ["At university, she really came into…", "…her own."],
         ["Joining the band gave me a sense…", "…of belonging."],
-        ["My grandfather is very set…", "…in his ways."],
+        ["My grandfather is a creature…", "…of habit."],
         ["At fifty, he decided to reinvent…", "…himself as a chef."],
       ]),
       write(
