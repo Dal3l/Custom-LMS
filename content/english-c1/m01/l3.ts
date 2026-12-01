@@ -19,7 +19,7 @@ import {
   write,
 } from "../../kit";
 
-// 1.3 The unreliable self — skills lesson: no new grammar; review of perfect forms and habits (1.1–1.2). V: memory (vivid, hazy, recall, distort, ring a bell, jog someone's memory…). S: "Can we trust our memories?" Main format: a false-memory experiment as a warm-up + a long reading (how memory rewrites our past, ~830 words) + Elizabeth Loftus' TED talk + a long listening (Zarina's podcast with a memory researcher, ~3:30).
+// 1.3 The unreliable self — skills lesson: no new grammar; review of perfect forms and habits (1.1–1.2). V: memory (etched in your memory, hazy, dredge up, distort, ring a bell, draw a blank, come flooding back…). S: "Can we trust our memories?" Main format: a false-memory experiment as a warm-up + a long reading (how memory rewrites our past, ~830 words) + Elizabeth Loftus' TED talk + a long listening (Zarina's podcast with a memory researcher, ~3:30).
 // Facts checked: the word-list illusion — Roediger & McDermott (1995), after Deese (1959): after hearing bed, rest, tired, dream… many people "remember" the word sleep, which was not on the list; Frederic Bartlett, "Remembering" (1932) — the "War of the Ghosts" story: Cambridge students retold it shorter and more familiar (e.g. canoes became boats); Loftus & Palmer (1974) — the verb "smashed" vs "hit" changed speed estimates, and a week later about a third of the "smashed" group said they had seen broken glass (there was none), against about one in seven in the "hit" group; Loftus & Pickrell (1995) — "lost in the mall": about a quarter of the 24 adults came to remember, fully or partly, an event that had never happened; Neisser & Harsch — students wrote about the Challenger disaster (January 1986) the day after and again about two and a half years later; many later accounts were very different, yet people were confident; Talarico & Rubin (2003) — 9/11 memories faded like everyday memories, but people's confidence and sense of vividness stayed high. Elizabeth Loftus, TED (2013) "How reliable is your memory?".
 // Warm-up format: a memory experiment (the teacher reads a word list) — after a sort in 1.2.
 export default lesson("c1-1.3", "The unreliable self", () => [
@@ -45,30 +45,30 @@ export default lesson("c1-1.3", "The unreliable self", () => [
 
   section("Vocabulary: Remembering and forgetting", [
     words("Memory", [
-      ["vivid", "🌈 very clear and detailed (about a memory)", "I have a vivid memory of my first day at school."],
+      ["etched in your memory", "🪨 impossible to forget, as if carved in stone", "My first day at school is etched in my memory."],
       ["hazy", "🌫️ not clear, vague"],
-      ["recall", "🔙 remember (more formal)"],
+      ["dredge up", "🪝 bring back an old, often unpleasant memory"],
       ["a flashbulb memory", "📸 a very clear memory of where you were when you heard important news"],
       ["distort", "🌀 change something so that it is no longer true or accurate"],
       ["reconstruct", "🧱 build again from pieces"],
       ["fill in the gaps", "🧩 add the missing parts"],
       ["ring a bell", "🔔 sound familiar"],
       ["slip your mind", "💨 be forgotten"],
-      ["on the tip of my tongue", "👅 I almost remember it, but not quite"],
-      ["jog someone's memory", "🏃 help someone remember"],
+      ["draw a blank", "⬜ be unable to remember or answer something"],
+      ["come flooding back", "🌊 (of memories) suddenly return, all at once"],
       ["a false memory", "🎭 a memory of something that never happened"],
     ]),
     match("Match the sentences and the phrases.", [
-      ["“Her name… it starts with an A… no, wait!”", "on the tip of my tongue"],
+      ["“I looked at the exam question, and my mind was completely empty.”", "draw a blank"],
       ["“Sorry, I forgot your birthday completely.”", "slip your mind"],
       ["“That song sounds familiar.”", "ring a bell"],
-      ["“Look at this photo — maybe it'll help you remember.”", "jog someone's memory"],
+      ["“When I smelled the bread, my whole childhood came back to me.”", "come flooding back"],
       ["“I remember exactly where I was when I heard.”", "a flashbulb memory"],
       ["“I only remember bits of that holiday — I was three.”", "hazy"],
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. The more we retell a story, the more we [distort] it.\n2. Our brain doesn't play back memories like a video — it [reconstructs] them.\n3. When we can't remember details, we fill in the [gaps] with what seems likely.\n4. Can you [recall] the name of your first teacher?\n5. Her description of the day was so [vivid] that I felt I was there.\n6. He's sure he met the president, but it's probably a [false] memory.",
+      "1. The more we retell a story, the more we [distort] it.\n2. Our brain doesn't play back memories like a video — it [reconstructs] them.\n3. When we can't remember details, we fill in the [gaps] with what seems likely.\n4. The interview dredged [up] memories she had tried to forget.\n5. That day is etched in my [memory] — I'll never forget it.\n6. He's sure he met the president, but it's probably a [false] memory.",
     ),
   ]),
 
@@ -204,8 +204,8 @@ export default lesson("c1-1.3", "The unreliable self", () => [
         "1. By the time I was twenty, I [had lived/'d lived] in four countries. (live)\n2. [Having spent] a year in Seoul, he spoke fluent Korean. (spend)\n3. My aunt [will spend/'ll spend] hours in her garden — she loves it. (spend — typical behavior)\n4. He's always [complaining] about the weather. (complain)\n5. I didn't [use] to like coffee, but now I love it. (use)\n6. By next summer, we [will have been living/'ll have been living] here for five years. (live)\n7. She claims [to have seen] a ghost in the castle. (see)\n8. People [tend to] trust confident speakers. (tend)",
       ),
       sort("Memory phrases: remembering or forgetting? Sort. 🧩", {
-        "🔔 remembering": ["ring a bell", "jog someone's memory", "recall", "a vivid memory", "a flashbulb memory"],
-        "💨 forgetting": ["slip your mind", "a hazy memory", "fade", "go blank"],
+        "🔔 remembering": ["ring a bell", "come flooding back", "dredge up", "etched in your memory", "a flashbulb memory"],
+        "💨 forgetting": ["slip your mind", "a hazy memory", "fade", "draw a blank"],
       }),
       trueFalse("Correct or not?", [
         ["Having been told the truth, she finally understood.", true],

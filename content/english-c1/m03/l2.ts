@@ -20,7 +20,7 @@ import {
   write,
 } from "../../kit";
 
-// 3.2 To be perfectly honest… — G: comment adverbs and attitude markers (frankly, admittedly, arguably, to be fair, to say the least, to put it mildly), intensifiers with gradable and non-gradable adjectives (extremely tired / utterly exhausted, highly unlikely, deeply grateful), softeners (somewhat, slightly, a tad, a bit of a). V: honesty and deception (a white lie, economical with the truth, come clean, sugar-coat…). S: "When is it OK not to tell the truth?" Main format: what they say vs what they mean + a long reading (in defense of the white lie, ~760 words) + a long listening (Asel's cake tasting, ~3:30) + BBC Learning English video at home.
+// 3.2 To be perfectly honest… — G: comment adverbs and attitude markers (frankly, admittedly, arguably, to be fair, to say the least, to put it mildly), intensifiers with gradable and non-gradable adjectives (extremely tired / utterly exhausted, highly unlikely, deeply grateful), softeners (somewhat, slightly, a tad, a bit of a). V: honesty and deception (a half-truth, economical with the truth, come clean, sugar-coat, skirt around…). S: "When is it OK not to tell the truth?" Main format: what they say vs what they mean + a long reading (in defense of the white lie, ~760 words) + a long listening (Asel's cake tasting, ~3:30) + BBC Learning English video at home.
 // Facts checked: Bella DePaulo and colleagues (1996) — a diary study: college students reported telling about two lies a day, people from the community about one; most lies were small, and many were told to spare other people's feelings or to make interactions smoother. Immanuel Kant — in "On a Supposed Right to Lie from Philanthropy" (1797) argued that lying is wrong even to a murderer who asks where your friend is hiding.
 // Warm-up format: match (what they say / what they mean) — after a sort in 3.1. Characters: Asel (Asel's Bakery — a second branch), Laura (from Manchester), Leo (outspoken), Kenji.
 export default lesson("c1-3.2", "To be perfectly honest…", () => [
@@ -46,29 +46,29 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
 
   section("Vocabulary: Honesty and deception", [
     words("Honesty and lies", [
-      ["a white lie", "🤍 a small lie told to be kind", "I told her I loved the scarf — it was a white lie."],
+      ["a half-truth", "🌗 a statement that is partly true but hides important facts", "His answer was a half-truth: he did pay — but only half."],
       ["economical with the truth", "✂️ not telling the whole truth (humorous, polite)"],
       ["come clean", "🧼 finally tell the truth about something"],
       ["a barefaced lie", "😐 an obvious lie told without shame"],
       ["bend the truth", "🌀 change the facts a little"],
       ["sugar-coat", "🍬 make bad news sound better than it is"],
-      ["beat around the bush", "🌳 avoid saying something directly"],
+      ["skirt around", "🌀 avoid talking about a difficult subject directly"],
       ["call a spade a spade", "♠️ say exactly what you think, directly"],
       ["tell it like it is", "📢 describe a situation honestly, even if it's unpleasant"],
       ["keep up appearances", "🎭 pretend everything is fine"],
       ["a fib", "🤏 a small, unimportant lie (informal)"],
-      ["blunt", "🔨 very direct, without trying to be polite"],
+      ["brutally honest", "🔨 honest in a way that may hurt"],
     ]),
     match("Match the situations and the phrases.", [
       ["“After a month, he told his parents he'd quit university.”", "come clean"],
       ["“She said the delay was ‘a small technical issue’. The server had exploded.”", "sugar-coat"],
-      ["“Just tell me! Stop talking about the weather.”", "beat around the bush"],
+      ["“Every time I mention money, he changes the subject.”", "skirt around"],
       ["“He mentioned his salary but not his debts.”", "economical with the truth"],
       ["“They lost their jobs but still invite everyone for expensive dinners.”", "keep up appearances"],
       ["“She looked straight at me and said she'd never seen my bike.”", "a barefaced lie"],
     ]),
     quiz("Choose the right word.", [
-      { q: "My grandfather is very ___ — he'll tell you if your haircut is terrible.", options: ["*blunt", "white", "sugar-coated"] },
+      { q: "My grandfather is brutally ___ — he'll tell you if your haircut is terrible.", options: ["*honest", "white", "sugar-coated"] },
       { q: "I like her because she calls a spade a ___.", options: ["*spade", "shovel", "card"] },
       { q: "OK, I told a little ___ — I said I was ill, but I was just tired.", options: ["*fib", "truth", "spade"] },
       { q: "Politicians are often accused of ___ the truth.", options: ["*bending", "folding", "breaking"] },
@@ -183,7 +183,7 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
       { q: "I was ___ exhausted after the flight.", options: ["*utterly", "very", "highly"] },
       { q: "It's ___ unlikely that it will snow in July.", options: ["*highly", "utterly", "absolutely"] },
       { q: "___, the price is high — but the quality is excellent.", options: ["*Admittedly", "Utterly", "Somewhat"] },
-      { q: "Stop beating around the ___ and tell me!", options: ["*bush", "tree", "garden"] },
+      { q: "Stop skirting ___ the issue and tell me!", options: ["*around", "over", "through"] },
     ]),
     box(
       "Phrase of the day: honesty is the best policy",
@@ -212,7 +212,7 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
         ["Politicians are often economical…", "…with the truth."],
         ["My grandmother always tells it…", "…like it is."],
         ["Please don't sugar-coat…", "…the bad news."],
-        ["Stop beating around…", "…the bush."],
+        ["Stop skirting around…", "…the issue."],
         ["They were struggling, but kept up…", "…appearances."],
       ]),
       write(

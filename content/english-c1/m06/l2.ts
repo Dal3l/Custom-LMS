@@ -20,7 +20,7 @@ import {
   write,
 } from "../../kit";
 
-// 6.2 Not only… but… — G: cohesion: reference (this / these / such + noun, the former / the latter, as such), in turn; formal cause and result (owing to, due to, hence, thus, thereby + -ing); not only… but also (with inversion). V: cities, energy and transport. S: argue with figures. Main format: put a paragraph in order (cohesion) + a long reading (cities that put people first: Seoul, Pontevedra, Paris, ~770 words) + a long listening (a radio discussion: Timur and Dana on transport in Almaty, ~3:50) + BBC 6 Minute English at home.
+// 6.2 Not only… but… — G: cohesion: reference (this / these / such + noun, the former / the latter, as such), in turn; formal cause and result (owing to, due to, hence, thus, thereby + -ing); not only… but also (with inversion). V: cities, energy and transport (gridlock, a commuter belt, traffic calming, a low-emission zone, walkable, mixed-use…). S: argue with figures. Main format: put a paragraph in order (cohesion) + a long reading (cities that put people first: Seoul, Pontevedra, Paris, ~770 words) + a long listening (a radio discussion: Timur and Dana on transport in Almaty, ~3:50) + BBC 6 Minute English at home.
 // Facts checked: Seoul — the Cheonggyecheon stream was covered over in the mid-20th century and an elevated highway was built above it; under mayor Lee Myung-bak the highway was removed and about 5.8 km of the stream restored (2003–2005); some studies measured air temperatures several degrees cooler along the stream on hot days than in nearby streets. Pontevedra (Galicia, Spain) — from 1999, under mayor Miguel Anxo Fernández Lores, the historic center was made almost car-free; traffic deaths and injuries fell sharply, and the city kept or gained residents while many towns in the region lost them. Paris — the "15-minute city" idea of Carlos Moreno; mayor Anne Hidalgo made it part of her 2020 re-election campaign. Almaty — the first metro line opened in December 2011.
 // Warm-up format: order (lines) — a paragraph — after a quiz in 6.1. Characters: Timur (a city planner, see English B2), Dana (lives in Almaty near Asel's bakery), a radio host.
 export default lesson("c1-6.2", "Not only… but…", () => [
@@ -51,29 +51,29 @@ export default lesson("c1-6.2", "Not only… but…", () => [
   section("Vocabulary: Cities, energy and transport", [
     words("Cities and transport", [
       ["congestion", "🚗 too much traffic", "Congestion costs the city millions every year."],
-      ["pedestrianize", "🚶 close a street to cars"],
-      ["public transport", "🚇 buses, trains and the metro"],
-      ["urban sprawl", "🏘️ cities spreading over large areas of land"],
-      ["a commute", "🕗 the journey to and from work"],
+      ["traffic calming", "🐢 ways to slow cars down, e.g. speed bumps and narrow roads"],
+      ["a low-emission zone", "🚫 an area that polluting vehicles may not enter"],
+      ["a commuter belt", "🏘️ towns around a city where people live and travel in to work"],
+      ["gridlock", "🧱 traffic so heavy that nothing can move"],
       ["infrastructure", "🏗️ roads, pipes, cables and public systems"],
       ["energy-efficient", "💡 using little energy"],
       ["a heat island", "🌡️ a city area much hotter than its surroundings"],
-      ["green space", "🌳 parks and gardens in a city"],
+      ["walkable", "🚶 easy and pleasant to get around on foot"],
       ["car-dependent", "🔑 designed so that people need a car"],
-      ["air quality", "🌫️ how clean the air is"],
-      ["a cycle lane", "🚲 a part of the road only for bikes"],
+      ["mixed-use", "🏬 combining homes, shops and offices in one area"],
+      ["high-density", "🏙️ with many people or buildings in a small area"],
     ]),
     match("Match the problems and the solutions.", [
       ["congestion in the center", "a congestion charge for cars"],
-      ["a heat island", "more trees and green space"],
-      ["a long commute", "more jobs and shops in every neighborhood"],
-      ["poor air quality in winter", "switching heating from coal to gas or electricity"],
-      ["dangerous roads for cyclists", "protected cycle lanes"],
-      ["urban sprawl", "building more homes near metro stations"],
+      ["a heat island", "more trees and parks"],
+      ["gridlock every evening at six", "more jobs and shops in every neighborhood"],
+      ["dirty air from old diesel cars", "a low-emission zone"],
+      ["cars speeding past a school", "traffic calming: speed bumps and narrower roads"],
+      ["a commuter belt that keeps growing", "high-density, mixed-use housing near metro stations"],
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. Many old buildings are not energy-[efficient] — they lose a lot of heat.\n2. The city plans to [pedestrianize] the main shopping street.\n3. Most suburbs are [car-dependent]: there's no bus and no shop nearby.\n4. Investing in [infrastructure] creates jobs.\n5. My [commute] takes an hour each way.\n6. Good [public] transport reduces the need for cars.",
+      "1. Many old buildings are not energy-[efficient] — they lose a lot of heat.\n2. Speed bumps are a simple form of traffic [calming].\n3. Most suburbs are [car-dependent]: there's no bus and no shop nearby.\n4. Investing in [infrastructure] creates jobs.\n5. The bridge was closed, and the whole city was in [gridlock].\n6. A [walkable] neighborhood has shops, schools and parks within ten minutes on foot.",
     ),
   ]),
 
@@ -212,8 +212,8 @@ export default lesson("c1-6.2", "Not only… but…", () => [
     [
       match("Match the words and the meanings.", [
         ["congestion", "too much traffic"],
-        ["pedestrianize", "close a street to cars"],
-        ["urban sprawl", "cities spreading over large areas"],
+        ["a commuter belt", "towns where people live and travel in to work"],
+        ["mixed-use", "combining homes, shops and offices"],
         ["a heat island", "a city area much hotter than its surroundings"],
         ["car-dependent", "designed so that people need a car"],
         ["infrastructure", "roads, pipes and public systems"],

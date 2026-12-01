@@ -20,7 +20,7 @@ import {
   write,
 } from "../../kit";
 
-// 2.2 It's high time we… — G: the unreal past: It's (high / about) time + past, would rather / sooner + past, as if / as though, if only, suppose / supposing. V: extreme sports and risk idioms (an adrenaline junkie, a close shave, throw caution to the wind…). S: give advice as if you were in someone's shoes. Main format: extreme facts (true / false) + a long reading (Ruslan's column on thrill-seekers, ~760 words) + a long listening (Aliya wants to try paragliding; Kenji and Laura react, ~3:30) + a BBC Learning English video at home.
+// 2.2 It's high time we… — G: the unreal past: It's (high / about) time + past, would rather / sooner + past, as if / as though, if only, suppose / supposing. V: extreme sports and risk idioms (live on the edge, a close shave, throw caution to the wind…). S: give advice as if you were in someone's shoes. Main format: extreme facts (true / false) + a long reading (Ruslan's column on thrill-seekers, ~760 words) + a long listening (Aliya wants to try paragliding; Kenji and Laura react, ~3:30) + a BBC Learning English video at home.
 // Facts checked: Felix Baumgartner's jump (Red Bull Stratos, 14 October 2012) from about 39 km — he broke the speed of sound in free fall; Edmund Hillary and Tenzing Norgay — first confirmed ascent of Everest, 29 May 1953; Alex Honnold — free solo of El Capitan (Freerider), 3 June 2017, in 3 hours 56 minutes; the first commercial bungee jump site — A. J. Hackett, Kawarau Bridge, New Zealand (1988); Matthew Webb — first recorded swim across the English Channel without help, 1875. Marvin Zuckerman — the "sensation seeking" scale (first version in the 1960s); sensation seeking tends to be highest in the late teens and early twenties and declines with age.
 // Warm-up format: true / false facts — after a ranking (order) in 2.1. Characters: Ruslan (mountain safety center), Aliya (a designer in Kenji's team), Kenji, Laura (from Manchester, teaches English in Almaty).
 export default lesson("c1-2.2", "It's high time we…", () => [
@@ -45,7 +45,7 @@ export default lesson("c1-2.2", "It's high time we…", () => [
 
   section("Vocabulary: Living on the edge", [
     words("Thrills and risks", [
-      ["an adrenaline junkie", "⚡ a person who loves exciting, dangerous activities", "My cousin is an adrenaline junkie — skydiving, cave diving, you name it."],
+      ["live on the edge", "⚡ live in an exciting way, taking lots of risks", "My cousin lives on the edge — skydiving, cave diving, you name it."],
       ["a thrill-seeker", "🎢 someone who looks for exciting experiences"],
       ["get a buzz out of", "🐝 enjoy something because it's exciting"],
       ["a daredevil", "😈 a person who does dangerous things to impress"],
@@ -70,7 +70,7 @@ export default lesson("c1-2.2", "It's high time we…", () => [
       { q: "Lending money to a stranger online is playing with ___.", options: ["*fire", "water", "luck"] },
       { q: "She really gets a ___ out of public speaking.", options: ["*buzz", "kick off", "thrill up"] },
       { q: "Artists and scientists both push the ___.", options: ["*boundaries", "borders", "edges"] },
-      { q: "My uncle is a real adrenaline ___ — he's tried every extreme sport.", options: ["*junkie", "addict-man", "lover-boy"] },
+      { q: "My uncle has tried every extreme sport — he loves to live on the ___.", options: ["*edge", "border", "side"] },
     ]),
   ]),
 
@@ -208,7 +208,7 @@ export default lesson("c1-2.2", "It's high time we…", () => [
     [
       match("Match the beginnings and endings.", [
         ["We escaped by the skin…", "…of our teeth."],
-        ["He's a real adrenaline…", "…junkie."],
+        ["He has always lived on…", "…the edge."],
         ["That was a close…", "…shave!"],
         ["For once, she threw caution…", "…to the wind."],
         ["The pilot landed calmly — he has nerves…", "…of steel."],

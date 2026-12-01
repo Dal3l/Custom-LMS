@@ -21,7 +21,7 @@ import {
   write,
 } from "../../kit";
 
-// 5.2 Whatever happens… — G: whatever / whoever / wherever / whenever, however + adjective, no matter what / how, much as…, try as I might, adjective + as / though + clause, even so / all the same / nevertheless. V: psychology and resilience (resilient, cope with, burnout, bounce back…). S: support someone in a difficult situation. Main format: rank life events by stress (the Holmes–Rahe scale) + a long reading (Madina on burnout and resilience, ~770 words) + a long listening (Daniyar and Lucas support Ji-woo, ~3:45) + Kelly McGonigal's TED talk at home.
+// 5.2 Whatever happens… — G: whatever / whoever / wherever / whenever, however + adjective, no matter what / how, much as…, try as I might, adjective + as / though + clause, even so / all the same / nevertheless. V: psychology and resilience (weather the storm, come to terms with, running on empty, at breaking point…). S: support someone in a difficult situation. Main format: rank life events by stress (the Holmes–Rahe scale) + a long reading (Madina on burnout and resilience, ~770 words) + a long listening (Daniyar and Lucas support Ji-woo, ~3:45) + Kelly McGonigal's TED talk at home.
 // Facts checked: Holmes & Rahe, Social Readjustment Rating Scale (1967) — divorce 73, personal injury or illness 53, marriage 50, dismissal from work 47, change to a different line of work 36, change in residence 20, vacation 13. Emmy Werner and Ruth Smith — the Kauai longitudinal study: 698 children born on the Hawaiian island of Kauai in 1955, followed for about 40 years; about a third of the children considered at high risk grew into competent, caring adults; a key factor was at least one stable, caring adult in their lives. WHO, ICD-11 (2019) — burnout is described as an "occupational phenomenon" resulting from chronic workplace stress that has not been successfully managed, not as a medical condition. Kelly McGonigal, TED (2013) "How to make stress your friend".
 // Warm-up format: order (lines) — ranking life events — after true / false in 5.1. Characters: Madina (her studio; she nearly burned out when she had too many projects — see 1.1), Daniyar, Ji-woo, Lucas (Seoul).
 export default lesson("c1-5.2", "Whatever happens…", () => [
@@ -52,12 +52,12 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
 
   section("Vocabulary: Stress and resilience", [
     words("Psychology and resilience", [
-      ["resilient", "🌱 able to recover quickly from difficulties", "Children are often more resilient than adults think."],
-      ["bounce back", "🏀 recover after a difficult time"],
-      ["cope with", "🧗 deal successfully with something difficult"],
-      ["burnout", "🔥 exhaustion caused by long-term stress at work"],
-      ["overwhelmed", "🌊 feeling there's too much to deal with"],
-      ["a setback", "↩️ a problem that stops progress for a while"],
+      ["weather the storm", "⛈️ get through a difficult period successfully", "Small businesses that weathered the storm came back stronger."],
+      ["pick up the pieces", "🧩 return to normal life after a bad experience"],
+      ["come to terms with", "🤝 slowly accept something sad or difficult"],
+      ["running on empty", "⛽ continuing to work with no energy left"],
+      ["at breaking point", "🪢 so stressed that you can't cope any more"],
+      ["a rough patch", "🪨 a difficult period in your life"],
       ["a coping strategy", "🧰 something you do to deal with stress"],
       ["take its toll on", "💸 have a bad effect on, over time"],
       ["vulnerable", "🫧 easily hurt, physically or emotionally"],
@@ -66,8 +66,8 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
       ["keep things in perspective", "🔭 remember what is really important"],
     ]),
     match("Match the situations and the phrases.", [
-      ["“I failed the exam, but I passed it three months later.”", "bounce back"],
-      ["“I have 200 emails, three deadlines and a sick child.”", "overwhelmed"],
+      ["“After the divorce, she slowly rebuilt her life.”", "pick up the pieces"],
+      ["“I have 200 emails, three deadlines and a sick child — I can't take any more.”", "at breaking point"],
       ["“Years of night shifts have damaged his health.”", "take its toll on"],
       ["“My friends and family are always there for me.”", "a support network"],
       ["“I go for a long walk every time I feel anxious.”", "a coping strategy"],
@@ -75,7 +75,7 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. After months of 70-hour weeks, she was suffering from [burnout].\n2. A week by the sea helped me to recharge my [batteries].\n3. Losing the contract was a [setback], but not a disaster.\n4. Some people [cope] with stress by talking; others need to be alone.\n5. People are most [vulnerable] to illness when they're exhausted.\n6. Studies suggest that [resilient] people still feel pain — they just recover faster.",
+      "1. After months of 70-hour weeks, she was running on [empty].\n2. A week by the sea helped me to recharge my [batteries].\n3. Every marriage goes through a rough [patch] now and then.\n4. It took him years to come to [terms] with his father's death.\n5. People are most [vulnerable] to illness when they're exhausted.\n6. The company weathered the [storm] and is now growing again.",
     ),
   ]),
 
@@ -216,12 +216,12 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
   homework(
     [
       match("Match the words and the meanings.", [
-        ["resilient", "able to recover quickly"],
-        ["burnout", "exhaustion from long-term work stress"],
-        ["overwhelmed", "feeling there's too much to deal with"],
-        ["a setback", "a problem that stops progress"],
+        ["weather the storm", "get through a difficult period"],
+        ["running on empty", "working with no energy left"],
+        ["at breaking point", "unable to cope any more"],
+        ["a rough patch", "a difficult period"],
         ["vulnerable", "easily hurt"],
-        ["bounce back", "recover after a difficult time"],
+        ["come to terms with", "slowly accept something sad"],
       ]),
       write(
         "Article (220–260 words) for a student website: “What makes people resilient?” Use ideas from Madina's article, the TED talk and your own experience. Use at least four -ever words or concession structures.",

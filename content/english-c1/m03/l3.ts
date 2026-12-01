@@ -54,20 +54,20 @@ export default lesson("c1-3.3", "The science of deception", () => [
       ["a cover story", "📖 an invented explanation to hide the truth"],
       ["inconsistent", "🔀 changing, not matching (about a story)"],
       ["plausible", "🤔 seeming reasonable and possibly true"],
-      ["gullible", "🎣 too ready to believe things"],
-      ["get away with", "🏃 not be caught or punished"],
+      ["be taken in (by)", "🎣 be tricked into believing something false"],
+      ["cover your tracks", "👣 hide evidence of what you've done"],
     ]),
     match("Match the sentences and the phrases.", [
       ["“I couldn't stop laughing during his serious speech.”", "keep a straight face"],
       ["“Her hands kept moving the whole interview.”", "fidget"],
       ["“His first version and his second version didn't match.”", "inconsistent"],
       ["“She knew immediately I wasn't really ill.”", "see through someone"],
-      ["“He copied his essay and the teacher never noticed.”", "get away with"],
+      ["“He deleted his messages and cleared his browser history.”", "cover your tracks"],
       ["“The story sounds possible — it could be true.”", "plausible"],
     ]),
     gaps(
       "Complete with a word or phrase from the list above.",
-      "1. A blush can be a telltale [sign] that someone is embarrassed.\n2. She has the perfect poker [face] — you never know what she's thinking.\n3. Under pressure, some innocent people make false [confessions].\n4. The spy had a perfect cover [story]: she was “a tourist”.\n5. He gave himself [away] by smiling at the wrong moment.\n6. Don't be so [gullible] — of course the email isn't from your bank!",
+      "1. A blush can be a telltale [sign] that someone is embarrassed.\n2. She has the perfect poker [face] — you never know what she's thinking.\n3. Under pressure, some innocent people make false [confessions].\n4. The spy had a perfect cover [story]: she was “a tourist”.\n5. He gave himself [away] by smiling at the wrong moment.\n6. Thousands of people were taken [in] by the fake bank email.",
     ),
   ]),
 
@@ -186,7 +186,7 @@ export default lesson("c1-3.3", "The science of deception", () => [
     quiz("Quick quiz. Choose.", [
       { q: "How accurate are people at detecting lies, on average?", options: ["*about 54%", "about 80%", "about 30%"] },
       { q: "He gave himself ___ by smiling.", options: ["*away", "out", "up"] },
-      { q: "Her story was ___ — the details kept changing.", options: ["*inconsistent", "plausible", "gullible"] },
+      { q: "Her story was ___ — the details kept changing.", options: ["*inconsistent", "plausible", "poker-faced"] },
       { q: "I couldn't keep a straight ___!", options: ["*face", "head", "look"] },
     ]),
     box(

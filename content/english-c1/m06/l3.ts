@@ -19,7 +19,7 @@ import {
   write,
 } from "../../kit";
 
-// 6.3 Rewilding — skills lesson: no new grammar; review of nominalization (6.1) and cohesion (6.2). V: nature and conservation (reintroduce, a keystone species, a habitat, poaching…). S: a rewilding project for your region. Main format: animal comebacks (true / false) + a long reading (saiga, Przewalski's horses, Yellowstone and Knepp, ~800 words) + TED-Ed video (George Monbiot) + a long listening (Zarina's podcast with a ranger from the steppe, ~3:40) + a project.
+// 6.3 Rewilding — skills lesson: no new grammar; review of nominalization (6.1) and cohesion (6.2). V: nature and conservation (reintroduce, a keystone species, encroach on, on the brink of extinction, dwindle, an apex predator…). S: a rewilding project for your region. Main format: animal comebacks (true / false) + a long reading (saiga, Przewalski's horses, Yellowstone and Knepp, ~800 words) + TED-Ed video (George Monbiot) + a long listening (Zarina's podcast with a ranger from the steppe, ~3:40) + a project.
 // Facts checked: saiga antelope in Kazakhstan — numbers fell to tens of thousands in the early 2000s, mainly because of poaching; in May 2015 about 200,000 died within weeks, killed by the bacterium Pasteurella multocida during unusually warm, humid weather; numbers then recovered strongly (over 1 million by 2022); in December 2023 the IUCN moved the saiga from "Critically Endangered" to "Near Threatened". The Altyn Dala Conservation Initiative — a partnership of Kazakh and international organizations working in the steppe since the mid-2000s. Przewalski's horses — in June 2024 the first group was flown from European zoos (including Prague) to the Golden Steppe (Altyn Dala) reserve in central Kazakhstan. Yellowstone — wolves (31 from Canada) were reintroduced in 1995–1996, about seventy years after they had been wiped out there; how much they changed the ecosystem is still debated. Knepp (West Sussex, England) — a farm "rewilded" since 2001 by Charlie Burrell and Isabella Tree (book "Wilding", 2018); in 2020 white storks bred in the wild in Britain for the first time in over 600 years, on the estate. George Monbiot — TED-Ed "From the top of the food chain down: Rewilding our world".
 // Warm-up format: true / false (animal comebacks) — after an order task in 6.2. Characters: Zarina (her podcast), Askar (new — a ranger in the steppe).
 export default lesson("c1-6.3", "Rewilding", () => [
@@ -46,20 +46,20 @@ export default lesson("c1-6.3", "Rewilding", () => [
     words("Conservation", [
       ["rewilding", "🌾 restoring nature and letting natural processes take over again", "Rewilding is changing the landscape of the farm."],
       ["reintroduce", "🔙 bring a species back to a place where it lived before"],
-      ["a habitat", "🏞️ the natural home of an animal or plant"],
+      ["encroach on", "🚜 gradually take over land or space that belongs to others"],
       ["a keystone species", "🧱 a species that many others depend on"],
       ["poaching", "🎯 illegal hunting"],
-      ["endangered", "⚠️ at risk of disappearing"],
-      ["extinct", "💀 no longer existing"],
-      ["a predator", "🐺 an animal that kills and eats others"],
+      ["on the brink of extinction", "⚠️ very close to disappearing forever"],
+      ["dwindle", "📉 become gradually fewer or smaller"],
+      ["an apex predator", "🐺 a hunter at the top of the food chain, with no natural enemies"],
       ["graze", "🐄 eat grass in a field"],
       ["a population (of animals)", "📈 the number of animals of one species in a place"],
       ["thrive", "🌱 grow strong and successful"],
-      ["a reserve", "🛡️ a protected area for wildlife"],
+      ["a wildlife corridor", "🛤️ a strip of land that lets animals move safely between areas"],
     ]),
     match("Match the sentences and the words.", [
       ["“Without beavers, the wetland and many species in it would disappear.”", "a keystone species"],
-      ["“The last one died in a zoo in 1936.”", "extinct"],
+      ["“In the early 2000s, saigas had almost disappeared from the steppe.”", "on the brink of extinction"],
       ["“Hunters killed saigas illegally for their horns.”", "poaching"],
       ["“The horses eat the grass and keep the steppe open.”", "graze"],
       ["“After the cleanup, the fish are doing very well.”", "thrive"],
@@ -67,7 +67,7 @@ export default lesson("c1-6.3", "Rewilding", () => [
     ]),
     gaps(
       "Complete with a word from the list above.",
-      "1. Destroying forests means animals lose their [habitat].\n2. The snow leopard is [endangered] in many parts of Asia.\n3. The [population] of saigas has grown to over a million.\n4. Wolves are [predators] — they hunt deer and other animals.\n5. The steppe [reserve] protects thousands of square kilometers.\n6. [Rewilding] means letting nature manage itself again.",
+      "1. New farms continue to [encroach] on the forest.\n2. Snow leopard numbers have [dwindled] in many parts of Asia.\n3. The [population] of saigas has grown to over a million.\n4. Wolves are apex [predators] — nothing hunts them.\n5. A wildlife [corridor] under the highway lets deer cross safely.\n6. [Rewilding] means letting nature manage itself again.",
     ),
   ]),
 
@@ -202,10 +202,10 @@ export default lesson("c1-6.3", "Rewilding", () => [
       ),
       match("Match the words and the meanings.", [
         ["poaching", "illegal hunting"],
-        ["a habitat", "the natural home of an animal"],
-        ["endangered", "at risk of disappearing"],
+        ["encroach on", "gradually take over land"],
+        ["dwindle", "become gradually fewer"],
         ["thrive", "grow strong and successful"],
-        ["a predator", "an animal that hunts others"],
+        ["an apex predator", "a hunter with no natural enemies"],
         ["reintroduce", "bring back a species"],
       ]),
       trueFalse("Correct or not?", [

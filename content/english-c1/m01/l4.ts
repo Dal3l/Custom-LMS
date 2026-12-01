@@ -111,12 +111,12 @@ export default lesson("c1-1.4", "Practical: Networking with confidence", () => [
 
   section("Vocabulary: Making connections", [
     words("Networking", [
-      ["break the ice", "🧊 make people feel relaxed at the start of a conversation", "A joke about the coffee helped to break the ice."],
+      ["strike up a conversation", "💬 start talking to someone you don't know", "I struck up a conversation with the man next to me in the queue."],
       ["mingle", "🍸 move around and talk to different people at an event"],
       ["build rapport", "🤝 create a good, friendly relationship"],
       ["a mutual acquaintance", "👥 a person you both know"],
-      ["an elevator pitch", "🛗 a very short description of who you are and what you do (30 seconds)"],
-      ["follow up", "📩 contact someone again after a first meeting"],
+      ["talk shop", "🛠️ talk about work, especially at a social event"],
+      ["drop someone a line", "✉️ send someone a short message"],
       ["put in a good word for someone", "💬 say good things about someone to help them"],
       ["touch base", "📞 talk briefly to find out how things are"],
       ["hit it off", "✨ like each other immediately"],
@@ -127,14 +127,14 @@ export default lesson("c1-1.4", "Practical: Networking with confidence", () => [
       ["We hit…", "…it off immediately and talked for an hour."],
       ["I'll put in a good…", "…word for you with my manager."],
       ["Let's touch…", "…base next month and see how the project is going."],
-      ["A funny question is a great way to break…", "…the ice."],
-      ["Prepare a 30-second elevator…", "…pitch before the conference."],
+      ["It's easy to strike up…", "…a conversation in a long queue."],
+      ["At the party, the two engineers just talked…", "…shop all evening."],
     ]),
     quiz("Choose the right phrase.", [
-      { q: "You've just met someone and you both know Laura. Laura is…", options: ["*a mutual acquaintance", "an elevator pitch", "a cold email"] },
+      { q: "You've just met someone and you both know Laura. Laura is…", options: ["*a mutual acquaintance", "a talking shop", "a cold email"] },
       { q: "You write to a CEO you've never met. It's…", options: ["*a cold email", "a follow-up", "a rapport"] },
       { q: "At a party, you walk around and talk to different people. You…", options: ["*mingle", "touch base", "hit it off"] },
-      { q: "A colleague recommends you to her boss. She…", options: ["*puts in a good word for you", "breaks the ice", "follows up"] },
+      { q: "A colleague recommends you to her boss. She…", options: ["*puts in a good word for you", "strikes up a conversation", "drops you a line"] },
     ]),
   ]),
 
