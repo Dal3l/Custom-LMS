@@ -394,4 +394,56 @@ export const tables: GrammarTable[] = [
     ],
     note: "Modal need and dare are used mainly in negatives and questions: You needn't… Dare we…? In positive sentences use need to / dare to.",
   },
+  // 9.1
+  {
+    name: "ellipsis",
+    title: "Ellipsis and substitution: saying less",
+    subtitle: "how fluent speakers avoid repeating themselves",
+    color: "teal",
+    columns: ["Tool", "Example", "Replaces / leaves out"],
+    rows: [
+      ["✅ so / not after think, hope, expect, suppose, afraid", "Will it rain? — **I hope not.** Is she coming? — **I think so.**", "a whole clause"],
+      ["⚠️ I don't think so / I'm afraid not", "Can we change it? — **I'm afraid not.**", "(not: I think not — very formal)"],
+      ["🔁 do so / do that / do it", "If you want to leave early, you may **do so**.", "a verb phrase (formal: do so)"],
+      ["🧩 one / ones", "I like the blue jacket, but the black **one** is cheaper.", "a countable noun"],
+      ["✂️ to (without the verb)", "Would you like to come? — **I'd love to.** / **I'd rather not.**", "the infinitive after want, like, love, try, rather"],
+      ["🪞 auxiliaries", "She said she'd call, and she **did**. I can't swim, but Leo **can**.", "the main verb"],
+      ["🗣️ spoken ellipsis", "**Sounds good. Want some? Seen it already.**", "the subject and auxiliary at the start"],
+    ],
+    note: "Over-repeating sounds robotic: “Do you want to come?” — “Yes, I want to come” → “Yes, I'd love to.”",
+  },
+  // 9.2
+  {
+    name: "register-markers",
+    title: "Register and tone: formal ↔ neutral ↔ informal",
+    subtitle: "the same message, three ways — plus the little words that soften speech",
+    color: "orange",
+    columns: ["Formal", "Neutral", "Informal"],
+    rows: [
+      ["We regret to inform you that…", "I'm sorry to tell you that…", "Bad news, I'm afraid…"],
+      ["Please do not hesitate to contact me.", "Let me know if you have any questions.", "Give me a shout if you need anything."],
+      ["I would be grateful if you could…", "Could you…, please?", "Any chance you could…?"],
+      ["The meeting has been postponed.", "We've moved the meeting.", "The meeting's off for now."],
+      ["💬 as it were, so to speak", "if you like, in a way", "sort of, kind of"],
+      ["💬 Nevertheless, …", "Still, …", "Mind you, … · Then again, …"],
+    ],
+    note: "as it were / so to speak = “if I can use this word loosely”; mind you = “but remember”; then again = “but on the other hand”.",
+  },
+  // 9.4
+  {
+    name: "tough-questions",
+    title: "Handling tough questions",
+    subtitle: "buy time, answer honestly, turn it around",
+    color: "violet",
+    columns: ["Move", "Useful language"],
+    rows: [
+      ["⏳ buy time", "That's a good question — let me think about that for a second. · That's not something I've been asked before."],
+      ["🔍 clarify", "Do you mean… or…? · Could I just check what you mean by…?"],
+      ["🪞 talk about a weakness", "Something I've been working on is… · I used to…, so now I make a point of…"],
+      ["⭐ give evidence (STAR)", "In my last job, we had to… (situation, task). What I did was… (action). As a result, … (result)."],
+      ["🧭 handle a gap or a failure", "To be honest, that period taught me… · Looking back, I'd do it differently: …"],
+      ["🔄 ask back", "Could I ask what success would look like in the first six months? · What's the biggest challenge for the team right now?"],
+    ],
+    note: "Never pretend you have no weaknesses — and never choose one that is really a hidden strength (“I'm a perfectionist”).",
+  },
 ];
