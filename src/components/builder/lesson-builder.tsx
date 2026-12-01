@@ -2,7 +2,7 @@
 
 import { closestCenter, DndContext, KeyboardSensor, PointerSensor, useSensor, useSensors, type DragEndEvent } from "@dnd-kit/core";
 import { SortableContext, sortableKeyboardCoordinates, verticalListSortingStrategy } from "@dnd-kit/sortable";
-import { Eye, Loader2, MoreHorizontal, Pencil, Plus, Trash2 } from "lucide-react";
+import { Eye, Loader2, MoreHorizontal, Pencil, Plus, Sparkles, Trash2 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect, useId, useRef, useState } from "react";
 import { toast } from "sonner";
@@ -39,6 +39,7 @@ import { moveItem } from "@/features/courses/outline";
 import { useRouter } from "@/i18n/navigation";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { AddSectionDialog } from "./add-section-dialog";
+import { AiDialog } from "./ai-dialog";
 import { BuilderContext } from "./builder-context";
 import { ExerciseCard } from "./exercise-card";
 import { ExercisePicker } from "./exercise-picker";
@@ -56,6 +57,7 @@ export function LessonBuilder({
   userId,
   courseId,
   language,
+  level,
   lessonId,
   initialSections,
   initialSectionId,
@@ -66,6 +68,8 @@ export function LessonBuilder({
   courseId: string;
   /** the language the course teaches (some exercise words follow it) */
   language: string;
+  /** the course level (A1…C2), the default level for AI exercises */
+  level: string;
   lessonId: string;
   initialSections: BuilderSection[];
   initialSectionId: string | null;
@@ -85,6 +89,7 @@ export function LessonBuilder({
   );
   const [renamingId, setRenamingId] = useState<string | null>(null);
   const [addingSection, setAddingSection] = useState(false);
+  const [aiOpen, setAiOpen] = useState(false);
   const [picking, setPicking] = useState(false);
   const [creating, setCreating] = useState(false);
   const [confirm, setConfirm] = useState<Confirm>(null);
@@ -313,6 +318,10 @@ export function LessonBuilder({
           </TabsList>
         </Tabs>
         <SaveStatus queue={queue} />
+        <Button variant="outline" size="sm" onClick={() => setAiOpen(true)}>
+          <Sparkles aria-hidden="true" />
+          {t("createWithAi")}
+        </Button>
         <Button variant="outline" size="sm" onClick={openPreview} disabled={opening}>
           {opening ? <Loader2 className="animate-spin" aria-hidden="true" /> : <Eye aria-hidden="true" />}
           {t("preview")}
@@ -411,6 +420,21 @@ export function LessonBuilder({
       </div>
 
       <AddSectionDialog open={addingSection} onOpenChange={setAddingSection} onAdd={addSection} />
+      {aiOpen && (
+        <AiDialog
+          open
+          onOpenChange={setAiOpen}
+          lessonId={lessonId}
+          part={part}
+          defaultLevel={level}
+          onDone={async () => {
+            // Save open edits, then reload: the new sections come from the server.
+            await queue.flushAll();
+            toast.success(t("aiDone"));
+            window.location.reload();
+          }}
+        />
+      )}
       <ExercisePicker open={picking} onOpenChange={setPicking} onPick={addExercise} />
       <ConfirmDelete
         open={confirm !== null}

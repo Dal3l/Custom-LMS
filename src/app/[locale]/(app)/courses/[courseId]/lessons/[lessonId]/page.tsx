@@ -9,6 +9,9 @@ import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { requireRole } from "@/lib/auth";
 
+// "Create with AI" may take up to a minute (the AI writes a whole set of exercises).
+export const maxDuration = 60;
+
 export default async function LessonBuilderPage({
   params,
   searchParams,
@@ -49,6 +52,7 @@ export default async function LessonBuilderPage({
         userId={profile.id}
         courseId={courseId}
         language={data.course.language}
+        level={data.course.level}
         lessonId={lessonId}
         initialSections={data.sections}
         initialSectionId={typeof section === "string" ? section : null}

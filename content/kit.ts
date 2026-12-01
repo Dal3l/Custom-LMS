@@ -287,6 +287,21 @@ export function homework(blocks: ContentBlock[], title = "Homework"): ContentSec
 }
 
 /**
+ * Builds blocks outside a lesson (e.g. from an AI draft), with ids made from
+ * `seed`. `build` must be synchronous: the id counter is shared.
+ */
+export function withIds<T>(seed: string, build: () => T): T {
+  const saved = [idSeed, idCount] as const;
+  idSeed = seed;
+  idCount = 0;
+  try {
+    return build();
+  } finally {
+    [idSeed, idCount] = saved;
+  }
+}
+
+/**
  * A lesson. `build` makes its sections; ids inside are made from `slug`
  * (e.g. "a1-1.1"), the same on every load.
  */

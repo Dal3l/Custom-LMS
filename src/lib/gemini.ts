@@ -39,3 +39,56 @@ export async function askGemini(messages: Message[], schema: object, timeoutMs =
     return null;
   }
 }
+
+// Lesson generation needs a stronger model than short translations. If one is
+// busy (503) or out of its daily quota (429), the next one is tried.
+const LESSON_MODELS = (process.env.GEMINI_LESSON_MODELS || "gemini-3.5-flash,gemini-3.1-flash-lite,gemini-3.8-flash")
+  .split(",")
+  .map((m) => m.trim())
+  .filter(Boolean);
+
+export type GeminiFailure = "no_key" | "busy" | "error";
+
+/**
+ * A long JSON answer (a lesson draft). Gives the text, or why it failed:
+ * "busy" when every model is overloaded or out of quota.
+ */
+export async function generateWithGemini(
+  messages: Message[],
+  schema: object,
+  timeoutMs = 50_000,
+): Promise<{ ok: true; text: string } | { ok: false; reason: GeminiFailure }> {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) return { ok: false, reason: "no_key" };
+  const deadline = Date.now() + timeoutMs;
+  let reason: GeminiFailure = "error";
+  for (const model of LESSON_MODELS) {
+    const left = deadline - Date.now();
+    if (left < 5_000) break;
+    try {
+      const response = await fetch(URL, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+        body: JSON.stringify({
+          model,
+          temperature: 0.7,
+          messages,
+          response_format: { type: "json_schema", json_schema: { name: "lesson", schema } },
+        }),
+        cache: "no-store",
+        signal: AbortSignal.timeout(left),
+      });
+      if (response.status === 429 || response.status === 503 || response.status === 404) {
+        reason = "busy";
+        continue;
+      }
+      if (!response.ok) return { ok: false, reason: "error" };
+      const data = (await response.json()) as { choices?: { message?: { content?: string } }[] };
+      const text = data.choices?.[0]?.message?.content;
+      return text ? { ok: true, text } : { ok: false, reason: "error" };
+    } catch {
+      reason = "error";
+    }
+  }
+  return { ok: false, reason };
+}

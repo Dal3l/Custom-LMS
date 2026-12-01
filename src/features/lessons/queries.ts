@@ -14,7 +14,7 @@ export type BuilderExercise = {
 export type SectionKind = "lesson" | "homework";
 export type BuilderSection = { id: string; title: string; kind: SectionKind; exercises: BuilderExercise[] };
 export type BuilderData = {
-  course: Pick<Tables<"courses">, "id" | "title" | "owner_id" | "language">;
+  course: Pick<Tables<"courses">, "id" | "title" | "owner_id" | "language" | "level">;
   module: Pick<Tables<"modules">, "id" | "title">;
   lesson: Pick<Tables<"lessons">, "id" | "title" | "is_test">;
   sections: BuilderSection[];
@@ -26,7 +26,7 @@ export async function getBuilderData(lessonId: string): Promise<BuilderData | nu
   const { data } = await supabase
     .from("lessons")
     .select(
-      "id, title, is_test, modules(id, title), courses(id, title, owner_id, language), sections(id, title, position, kind), exercises(id, section_id, type, title, content, position, exercise_keys(answer_key))",
+      "id, title, is_test, modules(id, title), courses(id, title, owner_id, language, level), sections(id, title, position, kind), exercises(id, section_id, type, title, content, position, exercise_keys(answer_key))",
     )
     .eq("id", lessonId)
     .maybeSingle();

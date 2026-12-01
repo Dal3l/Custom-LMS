@@ -638,7 +638,9 @@
     "save": "Save",
     "allSaved": "All saved",
     "partLesson": "Lesson",
-    "partHomework": "Homework"
+    "partHomework": "Homework",
+    "createWithAi": "Create with AI",
+    "aiDone": "Done! The AI added exercises — check and edit them."
   },
   "player": {
     "previewBanner": "Preview: this is how a student sees the lesson. Answers are not saved.",
@@ -1520,5 +1522,50 @@
     "deactivate": "Turn off",
     "activate": "Turn on",
     "noPromo": "No promo codes yet"
+  },
+  "ai": {
+    "title": "Create exercises with AI",
+    "description": "Write a topic or paste a text — the AI will prepare exercises and add them as a new section. You can check and edit everything.",
+    "topic": "Topic",
+    "topicPlaceholder": "For example: ordering food in a café, Present Perfect",
+    "source": "Text (optional)",
+    "sourcePlaceholder": "Paste an article, a dialogue or an extract — the exercises will be based on it",
+    "level": "Level",
+    "count": "Number of tasks",
+    "where": "Add to",
+    "whereLesson": "The lesson",
+    "whereHomework": "Homework",
+    "whereBoth": "Lesson and homework",
+    "instructions": "Language of instructions",
+    "instructionsTarget": "The language being learned",
+    "instructionsRu": "Russian",
+    "instructionsEn": "English",
+    "instructionsKk": "Kazakh",
+    "types": "Types of tasks",
+    "create": "Create",
+    "working": "The AI is preparing exercises — this usually takes 10–40 seconds…",
+    "left": "Left today: {left} of {limit}",
+    "type": {
+      "words": "Words",
+      "text": "Text or rule",
+      "gaps": "Type the words",
+      "choose": "Choose an option",
+      "drag": "Drag the words",
+      "quiz": "Multiple choice",
+      "true_false": "True / false",
+      "match": "Matching",
+      "order": "Word order",
+      "sort": "Sort into groups",
+      "write": "Writing task"
+    },
+    "errors": {
+      "forbidden": "You don't have access to this lesson.",
+      "invalid": "Write a topic or paste a text, and choose at least one type of task.",
+      "no_access": "Your trial or subscription has ended — renew access on the Subscription page.",
+      "limit": "You've used today's requests. Please try again tomorrow.",
+      "busy": "The AI is busy right now. Please try again in a minute.",
+      "failed": "The AI couldn't prepare the tasks. Try a clearer topic or try again.",
+      "generic": "Something went wrong. Please try again."
+    }
   }
 }
