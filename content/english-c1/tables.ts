@@ -357,4 +357,41 @@ export const tables: GrammarTable[] = [
     ],
     note: "A good chair speaks the least and makes sure everyone else is heard.",
   },
+  // 8.1
+  {
+    name: "complex-modals",
+    title: "Modals in the past: continuous, passive, necessity",
+    subtitle: "guessing, judging and explaining what happened",
+    color: "blue",
+    columns: ["Form", "Example", "Meaning"],
+    rows: [
+      ["🔄 modal + have been + -ing", "They **might have been working** on it for years.", "an action in progress in the past (guess)"],
+      ["📦 modal + have been + V3", "The data **can't have been checked** properly.", "passive: something done (or not) to it"],
+      ["✅ must have been + -ing", "She **must have been waiting** for hours.", "almost certain, in progress"],
+      ["🙅 needn't have + V3", "We **needn't have repeated** the test — it was fine.", "we did it, but it wasn't necessary"],
+      ["🚫 didn't need to + verb", "We **didn't need to repeat** the test.", "it wasn't necessary (so probably we didn't)"],
+      ["🧱 would have had to + verb", "Without funding, they **would have had to stop**.", "an unreal past obligation"],
+      ["💭 should / ought to have been + -ing", "You **should have been wearing** gloves.", "criticism of a past action in progress"],
+    ],
+    note: "Speaking: modal + have is contracted — might've, can't've, should've. Never write “should of”.",
+  },
+  // 8.2
+  {
+    name: "need-dare",
+    title: "need, dare and modals for ethics",
+    subtitle: "formal, old-fashioned — and very useful in debates",
+    color: "pink",
+    columns: ["Form", "Example", "Note"],
+    rows: [
+      ["🙅 needn't + infinitive", "You **needn't** sign today.", "= you don't need to (modal, no -s, no to)"],
+      ["❓ Need we…?", "**Need we** tell the patients?", "formal question"],
+      ["😨 daren't / dare not + infinitive", "Scientists **daren't** ignore the risks.", "not brave enough"],
+      ["❓ Dare we…? / How dare you!", "**Dare we** ask what comes next? **How dare** they!", "challenge; anger"],
+      ["🔄 regular verbs: need to / dare to", "Do we **need to** worry? Nobody **dared to** object.", "everyday English"],
+      ["⚖️ ought (not) to / Ought we to…?", "**Ought we to** allow it? We **ought not to** rush.", "moral duty (formal)"],
+      ["⚠️ had better (not)", "We**'d better not** edit human embryos yet.", "strong advice, a warning"],
+      ["📋 be (not) supposed to", "Researchers **are supposed to** get approval first.", "a rule or expectation"],
+    ],
+    note: "Modal need and dare are used mainly in negatives and questions: You needn't… Dare we…? In positive sentences use need to / dare to.",
+  },
 ];

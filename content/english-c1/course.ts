@@ -30,6 +30,10 @@ import l71 from "./m07/l1";
 import l72 from "./m07/l2";
 import l73 from "./m07/l3";
 import l74 from "./m07/l4";
+import l81 from "./m08/l1";
+import l82 from "./m08/l2";
+import l83 from "./m08/l3";
+import l84 from "./m08/l4";
 
 export const course: CourseFile = {
   id: "13794922-8171-4daa-a64a-00dab942e840",
@@ -49,5 +53,6 @@ export const course: CourseFile = {
     { title: "Mind and body", lessons: [l51, l52, l53, l54] },
     { title: "Our planet", lessons: [l61, l62, l63, l64] },
     { title: "Art and performance", lessons: [l71, l72, l73, l74] },
+    { title: "Science and ethics", lessons: [l81, l82, l83, l84] },
   ],
 };
