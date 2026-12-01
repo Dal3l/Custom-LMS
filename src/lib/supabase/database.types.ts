@@ -16,6 +16,35 @@ export type Database = {
   }
   public: {
     Tables: {
+      ai_usage: {
+        Row: {
+          created_at: string
+          id: number
+          kind: string
+          teacher_id: string
+        }
+        Insert: {
+          created_at?: string
+          id?: never
+          kind: string
+          teacher_id: string
+        }
+        Update: {
+          created_at?: string
+          id?: never
+          kind?: string
+          teacher_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "ai_usage_teacher_id_fkey"
+            columns: ["teacher_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       board_items: {
         Row: {
           author_id: string
