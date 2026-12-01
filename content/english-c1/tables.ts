@@ -480,4 +480,55 @@ export const tables: GrammarTable[] = [
     ],
     note: "get + person + to do (persuade): I got them to agree. have + person + do (instruct): I had them check it. Not: I had them to check it.",
   },
+  // 11.1
+  {
+    name: "absolute-participles",
+    title: "Participles and absolute constructions",
+    subtitle: "packing more meaning into one sentence",
+    color: "teal",
+    columns: ["Structure", "Example", "Meaning"],
+    rows: [
+      ["⏱️ having + past participle", "**Having lived** abroad for years, she understood both sides.", "the action happened first (= after / because she had lived)"],
+      ["🔁 having been + past participle", "**Having been told** the flight was full, we booked a train.", "passive, earlier action"],
+      ["🚫 not + participle", "**Not knowing** the language, he relied on gestures. **Not having been warned**, …", "negative reason"],
+      ["🧩 absolute: noun + participle", "**The meeting over**, we went for dinner. **Prices rising**, many people travel less.", "the noun is NOT the subject of the main clause"],
+      ["🌦️ fixed absolutes", "**Weather permitting**, … **All things considered**, … **Generally speaking**, … **That said**, …", "set phrases for conditions and evaluation"],
+      ["🧳 with + noun + participle", "**With prices rising** and **flights canceled**, tourism fell sharply.", "background circumstances"],
+    ],
+    note: "Avoid dangling participles: ~~Walking down the street, the mountains looked beautiful.~~ → Walking down the street, **I** saw the mountains.",
+  },
+  // 11.2
+  {
+    name: "advanced-comparison",
+    title: "Comparing and quantifying at C1",
+    subtitle: "precise, not just “more” and “less”",
+    color: "orange",
+    columns: ["Function", "Useful language"],
+    rows: [
+      ["📏 big difference", "**by far** the largest · **considerably / significantly** higher · **nowhere near as** rich as · **not nearly as** …"],
+      ["🤏 small difference", "**marginally / slightly** lower · **not quite as** … as · **almost as** … as"],
+      ["⚖️ equal", "**every bit as** important as · **just as** … as · **on a par with**"],
+      ["✖️ multiples", "**twice as** expensive **as** · **three times** the size **of** · **half as** many"],
+      ["🔄 parallel change", "**The more** people earn, **the less** they… · **The sooner, the better.**"],
+      ["🧮 quantity", "**the vast majority of** · **a significant proportion of** · **a fraction of** · **a handful of** · **one in five**"],
+    ],
+    note: "the vast majority of people ARE…; a fraction of the cost IS…; one in five people HAS / HAVE (both used).",
+  },
+  // 11.4
+  {
+    name: "reply-speech",
+    title: "Reply speeches and judging",
+    subtitle: "the last word in an Oxford-style debate",
+    color: "pink",
+    columns: ["Part of the reply speech", "Useful language"],
+    rows: [
+      ["1️⃣ frame the debate", "This debate came down to two questions: … and …"],
+      ["2️⃣ the first clash", "On the first clash, the Opposition told you… but they never answered…"],
+      ["3️⃣ the second clash", "On the second, even if you accept their example, it doesn't show that…"],
+      ["4️⃣ why we won", "So, on balance, we showed that… while they only showed that…"],
+      ["5️⃣ close", "For all these reasons, I'm proud to oppose / propose. Thank you."],
+      ["⚖️ the judge's criteria", "matter (arguments, evidence) · manner (delivery, language) · method (structure, rebuttal, POIs)"],
+    ],
+    note: "No new arguments in a reply speech — only weigh what has already been said. Speak about the debate, not the topic.",
+  },
 ];
