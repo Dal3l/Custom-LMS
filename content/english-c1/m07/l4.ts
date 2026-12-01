@@ -137,13 +137,17 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
       "Complete the chair's phrases with one word.",
       "1. Let's [hear] from Kenji first.\n2. We haven't heard [from] you yet, Ruslan.\n3. Could you [unpack] that a little? What do you mean exactly?\n4. Hold that [thought] — we'll come back to it.\n5. So what you're [saying] is that the budget is too small?\n6. So, the action [points] are: Dana writes the report, Leo books the venue.",
     ),
-    order("Put the stages of a well-chaired discussion in order.", [
-      "Shall we make a start?",
-      "The aim today is to choose one plan.",
-      "Let's hear from everyone in turn.",
-      "If I could just bring us back to the main question.",
-      "So, to sum up where we've got to.",
-    ]),
+    order(
+      "Put the stages of a well-chaired discussion in order.",
+      [[
+        "Shall we make a start?",
+        "The aim today is to choose one plan.",
+        "Let's hear from everyone in turn.",
+        "If I could just bring us back to the main question.",
+        "So, to sum up where we've got to.",
+      ].join("\n")],
+      "lines",
+    ),
     tip("Say it right: a chair's voice should be calm and warm, with a falling tone for decisions: *Let's hear from ASel ↘.* Softeners help: *If I could just…, Perhaps we could…* Interruptions work best with the person's name first: *Leo — sorry — could we let Dana finish?*"),
   ]),
 

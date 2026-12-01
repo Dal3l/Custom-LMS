@@ -138,13 +138,17 @@ export default lesson("c1-9.4", "Practical: The tough interview", () => [
       "Choose the best response.",
       "1. A question you weren't expecting: [*That's a good question — let me think for a second./Er… next question, please.]\n2. You're not sure what they mean: [*Could I just check what you mean by “leadership”?/What?]\n3. A weakness: [*Something I've been working on is my public speaking./I'm too perfect.]\n4. A gap in your résumé: [*To be honest, that year taught me a lot about…/I'd rather not talk about it.]\n5. A failure: [*Looking back, I'd do it differently — I'd ask for help earlier./It wasn't my fault.]\n6. The end of the interview: [*Could I ask what the biggest challenge for the team is right now?/No questions, thanks.]",
     ),
-    order("Put the parts of a STAR answer in order.", [
-      "Last year our biggest client was unhappy with a delay.",
-      "My task was to keep the client and finish on time.",
-      "What I did was call them every day with a short update.",
-      "As a result, they renewed their contract for two years.",
-      "Looking back, I learned that honest updates build trust.",
-    ]),
+    order(
+      "Put the parts of a STAR answer in order.",
+      [[
+        "Last year our biggest client was unhappy with a delay.",
+        "My task was to keep the client and finish on time.",
+        "What I did was call them every day with a short update.",
+        "As a result, they renewed their contract for two years.",
+        "Looking back, I learned that honest updates build trust.",
+      ].join("\n")],
+      "lines",
+    ),
     gaps(
       "Complete the phrases with one word.",
       "1. That's a good question — let me [think] about that for a second.\n2. Do you [mean] in my current job, or in general?\n3. Something I've been working [on] is delegating tasks.\n4. I used to panic before deadlines, so now I make a [point] of planning early.\n5. Looking [back], I'd handle it differently.\n6. Could I ask what success would look [like] in the first six months?",

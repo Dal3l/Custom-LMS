@@ -446,4 +446,38 @@ export const tables: GrammarTable[] = [
     ],
     note: "Never pretend you have no weaknesses — and never choose one that is really a hidden strength (“I'm a perfectionist”).",
   },
+  // 10.1
+  {
+    name: "advanced-passive",
+    title: "The passive at C1",
+    subtitle: "reporting, distancing and complex passive forms",
+    color: "blue",
+    columns: ["Structure", "Example", "Why use it"],
+    rows: [
+      ["🗞️ It + passive + that", "**It was felt that** the plan went too far. **It has been claimed that**…", "report opinions without naming who holds them"],
+      ["👤 subject + passive + to-infinitive", "He **is understood to have resigned**. The talks **are said to be going** well.", "distance: *to do* (now), *to be doing* (in progress), *to have done* (past)"],
+      ["⏳ passive infinitives", "I hate **being told** what to do. It feels strange **to be being filmed** while you speak. She seems **to have been misled**.", "after verbs, adjectives and seem / appear"],
+      ["🔗 passive -ing / having been", "**Having been elected**, she changed the rules at once. **Being watched** makes people careful.", "a clause before the main idea"],
+      ["🎁 two objects", "The mayor **was handed** a petition. / A petition **was handed** to the mayor.", "the person usually becomes the subject"],
+      ["💥 get-passive", "Three protesters **got arrested**. The plan **got dropped**.", "informal; often something unexpected or unwelcome"],
+    ],
+    note: "Not every verb works with “It + passive + that”: use believe, claim, expect, feel, report, say, think, understand, know, allege.",
+  },
+  // 10.2
+  {
+    name: "causative-c1",
+    title: "Causatives: getting things done",
+    subtitle: "who acts, who decides — and who suffers",
+    color: "green",
+    columns: ["Structure", "Example", "Meaning"],
+    rows: [
+      ["🧑‍🔧 have + person + base verb", "We **had them redo** the whole report.", "arrange for / instruct someone to act"],
+      ["🗣️ get + person + to-infinitive", "I finally **got him to delegate**.", "persuade someone, often with effort"],
+      ["🛠️ have / get + thing + past participle", "She **had the office redesigned**. Let's **get it checked**.", "a service: someone else does it"],
+      ["⚡ have + thing + past participle (experience)", "He **had his budget cut** without warning.", "something (bad) happens to you"],
+      ["🎬 have + person / thing + -ing", "Within a week, she **had everyone talking** about the project.", "cause an ongoing situation"],
+      ["🔒 make / let / be made to", "They **made us wait**. → We **were made to wait**. She **lets** her team **decide**.", "force / allow; passive of make takes *to*"],
+    ],
+    note: "get + person + to do (persuade): I got them to agree. have + person + do (instruct): I had them check it. Not: I had them to check it.",
+  },
 ];
