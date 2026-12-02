@@ -42,7 +42,7 @@ export async function askGemini(messages: Message[], schema: object, timeoutMs =
 
 // Lesson generation needs a stronger model than short translations. If one is
 // busy (503) or out of its daily quota (429), the next one is tried.
-const LESSON_MODELS = (process.env.GEMINI_LESSON_MODELS || "gemini-3.5-flash,gemini-3.1-flash-lite,gemini-3.8-flash")
+const LESSON_MODELS = (process.env.GEMINI_LESSON_MODELS || "gemini-3.8-flash,gemini-3.5-flash,gemini-3.1-flash-lite")
   .split(",")
   .map((m) => m.trim())
   .filter(Boolean);
@@ -56,15 +56,18 @@ export type GeminiFailure = "no_key" | "busy" | "error";
 export async function generateWithGemini(
   messages: Message[],
   schema: object,
-  timeoutMs = 50_000,
+  timeoutMs = 55_000,
 ): Promise<{ ok: true; text: string } | { ok: false; reason: GeminiFailure }> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) return { ok: false, reason: "no_key" };
   const deadline = Date.now() + timeoutMs;
   let reason: GeminiFailure = "error";
-  for (const model of LESSON_MODELS) {
+  for (const [i, model] of LESSON_MODELS.entries()) {
     const left = deadline - Date.now();
     if (left < 5_000) break;
+    // A busy model can hang for a long time: give it at most 25 s, so the next
+    // one still has a chance (the last one may use all the time left).
+    const attemptMs = i === LESSON_MODELS.length - 1 ? left : Math.min(left, 25_000);
     try {
       const response = await fetch(URL, {
         method: "POST",
@@ -76,7 +79,7 @@ export async function generateWithGemini(
           response_format: { type: "json_schema", json_schema: { name: "lesson", schema } },
         }),
         cache: "no-store",
-        signal: AbortSignal.timeout(left),
+        signal: AbortSignal.timeout(attemptMs),
       });
       if (response.status === 429 || response.status === 503 || response.status === 404) {
         reason = "busy";
@@ -87,7 +90,8 @@ export async function generateWithGemini(
       const text = data.choices?.[0]?.message?.content;
       return text ? { ok: true, text } : { ok: false, reason: "error" };
     } catch {
-      reason = "error";
+      // Too slow (timed out) or a network error: try the next model.
+      reason = "busy";
     }
   }
   return { ok: false, reason };

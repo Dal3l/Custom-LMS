@@ -27,5 +27,4 @@ export const DEFAULT_TYPES: AiBlockType[] = [
   "write",
 ];
 
-/** Requests a teacher may make per day (each one costs money and quota). */
-export const AI_DAILY_LIMIT = 20;
+// Requests per day depend on the plan: see aiDailyLimit in features/billing/plans.ts.

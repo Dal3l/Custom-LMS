@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   accessOf,
+  aiDailyLimit,
   extendPaidUntil,
   hasAccess,
   normalizePromo,
@@ -14,23 +15,24 @@ const days = (n: number) => new Date(now.getTime() + n * 86_400_000).toISOString
 
 describe("prices", () => {
   it("one month is the monthly price", () => {
-    expect(periodPrice("small", 1)).toBe(4990);
-    expect(periodPrice("medium", 1)).toBe(8990);
-    expect(periodPrice("large", 1)).toBe(13990);
+    expect(periodPrice("start", 1)).toBe(4990);
+    expect(periodPrice("pro", 1)).toBe(8990);
+    expect(periodPrice("max", 1)).toBe(13990);
   });
 
   it("longer periods get the discount, rounded to 10 tenge", () => {
-    expect(periodPrice("small", 3)).toBe(14220); // 14 971 × 0.95 = 14 221.5
-    expect(periodPrice("medium", 6)).toBe(48550); // 53 940 × 0.9 = 48 546
-    expect(periodPrice("large", 12)).toBe(134300); // 167 880 × 0.8 = 134 304
+    expect(periodPrice("start", 3)).toBe(14220); // 14 971 × 0.95 = 14 221.5
+    expect(periodPrice("pro", 6)).toBe(48550); // 53 940 × 0.9 = 48 546
+    expect(periodPrice("max", 12)).toBe(134300); // 167 880 × 0.8 = 134 304
   });
 });
 
 describe("access", () => {
-  it("the trial gives access and 10 students", () => {
+  it("the trial gives access, 15 students and the AI assistant (like Pro)", () => {
     const a = accessOf({ plan: "trial", trial_ends_at: days(10), paid_until: null }, false, now);
     expect(a).toEqual({ state: "trial", endsAt: days(10), daysLeft: 10 });
-    expect(studentLimit(a)).toBe(10);
+    expect(studentLimit(a)).toBe(15);
+    expect(aiDailyLimit(a)).toBe(20);
   });
 
   it("days left are rounded up until the very end", () => {
@@ -43,16 +45,27 @@ describe("access", () => {
     expect(a.state).toBe("expired");
     expect(hasAccess(a)).toBe(false);
     expect(studentLimit(a)).toBe(0);
+    expect(aiDailyLimit(a)).toBe(0);
   });
 
   it("paid time wins over the trial, and the plan sets the limit", () => {
-    const a = accessOf({ plan: "medium", trial_ends_at: days(5), paid_until: days(40) }, false, now);
+    const a = accessOf({ plan: "pro", trial_ends_at: days(5), paid_until: days(40) }, false, now);
     expect(a.state).toBe("active");
-    expect(studentLimit(a)).toBe(25);
+    expect(studentLimit(a)).toBe(15);
+    expect(aiDailyLimit(a)).toBe(20);
+  });
+
+  it("Start has 6 students and no AI assistant; Max has 30 and more AI", () => {
+    const start = accessOf({ plan: "start", trial_ends_at: days(-5), paid_until: days(10) }, false, now);
+    expect(studentLimit(start)).toBe(6);
+    expect(aiDailyLimit(start)).toBe(0);
+    const max = accessOf({ plan: "max", trial_ends_at: days(-5), paid_until: days(10) }, false, now);
+    expect(studentLimit(max)).toBe(30);
+    expect(aiDailyLimit(max)).toBe(50);
   });
 
   it("paid time that is over falls back to the trial date", () => {
-    const a = accessOf({ plan: "large", trial_ends_at: days(-60), paid_until: days(-1) }, false, now);
+    const a = accessOf({ plan: "max", trial_ends_at: days(-60), paid_until: days(-1) }, false, now);
     expect(a.state).toBe("expired");
   });
 

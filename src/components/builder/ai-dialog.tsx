@@ -20,14 +20,14 @@ import {
   NativeSelectOption,
 } from "@/components/ui/native-select";
 import { Textarea } from "@/components/ui/textarea";
+import { Link } from "@/i18n/navigation";
 import {
-  aiRequestsLeft,
+  aiQuota,
   generateExercises,
   type AiInput,
   type AiResult,
 } from "@/features/ai/actions";
 import {
-  AI_DAILY_LIMIT,
   DEFAULT_TYPES,
   LEVELS,
   type AiBlockType,
@@ -86,11 +86,15 @@ export function AiDialog({
   const [error, setError] = useState<
     Exclude<AiResult, { ok: true }>["error"] | null
   >(null);
-  const [left, setLeft] = useState<number | null>(null);
+  const [wishes, setWishes] = useState("");
+  // The plan's daily limit (0: no AI assistant on this plan) and what's left today.
+  const [quota, setQuota] = useState<{ limit: number; left: number } | null>(null);
+  const left = quota?.left ?? null;
+  const setLeft = (n: number) => setQuota((q) => (q ? { ...q, left: n } : q));
 
   // The window is mounted when opened, so its fields start fresh each time.
   useEffect(() => {
-    void aiRequestsLeft().then(setLeft);
+    void aiQuota().then(setQuota);
   }, []);
 
   const toggle = (type: AiBlockType, on: boolean) =>
@@ -112,6 +116,7 @@ export function AiDialog({
       types,
       count,
       instructions,
+      wishes,
     });
     setBusy(false);
     if (!result.ok) {
@@ -134,6 +139,15 @@ export function AiDialog({
           <DialogDescription>{t("description")}</DialogDescription>
         </DialogHeader>
 
+        {quota?.limit === 0 ? (
+          <div className="flex flex-col items-start gap-3 rounded-xl bg-muted p-4">
+            <p className="text-sm">{t("planOnly")}</p>
+            <Button asChild size="sm">
+              <Link href="/billing">{t("seePlans")}</Link>
+            </Button>
+          </div>
+        ) : (
+        <>
         <form
           id="ai-form"
           className="flex flex-col gap-4"
@@ -163,6 +177,19 @@ export function AiDialog({
               placeholder={t("sourcePlaceholder")}
               maxLength={8000}
               rows={4}
+              disabled={busy}
+            />
+          </div>
+
+          <div className="flex flex-col gap-2">
+            <Label htmlFor="ai-wishes">{t("wishes")}</Label>
+            <Textarea
+              id="ai-wishes"
+              value={wishes}
+              onChange={(e) => setWishes(e.target.value)}
+              placeholder={t("wishesPlaceholder")}
+              maxLength={1000}
+              rows={2}
               disabled={busy}
             />
           </div>
@@ -274,7 +301,7 @@ export function AiDialog({
 
         <DialogFooter className="items-center gap-3 sm:justify-between">
           <p className="text-xs text-muted-foreground">
-            {left === null ? "" : t("left", { left, limit: AI_DAILY_LIMIT })}
+            {quota === null ? "" : t("left", { left: quota.left, limit: quota.limit })}
           </p>
           <Button type="submit" form="ai-form" disabled={!canSubmit}>
             {busy ? (
@@ -285,6 +312,8 @@ export function AiDialog({
             {t("create")}
           </Button>
         </DialogFooter>
+        </>
+        )}
       </DialogContent>
     </Dialog>
   );
