@@ -2,6 +2,7 @@ import { createClient } from "@supabase/supabase-js";
 import { expect as baseExpect, test, type BrowserContextOptions, type Page } from "@playwright/test";
 import { buildCategorize } from "../src/features/exercises/types/categorize/schema";
 import { buildGapInput } from "../src/features/exercises/types/gap_input/schema";
+import { buildOrdering } from "../src/features/exercises/types/ordering/schema";
 import { createTempStudent, removeTempStudents } from "./temp-student";
 
 // The teacher's answer hints in a class lesson: the right answer above a gap on
@@ -59,7 +60,11 @@ test.describe("teacher's answer hints", () => {
         { id: "grp00002", title: "Animals", items: "dog\ncat" },
       ],
     });
+    // A long answer: six sentences in order (the hint must not be cut off).
+    const story = Array.from({ length: 6 }, (_, i) => `${i + 1}. Sentence number ${i + 1} of a rather long story about a city.`);
+    const lines = buildOrdering({ salt: "salt5678", mode: "lines", tasks: [{ id: "tsk00001", source: story.join("\n") }] });
     const exercises = [
+      { type: "ordering", title: "Put the story together", ...lines },
       { type: "gap_input", title: "Complete", ...gaps },
       {
         type: "multiple_choice",
@@ -112,6 +117,20 @@ test.describe("teacher's answer hints", () => {
     if (testInfo.project.name === "phone") await gap.tap({ force: true });
     else await gap.hover();
     await expect(page.getByRole("tooltip", { name: "didn't / did not" })).toBeVisible();
+
+    // A long hint is shown whole, inside the screen and not clipped by the card.
+    const first = page.getByText(story[2], { exact: true });
+    if (testInfo.project.name === "phone") await first.tap({ force: true });
+    else await first.hover();
+    const long = page.getByRole("tooltip").filter({ hasText: story[0] });
+    await expect(long).toBeVisible();
+    const box = (await long.boundingBox())!;
+    const view = page.viewportSize()!;
+    baseExpect(box.y).toBeGreaterThanOrEqual(0);
+    baseExpect(box.y + box.height).toBeLessThanOrEqual(view.height);
+    await baseExpect(page.locator("body > [role=tooltip]")).toHaveCount(1);
+    if (testInfo.project.name === "desktop") await page.screenshot({ path: testInfo.outputPath("long-hint.png") });
+    await page.mouse.move(0, 0);
 
     // Choice: the right option is lightly green.
     await expect(page.getByRole("radio", { name: "Paris" })).toHaveClass(/emerald/);
