@@ -4,7 +4,9 @@ import { EditorContent, useEditor, type Editor } from "@tiptap/react";
 import { Eraser, Highlighter } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { Button } from "@/components/ui/button";
+import { isLost, useFollowRange } from "@/lib/follow-range";
 import type { ExerciseViewerProps } from "../../client-types";
 import { textExtensions } from "./extensions";
 import type { TextContent } from "./schema";
@@ -60,7 +62,7 @@ export function TextViewer({ content, exerciseId }: ExerciseViewerProps<TextCont
   );
 }
 
-type Selected = { from: number; to: number; top: number; left: number };
+type Selected = { from: number; to: number; top: number; left: number; range: Range };
 
 /**
  * Small "Highlight / Remove" bar under the selected words. On phones (iPhone
@@ -91,21 +93,25 @@ function HighlightBar({ editor, exerciseId, shared }: { editor: Editor; exercise
         const left = Math.min(Math.max(8, rect.left), window.innerWidth - 240);
         if (to > from) {
           if (hideTimer.current) clearTimeout(hideTimer.current);
-          setSelected({ from, to, top: rect.bottom + 8, left });
+          setSelected({ from, to, top: rect.bottom + 8, left, range: range.cloneRange() });
         } else later();
       } catch {
         later();
       }
     }
-    const hide = () => setSelected(null);
     document.addEventListener("selectionchange", update);
-    window.addEventListener("scroll", hide, { passive: true });
     return () => {
       document.removeEventListener("selectionchange", update);
-      window.removeEventListener("scroll", hide);
       if (hideTimer.current) clearTimeout(hideTimer.current);
     };
   }, [editor]);
+
+  // Stay under the words when the page scrolls or moves; hide when they're gone.
+  useFollowRange(selected?.range ?? null, (r) => {
+    if (isLost(r)) return setSelected(null);
+    const left = Math.min(Math.max(8, r.left), window.innerWidth - 240);
+    setSelected((s) => (s && (s.top !== r.bottom + 8 || s.left !== left) ? { ...s, top: r.bottom + 8, left } : s));
+  });
 
   if (!selected) return null;
 
@@ -119,7 +125,8 @@ function HighlightBar({ editor, exerciseId, shared }: { editor: Editor; exercise
     setSelected(null);
   }
 
-  return (
+  // Over the page itself, so no ancestor (a blur, a transform) moves it away from the words.
+  return createPortal(
     <div
       className="fixed z-50 flex gap-1 rounded-lg border bg-popover p-1 shadow-md"
       style={{ top: selected.top, left: selected.left }}
@@ -136,6 +143,7 @@ function HighlightBar({ editor, exerciseId, shared }: { editor: Editor; exercise
         <Eraser aria-hidden="true" />
         {t("remove")}
       </Button>
-    </div>
+    </div>,
+    document.body,
   );
 }
