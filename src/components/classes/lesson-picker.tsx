@@ -146,7 +146,10 @@ function PickerBody({
     const openModule =
       current?.modules.find((m) => m.lessons.some((l) => l.live))?.id ??
       current?.modules.find((m) => m.lessons.some((l) => l.started && !l.finished))?.id ??
-      null;
+      // A course with one module: nothing to choose, show its lessons.
+      (current?.modules.filter((m) => m.lessons.length).length === 1
+        ? current.modules.find((m) => m.lessons.length)!.id
+        : null);
     return (
       <>
         <DialogHeader>
