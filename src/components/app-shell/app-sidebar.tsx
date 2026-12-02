@@ -8,15 +8,19 @@ import {
   GraduationCap,
   House,
   Languages,
+  LifeBuoy,
   Library,
   type LucideIcon,
   Users,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { useState } from "react";
 import { Logo } from "@/components/logo";
+import { SupportDialog } from "@/components/support/support-dialog";
 import {
   Sidebar,
   SidebarContent,
+  SidebarFooter,
   SidebarGroup,
   SidebarGroupContent,
   SidebarHeader,
@@ -45,6 +49,7 @@ export function AppSidebar({ role }: { role: UserRole }) {
   const t = useTranslations("nav");
   const pathname = usePathname();
   const { setOpenMobile } = useSidebar();
+  const [support, setSupport] = useState(false);
 
   return (
     <Sidebar>
@@ -73,6 +78,26 @@ export function AppSidebar({ role }: { role: UserRole }) {
           </SidebarGroupContent>
         </SidebarGroup>
       </SidebarContent>
+      {/* Teachers can write to the platform; students ask their teacher. */}
+      {role === "teacher" && (
+        <SidebarFooter>
+          <SidebarMenu>
+            <SidebarMenuItem>
+              <SidebarMenuButton
+                size="lg"
+                onClick={() => {
+                  setOpenMobile(false);
+                  setSupport(true);
+                }}
+              >
+                <LifeBuoy aria-hidden="true" />
+                <span>{t("support")}</span>
+              </SidebarMenuButton>
+            </SidebarMenuItem>
+          </SidebarMenu>
+          <SupportDialog open={support} onOpenChange={setSupport} />
+        </SidebarFooter>
+      )}
     </Sidebar>
   );
 }
