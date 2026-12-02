@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 
 // The teacher's quiet hints in exercises (see ExerciseViewerProps.hint): only
@@ -11,16 +11,44 @@ export const HINT_MARK = "border-emerald-400 bg-emerald-50 dark:bg-emerald-950/4
 /** The same, for things that already have their own colours (a chosen option). */
 export const HINT_RING = "ring-2 ring-emerald-400 ring-offset-1";
 
-/** Shows `text` in a small green bubble above `children` while it is hovered, focused or tapped. */
+/** Below this line (px from the top) the lesson's sticky headers would cover a hint. */
+const HEADERS = 140;
+
+/**
+ * Shows `text` in a small green bubble above `children` while it is hovered,
+ * focused or tapped — or below them when there's no room above (a long hint
+ * near the top of the screen would hide under the lesson's header).
+ */
 export function HintTip({ text, className, children }: { text?: string | null; className?: string; children: React.ReactNode }) {
+  const [below, setBelow] = useState(false);
+  const anchor = useRef<HTMLSpanElement>(null);
+  const tip = useRef<HTMLSpanElement>(null);
   if (!text) return <>{children}</>;
+  // Measured once the hint is shown (it is display:none until then).
+  const place = () =>
+    requestAnimationFrame(() => {
+      const a = anchor.current?.getBoundingClientRect();
+      const h = tip.current?.offsetHeight ?? 0;
+      if (!a || !h) return;
+      setBelow(a.top - h - 4 < HEADERS && a.bottom + h + 4 < window.innerHeight);
+    });
   return (
     // Focusable, so a tap shows the hint on touch screens (no hover there).
-    <span tabIndex={0} className={cn("group/hint relative inline-flex outline-none", className)}>
+    <span
+      ref={anchor}
+      tabIndex={0}
+      onPointerEnter={place}
+      onFocus={place}
+      className={cn("group/hint relative inline-flex outline-none", className)}
+    >
       {children}
       <span
+        ref={tip}
         role="tooltip"
-        className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-1 hidden w-max max-w-[min(28rem,90vw)] -translate-x-1/2 rounded-md bg-emerald-600 px-2 py-0.5 text-sm leading-snug font-medium whitespace-pre-line text-white shadow-md group-focus-within/hint:block group-hover/hint:block"
+        className={cn(
+          "pointer-events-none absolute left-1/2 z-20 hidden w-max max-w-[min(28rem,90vw)] -translate-x-1/2 rounded-md bg-emerald-600 px-2 py-0.5 text-sm leading-snug font-medium whitespace-pre-line text-white shadow-md group-focus-within/hint:block group-hover/hint:block",
+          below ? "top-full mt-1" : "bottom-full mb-1",
+        )}
       >
         {text}
       </span>

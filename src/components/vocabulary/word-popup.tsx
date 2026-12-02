@@ -3,6 +3,7 @@
 import { ChevronDown, Loader2, Pencil, Plus, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState, useTransition } from "react";
+import { createPortal } from "react-dom";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import {
@@ -17,11 +18,12 @@ import { addWord } from "@/features/vocabulary/actions";
 import { canLookUp, type Lookup } from "@/features/vocabulary/lookup";
 import type { WordPlace } from "@/features/vocabulary/schemas";
 import { isTranslatable, sentenceAround, TRANSLATION_TARGETS, translationTarget } from "@/features/vocabulary/translate";
+import { isLost, useFollowRange } from "@/lib/follow-range";
 import { cn } from "@/lib/utils";
 import { SpeakButton } from "./speak-button";
 
 /** context: the sentence the word stands in (for a translation that fits it) */
-type Selected = { term: string; context: string | null; top: number; bottom: number; left: number };
+type Selected = { term: string; context: string | null; top: number; bottom: number; left: number; range: Range };
 type Found = { variants: string[]; transcription: string; audioUrl: string | null };
 
 const WIDTH = 320;
@@ -105,7 +107,7 @@ export function WordPopup({
       setSelected((prev) =>
         prev?.term === term && prev.top === rect.top
           ? prev
-          : { term, context: contextOf(range), top: rect.top, bottom: rect.bottom, left: rect.left },
+          : { term, context: contextOf(range), top: rect.top, bottom: rect.bottom, left: rect.left, range: range.cloneRange() },
       );
     }
     // Wait until the selection settles (dragging, long press on a phone).
@@ -113,18 +115,13 @@ export function WordPopup({
       if (timer.current) clearTimeout(timer.current);
       timer.current = setTimeout(read, 300);
     }
-    function onScroll() {
-      if (!pinned.current) setSelected(null);
-    }
     function onKey(e: KeyboardEvent) {
       if (e.key === "Escape") close();
     }
     document.addEventListener("selectionchange", onChange);
-    window.addEventListener("scroll", onScroll, { passive: true });
     document.addEventListener("keydown", onKey);
     return () => {
       document.removeEventListener("selectionchange", onChange);
-      window.removeEventListener("scroll", onScroll);
       document.removeEventListener("keydown", onKey);
       if (timer.current) clearTimeout(timer.current);
     };
@@ -145,8 +142,21 @@ export function WordPopup({
     return () => document.removeEventListener("pointerdown", onDown, true);
   }, [selected, close]);
 
+  // Stay next to the words when the page scrolls or moves; close when they're gone.
+  useFollowRange(selected?.range ?? null, (r) => {
+    if (isLost(r) && !pinned.current) return close();
+    setSelected((s) =>
+      s && (s.top !== r.top || s.left !== r.left || s.bottom !== r.bottom) ? { ...s, top: r.top, bottom: r.bottom, left: r.left } : s,
+    );
+  });
+
   if (!selected) return null;
-  return <PopupCard key={selected.term} selected={selected} place={place} students={students} onClose={close} />;
+  // On top of the page itself: inside the lesson, an ancestor with a blur or a
+  // transform would move a "fixed" popup away from the words.
+  return createPortal(
+    <PopupCard key={selected.term} selected={selected} place={place} students={students} onClose={close} />,
+    document.body,
+  );
 }
 
 function PopupCard({
