@@ -8,6 +8,21 @@ import { Card, CardContent } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 import { PERIODS, PLAN_IDS, PLANS, periodPrice, type PaidPlan, type PeriodMonths } from "@/features/billing/plans";
 
+type Feature = { key: string; values?: Record<string, number> };
+
+/** What each plan lists: Start has the basics; Pro and Max add the AI assistant. */
+const FEATURES: Record<PaidPlan, Feature[]> = {
+  start: [{ key: "featureCourses" }, { key: "featureLessons" }, { key: "featureHomework" }, { key: "featureVocabulary" }],
+  pro: [
+    { key: "featureAllStart" },
+    { key: "featureAi" },
+    { key: "featureAiDaily", values: { count: PLANS.pro.aiDaily } },
+    { key: "featureAnalytics" },
+    { key: "featureSupport" },
+  ],
+  max: [{ key: "featureAllPro" }, { key: "featureAiDaily", values: { count: PLANS.max.aiDaily } }],
+};
+
 /** The three plans with a period switch (1 / 3 / 6 / 12 months). */
 export function PlanCards({ current }: { current?: PaidPlan | null }) {
   const t = useTranslations("billing");
@@ -41,13 +56,13 @@ export function PlanCards({ current }: { current?: PaidPlan | null }) {
           const total = periodPrice(plan, months);
           const perMonth = Math.round(total / months / 10) * 10;
           return (
-            <Card key={plan} className={cn("rounded-2xl", plan === "medium" && "ring-2 ring-primary/40")}>
+            <Card key={plan} className={cn("rounded-2xl", plan === "pro" && "ring-2 ring-primary/40")}>
               <CardContent className="flex flex-col gap-3">
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="text-lg font-semibold">{t(`plans.${plan}`)}</h3>
                   {current === plan ? (
                     <Badge>{t("currentPlan")}</Badge>
-                  ) : plan === "medium" ? (
+                  ) : plan === "pro" ? (
                     <Badge variant="secondary">{t("popular")}</Badge>
                   ) : null}
                 </div>
@@ -59,16 +74,12 @@ export function PlanCards({ current }: { current?: PaidPlan | null }) {
                   </p>
                 </div>
                 <ul className="flex flex-col gap-1.5 text-sm">
-                  {(["featureCourses", "featureLessons", "featureHomework", "featureVocabulary"] as const).map((f) => (
-                    <li key={f} className="flex gap-2">
+                  {FEATURES[plan].map((f) => (
+                    <li key={f.key} className="flex gap-2">
                       <Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-                      {t(f)}
+                      {t(f.key as "featureCourses", f.values)}
                     </li>
                   ))}
-                  <li className="flex gap-2 text-muted-foreground">
-                    <Check className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-                    {t("featureAi")}
-                  </li>
                 </ul>
               </CardContent>
             </Card>

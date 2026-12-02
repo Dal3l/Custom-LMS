@@ -134,7 +134,7 @@ function PaymentDialog({ teacher, onClose }: { teacher: AdminTeacherRow; onClose
   const t = useTranslations("admin");
   const tb = useTranslations("billing");
   const format = useFormatter();
-  const [plan, setPlan] = useState<PaidPlan>(teacher.access.state === "active" ? teacher.access.plan : "small");
+  const [plan, setPlan] = useState<PaidPlan>(teacher.access.state === "active" ? teacher.access.plan : "start");
   const [months, setMonths] = useState<PeriodMonths>(1);
   const [note, setNote] = useState("");
   const [pending, start] = useTransition();

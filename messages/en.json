@@ -36,7 +36,7 @@
     "featureVocabularyTitle": "Vocabulary and trainer",
     "featureVocabularyText": "Words from the lesson go straight into spaced repetition.",
     "pricingTitle": "Pricing",
-    "pricingText": "30 days free, no card needed. Then a plan based on the number of students.",
+    "pricingText": "30 days free with everything in Pro, no card needed. Then a plan by the number of students.",
     "pricingCta": "Try free for 30 days"
   },
   "auth": {
@@ -1440,9 +1440,9 @@
     "periodLabel": "Payment period",
     "months": "{count, plural, one {# month} other {# months}}",
     "plans": {
-      "small": "Small",
-      "medium": "Medium",
-      "large": "Large"
+      "start": "Start",
+      "pro": "Pro",
+      "max": "Max"
     },
     "currentPlan": "Your plan",
     "popular": "Popular",
@@ -1450,10 +1450,10 @@
     "perMonth": "per month",
     "perMonthTotal": "per month · {total} for {count, plural, one {# month} other {# months}}",
     "featureCourses": "Ready-made English A1–C1 courses with audio",
-    "featureLessons": "Live lessons, board and lesson builder",
+    "featureLessons": "Live lessons, an interactive whiteboard and the builder",
     "featureHomework": "Auto-checked homework",
-    "featureVocabulary": "Vocabulary and word trainer for students",
-    "featureAi": "AI assistant — coming soon",
+    "featureVocabulary": "Dictionary and word trainer",
+    "featureAi": "AI assistant: exercises from a topic or a text (coming soon: checking essays and speaking)",
     "howToPay": "How to pay",
     "payStep1": "Choose a plan and period above — you’ll see the amount.",
     "payStep2": "Send the amount via Kaspi to <b>{phone}</b>.",
@@ -1471,7 +1471,12 @@
     "badgeExpired": "Subscription ended",
     "badgeExpiredShort": "Pay",
     "badgeEnding": "Subscription: {count, plural, one {# day} other {# days}}",
-    "badgeDaysShort": "{count} d"
+    "badgeDaysShort": "{count} d",
+    "featureAllStart": "Everything in Start",
+    "featureAllPro": "Everything in Pro",
+    "featureAiDaily": "{count} AI requests a day",
+    "featureAnalytics": "Advanced analytics of students' progress",
+    "featureSupport": "Priority support"
   },
   "admin": {
     "title": "Admin",
@@ -1565,7 +1570,12 @@
       "limit": "You've used today's requests. Please try again tomorrow.",
       "busy": "The AI is busy right now. Please try again in a minute.",
       "failed": "The AI couldn't prepare the tasks. Try a clearer topic or try again.",
-      "generic": "Something went wrong. Please try again."
-    }
+      "generic": "Something went wrong. Please try again.",
+      "plan": "The AI assistant is available on the Pro and Max plans."
+    },
+    "wishes": "Wishes (optional)",
+    "wishesPlaceholder": "For example: for teenagers, no past tenses, more conversational phrases",
+    "planOnly": "The AI assistant is available on the Pro and Max plans. Switch to one of them to create exercises with AI.",
+    "seePlans": "See plans"
   }
 }

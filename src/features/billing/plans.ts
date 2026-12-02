@@ -1,17 +1,24 @@
 // Plans, prices and access rules. Pure functions: tested in tests/billing.test.ts.
 
-export const PLAN_IDS = ["small", "medium", "large"] as const;
+export const PLAN_IDS = ["start", "pro", "max"] as const;
 export type PaidPlan = (typeof PLAN_IDS)[number];
 export type PlanId = "trial" | PaidPlan;
 
-/** Students a teacher can have on each plan; prices in tenge per month. */
-export const PLANS: Record<PaidPlan, { students: number; monthly: number }> = {
-  small: { students: 10, monthly: 4990 },
-  medium: { students: 25, monthly: 8990 },
-  large: { students: 50, monthly: 13990 },
+/**
+ * Each plan: students a teacher can have, the price in tenge per month, and
+ * AI requests per day (0 = no AI assistant on this plan).
+ */
+export const PLANS: Record<PaidPlan, { students: number; monthly: number; aiDaily: number }> = {
+  start: { students: 6, monthly: 4990, aiDaily: 0 },
+  pro: { students: 15, monthly: 8990, aiDaily: 20 },
+  max: { students: 30, monthly: 13990, aiDaily: 50 },
 };
 
-export const TRIAL_STUDENTS = 10;
+/** The free trial gives everything of Pro. */
+export const TRIAL_STUDENTS = PLANS.pro.students;
+export const TRIAL_AI_DAILY = PLANS.pro.aiDaily;
+/** The admin's AI requests per day (enough for making courses). */
+export const ADMIN_AI_DAILY = 100;
 
 /** Pay for several months at once: a discount in percent. */
 export const PERIODS = [
@@ -62,7 +69,7 @@ export function accessOf(sub: Subscription | null, isAdmin: boolean, now: Date =
       state: "active",
       endsAt: sub.paid_until,
       daysLeft: Math.ceil((end - t) / DAY),
-      plan: isPaidPlan(sub.plan) ? sub.plan : "small",
+      plan: isPaidPlan(sub.plan) ? sub.plan : "start",
     };
   }
   const trialEnd = new Date(sub.trial_ends_at).getTime();
@@ -83,6 +90,20 @@ export function studentLimit(access: AccessState): number {
       return TRIAL_STUDENTS;
     case "active":
       return PLANS[access.plan].students;
+    case "expired":
+      return 0;
+  }
+}
+
+/** AI requests per day on the teacher's plan (0: no AI assistant). */
+export function aiDailyLimit(access: AccessState): number {
+  switch (access.state) {
+    case "admin":
+      return ADMIN_AI_DAILY;
+    case "trial":
+      return TRIAL_AI_DAILY;
+    case "active":
+      return PLANS[access.plan].aiDaily;
     case "expired":
       return 0;
   }

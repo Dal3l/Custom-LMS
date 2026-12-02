@@ -2,7 +2,7 @@
 
 import { z } from "zod";
 import { getMyTeacherAccess } from "@/features/billing/access";
-import { hasAccess } from "@/features/billing/plans";
+import { aiDailyLimit, hasAccess } from "@/features/billing/plans";
 import { getDefinition } from "@/features/exercises/definitions";
 import { getProfile } from "@/lib/auth";
 import { generateWithGemini } from "@/lib/gemini";
@@ -10,7 +10,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import type { Json, TablesInsert } from "@/lib/supabase/database.types";
 import { createClient } from "@/lib/supabase/server";
 import { buildDraft, DRAFT_JSON_SCHEMA, draftSchema } from "./draft";
-import { AI_BLOCK_TYPES, AI_DAILY_LIMIT, LEVELS } from "./options";
+import { AI_BLOCK_TYPES, LEVELS } from "./options";
 import { buildMessages } from "./prompt";
 
 export type AiResult =
@@ -27,6 +27,7 @@ export type AiResult =
         | "forbidden"
         | "invalid"
         | "no_access"
+        | "plan"
         | "limit"
         | "busy"
         | "failed"
@@ -42,20 +43,28 @@ const input = z.object({
   types: z.array(z.enum(AI_BLOCK_TYPES)).min(1).max(AI_BLOCK_TYPES.length),
   count: z.number().int().min(2).max(12),
   instructions: z.enum(["target", "ru", "en", "kk"]),
+  /** The teacher's own wishes, e.g. "no past tenses", "for teenagers". */
+  wishes: z.string().trim().max(1000),
 });
 export type AiInput = z.infer<typeof input>;
 
-/** How many requests the signed-in teacher has left today. */
-export async function aiRequestsLeft(): Promise<number> {
+/**
+ * The signed-in teacher's AI requests: the daily limit of their plan (0 when
+ * the plan has no AI assistant) and how many are left today.
+ */
+export async function aiQuota(): Promise<{ limit: number; left: number }> {
   const profile = await getProfile();
-  if (profile?.role !== "teacher") return 0;
+  const access = await getMyTeacherAccess();
+  if (profile?.role !== "teacher" || !access) return { limit: 0, left: 0 };
+  const limit = aiDailyLimit(access);
+  if (!limit) return { limit, left: 0 };
   const supabase = await createClient();
   const { count } = await supabase
     .from("ai_usage")
     .select("id", { count: "exact", head: true })
     .eq("teacher_id", profile.id)
     .gte("created_at", startOfDay());
-  return Math.max(0, AI_DAILY_LIMIT - (count ?? 0));
+  return { limit, left: Math.max(0, limit - (count ?? 0)) };
 }
 
 function startOfDay() {
@@ -78,6 +87,7 @@ export async function generateExercises(raw: AiInput): Promise<AiResult> {
 
   const access = await getMyTeacherAccess();
   if (!access || !hasAccess(access)) return { ok: false, error: "no_access" };
+  if (!aiDailyLimit(access)) return { ok: false, error: "plan" };
 
   // The lesson must be the teacher's own (RLS hides other teachers' lessons).
   const supabase = await createClient();
@@ -92,11 +102,7 @@ export async function generateExercises(raw: AiInput): Promise<AiResult> {
   if (!lesson || course?.owner_id !== profile.id)
     return { ok: false, error: "forbidden" };
 
-  if ((await aiRequestsLeft()) <= 0) return { ok: false, error: "limit" };
-  const admin = createAdminClient();
-  await admin
-    .from("ai_usage")
-    .insert({ teacher_id: profile.id, kind: "generate" });
+  if ((await aiQuota()).left <= 0) return { ok: false, error: "limit" };
 
   const answer = await generateWithGemini(
     buildMessages({
@@ -107,6 +113,7 @@ export async function generateExercises(raw: AiInput): Promise<AiResult> {
       part: r.part,
       types: r.types,
       count: r.count,
+      wishes: r.wishes,
       instructions:
         r.instructions === "target" ? course.language : r.instructions,
     }),
@@ -126,6 +133,9 @@ export async function generateExercises(raw: AiInput): Promise<AiResult> {
     `${r.lessonId}:${Date.now()}`,
   );
   if (!sections.length) return { ok: false, error: "failed" };
+
+  // Only a request that produced exercises counts towards the daily limit.
+  await createAdminClient().from("ai_usage").insert({ teacher_id: profile.id, kind: "generate" });
 
   let exercises = 0;
   for (const s of sections) {
@@ -180,6 +190,6 @@ export async function generateExercises(raw: AiInput): Promise<AiResult> {
     sections: sections.length,
     exercises,
     skipped,
-    left: await aiRequestsLeft(),
+    left: (await aiQuota()).left,
   };
 }
