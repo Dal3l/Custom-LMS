@@ -1474,9 +1474,9 @@
     "badgeDaysShort": "{count} d",
     "featureAllStart": "Everything in Start",
     "featureAllPro": "Everything in Pro",
-    "featureAiDaily": "{count} AI requests a day",
     "featureAnalytics": "Advanced analytics of students' progress",
-    "featureSupport": "Priority support"
+    "featureSupport": "Priority support",
+    "featureAiMonthly": "{count} AI requests a month"
   },
   "admin": {
     "title": "Admin",
@@ -1549,7 +1549,7 @@
     "types": "Types of tasks",
     "create": "Create",
     "working": "The AI is preparing exercises — this usually takes 10–40 seconds…",
-    "left": "Left today: {left} of {limit}",
+    "left": "Left this month: {left} of {limit}",
     "type": {
       "words": "Words",
       "text": "Text or rule",
@@ -1567,7 +1567,7 @@
       "forbidden": "You don't have access to this lesson.",
       "invalid": "Write a topic or paste a text, and choose at least one type of task.",
       "no_access": "Your trial or subscription has ended — renew access on the Subscription page.",
-      "limit": "You've used today's requests. Please try again tomorrow.",
+      "limit": "You've used this month's AI requests. They renew on the 1st.",
       "busy": "The AI is busy right now. Please try again in a minute.",
       "failed": "The AI couldn't prepare the tasks. Try a clearer topic or try again.",
       "generic": "Something went wrong. Please try again.",

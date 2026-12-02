@@ -6,19 +6,21 @@ export type PlanId = "trial" | PaidPlan;
 
 /**
  * Each plan: students a teacher can have, the price in tenge per month, and
- * AI requests per day (0 = no AI assistant on this plan).
+ * AI requests per calendar month (0 = no AI assistant on this plan).
+ * AI requests are kept under ~15% of the price: one costs up to ~10 ₸
+ * (Gemini prices from 2027, short "thinking").
  */
-export const PLANS: Record<PaidPlan, { students: number; monthly: number; aiDaily: number }> = {
-  start: { students: 6, monthly: 4990, aiDaily: 0 },
-  pro: { students: 15, monthly: 8990, aiDaily: 20 },
-  max: { students: 30, monthly: 13990, aiDaily: 50 },
+export const PLANS: Record<PaidPlan, { students: number; monthly: number; aiMonthly: number }> = {
+  start: { students: 6, monthly: 4990, aiMonthly: 0 },
+  pro: { students: 15, monthly: 8990, aiMonthly: 130 },
+  max: { students: 30, monthly: 13990, aiMonthly: 200 },
 };
 
-/** The free trial gives everything of Pro. */
+/** The free trial gives everything of Pro, with fewer AI requests (it brings no money). */
 export const TRIAL_STUDENTS = PLANS.pro.students;
-export const TRIAL_AI_DAILY = PLANS.pro.aiDaily;
-/** The admin's AI requests per day (enough for making courses). */
-export const ADMIN_AI_DAILY = 100;
+export const TRIAL_AI_MONTHLY = 30;
+/** The admin's AI requests per month (enough for making courses). */
+export const ADMIN_AI_MONTHLY = 500;
 
 /** Pay for several months at once: a discount in percent. */
 export const PERIODS = [
@@ -95,18 +97,27 @@ export function studentLimit(access: AccessState): number {
   }
 }
 
-/** AI requests per day on the teacher's plan (0: no AI assistant). */
-export function aiDailyLimit(access: AccessState): number {
+/** AI requests per month on the teacher's plan (0: no AI assistant). */
+export function aiMonthlyLimit(access: AccessState): number {
   switch (access.state) {
     case "admin":
-      return ADMIN_AI_DAILY;
+      return ADMIN_AI_MONTHLY;
     case "trial":
-      return TRIAL_AI_DAILY;
+      return TRIAL_AI_MONTHLY;
     case "active":
-      return PLANS[access.plan].aiDaily;
+      return PLANS[access.plan].aiMonthly;
     case "expired":
       return 0;
   }
+}
+
+/**
+ * The start of the current month in Almaty time (UTC+5), as an ISO date:
+ * AI requests are counted from here and start again on the 1st.
+ */
+export function monthStart(now: Date = new Date()): string {
+  const local = new Date(now.getTime() + 5 * 60 * 60 * 1000);
+  return new Date(Date.UTC(local.getUTCFullYear(), local.getUTCMonth(), 1) - 5 * 60 * 60 * 1000).toISOString();
 }
 
 /** A new paid-until date: adds months to the current paid time, or from now if it's over. */

@@ -1,11 +1,13 @@
 import { describe, expect, it } from "vitest";
 import {
   accessOf,
-  aiDailyLimit,
+  aiMonthlyLimit,
+  monthStart,
   extendPaidUntil,
   hasAccess,
   normalizePromo,
   periodPrice,
+  PLANS,
   PROMO_RE,
   studentLimit,
 } from "@/features/billing/plans";
@@ -28,11 +30,11 @@ describe("prices", () => {
 });
 
 describe("access", () => {
-  it("the trial gives access, 15 students and the AI assistant (like Pro)", () => {
+  it("the trial gives access, 15 students and the AI assistant (like Pro, fewer requests)", () => {
     const a = accessOf({ plan: "trial", trial_ends_at: days(10), paid_until: null }, false, now);
     expect(a).toEqual({ state: "trial", endsAt: days(10), daysLeft: 10 });
     expect(studentLimit(a)).toBe(15);
-    expect(aiDailyLimit(a)).toBe(20);
+    expect(aiMonthlyLimit(a)).toBe(30);
   });
 
   it("days left are rounded up until the very end", () => {
@@ -45,23 +47,23 @@ describe("access", () => {
     expect(a.state).toBe("expired");
     expect(hasAccess(a)).toBe(false);
     expect(studentLimit(a)).toBe(0);
-    expect(aiDailyLimit(a)).toBe(0);
+    expect(aiMonthlyLimit(a)).toBe(0);
   });
 
   it("paid time wins over the trial, and the plan sets the limit", () => {
     const a = accessOf({ plan: "pro", trial_ends_at: days(5), paid_until: days(40) }, false, now);
     expect(a.state).toBe("active");
     expect(studentLimit(a)).toBe(15);
-    expect(aiDailyLimit(a)).toBe(20);
+    expect(aiMonthlyLimit(a)).toBe(130);
   });
 
   it("Start has 6 students and no AI assistant; Max has 30 and more AI", () => {
     const start = accessOf({ plan: "start", trial_ends_at: days(-5), paid_until: days(10) }, false, now);
     expect(studentLimit(start)).toBe(6);
-    expect(aiDailyLimit(start)).toBe(0);
+    expect(aiMonthlyLimit(start)).toBe(0);
     const max = accessOf({ plan: "max", trial_ends_at: days(-5), paid_until: days(10) }, false, now);
     expect(studentLimit(max)).toBe(30);
-    expect(aiDailyLimit(max)).toBe(50);
+    expect(aiMonthlyLimit(max)).toBe(200);
   });
 
   it("paid time that is over falls back to the trial date", () => {
@@ -77,6 +79,18 @@ describe("access", () => {
 
   it("no subscription row means no access", () => {
     expect(accessOf(null, false, now).state).toBe("expired");
+  });
+});
+
+describe("AI requests", () => {
+  it("cost at most ~15% of the plan at 10 ₸ a request", () => {
+    for (const plan of ["pro", "max"] as const) expect(PLANS[plan].aiMonthly * 10).toBeLessThanOrEqual(PLANS[plan].monthly * 0.15);
+  });
+
+  it("are counted from the 1st of the month, Almaty time", () => {
+    expect(monthStart(new Date("2026-12-15T10:00:00Z"))).toBe("2026-11-30T19:00:00.000Z");
+    // 22:00 UTC on 31 Dec is already 1 January in Almaty
+    expect(monthStart(new Date("2026-12-31T22:00:00Z"))).toBe("2026-12-31T19:00:00.000Z");
   });
 });
 
