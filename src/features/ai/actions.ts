@@ -2,7 +2,7 @@
 
 import { z } from "zod";
 import { getMyTeacherAccess } from "@/features/billing/access";
-import { aiDailyLimit, hasAccess } from "@/features/billing/plans";
+import { aiMonthlyLimit, hasAccess, monthStart } from "@/features/billing/plans";
 import { getDefinition } from "@/features/exercises/definitions";
 import { getProfile } from "@/lib/auth";
 import { generateWithGemini } from "@/lib/gemini";
@@ -49,28 +49,22 @@ const input = z.object({
 export type AiInput = z.infer<typeof input>;
 
 /**
- * The signed-in teacher's AI requests: the daily limit of their plan (0 when
- * the plan has no AI assistant) and how many are left today.
+ * The signed-in teacher's AI requests: the monthly limit of their plan (0 when
+ * the plan has no AI assistant) and how many are left this month.
  */
 export async function aiQuota(): Promise<{ limit: number; left: number }> {
   const profile = await getProfile();
   const access = await getMyTeacherAccess();
   if (profile?.role !== "teacher" || !access) return { limit: 0, left: 0 };
-  const limit = aiDailyLimit(access);
+  const limit = aiMonthlyLimit(access);
   if (!limit) return { limit, left: 0 };
   const supabase = await createClient();
   const { count } = await supabase
     .from("ai_usage")
     .select("id", { count: "exact", head: true })
     .eq("teacher_id", profile.id)
-    .gte("created_at", startOfDay());
+    .gte("created_at", monthStart());
   return { limit, left: Math.max(0, limit - (count ?? 0)) };
-}
-
-function startOfDay() {
-  const d = new Date();
-  d.setUTCHours(0, 0, 0, 0);
-  return d.toISOString();
 }
 
 /**
@@ -87,7 +81,7 @@ export async function generateExercises(raw: AiInput): Promise<AiResult> {
 
   const access = await getMyTeacherAccess();
   if (!access || !hasAccess(access)) return { ok: false, error: "no_access" };
-  if (!aiDailyLimit(access)) return { ok: false, error: "plan" };
+  if (!aiMonthlyLimit(access)) return { ok: false, error: "plan" };
 
   // The lesson must be the teacher's own (RLS hides other teachers' lessons).
   const supabase = await createClient();

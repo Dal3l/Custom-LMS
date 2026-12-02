@@ -16,11 +16,11 @@ const FEATURES: Record<PaidPlan, Feature[]> = {
   pro: [
     { key: "featureAllStart" },
     { key: "featureAi" },
-    { key: "featureAiDaily", values: { count: PLANS.pro.aiDaily } },
+    { key: "featureAiMonthly", values: { count: PLANS.pro.aiMonthly } },
     { key: "featureAnalytics" },
     { key: "featureSupport" },
   ],
-  max: [{ key: "featureAllPro" }, { key: "featureAiDaily", values: { count: PLANS.max.aiDaily } }],
+  max: [{ key: "featureAllPro" }, { key: "featureAiMonthly", values: { count: PLANS.max.aiMonthly } }],
 };
 
 /** The three plans with a period switch (1 / 3 / 6 / 12 months). */

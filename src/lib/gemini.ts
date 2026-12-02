@@ -75,6 +75,9 @@ export async function generateWithGemini(
         body: JSON.stringify({
           model,
           temperature: 0.7,
+          // Short "thinking": about 3× fewer tokens (cheaper) and much faster,
+          // with no visible loss for writing exercises.
+          reasoning_effort: "low",
           messages,
           response_format: { type: "json_schema", json_schema: { name: "lesson", schema } },
         }),

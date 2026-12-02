@@ -27,4 +27,4 @@ export const DEFAULT_TYPES: AiBlockType[] = [
   "write",
 ];
 
-// Requests per day depend on the plan: see aiDailyLimit in features/billing/plans.ts.
+// Requests per month depend on the plan: see aiMonthlyLimit in features/billing/plans.ts.
