@@ -1,6 +1,7 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { cn } from "@/lib/utils";
 
 // The teacher's quiet hints in exercises (see ExerciseViewerProps.hint): only
@@ -13,45 +14,72 @@ export const HINT_RING = "ring-2 ring-emerald-400 ring-offset-1";
 
 /** Below this line (px from the top) the lesson's sticky headers would cover a hint. */
 const HEADERS = 140;
+const GAP = 4;
 
 /**
  * Shows `text` in a small green bubble above `children` while it is hovered,
- * focused or tapped — or below them when there's no room above (a long hint
- * near the top of the screen would hide under the lesson's header).
+ * focused or tapped — or below them when there's no room above. The bubble is
+ * drawn on top of the whole page (not inside the exercise card), so the card's
+ * edges can't cut a long hint off, and it follows its anchor when the page scrolls.
  */
 export function HintTip({ text, className, children }: { text?: string | null; className?: string; children: React.ReactNode }) {
-  const [below, setBelow] = useState(false);
+  const [hover, setHover] = useState(false);
+  const [focus, setFocus] = useState(false);
   const anchor = useRef<HTMLSpanElement>(null);
   const tip = useRef<HTMLSpanElement>(null);
-  if (!text) return <>{children}</>;
-  // Measured once the hint is shown (it is display:none until then).
-  const place = () =>
-    requestAnimationFrame(() => {
+  const open = Boolean(text) && (hover || focus);
+
+  useLayoutEffect(() => {
+    if (!open) return;
+    const place = () => {
       const a = anchor.current?.getBoundingClientRect();
-      const h = tip.current?.offsetHeight ?? 0;
-      if (!a || !h) return;
-      setBelow(a.top - h - 4 < HEADERS && a.bottom + h + 4 < window.innerHeight);
-    });
+      const el = tip.current;
+      if (!a || !el) return;
+      const h = el.offsetHeight;
+      const w = el.offsetWidth;
+      const roomAbove = a.top - HEADERS;
+      const roomBelow = window.innerHeight - a.bottom;
+      const above = roomAbove >= h + GAP || roomAbove > roomBelow;
+      const top = above ? a.top - h - GAP : a.bottom + GAP;
+      const left = Math.min(Math.max(8, a.left + a.width / 2 - w / 2), window.innerWidth - w - 8);
+      el.style.top = `${top}px`;
+      el.style.left = `${left}px`;
+      el.style.visibility = "visible";
+    };
+    place();
+    window.addEventListener("scroll", place, true);
+    window.addEventListener("resize", place);
+    return () => {
+      window.removeEventListener("scroll", place, true);
+      window.removeEventListener("resize", place);
+    };
+  }, [open, text]);
+
+  if (!text) return <>{children}</>;
   return (
     // Focusable, so a tap shows the hint on touch screens (no hover there).
     <span
       ref={anchor}
       tabIndex={0}
-      onPointerEnter={place}
-      onFocus={place}
-      className={cn("group/hint relative inline-flex outline-none", className)}
+      onPointerEnter={(e) => e.pointerType !== "touch" && setHover(true)}
+      onPointerLeave={() => setHover(false)}
+      onFocus={() => setFocus(true)}
+      onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setFocus(false)}
+      className={cn("relative inline-flex outline-none", className)}
     >
       {children}
-      <span
-        ref={tip}
-        role="tooltip"
-        className={cn(
-          "pointer-events-none absolute left-1/2 z-20 hidden w-max max-w-[min(28rem,90vw)] -translate-x-1/2 rounded-md bg-emerald-600 px-2 py-0.5 text-sm leading-snug font-medium whitespace-pre-line text-white shadow-md group-focus-within/hint:block group-hover/hint:block",
-          below ? "top-full mt-1" : "bottom-full mb-1",
+      {open &&
+        createPortal(
+          <span
+            ref={tip}
+            role="tooltip"
+            style={{ visibility: "hidden" }}
+            className="pointer-events-none fixed top-0 left-0 z-50 block w-max max-w-[min(28rem,90vw)] rounded-md bg-emerald-600 px-2 py-0.5 text-sm leading-snug font-medium whitespace-pre-line text-white shadow-md"
+          >
+            {text}
+          </span>,
+          document.body,
         )}
-      >
-        {text}
-      </span>
     </span>
   );
 }
