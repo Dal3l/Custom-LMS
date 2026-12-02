@@ -14,11 +14,22 @@ import { idSchema } from "./schemas";
 // Choosing and running lessons in a class. Teacher only; RLS checks that the
 // class is theirs and the lesson is from their own or a library course.
 
-export type PickerCourse = { id: string; title: string; language: string; level: string | null; lessonCount: number };
+export type PickerCourse = {
+  id: string;
+  title: string;
+  language: string;
+  level: string | null;
+  coverPath: string | null;
+  moduleCount: number;
+  lessonCount: number;
+};
 /** live: going on now; finished: the teacher finished it; started: opened, not finished. */
 export type PickerLesson = { id: string; title: string; isTest: boolean; live: boolean; finished: boolean; started: boolean };
 export type PickerModule = { id: string; title: string; lessons: PickerLesson[] };
-export type PickerOutline = { course: { id: string; title: string }; modules: PickerModule[] };
+export type PickerOutline = {
+  course: { id: string; title: string; language: string; level: string | null; coverPath: string | null };
+  modules: PickerModule[];
+};
 
 type Result<T> = { ok: true; data: T } | { ok: false; error: "generic" | "forbidden" };
 
@@ -32,7 +43,7 @@ async function teacherContext() {
 export async function listPickerCourses(source: "mine" | "library"): Promise<Result<PickerCourse[]>> {
   const ctx = await teacherContext();
   if (!ctx) return { ok: false, error: "forbidden" };
-  let query = ctx.supabase.from("courses").select("id, title, language, level, lessons(count)");
+  let query = ctx.supabase.from("courses").select("id, title, language, level, cover_path, modules(count), lessons(count)");
   query =
     source === "mine"
       ? query.eq("owner_id", ctx.profile.id).order("updated_at", { ascending: false })
@@ -41,7 +52,12 @@ export async function listPickerCourses(source: "mine" | "library"): Promise<Res
   if (error) return { ok: false, error: "generic" };
   return {
     ok: true,
-    data: data.map(({ lessons, ...c }) => ({ ...c, lessonCount: lessons[0]?.count ?? 0 })),
+    data: data.map(({ lessons, modules, cover_path, ...c }) => ({
+      ...c,
+      coverPath: cover_path,
+      moduleCount: modules[0]?.count ?? 0,
+      lessonCount: lessons[0]?.count ?? 0,
+    })),
   };
 }
 
@@ -53,7 +69,7 @@ export async function getPickerOutline(classId: string, courseId: string): Promi
   const [course, history] = await Promise.all([
     ctx.supabase
       .from("courses")
-      .select("id, title, modules(id, title, position), lessons(id, module_id, title, is_test, position)")
+      .select("id, title, language, level, cover_path, modules(id, title, position), lessons(id, module_id, title, is_test, position)")
       .eq("id", ids.data.courseId)
       .maybeSingle(),
     ctx.supabase.from("class_lessons").select("lesson_id, status, finished_at").eq("class_id", ids.data.classId),
@@ -66,7 +82,13 @@ export async function getPickerOutline(classId: string, courseId: string): Promi
   return {
     ok: true,
     data: {
-      course: { id: course.data.id, title: course.data.title },
+      course: {
+        id: course.data.id,
+        title: course.data.title,
+        language: course.data.language,
+        level: course.data.level,
+        coverPath: course.data.cover_path,
+      },
       modules: [...course.data.modules].sort(byPosition).map((m) => ({
         id: m.id,
         title: m.title,

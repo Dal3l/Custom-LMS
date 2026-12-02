@@ -1,7 +1,6 @@
 "use client";
 
 import {
-  BookOpen,
   Check,
   ChevronLeft,
   ChevronRight,
@@ -13,13 +12,15 @@ import {
   Play,
   Radio,
 } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState, useTransition } from "react";
 import { toast } from "sonner";
+import { CourseCover } from "@/components/courses/course-cover";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { languageName } from "@/features/courses/languages";
 import { useRouter } from "@/i18n/navigation";
 import {
   getPickerOutline,
@@ -67,7 +68,7 @@ export function LessonPicker({
           <span className={iconOnly ? "max-2xl:sr-only" : compact ? "max-sm:sr-only" : undefined}>{label}</span>
         </Button>
       </DialogTrigger>
-      <DialogContent className="flex max-h-[85svh] flex-col gap-4 sm:max-w-lg">
+      <DialogContent className="flex max-h-[85svh] flex-col gap-4 sm:max-w-2xl">
         {open && <PickerBody classId={classId} initialCourseId={courseId ?? null} onClose={() => setOpen(false)} />}
       </DialogContent>
     </Dialog>
@@ -85,6 +86,8 @@ function PickerBody({
 }) {
   const router = useRouter();
   const t = useTranslations("classLessons");
+  const tc = useTranslations("courses");
+  const locale = useLocale();
   const [source, setSource] = useState<Source>("mine");
   const [courseId, setCourseId] = useState<string | null>(initialCourseId);
   const [courses, setCourses] = useState<Partial<Record<Source, PickerCourse[]>>>({});
@@ -140,6 +143,10 @@ function PickerBody({
   if (courseId) {
     // The outline shown belongs to the chosen course; anything else is still loading.
     const current = outline?.course.id === courseId ? outline : null;
+    const openModule =
+      current?.modules.find((m) => m.lessons.some((l) => l.live))?.id ??
+      current?.modules.find((m) => m.lessons.some((l) => l.started && !l.finished))?.id ??
+      null;
     return (
       <>
         <DialogHeader>
@@ -152,8 +159,20 @@ function PickerBody({
             <ChevronLeft aria-hidden="true" />
             {t("allCourses")}
           </Button>
-          <DialogTitle>{current?.course.title ?? t("pickLesson")}</DialogTitle>
-          <DialogDescription>{t("pickLessonHint")}</DialogDescription>
+          <div className="flex items-center gap-3">
+            {current && (
+              <CourseCover
+                path={current.course.coverPath}
+                language={current.course.language}
+                className="w-24 shrink-0 rounded-lg"
+                sizes="6rem"
+              />
+            )}
+            <div className="flex min-w-0 flex-col gap-1 text-left">
+              <DialogTitle>{current?.course.title ?? t("pickLesson")}</DialogTitle>
+              <DialogDescription>{t("pickLessonHint")}</DialogDescription>
+            </div>
+          </div>
         </DialogHeader>
         <div className="-mx-6 min-h-0 flex-1 overflow-y-auto px-6">
           {!current ? (
@@ -161,19 +180,34 @@ function PickerBody({
           ) : current.modules.every((m) => m.lessons.length === 0) ? (
             <p className="py-8 text-center text-muted-foreground">{t("noLessonsInCourse")}</p>
           ) : (
-            <div className="flex flex-col gap-4 pb-1">
+            <div className="flex flex-col gap-2 pb-1">
               {current.modules.map((m) =>
                 m.lessons.length === 0 ? null : (
-                  <section key={m.id} className="flex flex-col gap-1">
-                    <h3 className="px-1 text-sm font-medium text-muted-foreground">{m.title}</h3>
-                    <ul className="flex flex-col gap-1">
+                  // Folded like in the library; the module with the lesson going on now
+                  // (or one started and not finished) opens by itself.
+                  <details key={m.id} open={m.id === openModule} className="group rounded-2xl border p-2">
+                    <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 rounded-lg px-1 hover:bg-accent [&::-webkit-details-marker]:hidden">
+                      <ChevronRight
+                        className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-90"
+                        aria-hidden="true"
+                      />
+                      <h3 className="min-w-0 flex-1 font-semibold break-words">{m.title}</h3>
+                      {m.lessons.some((l) => l.finished) && (
+                        <span className="flex shrink-0 items-center gap-1 text-sm text-emerald-700">
+                          <Check className="size-4" aria-hidden="true" />
+                          {m.lessons.filter((l) => l.finished).length}/{m.lessons.length}
+                        </span>
+                      )}
+                      <span className="shrink-0 text-sm text-muted-foreground">{tc("lessonsCount", { count: m.lessons.length })}</span>
+                    </summary>
+                    <ul className="mt-1 flex flex-col gap-1">
                       {m.lessons.map((l) => (
                         <li key={l.id}>
                           <button
                             type="button"
                             disabled={opening}
                             onClick={() => open(l.id)}
-                            className="flex min-h-12 w-full items-center gap-3 rounded-xl border px-3 py-2 text-left transition-colors hover:border-primary/60 hover:bg-accent disabled:opacity-60"
+                            className="flex min-h-11 w-full items-center gap-3 rounded-lg px-2 py-2 text-left transition-colors hover:bg-accent disabled:opacity-60"
                           >
                             {l.finished ? (
                               <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
@@ -202,7 +236,7 @@ function PickerBody({
                         </li>
                       ))}
                     </ul>
-                  </section>
+                  </details>
                 ),
               )}
             </div>
@@ -233,26 +267,25 @@ function PickerBody({
             {source === "mine" ? t("noMyCourses") : t("noLibraryCourses")}
           </p>
         ) : (
-          <ul className="flex flex-col gap-2 pb-1">
+          <ul className="grid gap-3 pb-1 sm:grid-cols-2">
             {list.map((c) => (
               <li key={c.id}>
                 <button
                   type="button"
                   onClick={() => setCourseId(c.id)}
-                  className="flex min-h-14 w-full items-center gap-3 rounded-xl border px-3 py-2 text-left transition-colors hover:border-primary/60 hover:bg-accent"
+                  className="flex h-full w-full flex-col gap-2 rounded-2xl border p-2 text-left transition-colors hover:border-primary/60 hover:bg-accent"
                 >
-                  <span className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-accent text-primary">
-                    <BookOpen className="size-5" aria-hidden="true" />
-                  </span>
-                  <span className="flex min-w-0 flex-1 flex-col">
-                    <span className="font-medium break-words">{c.title}</span>
+                  <CourseCover path={c.coverPath} language={c.language} sizes="(min-width: 640px) 20rem, 90vw" />
+                  <span className="flex flex-col gap-1.5 px-1 pb-1">
+                    <span className="line-clamp-2 font-semibold">{c.title}</span>
+                    <span className="flex flex-wrap items-center gap-1.5">
+                      <Badge variant="secondary">{languageName(c.language, locale)}</Badge>
+                      {c.level && <Badge variant="outline">{c.level}</Badge>}
+                    </span>
                     <span className="text-sm text-muted-foreground">
-                      {[c.language.toUpperCase(), c.level, t("lessonsCount", { count: c.lessonCount })]
-                        .filter(Boolean)
-                        .join(" · ")}
+                      {tc("modulesCount", { count: c.moduleCount })} · {tc("lessonsCount", { count: c.lessonCount })}
                     </span>
                   </span>
-                  <ChevronRight className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
                 </button>
               </li>
             ))}
