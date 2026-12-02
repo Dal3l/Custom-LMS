@@ -87,13 +87,16 @@ function TeacherCard({ teacher, onPay }: { teacher: AdminTeacherRow; onPay: () =
             <span className="font-semibold">{teacher.name || t("noName")}</span>
             <Badge variant={access.state === "expired" ? "destructive" : "secondary"}>{tb(`state.${access.state}`)}</Badge>
           </div>
-          <span className="truncate text-sm text-muted-foreground">{teacher.email}</span>
+          <a href={`mailto:${teacher.email}`} className="truncate text-sm text-muted-foreground hover:text-foreground hover:underline">
+            {teacher.email}
+          </a>
           <span className="text-sm">{status}</span>
           <span className="text-sm text-muted-foreground">
             {t("meta", { students: teacher.students, date: date(teacher.createdAt) })}
             {teacher.promoCode ? ` · ${t("promo", { code: teacher.promoCode })}` : ""}
           </span>
           {teacher.note && <span className="text-xs whitespace-pre-line text-muted-foreground">{teacher.note}</span>}
+          <Activity teacher={teacher} date={date} />
         </div>
         {access.state !== "admin" && (
           <div className="flex shrink-0 items-center gap-2">
@@ -200,5 +203,32 @@ function PaymentDialog({ teacher, onClose }: { teacher: AdminTeacherRow; onClose
         </DialogFooter>
       </DialogContent>
     </Dialog>
+  );
+}
+
+/** What the teacher has done: last visit, numbers, and the first step they're stuck on. */
+function Activity({ teacher, date }: { teacher: AdminTeacherRow; date: (iso: string) => string }) {
+  const t = useTranslations("admin.activity");
+  const ts = useTranslations("firstSteps.steps");
+  const a = teacher.activity;
+  const items = [
+    t("classes", { count: a.classes }),
+    t("students", { count: a.members }),
+    t("lessons", { count: a.lessonsOpened }),
+    t("homeworks", { count: a.homeworks }),
+    t("ai", { count: a.aiRequests }),
+  ];
+  return (
+    <div className="mt-1 flex flex-col gap-1.5 rounded-xl bg-muted/60 p-2.5 text-sm">
+      <span className="text-muted-foreground">{a.lastSignIn ? t("lastSignIn", { date: date(a.lastSignIn) }) : t("neverSignedIn")}</span>
+      <span>{items.join(" · ")}</span>
+      <span>
+        {a.nextStep ? (
+          <Badge variant="outline">{t("stuckOn", { step: ts(`${a.nextStep}.title`) })}</Badge>
+        ) : (
+          <Badge className="bg-emerald-100 text-emerald-800 hover:bg-emerald-100">{t("allDone")}</Badge>
+        )}
+      </span>
+    </div>
   );
 }

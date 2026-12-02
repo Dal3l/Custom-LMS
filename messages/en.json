@@ -1527,7 +1527,18 @@
     "promoInfo": "+{days} d · used {uses}",
     "deactivate": "Turn off",
     "activate": "Turn on",
-    "noPromo": "No promo codes yet"
+    "noPromo": "No promo codes yet",
+    "activity": {
+      "lastSignIn": "Last sign-in: {date}",
+      "neverSignedIn": "Never signed in",
+      "classes": "{count, plural, one {# class} other {# classes}}",
+      "students": "{count, plural, one {# student} other {# students}}",
+      "lessons": "{count, plural, one {# lesson opened} other {# lessons opened}}",
+      "homeworks": "{count, plural, one {# homework} other {# homeworks}}",
+      "ai": "AI: {count}",
+      "stuckOn": "Now on step: {step}",
+      "allDone": "All first steps done"
+    }
   },
   "ai": {
     "title": "Create exercises with AI",

@@ -1527,7 +1527,18 @@
     "promoInfo": "+{days} дн. · использован {uses}",
     "deactivate": "Выключить",
     "activate": "Включить",
-    "noPromo": "Промокодов пока нет"
+    "noPromo": "Промокодов пока нет",
+    "activity": {
+      "lastSignIn": "Последний вход: {date}",
+      "neverSignedIn": "Ещё не входил",
+      "classes": "{count, plural, one {# класс} few {# класса} many {# классов} other {# класса}}",
+      "students": "{count, plural, one {# ученик} few {# ученика} many {# учеников} other {# ученика}}",
+      "lessons": "{count, plural, one {# урок открыт} few {# урока открыто} many {# уроков открыто} other {# урока открыто}}",
+      "homeworks": "{count, plural, one {# домашка} few {# домашки} many {# домашек} other {# домашки}}",
+      "ai": "ИИ: {count}",
+      "stuckOn": "Сейчас на шаге: {step}",
+      "allDone": "Все первые шаги пройдены"
+    }
   },
   "ai": {
     "title": "Создать упражнения с ИИ",

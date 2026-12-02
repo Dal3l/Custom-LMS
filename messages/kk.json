@@ -1527,7 +1527,18 @@
     "promoInfo": "+{days} күн · {uses} рет қолданылды",
     "deactivate": "Өшіру",
     "activate": "Қосу",
-    "noPromo": "Әзірге промокод жоқ"
+    "noPromo": "Әзірге промокод жоқ",
+    "activity": {
+      "lastSignIn": "Соңғы кіру: {date}",
+      "neverSignedIn": "Әлі кірмеген",
+      "classes": "{count, plural, other {# сынып}}",
+      "students": "{count, plural, other {# оқушы}}",
+      "lessons": "{count, plural, other {# сабақ ашылды}}",
+      "homeworks": "{count, plural, other {# үй тапсырмасы}}",
+      "ai": "ЖИ: {count}",
+      "stuckOn": "Қазіргі қадам: {step}",
+      "allDone": "Алғашқы қадамдардың бәрі өтілді"
+    }
   },
   "ai": {
     "title": "ЖИ-мен жаттығулар жасау",
