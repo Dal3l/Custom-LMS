@@ -2,8 +2,10 @@ import { BookA, CalendarDays, ClipboardCheck, ClipboardList, Video } from "lucid
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
 import { ChatRows, Empty, LessonRows, Section, whenFormatter } from "@/components/dashboard/dashboard-parts";
 import { HomeworkStatusBadge } from "@/components/homework/status-badge";
+import { OnboardingCard } from "@/components/onboarding/onboarding-card";
 import { Button } from "@/components/ui/button";
 import { studentDashboard, teacherDashboard } from "@/features/dashboard/queries";
+import { teacherOnboarding } from "@/features/onboarding/queries";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { requireProfile, type ProfileWithRole } from "@/lib/auth";
@@ -32,8 +34,15 @@ export default async function DashboardPage({ params }: PageProps<"/[locale]/das
 }
 
 async function TeacherHome({ profile, timeZone }: { profile: ProfileWithRole; timeZone: string }) {
-  const [t, format, data] = await Promise.all([getTranslations("dashboard"), getFormatter(), teacherDashboard(profile)]);
+  const [t, format, data, steps] = await Promise.all([
+    getTranslations("dashboard"),
+    getFormatter(),
+    teacherDashboard(profile),
+    teacherOnboarding(profile),
+  ]);
   return (
+    <div className="flex flex-col gap-4">
+    <OnboardingCard steps={steps} userId={profile.id} />
     <div className="grid gap-4 lg:grid-cols-2">
       <Section title={t("upcoming")} icon={CalendarDays} allHref="/schedule" allLabel={t("schedule")}>
         {data.upcoming.length === 0 ? <Empty>{t("noLessonsWeek")}</Empty> : <LessonRows lessons={data.upcoming} timeZone={timeZone} />}
@@ -63,6 +72,7 @@ async function TeacherHome({ profile, timeZone }: { profile: ProfileWithRole; ti
         )}
       </Section>
       <ChatRows chats={data.chats} />
+    </div>
     </div>
   );
 }

@@ -120,7 +120,8 @@
     "account": "Account",
     "students": "Students",
     "billing": "Subscription",
-    "admin": "Admin"
+    "admin": "Admin",
+    "support": "Support"
   },
   "dashboard": {
     "greeting": "Hello, {name}!",
@@ -1577,5 +1578,46 @@
     "wishesPlaceholder": "For example: for teenagers, no past tenses, more conversational phrases",
     "planOnly": "The AI assistant is available on the Pro and Max plans. Switch to one of them to create exercises with AI.",
     "seePlans": "See plans"
+  },
+  "support": {
+    "title": "Write to us",
+    "text": "A question, something not working, or an idea? Write to us — we'll answer as soon as we can.",
+    "prefill": "Hello! I'm using LinguaRoom and I have a question: "
+  },
+  "firstSteps": {
+    "title": "Get started with LinguaRoom",
+    "progress": "{done} of {total} done",
+    "more": "More",
+    "hide": "Hide",
+    "doneLabel": "Done",
+    "stuck": "Stuck?",
+    "writeUs": "Write to us",
+    "steps": {
+      "class": {
+        "title": "Create a class",
+        "text": "A class is one student or a group. It's handy to make a separate class for each student.",
+        "action": "Create a class"
+      },
+      "student": {
+        "title": "Add a student",
+        "text": "In the class, open the “Students” tab and click “Register a student” — we'll create an account and give you a ready message with the login. Or send the student an invitation link.",
+        "action": "Open the class"
+      },
+      "lesson": {
+        "title": "Open your first lesson",
+        "text": "In the class, click “Open lesson” and choose a lesson from the ready courses (English A1–C1) or from your own. Your student sees it too — go through it together.",
+        "action": "Choose a lesson"
+      },
+      "homework": {
+        "title": "Send homework",
+        "text": "In the lesson, click “Send homework”. Tests are checked automatically; you check written and spoken answers.",
+        "action": "Open the class"
+      },
+      "ai": {
+        "title": "Create exercises with AI",
+        "text": "In “Courses”, open any of your lessons and click “Create with AI”: write a topic — the exercises appear in half a minute.",
+        "action": "Go to courses"
+      }
+    }
   }
 }
