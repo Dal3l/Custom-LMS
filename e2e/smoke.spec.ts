@@ -14,17 +14,17 @@ test("opens the site in the browser's language", async ({ browser }) => {
 
 test("switches the interface language", async ({ page }) => {
   await page.goto("/ru");
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Уроки иностранных языков");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Уроки, которые не нужно готовить");
 
   await page.getByRole("button", { name: "Язык интерфейса" }).click();
   await page.getByRole("menuitem", { name: "Қазақша" }).click();
   await expect(page).toHaveURL(/\/kk$/);
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Шет тілі сабақтары");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Дайындықсыз өтетін сабақтар");
 
   await page.getByRole("button", { name: "Интерфейс тілі" }).click();
   await page.getByRole("menuitem", { name: "English" }).click();
   await expect(page).toHaveURL(/\/en$/);
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Language lessons");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Lessons you don't need to prepare");
 });
 
 test("guests are sent from the app to the login page", async ({ page }) => {
