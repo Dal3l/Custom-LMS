@@ -24,20 +24,112 @@
     "kk": "Қазақша"
   },
   "landing": {
-    "tagline": "Language lessons made simple, without extra buttons",
-    "description": "Manage students, run live lessons, set self-checking homework and practise words in the trainer.",
-    "signup": "Get started free",
     "login": "Log in",
-    "openApp": "Open dashboard",
-    "featureLessonsTitle": "Live lessons",
-    "featureLessonsText": "The lesson opens for you and your student at the same time, and you see answers instantly.",
-    "featureHomeworkTitle": "Self-checking homework",
-    "featureHomeworkText": "Students see their mistakes right away, and you see how they did.",
-    "featureVocabularyTitle": "Vocabulary and trainer",
-    "featureVocabularyText": "Words from the lesson go straight into spaced repetition.",
+    "openApp": "Open your account",
+    "cta": "Try free for 30 days",
+    "ctaShort": "Try for free",
+    "navFeatures": "Features",
+    "navPricing": "Pricing",
+    "navFaq": "FAQ",
+    "heroTitle": "Lessons you <em>don't need</em> to prepare",
+    "heroText": "Open a ready lesson and teach. Your student does the tasks on their screen, you see every answer, and homework checks itself.",
+    "howItWorks": "How it works",
+    "noCard": "30 days free, no card needed.",
+    "stat": {
+      "lessons": {
+        "value": "244",
+        "label": "ready lessons"
+      },
+      "levels": {
+        "value": "A1–C1",
+        "label": "English courses"
+      },
+      "types": {
+        "value": "18",
+        "label": "task and material types"
+      }
+    },
+    "altLesson": "A lesson on the platform: tasks and sections",
+    "altTrainer": "The word trainer on a phone",
+    "mascotSays": "Hi! Your lesson is ready 👋",
+    "featuresTitle": "Everything for a lesson in one window",
+    "featuresText": "No folders of files, screenshots or chats in messengers.",
+    "features": {
+      "lesson": {
+        "short": "Live lessons with your student",
+        "title": "Teach together with your student",
+        "text": "The lesson opens for you and your student at the same time. They do the tasks themselves, and you see every answer the moment they give it.",
+        "p1": "Show the right task with one button",
+        "p2": "Pointer, whiteboard, timer and answer hints",
+        "p3": "Groups: see who is where and how they're doing"
+      },
+      "student": {
+        "short": "Self-checking homework",
+        "title": "Homework checks itself",
+        "text": "Students do tasks on a phone or computer, and answers save by themselves. You only check what needs a person: essays and spoken answers.",
+        "p1": "Type, choose, drag, match, answer by voice — 11 kinds of exercises",
+        "p2": "Results and mistakes right away",
+        "p3": "Comments on answers and voice tasks"
+      },
+      "words": {
+        "short": "Dictionary and word trainer",
+        "title": "Words that stick",
+        "text": "Select a word right in the lesson text and see its translation at once. Everything goes to the student's dictionary and a spaced-repetition trainer.",
+        "p1": "Translation and audio in one tap",
+        "p2": "Cards, choosing, writing, listening",
+        "p3": "Words come back when it's time to review"
+      },
+      "ai": {
+        "short": "Exercises with AI",
+        "title": "Your own exercises in a minute",
+        "text": "Write a topic or paste a text — AI prepares exercises at the right level. Check and edit everything in the builder.",
+        "p1": "Words, gaps, questions, matching, writing",
+        "p2": "For the lesson and for homework",
+        "p3": "Any language you teach"
+      }
+    },
+    "coursesTitle": "Ready-made English courses",
+    "coursesText": "Five levels with 48–49 lessons each: audio, video, grammar, speaking practice and homework for every lesson.",
+    "courseLevel": {
+      "A1": "Beginner",
+      "A2": "Elementary",
+      "B1": "Intermediate",
+      "B2": "Upper-intermediate",
+      "C1": "Advanced"
+    },
+    "coursesOwn": "Teach another language? Build your own course in any language in the builder — from ready task types or with AI.",
     "pricingTitle": "Pricing",
     "pricingText": "30 days free with everything in Pro, no card needed. Then a plan by the number of students.",
-    "pricingCta": "Try free for 30 days"
+    "faqTitle": "Questions",
+    "faq": {
+      "languages": {
+        "q": "Is it only for English?",
+        "a": "No. The ready courses are English for now, but lessons, homework, the dictionary and the trainer work for any language: build a course in the builder or with AI."
+      },
+      "own": {
+        "q": "Can I change the ready lessons?",
+        "a": "Yes. Copy any library lesson to your materials and change it: remove, add or rewrite tasks."
+      },
+      "students": {
+        "q": "Do students pay?",
+        "a": "No. Only the teacher pays; students use it for free. The plan depends on the number of students."
+      },
+      "trial": {
+        "q": "What happens after 30 days?",
+        "a": "Choose a plan and pay — everything keeps working. If you don't pay, your lessons, students and answers are kept, and access opens again after payment."
+      },
+      "pay": {
+        "q": "How do I pay?",
+        "a": "On the Subscription page in your account: choose a plan, pay with Kaspi QR and press “I've paid”. The plan turns on after the payment is checked."
+      },
+      "devices": {
+        "q": "Do I need to install anything?",
+        "a": "No. It works in the browser on a computer, tablet or phone. For video, use the Zoom or Google Meet you're used to."
+      }
+    },
+    "finalTitle": "Your next lesson is ready",
+    "finalText": "Sign up, open a lesson from the library and invite your student with a link.",
+    "footer": "© {year} LinguaRoom"
   },
   "auth": {
     "loginTitle": "Log in",
