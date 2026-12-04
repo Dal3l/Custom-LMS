@@ -12,6 +12,9 @@ export type ResetMessage = { lessonId: string; exerciseId: string };
 /** The teacher opened the lesson whiteboard for everyone. */
 export type BoardMessage = { lessonId: string };
 
+/** "Learn words": the students' word trainer opens with this lesson's words. */
+export type TrainerMessage = { lessonId: string };
+
 /** "Bring students here": the teacher's place on an endless board (x, y: top-left corner; zoom). */
 export type BoardViewMessage = { lessonId: string; board: string; view: { x: number; y: number; zoom: number } };
 
@@ -31,7 +34,8 @@ export type LiveMessage =
   | ({ kind: "boardView"; classId: string } & BoardViewMessage)
   | ({ kind: "show"; classId: string } & ShowMessage)
   | ({ kind: "pointer"; classId: string } & PointerMessage)
-  | ({ kind: "reset"; classId: string } & ResetMessage);
+  | ({ kind: "reset"; classId: string } & ResetMessage)
+  | ({ kind: "trainer"; classId: string } & TrainerMessage);
 
 /** What a student shares about themselves in a class channel (presence). */
 export type StudentPresence = {
