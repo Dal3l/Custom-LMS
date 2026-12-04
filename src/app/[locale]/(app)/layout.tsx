@@ -14,18 +14,21 @@ import { getUser, requireProfile } from "@/lib/auth";
 import { AccessBadge } from "@/components/billing/access-badge";
 import { AccessGate } from "@/components/billing/access-gate";
 import { getMyTeacherAccess, isStudentBlocked } from "@/features/billing/access";
+import { countPendingPayments } from "@/features/billing/admin-queries";
 import { hasAccess } from "@/features/billing/plans";
 
 export default async function AppLayout({ children, params }: LayoutProps<"/[locale]">) {
   const { locale } = (await params) as { locale: Locale };
   setRequestLocale(locale);
   const profile = await requireProfile(locale);
-  const [user, unread, liveClasses, teacherAccess, studentBlocked] = await Promise.all([
+  const [user, unread, liveClasses, teacherAccess, studentBlocked, pendingPayments] = await Promise.all([
     getUser(),
     countUnreadNotifications(),
     profile.role === "student" ? listStudentLiveClasses(profile.id) : Promise.resolve(null),
     getMyTeacherAccess(),
     isStudentBlocked(),
+    // the admin sees a dot when payments wait to be checked
+    profile.is_admin ? countPendingPayments() : Promise.resolve(0),
   ]);
   // After the trial (or the paid period), the teacher and their students see a "subscription" screen.
   const blocked = teacherAccess ? !hasAccess(teacherAccess) : studentBlocked;
@@ -46,7 +49,7 @@ export default async function AppLayout({ children, params }: LayoutProps<"/[loc
             {teacherAccess && <AccessBadge access={teacherAccess} />}
             <LanguageSwitcher signedIn />
             <NotificationBell userId={profile.id} initialUnread={unread} />
-            <UserMenu name={name} role={profile.role} isAdmin={profile.is_admin} />
+            <UserMenu name={name} role={profile.role} isAdmin={profile.is_admin} pendingPayments={pendingPayments} />
           </div>
         </header>
         <div className="app-content mx-auto w-full max-w-5xl flex-1 p-4 sm:p-6">

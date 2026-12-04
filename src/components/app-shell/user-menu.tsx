@@ -17,17 +17,31 @@ import { Link } from "@/i18n/navigation";
 import { initials } from "@/lib/initials";
 import type { UserRole } from "@/lib/supabase/database.types";
 
-export function UserMenu({ name, role, isAdmin = false }: { name: string; role: UserRole; isAdmin?: boolean }) {
+export function UserMenu({
+  name,
+  role,
+  isAdmin = false,
+  pendingPayments = 0,
+}: {
+  name: string;
+  role: UserRole;
+  isAdmin?: boolean;
+  /** Payments waiting for the admin: a red dot on the avatar and a count by "Admin". */
+  pendingPayments?: number;
+}) {
   const t = useTranslations();
   const locale = useLocale();
 
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="icon-lg" className="size-10 rounded-full" aria-label={t("nav.account")}>
+        <Button variant="ghost" size="icon-lg" className="relative size-10 rounded-full" aria-label={t("nav.account")}>
           <Avatar>
             <AvatarFallback className="bg-accent text-accent-foreground">{initials(name)}</AvatarFallback>
           </Avatar>
+          {pendingPayments > 0 && (
+            <span className="absolute top-0.5 right-0.5 size-2.5 rounded-full bg-destructive ring-2 ring-background" aria-hidden="true" />
+          )}
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="min-w-52">
@@ -55,6 +69,11 @@ export function UserMenu({ name, role, isAdmin = false }: { name: string; role: 
             <Link href="/admin">
               <ShieldCheck aria-hidden="true" />
               {t("nav.admin")}
+              {pendingPayments > 0 && (
+                <span className="ml-auto rounded-full bg-destructive px-1.5 text-xs font-semibold text-white">
+                  {t("nav.pendingPayments", { count: pendingPayments })}
+                </span>
+              )}
             </Link>
           </DropdownMenuItem>
         )}

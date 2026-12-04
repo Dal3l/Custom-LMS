@@ -121,7 +121,8 @@
     "students": "Students",
     "billing": "Subscription",
     "admin": "Admin",
-    "support": "Support"
+    "support": "Support",
+    "pendingPayments": "{count}"
   },
   "dashboard": {
     "greeting": "Hello, {name}!",
@@ -1477,7 +1478,40 @@
     "featureAllPro": "Everything in Pro",
     "featureAnalytics": "Advanced analytics of students' progress",
     "featureSupport": "Priority support",
-    "featureAiMonthly": "{count} AI requests a month"
+    "featureAiMonthly": "{count} AI requests a month",
+    "payChoose": "Pay",
+    "payRenew": "Renew",
+    "pay": {
+      "title": "{plan} · {months}",
+      "description": "Payment via Kaspi. The plan turns on as soon as we see the payment.",
+      "sumLabel": "Amount to pay",
+      "copySum": "Copy amount",
+      "qrAlt": "Kaspi QR code for payment",
+      "openKaspi": "Open Kaspi",
+      "byPhone": "Transfer the amount via Kaspi to <b>{phone}</b>.",
+      "step1Qr": "Open the Kaspi.kz app and scan the QR code (on a phone, tap “Open Kaspi”).",
+      "step1Phone": "Open the Kaspi.kz app and transfer to the number above.",
+      "step2": "Enter the exact amount: {sum}.",
+      "step3": "After paying, enter the sender's name below and tap “I've paid”.",
+      "nameLabel": "Sender's name in Kaspi",
+      "namePlaceholder": "e.g. Aigerim S.",
+      "nameHint": "As Kaspi shows it: we'll use it to find your payment.",
+      "paid": "I've paid",
+      "sent": "Thank you! We'll check the payment and turn on your plan.",
+      "pendingTitle": "Payment is being checked",
+      "pendingWhat": "{plan} · {months} · {sum} — sent {date}",
+      "pendingText": "This usually takes a few hours. The plan turns on by itself, and your access stays open meanwhile.",
+      "cancel": "Cancel request",
+      "cancelConfirm": "Cancel the payment request? If you've already paid, don't cancel — we'll check the payment.",
+      "rejectedTitle": "Payment not found",
+      "rejectedText": "We couldn't find your payment in Kaspi. If you've already paid, message us on WhatsApp and we'll sort it out.",
+      "errors": {
+        "forbidden": "Only a teacher can pay for a plan.",
+        "invalid": "Check the sender's name and try again.",
+        "pending": "You already have a request being checked — wait for it or cancel it.",
+        "generic": "Couldn't send. Please try again."
+      }
+    }
   },
   "admin": {
     "title": "Admin",
@@ -1538,6 +1572,24 @@
       "ai": "AI: {count}",
       "stuckOn": "Now on step: {step}",
       "allDone": "All first steps done"
+    },
+    "payments": {
+      "title": "Payment requests",
+      "none": "No new requests.",
+      "hint": "Find the payment in Kaspi Pay → History by amount and name, then confirm — the plan turns on by itself.",
+      "payer": "Name in Kaspi: {name}",
+      "sentAt": "Sent {date}",
+      "confirm": "Confirm",
+      "reject": "Reject",
+      "rejectConfirm": "Reject the request? The teacher will see that the payment wasn't found.",
+      "confirmed": "Plan turned on",
+      "rejected": "Request rejected",
+      "error": "That didn't work. Refresh the page — the request may already be handled.",
+      "recent": "Recent decisions",
+      "status": {
+        "confirmed": "Confirmed",
+        "rejected": "Rejected"
+      }
     }
   },
   "ai": {
