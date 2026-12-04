@@ -122,8 +122,9 @@ export default async function ClassLessonPage({
           <ChevronLeft className="size-4" aria-hidden="true" />
           <span className="max-w-28 truncate max-md:sr-only">{cls.name}</span>
         </Link>
+        {/* Phones: the title is under the top bar (there's no room for it next to the buttons). */}
         <h1
-          className={cn("min-w-0 truncate text-base font-semibold sm:text-lg", cls.isTeacher && "lg:max-w-56 lg:shrink-0")}
+          className={cn("min-w-0 truncate text-base font-semibold max-sm:hidden sm:text-lg", cls.isTeacher && "lg:max-w-56 lg:shrink-0")}
           title={lesson.lesson.title}
         >
           {lesson.lesson.title}
@@ -164,6 +165,7 @@ export default async function ClassLessonPage({
         </div>
       </HeaderPortal>
 
+      <h1 className="text-xl font-semibold break-words sm:hidden">{lesson.lesson.title}</h1>
       {cls.isTeacher && !live && <MakeCurrentBanner classId={classId} lessonId={lessonId} />}
       <div className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
         {live && (

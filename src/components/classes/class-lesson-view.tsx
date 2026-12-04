@@ -274,6 +274,7 @@ export function TeacherClassLesson({
     <WordAdderProvider
       place={{ language: props.language, courseId, lessonId, classId }}
       students={students}
+      viewing={viewing}
       onTrainForAll={inClass && students.length > 0 ? live.openTrainerForAll : undefined}
     >
     <ClassMarksProvider classId={classId} userId={userId} otherUserId={viewing} isTeacher initial={props.marks}>

@@ -21,6 +21,7 @@ import { WordPopup } from "./word-popup";
 export function WordAdderProvider({
   place,
   students,
+  viewing,
   trainer,
   onTrainForAll,
   children,
@@ -28,6 +29,8 @@ export function WordAdderProvider({
   place: WordPlace;
   /** the teacher's side */
   students?: ClassStudent[];
+  /** the teacher's side: the student they're looking at (their dictionary opens first) */
+  viewing?: string | null;
   /** the student's side: the lesson's word trainer, opened from here or by the teacher */
   trainer?: { open: boolean; onOpenChange: (open: boolean) => void };
   /** the teacher's side: "Learn words" opens the trainer on the students' screens */
@@ -81,7 +84,7 @@ export function WordAdderProvider({
       <WordPopup root={root} place={place} students={students} />
       {inClass ? (
         <>
-          <DictionaryPanel open={open} onOpenChange={setOpen} initialTerm={term} place={inClass} students={students} onLearn={onLearn} />
+          <DictionaryPanel open={open} onOpenChange={setOpen} initialTerm={term} place={inClass} students={students} viewing={viewing} onLearn={onLearn} />
           {trainer && (
             <LessonTrainer open={trainer.open} onClose={() => trainer.onOpenChange(false)} lessonId={inClass.lessonId} classId={inClass.classId} />
           )}

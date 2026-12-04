@@ -33,6 +33,8 @@ export async function AccessBadge({ access }: { access: AccessState }) {
       href="/billing"
       className={cn(
         "flex h-9 items-center gap-1.5 rounded-full px-3 text-sm font-semibold whitespace-nowrap transition-colors",
+        // Phones have little room in the top bar (a lesson's title and buttons): only when it matters.
+        !urgent && "max-sm:hidden",
         urgent ? "bg-destructive/10 text-destructive hover:bg-destructive/15" : "bg-accent text-accent-foreground hover:bg-accent/80",
       )}
     >
