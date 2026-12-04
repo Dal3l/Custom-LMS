@@ -1228,14 +1228,11 @@
       "toSome": "{count, plural, one {# student} other {# students}}",
       "noName": "No name",
       "noStudents": "No students in the class yet.",
-      "lessonWords": "Words of this lesson",
-      "empty": "Nothing yet. Add a word above or select it in the lesson text.",
-      "forCount": "{count} have it",
       "remove": "Remove “{term}”",
       "cantRemove": "Couldn't remove the word.",
       "allWords": "All words",
       "learn": "Learn words",
-      "learnTeacherHint": "“Learn words” opens the trainer with the lesson's words for students who are in the lesson now.",
+      "learnTeacherHint": "“Learn words” opens the trainer for students who are in the lesson now: words they haven't learned yet, this lesson's first.",
       "trainerSent": "The trainer is open for students",
       "trainerNotSent": "That didn't work — check the connection and try again.",
       "added": "“{term}” is in the dictionary",
@@ -1243,7 +1240,15 @@
       "alreadyThere": "“{term}” is already in the dictionary",
       "failed": "That didn't work. Please try again.",
       "close": "Close",
-      "nothingToLearn": "This lesson has no words with a translation yet. Add them in the lesson dictionary."
+      "nothingToLearn": "The dictionary has no words with a translation yet. Add them in the lesson dictionary.",
+      "words": "Student's words",
+      "whoseWords": "Whose dictionary to show",
+      "wordsOf": "Dictionary: {name}",
+      "learning": "Learning · {count}",
+      "learned": "Learned · {count}",
+      "thisLesson": "lesson",
+      "emptyLearning": "No words being learned. Add a word above or select it in the lesson text.",
+      "emptyLearned": "No learned words yet — they appear after the trainer."
     }
   },
   "studentProgress": {

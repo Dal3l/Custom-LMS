@@ -13,15 +13,16 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Input } from "@/components/ui/input";
+import { NativeSelect, NativeSelectOption } from "@/components/ui/native-select";
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import type { ClassStudent } from "@/features/classes/queries";
 import { STEPS } from "@/features/trainer/session";
 import {
   addWord,
+  deleteWord,
   lessonTrainerWords,
-  listLessonWords,
-  removeLessonWord,
-  type LessonWord,
+  listPanelWords,
+  type PanelWord,
   type TrainerWord,
 } from "@/features/vocabulary/actions";
 import { canLookUp, type Lookup } from "@/features/vocabulary/lookup";
@@ -46,8 +47,8 @@ type Found = { term: string; variants: string[]; transcription: string; audioUrl
 
 /**
  * The lesson's Dictionary: type a word → its translations right away, "+" on
- * one of them (or on your own) puts it into the dictionary. Below: the words
- * of this lesson, and "Learn words" (the student's trainer; the teacher opens
+ * one of them (or on your own) puts it into the dictionary. Below: all of the
+ * student's words (being learned / learned), and "Learn words" (the student's trainer; the teacher opens
  * it on the students' screens).
  */
 export function DictionaryPanel({
@@ -56,10 +57,13 @@ export function DictionaryPanel({
   initialTerm,
   place,
   students,
+  viewing,
   onLearn,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
+  /** the teacher's side: the student whose dictionary is shown first */
+  viewing?: string | null;
   /** a word to look up right away (e.g. chosen elsewhere) */
   initialTerm: string;
   place: WordPlace & { lessonId: string; classId: string };
@@ -77,7 +81,7 @@ export function DictionaryPanel({
           <SheetDescription>{students ? t("hintTeacher") : t("hintStudent")}</SheetDescription>
         </SheetHeader>
         {/* New fields each time it opens. */}
-        {open && <PanelBody initialTerm={initialTerm} place={place} students={students} onLearn={onLearn} />}
+        {open && <PanelBody initialTerm={initialTerm} place={place} students={students} viewing={viewing} onLearn={onLearn} />}
       </SheetContent>
     </Sheet>
   );
@@ -87,11 +91,13 @@ function PanelBody({
   initialTerm,
   place,
   students,
+  viewing,
   onLearn,
 }: {
   initialTerm: string;
   place: WordPlace & { lessonId: string; classId: string };
   students?: ClassStudent[];
+  viewing?: string | null;
   onLearn: (() => void) | null;
 }) {
   const t = useTranslations("vocabulary.panel");
@@ -102,14 +108,20 @@ function PanelBody({
   const [looking, setLooking] = useState(false);
   const [own, setOwn] = useState("");
   const [to, setTo] = useState<Set<string>>(() => new Set(students?.map((s) => s.id) ?? []));
-  const [words, setWords] = useState<LessonWord[] | null>(null);
+  const [words, setWords] = useState<PanelWord[] | null>(null);
+  const [tab, setTab] = useState<"learning" | "learned">("learning");
   const [pending, startTransition] = useTransition();
   const studentCount = students?.length ?? 0;
+  // The teacher looks at one student's dictionary at a time.
+  const [who, setWho] = useState<string | undefined>(() =>
+    students?.some((s) => s.id === viewing) ? (viewing ?? undefined) : students?.[0]?.id,
+  );
 
   const reload = useCallback(async () => {
-    const r = await listLessonWords({ lessonId: place.lessonId, classId: place.classId });
+    if (forTeacher && !who) return setWords([]);
+    const r = await listPanelWords({ lessonId: place.lessonId, classId: place.classId, studentId: who });
     setWords(r.ok ? r.data : []);
-  }, [place.lessonId, place.classId]);
+  }, [place.lessonId, place.classId, who, forTeacher]);
 
   const lookUp = useCallback(
     async (raw: string) => {
@@ -170,15 +182,16 @@ function PanelBody({
     });
   }
 
-  function remove(word: LessonWord) {
+  function remove(word: PanelWord) {
     startTransition(async () => {
-      const r = await removeLessonWord({ lessonId: place.lessonId, classId: place.classId, term: word.term });
+      const r = await deleteWord(word.id);
       if (!r.ok) return void toast.error(t("cantRemove"));
       await reload();
     });
   }
 
   const canLearn = (words ?? []).some((w) => w.translation.trim());
+  const shown = (words ?? []).filter((w) => w.learned === (tab === "learned"));
 
   return (
     <div className="flex min-h-0 flex-1 flex-col gap-3 px-4 pb-4">
@@ -280,16 +293,49 @@ function PanelBody({
         </div>
       )}
 
-      <div className="flex min-h-0 flex-1 flex-col gap-1">
-        <h3 className="text-sm font-medium text-muted-foreground">{t("lessonWords")}</h3>
+      <div className="flex min-h-0 flex-1 flex-col gap-2">
+        {forTeacher && studentCount > 1 && (
+          <NativeSelect
+            value={who ?? ""}
+            onChange={(e) => {
+              setWords(null);
+              setWho(e.target.value);
+            }}
+            aria-label={t("whoseWords")}
+            className="w-full"
+          >
+            {students!.map((s) => (
+              <NativeSelectOption key={s.id} value={s.id}>
+                {t("wordsOf", { name: s.fullName || t("noName") })}
+              </NativeSelectOption>
+            ))}
+          </NativeSelect>
+        )}
+        <div role="tablist" aria-label={t("words")} className="flex gap-1 rounded-full bg-muted p-1">
+          {(["learning", "learned"] as const).map((k) => (
+            <button
+              key={k}
+              type="button"
+              role="tab"
+              aria-selected={tab === k}
+              onClick={() => setTab(k)}
+              className={cn(
+                "flex-1 rounded-full px-3 py-1 text-sm transition-colors",
+                tab === k ? "bg-background font-semibold shadow-sm" : "text-muted-foreground hover:text-foreground",
+              )}
+            >
+              {t(k, { count: (words ?? []).filter((w) => w.learned === (k === "learned")).length })}
+            </button>
+          ))}
+        </div>
         {words === null ? (
           <Loader2 className="size-4 animate-spin text-muted-foreground" aria-hidden="true" />
-        ) : words.length === 0 ? (
-          <p className="text-sm text-muted-foreground">{t("empty")}</p>
+        ) : shown.length === 0 ? (
+          <p className="text-sm text-muted-foreground">{tab === "learning" ? t("emptyLearning") : t("emptyLearned")}</p>
         ) : (
-          <ul className="-mx-1 flex min-h-0 flex-1 flex-col overflow-y-auto" aria-label={t("lessonWords")}>
-            {words.map((w) => (
-              <li key={w.id} className="group flex items-center gap-1 border-b px-1 py-1.5 last:border-b-0">
+          <ul className="-mx-1 flex min-h-0 flex-1 flex-col overflow-y-auto" aria-label={t("words")}>
+            {shown.map((w) => (
+              <li key={w.id} className="flex items-center gap-1 border-b px-1 py-1.5 last:border-b-0">
                 <SpeakButton term={w.term} language={w.language} audioUrl={w.audioUrl} />
                 <span className="flex min-w-0 flex-1 flex-col">
                   <span className="truncate font-medium" lang={w.language}>
@@ -297,20 +343,20 @@ function PanelBody({
                   </span>
                   <span className="truncate text-sm text-muted-foreground">{w.translation || "—"}</span>
                 </span>
-                {forTeacher && studentCount > 1 && w.students < studentCount && (
-                  <span className="shrink-0 text-xs text-muted-foreground">{t("forCount", { count: w.students })}</span>
+                {w.here && <span className="shrink-0 rounded-full bg-primary/10 px-2 text-xs text-primary">{t("thisLesson")}</span>}
+                {w.removable && (
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="icon-sm"
+                    className="shrink-0 text-muted-foreground"
+                    aria-label={t("remove", { term: w.term })}
+                    disabled={pending}
+                    onClick={() => remove(w)}
+                  >
+                    <X aria-hidden="true" />
+                  </Button>
                 )}
-                <Button
-                  type="button"
-                  variant="ghost"
-                  size="icon-sm"
-                  className="shrink-0 text-muted-foreground"
-                  aria-label={t("remove", { term: w.term })}
-                  disabled={pending}
-                  onClick={() => remove(w)}
-                >
-                  <X aria-hidden="true" />
-                </Button>
               </li>
             ))}
           </ul>
@@ -340,7 +386,8 @@ function PanelBody({
 
 /**
  * "Learn words" for the student in a lesson: the trainer over the whole screen
- * with this lesson's words (new ones; when all are learned — a review of them).
+ * with up to 10 words not learned yet (this lesson's first; when all are
+ * learned — a review).
  */
 export function LessonTrainer({
   open,
@@ -359,7 +406,7 @@ export function LessonTrainer({
 
 function TrainerBody({ lessonId, classId, onClose }: { lessonId: string; classId: string; onClose: () => void }) {
   const t = useTranslations("vocabulary.panel");
-  const [data, setData] = useState<{ words: TrainerWord[]; pool: TrainerWord[] } | null | "failed">(null);
+  const [data, setData] = useState<{ kind: "learn" | "review"; words: TrainerWord[]; pool: TrainerWord[] } | null | "failed">(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -369,9 +416,7 @@ function TrainerBody({ lessonId, classId, onClose }: { lessonId: string; classId
     };
   }, [lessonId, classId]);
 
-  const fresh = data && data !== "failed" ? data.words.filter((w) => !w.learned) : [];
-  const kind = fresh.length ? "learn" : "review";
-  const words = data && data !== "failed" ? (fresh.length ? fresh : data.words) : [];
+  const words = data && data !== "failed" ? data.words : [];
 
   return (
     <div className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-background p-4 sm:p-8" role="dialog" aria-label={t("learn")}>
@@ -389,7 +434,7 @@ function TrainerBody({ lessonId, classId, onClose }: { lessonId: string; classId
           {data === "failed" ? t("failed") : t("nothingToLearn")}
         </p>
       ) : (
-        <LearnSession kind={kind} words={words} steps={STEPS} pool={data.pool} onExit={onClose} />
+        <LearnSession kind={data.kind} words={words} steps={STEPS} pool={data.pool} onExit={onClose} />
       )}
     </div>
   );

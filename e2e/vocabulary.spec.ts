@@ -110,7 +110,7 @@ test.describe("dictionary", () => {
     await expect(panel.getByRole("group", { name: "Переводы слова «apple»" })).toContainText("яблоня");
     await panel.getByRole("button", { name: "Добавить с переводом «яблоко»" }).click();
     await expect(page.getByText("«apple» — в словаре у 1 ученика")).toBeVisible();
-    const lessonWords = panel.getByRole("list", { name: "Слова этого урока" });
+    const lessonWords = panel.getByRole("list", { name: "Слова ученика" });
     await expect(lessonWords.getByRole("listitem").filter({ hasText: "apple" })).toContainText("яблоко");
     // No translation found: the teacher's own variant.
     await panel.getByRole("textbox", { name: "Добавить слово" }).fill("pear");
@@ -174,7 +174,10 @@ test.describe("dictionary", () => {
     // The lesson's Dictionary on the student's side: the lesson's words and "Learn words".
     await sp.getByRole("button", { name: "Словарь" }).filter({ visible: true }).first().click();
     const myPanel = sp.getByRole("dialog", { name: "Словарь" });
-    await expect(myPanel.getByRole("list", { name: "Слова этого урока" }).getByRole("listitem")).toHaveCount(4);
+    // The whole dictionary: words of this lesson and others; being learned / learned.
+    await expect(myPanel.getByRole("tab", { name: "Учит · 4" })).toBeVisible();
+    await expect(myPanel.getByRole("list", { name: "Слова ученика" }).getByRole("listitem")).toHaveCount(4);
+    await expect(myPanel.getByRole("tab", { name: "Выучено · 0" })).toBeVisible();
     await myPanel.getByRole("button", { name: "Учить слова" }).click();
     await expect(sp.getByRole("region", { name: "Карточки" })).toBeVisible();
     if (testInfo.project.name === "desktop") await sp.screenshot({ path: testInfo.outputPath("lesson-trainer.png") });
