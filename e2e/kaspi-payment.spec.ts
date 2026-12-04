@@ -57,8 +57,16 @@ test.describe("paying by the Kaspi QR", () => {
     const dialog = page.getByRole("dialog");
     await expect(dialog.getByText("Pro · 3 месяца")).toBeVisible();
     await expect(dialog.getByText(/25\s620\s₸/).first()).toBeVisible();
-    if (testInfo.project.name === "desktop") await page.screenshot({ path: testInfo.outputPath("pay-dialog.png") });
-    await dialog.getByLabel("Имя отправителя в Kaspi").fill("Тест П.");
+    // The Kaspi QR; on a phone also a button that opens Kaspi (the QR can't be scanned from the same screen).
+    await expect(dialog.getByRole("img", { name: "QR-код Kaspi для оплаты" })).toBeVisible();
+    await expect(dialog.getByText("Получатель в Kaspi: ИП YOUWELEAR")).toBeVisible();
+    const openKaspi = dialog.getByRole("link", { name: "Открыть Kaspi" });
+    if (testInfo.project.name === "phone") await expect(openKaspi).toHaveAttribute("href", /^https:\/\/qr\.kaspi\.kz\//);
+    else await expect(openKaspi).toBeHidden();
+    await page.screenshot({ path: testInfo.outputPath("pay-dialog.png") });
+    // Its own name: the desktop and phone runs go side by side, and the admin sees both requests.
+    const payer = `Тест ${testInfo.project.name}`;
+    await dialog.getByLabel("Имя отправителя в Kaspi").fill(payer);
     await dialog.getByRole("button", { name: "Я оплатил" }).click();
     await expect(page.getByText("Оплата проверяется")).toBeVisible();
     // Access stays open while the payment is checked.
@@ -70,10 +78,12 @@ test.describe("paying by the Kaspi QR", () => {
     await login(ap, boss.email, boss.password);
     await ap.goto("/ru/admin");
     const card = ap.locator("section").filter({ hasText: "Заявки на оплату" });
-    await expect(card.getByText("Имя в Kaspi: Тест П.")).toBeVisible();
-    await expect(card.getByText(/Pro · 3 месяца · 25\s620\s₸/).first()).toBeVisible();
+    // visible only: while the page streams in, a hidden copy of a part can exist for a moment
+    const row = card.locator('[data-slot="card"]').filter({ hasText: `Имя в Kaspi: ${payer}`, visible: true });
+    await expect(row).toBeVisible();
+    await expect(row.getByText(/Pro · 3 месяца · 25\s620\s₸/)).toBeVisible();
     if (testInfo.project.name === "desktop") await ap.screenshot({ path: testInfo.outputPath("admin-payments.png") });
-    await card.getByRole("button", { name: "Подтвердить" }).first().click();
+    await row.getByRole("button", { name: "Подтвердить" }).click();
     await expect(ap.getByText("Тариф включён")).toBeVisible();
 
     const { data: sub } = await admin().from("subscriptions").select("plan, paid_until").eq("teacher_id", teacher.id).single();
@@ -83,7 +93,7 @@ test.describe("paying by the Kaspi QR", () => {
     baseExpect(daysPaid).toBeLessThan(95);
 
     await page.goto("/ru/billing");
-    await expect(page.getByText(/Тариф «Pro» оплачен до/)).toBeVisible();
+    await expect(page.getByText(/Тариф «Pro» оплачен до/).filter({ visible: true })).toBeVisible();
     await expect(page.getByText("Оплата проверяется")).toHaveCount(0);
   });
 
@@ -104,6 +114,6 @@ test.describe("paying by the Kaspi QR", () => {
     baseExpect(req!.grace_from).not.toBeNull();
     await admin().from("payment_requests").update({ status: "rejected", decided_at: new Date().toISOString() }).eq("id", req!.id);
     await page.reload();
-    await expect(page.getByText("Оплата не найдена")).toBeVisible();
+    await expect(page.getByText("Оплата не найдена").filter({ visible: true })).toBeVisible();
   });
 });

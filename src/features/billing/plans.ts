@@ -35,9 +35,11 @@ export type PeriodMonths = (typeof PERIODS)[number]["months"];
  * The Kaspi QR code of the business account (an image in /public), or null
  * until it's added: then the page shows the phone number for a transfer.
  */
-export const KASPI_QR_SRC: string | null = null;
+export const KASPI_QR_SRC: string | null = "/payment/kaspi-qr.png";
 /** The link inside that QR code: on a phone it opens Kaspi to pay (null until known). */
-export const KASPI_PAY_URL: string | null = null;
+export const KASPI_PAY_URL: string | null = "https://qr.kaspi.kz/11247073429797065717130490606568132887939";
+/** Who the payment goes to, as Kaspi shows it (so the teacher knows it's the right place). */
+export const PAYEE_NAME = "ИП YOUWELEAR";
 
 /** Where to send the money (a Kaspi transfer for now). */
 export const PAYMENT_PHONE = "+7 700 304 87 55";
