@@ -1212,6 +1212,38 @@
         "wrongAgain": "Wrong — this word comes again at the end of the step"
       },
       "startEmpty": "Start"
+    },
+    "panel": {
+      "title": "Dictionary",
+      "hintTeacher": "Lesson words go to the students' dictionaries and their word trainer.",
+      "hintStudent": "Lesson words go to your dictionary and word trainer.",
+      "addPlaceholder": "Add a word",
+      "translate": "Translate",
+      "variants": "Translations of “{term}”",
+      "noVariants": "No translation found — type your own.",
+      "addVariant": "Add with the translation “{variant}”",
+      "ownVariant": "Your own translation",
+      "addOwn": "Add your own translation",
+      "toAll": "All students",
+      "toSome": "{count, plural, one {# student} other {# students}}",
+      "noName": "No name",
+      "noStudents": "No students in the class yet.",
+      "lessonWords": "Words of this lesson",
+      "empty": "Nothing yet. Add a word above or select it in the lesson text.",
+      "forCount": "{count} have it",
+      "remove": "Remove “{term}”",
+      "cantRemove": "Couldn't remove the word.",
+      "allWords": "All words",
+      "learn": "Learn words",
+      "learnTeacherHint": "“Learn words” opens the trainer with the lesson's words for students who are in the lesson now.",
+      "trainerSent": "The trainer is open for students",
+      "trainerNotSent": "That didn't work — check the connection and try again.",
+      "added": "“{term}” is in the dictionary",
+      "addedForStudents": "“{term}” is in {count, plural, one {# student's dictionary} other {# students' dictionaries}}",
+      "alreadyThere": "“{term}” is already in the dictionary",
+      "failed": "That didn't work. Please try again.",
+      "close": "Close",
+      "nothingToLearn": "This lesson has no words with a translation yet. Add them in the lesson dictionary."
     }
   },
   "studentProgress": {

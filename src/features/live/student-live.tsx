@@ -19,6 +19,7 @@ import {
   type PointerMessage,
   type ResetMessage,
   type ShowMessage,
+  type TrainerMessage,
 } from "./types";
 
 export type StudentClass = { id: string; name: string; live: { lessonId: string; openedAt: string } | null };
@@ -181,6 +182,10 @@ export function StudentLiveProvider({
         channel.on("broadcast", { event: "board" }, ({ payload }) => {
           const m = payload as BoardMessage;
           if (onLesson(m.lessonId)) listeners.current.forEach((l) => l({ kind: "board", ...m, classId }));
+        });
+        channel.on("broadcast", { event: "trainer" }, ({ payload }) => {
+          const m = payload as TrainerMessage;
+          if (onLesson(m.lessonId)) listeners.current.forEach((l) => l({ kind: "trainer", ...m, classId }));
         });
         channel.on("broadcast", { event: "boardView" }, ({ payload }) => {
           const m = boardViewOf(payload);

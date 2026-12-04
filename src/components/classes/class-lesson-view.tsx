@@ -271,7 +271,11 @@ export function TeacherClassLesson({
   }
 
   return (
-    <WordAdderProvider place={{ language: props.language, courseId, lessonId, classId }} students={students}>
+    <WordAdderProvider
+      place={{ language: props.language, courseId, lessonId, classId }}
+      students={students}
+      onTrainForAll={inClass && students.length > 0 ? live.openTrainerForAll : undefined}
+    >
     <ClassMarksProvider classId={classId} userId={userId} otherUserId={viewing} isTeacher initial={props.marks}>
     <BoardsProvider classId={classId} userId={userId} isTeacher otherUserId={viewing} bringHere={inClass && students.length > 0 ? live.sendBoardView : undefined}>
       <div className="flex flex-col gap-4">
@@ -455,6 +459,7 @@ export function StudentClassLesson({
   const [pointer, setPointer] = useState<{ exerciseId: string; x: number; y: number } | null>(null);
   const pointerTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [boardOpen, setBoardOpen] = useState(false);
+  const [trainerOpen, setTrainerOpen] = useState(false);
   const [incomingView, setIncomingView] = useState<IncomingView | null>(null);
   const [focus, setFocus] = useState(() =>
     initialShow && props.initialSectionId
@@ -469,6 +474,8 @@ export function StudentClassLesson({
       if (m.classId !== classId || m.lessonId !== lessonId) return;
       if (m.kind === "show") setFocus({ sectionId: m.sectionId, exerciseId: m.exerciseId, nonce: Date.now() });
       if (m.kind === "board") setBoardOpen(true);
+      // "Learn words" from the teacher: the word trainer opens with this lesson's words.
+      if (m.kind === "trainer") setTrainerOpen(true);
       if (m.kind === "boardView") {
         // "Bring students here": the lesson board opens if needed, then moves to the teacher's place.
         if (m.board === lessonBoard(lessonId)) setBoardOpen(true);
@@ -502,7 +509,10 @@ export function StudentClassLesson({
   useEffect(() => () => setLocation?.({ classId, lessonId: null, sectionId: null }), [setLocation, classId]);
 
   return (
-    <WordAdderProvider place={{ language: props.language, courseId: props.courseId, lessonId, classId }}>
+    <WordAdderProvider
+      place={{ language: props.language, courseId: props.courseId, lessonId, classId }}
+      trainer={{ open: trainerOpen, onOpenChange: setTrainerOpen }}
+    >
     <ClassMarksProvider classId={classId} userId={userId} otherUserId={teacherId} isTeacher={false} initial={props.marks}>
     <BoardsProvider classId={classId} userId={userId} isTeacher={false} otherUserId={teacherId} incomingView={incomingView}>
       {studentLive?.status === "offline" && <StudentOffline />}

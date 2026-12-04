@@ -87,7 +87,7 @@ test.describe("dictionary", () => {
     const lessonUrl = `/ru/classes/${cls!.id}/lessons/${lesson!.id}`;
 
     // The translation and dictionary services answer (stand-ins: not reachable from tests).
-    const TRANSLATIONS: Record<string, string[]> = { orange: ["апельсин", "оранжевый"], morning: ["утро"], story: ["рассказ", "история"] };
+    const TRANSLATIONS: Record<string, string[]> = { apple: ["яблоко", "яблоня"], orange: ["апельсин", "оранжевый"], morning: ["утро"], story: ["рассказ", "история"] };
     const fakeLookup = async (p: Page) => {
       await p.route("**/api/dictionary?**", (route) =>
         route.fulfill({ json: { ok: true, transcription: "/ˈɒr.ɪndʒ/", audioUrl: null, example: "" } }),
@@ -102,12 +102,29 @@ test.describe("dictionary", () => {
     await login(page, teacher.email!, teacher.password!);
     await fakeLookup(page);
     await page.goto(lessonUrl);
+    // The lesson Dictionary: type a word → its translations right away → "+" on one.
     await page.getByRole("button", { name: "Словарь" }).filter({ visible: true }).first().click();
-    const dialog = page.getByRole("dialog", { name: "Слово в словарь ученика" });
-    await dialog.getByLabel("Слово или фраза").fill("apple");
-    await dialog.getByLabel("Перевод").fill("яблоко");
-    await dialog.getByRole("button", { name: "Добавить в словарь" }).click();
-    await expect(page.getByText("Добавлено в словарь 1 ученика")).toBeVisible();
+    const panel = page.getByRole("dialog", { name: "Словарь" });
+    await panel.getByRole("textbox", { name: "Добавить слово" }).fill("apple");
+    await panel.getByRole("button", { name: "Перевести" }).click();
+    await expect(panel.getByRole("group", { name: "Переводы слова «apple»" })).toContainText("яблоня");
+    await panel.getByRole("button", { name: "Добавить с переводом «яблоко»" }).click();
+    await expect(page.getByText("«apple» — в словаре у 1 ученика")).toBeVisible();
+    const lessonWords = panel.getByRole("list", { name: "Слова этого урока" });
+    await expect(lessonWords.getByRole("listitem").filter({ hasText: "apple" })).toContainText("яблоко");
+    // No translation found: the teacher's own variant.
+    await panel.getByRole("textbox", { name: "Добавить слово" }).fill("pear");
+    await panel.getByRole("button", { name: "Перевести" }).click();
+    await expect(panel.getByText("Перевод не нашёлся — впишите свой.")).toBeVisible();
+    await panel.getByRole("textbox", { name: "Свой вариант" }).fill("груша");
+    await panel.getByRole("button", { name: "Добавить свой вариант" }).click();
+    await expect(lessonWords.getByRole("listitem").filter({ hasText: "pear" })).toContainText("груша");
+    // Removed again from the lesson.
+    await lessonWords.getByRole("button", { name: "Убрать «pear»" }).click();
+    await expect(lessonWords.getByRole("listitem").filter({ hasText: "pear" })).toHaveCount(0);
+    if (testInfo.project.name === "desktop") await page.screenshot({ path: testInfo.outputPath("lesson-dictionary.png") });
+    await page.keyboard.press("Escape");
+    await expect(panel).toHaveCount(0);
 
     // The teacher selects a word in the text: a translation right away; they type
     // their own variant and press "For the student".
@@ -153,6 +170,25 @@ test.describe("dictionary", () => {
     await expect(titlePopup).toContainText("рассказ");
     await titlePopup.getByRole("button", { name: "В словарь" }).click();
     await expect(sp.getByText("«story» добавлено в словарь")).toBeVisible();
+
+    // The lesson's Dictionary on the student's side: the lesson's words and "Learn words".
+    await sp.getByRole("button", { name: "Словарь" }).filter({ visible: true }).first().click();
+    const myPanel = sp.getByRole("dialog", { name: "Словарь" });
+    await expect(myPanel.getByRole("list", { name: "Слова этого урока" }).getByRole("listitem")).toHaveCount(4);
+    await myPanel.getByRole("button", { name: "Учить слова" }).click();
+    await expect(sp.getByRole("region", { name: "Карточки" })).toBeVisible();
+    if (testInfo.project.name === "desktop") await sp.screenshot({ path: testInfo.outputPath("lesson-trainer.png") });
+    await sp.getByRole("button", { name: "Прервать" }).click();
+    await sp.getByRole("alertdialog").getByRole("button", { name: "Прервать" }).click();
+    await expect(sp.getByRole("region", { name: "Карточки" })).toHaveCount(0);
+
+    // The teacher's "Learn words" opens the trainer on the student's screen.
+    await page.getByRole("button", { name: "Словарь" }).filter({ visible: true }).first().click();
+    await page.getByRole("dialog", { name: "Словарь" }).getByRole("button", { name: "Учить слова" }).click();
+    await expect(page.getByText("Тренажёр открыт у учеников")).toBeVisible();
+    await expect(sp.getByRole("region", { name: "Карточки" })).toBeVisible();
+    await sp.getByRole("button", { name: "Прервать" }).click();
+    await sp.getByRole("alertdialog").getByRole("button", { name: "Прервать" }).click();
 
     // Back in the Dictionary: both words; search; edit; delete.
     await sp.goto("/ru/vocabulary");

@@ -145,6 +145,14 @@ export function useTeacherLive({
     void channel.current?.send({ type: "broadcast", event: "board", payload: { lessonId } });
   }, [lessonId]);
 
+  /** "Learn words": opens the word trainer on the students' screens. */
+  const openTrainerForAll = useCallback(async () => {
+    const room = channel.current;
+    if (!room) return false;
+    const r = await room.send({ type: "broadcast", event: "trainer", payload: { lessonId } });
+    return r === "ok";
+  }, [lessonId]);
+
   /** "Bring students here": students' copies of this board move to the teacher's view. */
   const sendBoardView = useCallback(
     async (board: string, view: { x: number; y: number; zoom: number }) => {
@@ -166,5 +174,5 @@ export function useTeacherLive({
     [lessonId],
   );
 
-  return { answers, online, status, show, sendPointer, resetExercise, openBoardForAll, sendBoardView };
+  return { answers, online, status, show, sendPointer, resetExercise, openBoardForAll, openTrainerForAll, sendBoardView };
 }
