@@ -31,6 +31,14 @@ export const PERIODS = [
 ] as const;
 export type PeriodMonths = (typeof PERIODS)[number]["months"];
 
+/**
+ * The Kaspi QR code of the business account (an image in /public), or null
+ * until it's added: then the page shows the phone number for a transfer.
+ */
+export const KASPI_QR_SRC: string | null = null;
+/** The link inside that QR code: on a phone it opens Kaspi to pay (null until known). */
+export const KASPI_PAY_URL: string | null = null;
+
 /** Where to send the money (a Kaspi transfer for now). */
 export const PAYMENT_PHONE = "+7 700 304 87 55";
 export const PAYMENT_WHATSAPP = "https://wa.me/77003048755";
@@ -132,4 +140,27 @@ export function extendPaidUntil(paidUntil: string | null, months: number, now: D
 export const PROMO_RE = /^[A-Z0-9-]{3,32}$/;
 export function normalizePromo(code: string): string {
   return code.trim().toUpperCase();
+}
+
+/** While a payment is checked, the teacher keeps access for this long. */
+export const GRACE_HOURS = 24;
+
+/**
+ * A new trial end that keeps the teacher in for GRACE_HOURS while the admin
+ * checks their payment — or null when no extra time is given: they still have
+ * paid time or enough trial left, or a payment of theirs was rejected before
+ * (so pressing "I've paid" can't be used for free days).
+ */
+export function graceTrialEnd(sub: Subscription, everRejected: boolean, now: Date = new Date()): string | null {
+  if (everRejected) return null;
+  const until = now.getTime() + GRACE_HOURS * 60 * 60 * 1000;
+  if (sub.paid_until && new Date(sub.paid_until).getTime() >= until) return null;
+  if (new Date(sub.trial_ends_at).getTime() >= until) return null;
+  return new Date(until).toISOString();
+}
+
+/** When a payment is rejected: the trial end before the extra hours (or now, if that's later than it). */
+export function trialAfterReject(currentEnd: string, graceFrom: string, now: Date = new Date()): string {
+  const restored = Math.max(new Date(graceFrom).getTime(), now.getTime());
+  return new Date(Math.min(new Date(currentEnd).getTime(), restored)).toISOString();
 }

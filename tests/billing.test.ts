@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
+  graceTrialEnd,
+  trialAfterReject,
   accessOf,
   aiMonthlyLimit,
   monthStart,
@@ -115,5 +117,33 @@ describe("promo codes", () => {
     expect(PROMO_RE.test("НОВЫЙ")).toBe(false);
     expect(PROMO_RE.test("A B")).toBe(false);
     expect(PROMO_RE.test("AB")).toBe(false);
+  });
+});
+
+describe("access while a payment is checked", () => {
+  const now = new Date("2026-12-10T12:00:00Z");
+  const day = (d: number) => new Date(now.getTime() + d * 86_400_000).toISOString();
+  const in24h = "2026-12-11T12:00:00.000Z";
+
+  it("gives 24 hours when the trial is over", () => {
+    expect(graceTrialEnd({ plan: "trial", trial_ends_at: day(-3), paid_until: null }, false, now)).toBe(in24h);
+  });
+  it("gives 24 hours when paid time is ending", () => {
+    expect(graceTrialEnd({ plan: "pro", trial_ends_at: day(-40), paid_until: day(0.2) }, false, now)).toBe(in24h);
+  });
+  it("gives nothing while there is enough time left", () => {
+    expect(graceTrialEnd({ plan: "trial", trial_ends_at: day(5), paid_until: null }, false, now)).toBeNull();
+    expect(graceTrialEnd({ plan: "pro", trial_ends_at: day(-40), paid_until: day(3) }, false, now)).toBeNull();
+  });
+  it("gives nothing after a rejected payment", () => {
+    expect(graceTrialEnd({ plan: "trial", trial_ends_at: day(-3), paid_until: null }, true, now)).toBeNull();
+  });
+  it("takes the hours back when a payment is rejected", () => {
+    // the trial was over: it ends now
+    expect(trialAfterReject(in24h, day(-3), now)).toBe(now.toISOString());
+    // the trial still had some hours: they stay
+    expect(trialAfterReject(in24h, day(0.5), now)).toBe(day(0.5));
+    // the trial was extended later (e.g. a promo code): left as it is
+    expect(trialAfterReject(day(-1), day(-3), now)).toBe(day(-1));
   });
 });

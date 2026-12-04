@@ -4,6 +4,7 @@ import { Check } from "lucide-react";
 import { useFormatter, useTranslations } from "next-intl";
 import { useState } from "react";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 import { PERIODS, PLAN_IDS, PLANS, periodPrice, type PaidPlan, type PeriodMonths } from "@/features/billing/plans";
@@ -23,8 +24,19 @@ const FEATURES: Record<PaidPlan, Feature[]> = {
   max: [{ key: "featureAllPro" }, { key: "featureAiMonthly", values: { count: PLANS.max.aiMonthly } }],
 };
 
-/** The three plans with a period switch (1 / 3 / 6 / 12 months). */
-export function PlanCards({ current }: { current?: PaidPlan | null }) {
+/**
+ * The three plans with a period switch (1 / 3 / 6 / 12 months). With `onChoose`
+ * each card gets a "Pay" button (the billing page); without it, just the prices.
+ */
+export function PlanCards({
+  current,
+  onChoose,
+  chooseDisabled = false,
+}: {
+  current?: PaidPlan | null;
+  onChoose?: (plan: PaidPlan, months: PeriodMonths) => void;
+  chooseDisabled?: boolean;
+}) {
   const t = useTranslations("billing");
   const format = useFormatter();
   const [months, setMonths] = useState<PeriodMonths>(1);
@@ -57,7 +69,7 @@ export function PlanCards({ current }: { current?: PaidPlan | null }) {
           const perMonth = Math.round(total / months / 10) * 10;
           return (
             <Card key={plan} className={cn("rounded-2xl", plan === "pro" && "ring-2 ring-primary/40")}>
-              <CardContent className="flex flex-col gap-3">
+              <CardContent className="flex h-full flex-col gap-3">
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="text-lg font-semibold">{t(`plans.${plan}`)}</h3>
                   {current === plan ? (
@@ -81,6 +93,16 @@ export function PlanCards({ current }: { current?: PaidPlan | null }) {
                     </li>
                   ))}
                 </ul>
+                {onChoose && (
+                  <Button
+                    className="mt-auto"
+                    variant={plan === "pro" ? "default" : "outline"}
+                    disabled={chooseDisabled}
+                    onClick={() => onChoose(plan, months)}
+                  >
+                    {current === plan ? t("payRenew") : t("payChoose")}
+                  </Button>
+                )}
               </CardContent>
             </Card>
           );

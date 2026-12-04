@@ -1,16 +1,21 @@
-import { CreditCard, MessageCircle } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
-import { PlanCards } from "@/components/billing/plan-cards";
+import { PayFlow, type MyPaymentRequest } from "@/components/billing/pay-flow";
 import { PromoForm } from "@/components/billing/promo-form";
-import { CopyButton } from "@/components/classes/copy-button";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { countMyStudents, getMyTeacherAccess } from "@/features/billing/access";
-import { PAYMENT_PHONE, PAYMENT_WHATSAPP, studentLimit } from "@/features/billing/plans";
+import { PAYMENT_WHATSAPP, studentLimit } from "@/features/billing/plans";
 import type { Locale } from "@/i18n/routing";
-import { getUser, requireRole } from "@/lib/auth";
+import { requireRole } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
+
+/** The last request is shown while it waits, or for a week after it was rejected. */
+function worthShowing(r: { status: string; created_at: string; decided_at: string | null }) {
+  if (r.status === "pending") return true;
+  return r.status === "rejected" && new Date(r.decided_at ?? r.created_at).getTime() > Date.now() - 7 * 86_400_000;
+}
 
 export default async function BillingPage({ params }: PageProps<"/[locale]/billing">) {
   const { locale } = (await params) as { locale: Locale };
@@ -19,15 +24,32 @@ export default async function BillingPage({ params }: PageProps<"/[locale]/billi
   const t = await getTranslations("billing");
   const format = await getFormatter();
   const supabase = await createClient();
-  const [access, students, user, { data: sub }] = await Promise.all([
+  const [access, students, { data: sub }, { data: lastRequest }] = await Promise.all([
     getMyTeacherAccess(),
     countMyStudents(profile.id),
-    getUser(),
     supabase.from("subscriptions").select("promo_code").eq("teacher_id", profile.id).maybeSingle(),
+    supabase
+      .from("payment_requests")
+      .select("id, plan, months, amount, status, created_at, decided_at")
+      .eq("teacher_id", profile.id)
+      .order("created_at", { ascending: false })
+      .limit(1)
+      .maybeSingle(),
   ]);
   if (!access) return null;
   const date = (iso: string) => format.dateTime(new Date(iso), { day: "numeric", month: "long", year: "numeric" });
   const limit = studentLimit(access);
+  const last: MyPaymentRequest | null =
+    lastRequest && worthShowing(lastRequest)
+      ? {
+          id: lastRequest.id,
+          plan: lastRequest.plan as MyPaymentRequest["plan"],
+          months: lastRequest.months,
+          amount: lastRequest.amount,
+          status: lastRequest.status,
+          createdAt: lastRequest.created_at,
+        }
+      : null;
 
   let status: string;
   if (access.state === "admin") status = t("statusAdmin");
@@ -64,35 +86,18 @@ export default async function BillingPage({ params }: PageProps<"/[locale]/billi
 
       <section className="flex flex-col gap-4">
         <h2 className="text-center text-xl font-semibold">{t("plansTitle")}</h2>
-        <PlanCards current={access.state === "active" ? access.plan : null} />
+        <PayFlow current={access.state === "active" ? access.plan : null} last={last} />
       </section>
 
-      <Card className="rounded-2xl">
-        <CardContent className="flex flex-col gap-4">
-          <div className="flex items-center gap-2">
-            <CreditCard className="size-5 text-primary" aria-hidden="true" />
-            <h2 className="text-lg font-semibold">{t("howToPay")}</h2>
-          </div>
-          <ol className="flex list-decimal flex-col gap-2 pl-5">
-            <li>{t("payStep1")}</li>
-            <li>
-              {t.rich("payStep2", { phone: PAYMENT_PHONE, b: (chunks) => <b className="whitespace-nowrap">{chunks}</b> })}
-            </li>
-            <li>{t.rich("payStep3", { email: user?.email ?? "", b: (chunks) => <b className="break-all">{chunks}</b> })}</li>
-            <li>{t("payStep4")}</li>
-          </ol>
-          <div className="flex flex-col gap-2 sm:flex-row">
-            <CopyButton text={PAYMENT_PHONE.replaceAll(" ", "")} label={t("copyPhone")} variant="outline" />
-            <Button asChild variant="outline">
-              <a href={PAYMENT_WHATSAPP} target="_blank" rel="noopener noreferrer">
-                <MessageCircle aria-hidden="true" />
-                {t("writeWhatsapp")}
-              </a>
-            </Button>
-          </div>
-          <p className="text-sm text-muted-foreground">{t("payNote")}</p>
-        </CardContent>
-      </Card>
+      <div className="flex flex-col items-center gap-2 text-center">
+        <p className="text-sm text-muted-foreground">{t("payNote")}</p>
+        <Button asChild variant="outline">
+          <a href={PAYMENT_WHATSAPP} target="_blank" rel="noopener noreferrer">
+            <MessageCircle aria-hidden="true" />
+            {t("writeWhatsapp")}
+          </a>
+        </Button>
+      </div>
     </div>
   );
 }

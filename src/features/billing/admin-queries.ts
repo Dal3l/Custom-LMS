@@ -123,3 +123,47 @@ export async function listPromoCodes() {
     .order("created_at", { ascending: false });
   return data ?? [];
 }
+
+export type AdminPaymentRequest = {
+  id: string;
+  teacherId: string;
+  plan: string;
+  months: number;
+  amount: number;
+  payerName: string;
+  status: string;
+  createdAt: string;
+  decidedAt: string | null;
+};
+
+/** Requests waiting to be checked (oldest first), and the last decided ones. */
+export async function listPaymentRequests(): Promise<{ pending: AdminPaymentRequest[]; recent: AdminPaymentRequest[] }> {
+  const admin = createAdminClient();
+  const cols = "id, teacher_id, plan, months, amount, payer_name, status, created_at, decided_at";
+  const [pending, recent] = await Promise.all([
+    admin.from("payment_requests").select(cols).eq("status", "pending").order("created_at"),
+    admin.from("payment_requests").select(cols).neq("status", "pending").order("decided_at", { ascending: false }).limit(10),
+  ]);
+  const map = (rows: typeof pending.data) =>
+    (rows ?? []).map((r) => ({
+      id: r.id,
+      teacherId: r.teacher_id,
+      plan: r.plan,
+      months: r.months,
+      amount: r.amount,
+      payerName: r.payer_name,
+      status: r.status,
+      createdAt: r.created_at,
+      decidedAt: r.decided_at,
+    }));
+  return { pending: map(pending.data), recent: map(recent.data) };
+}
+
+/** How many requests wait for the admin (for the dot on the account menu). */
+export async function countPendingPayments(): Promise<number> {
+  const { count } = await createAdminClient()
+    .from("payment_requests")
+    .select("id", { count: "exact", head: true })
+    .eq("status", "pending");
+  return count ?? 0;
+}
