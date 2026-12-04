@@ -20,7 +20,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { cancelPaymentRequest, requestPayment } from "@/features/billing/payment-actions";
-import { KASPI_PAY_URL, KASPI_QR_SRC, PAYMENT_PHONE, periodPrice, type PaidPlan, type PeriodMonths } from "@/features/billing/plans";
+import { KASPI_PAY_URL, KASPI_QR_SRC, PAYEE_NAME, PAYMENT_PHONE, periodPrice, type PaidPlan, type PeriodMonths } from "@/features/billing/plans";
 import { useRouter } from "@/i18n/navigation";
 
 export type MyPaymentRequest = {
@@ -145,6 +145,7 @@ function PayDialog({ plan, months, onClose }: { plan: PaidPlan; months: PeriodMo
           <div className="flex flex-col items-center gap-3">
             {/* eslint-disable-next-line @next/next/no-img-element -- a fixed picture from /public */}
             <img src={KASPI_QR_SRC} alt={t("pay.qrAlt")} className="size-56 rounded-xl border bg-white p-2" />
+            <p className="text-xs text-muted-foreground">{t("pay.payee", { name: PAYEE_NAME })}</p>
             {KASPI_PAY_URL && (
               // On a phone the QR can't be scanned from its own screen: the link opens Kaspi.
               <Button asChild variant="secondary" className="sm:hidden">

@@ -1547,7 +1547,8 @@
         "invalid": "Check the sender's name and try again.",
         "pending": "You already have a request being checked — wait for it or cancel it.",
         "generic": "Couldn't send. Please try again."
-      }
+      },
+      "payee": "Recipient in Kaspi: {name}"
     }
   },
   "admin": {
