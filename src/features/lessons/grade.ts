@@ -3,6 +3,7 @@ import { z } from "zod";
 import type { CheckResult } from "@/features/exercises/checking";
 import type { ExerciseDefinition } from "@/features/exercises/definition";
 import { getDefinition } from "@/features/exercises/definitions";
+import { checkWithTries } from "@/features/exercises/tries";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 
@@ -68,6 +69,13 @@ export async function gradeLoaded(exercise: LoadedExercise, answer: unknown, sav
   if (grading.prepare && saved !== undefined) {
     const previous = saved === null ? null : grading.answerSchema.safeParse(saved);
     given = grading.prepare(given, previous?.success ? previous.data : null);
+  }
+  // In a class lesson or homework: up to 3 tries per part, then the right answer
+  // (types with their own tries — typed gaps — keep theirs).
+  if (saved !== undefined && !grading.prepare) {
+    const solution = grading.solution(content.data, key.data);
+    const { result, answer: kept } = checkWithTries(given, saved, (a) => grading.check(content.data, key.data, a), solution);
+    return { ok: true, result, answer: kept };
   }
   const result = grading.check(content.data, key.data, given);
   return { ok: true, result, answer: grading.afterCheck ? grading.afterCheck(given, result) : given };

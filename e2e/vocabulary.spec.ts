@@ -126,6 +126,16 @@ test.describe("dictionary", () => {
     await page.keyboard.press("Escape");
     await expect(panel).toHaveCount(0);
 
+    // Irregular verbs at the side of the lesson: search by any form.
+    await page.getByRole("button", { name: "Неправильные глаголы" }).filter({ visible: true }).first().click();
+    const verbs = page.getByRole("complementary", { name: "Неправильные глаголы" });
+    await verbs.getByRole("searchbox", { name: "Найти глагол или перевод" }).fill("went");
+    await expect(verbs.getByRole("listitem")).toHaveCount(1);
+    await expect(verbs.getByRole("listitem")).toContainText("идти, ехать");
+    if (testInfo.project.name === "desktop") await page.screenshot({ path: testInfo.outputPath("irregular-verbs.png") });
+    await verbs.getByRole("button", { name: "Закрыть" }).click();
+    await expect(verbs).toHaveCount(0);
+
     // The teacher selects a word in the text: a translation right away; they type
     // their own variant and press "For the student".
     await expect(page.getByText("I eat an orange every morning.").filter({ visible: true })).toBeVisible();

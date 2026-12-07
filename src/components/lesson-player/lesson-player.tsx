@@ -23,6 +23,7 @@ import { SaveQueue } from "@/features/lessons/save-queue";
 import type { StudentExercise, StudentSection } from "@/features/lessons/queries";
 import { exerciseNumbers } from "@/features/lessons/sections";
 import { cn } from "@/lib/utils";
+import { describeTries } from "@/features/exercises/describe-part";
 
 /**
  * A lesson as the student sees it: one section at a time, answers checked on the
@@ -412,13 +413,13 @@ function NoteCard({ exercise, menu }: { exercise: StudentExercise; menu?: React.
       <section
         className={cn(
           "flex flex-col gap-2 rounded-2xl border p-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50",
-          hidden ? "border-dashed border-amber-300 bg-amber-50/40 dark:bg-amber-950/20" : "border-amber-300 bg-amber-50 dark:bg-amber-950/40",
+          hidden ? "border-dashed border-amber-300 bg-amber-50/40" : "border-amber-300 bg-amber-50",
         )}
         aria-label={exercise.title || t("note")}
       >
         <div className="flex items-center gap-2">
           <StickyNote className="size-4 shrink-0 text-amber-700" aria-hidden="true" />
-          <h3 className="flex-1 text-sm font-medium text-amber-900 dark:text-amber-200">{exercise.title || t("note")}</h3>
+          <h3 className="flex-1 text-sm font-medium text-amber-900">{exercise.title || t("note")}</h3>
           {hidden && (
             <span className="flex items-center gap-1 text-xs text-muted-foreground">
               <EyeOff className="size-3.5" aria-hidden="true" />
@@ -465,7 +466,11 @@ function PointerDot({ x, y }: { x: number; y: number }) {
   );
 }
 
-/** A student's answer as the teacher sees it: read-only, refreshed whenever it changes. */
+/**
+ * A student's answer as the teacher sees it, refreshed whenever it changes.
+ * The teacher can also do the task themselves right here (to show or try it):
+ * that stays on the teacher's screen and never changes the student's answer.
+ */
 function ReviewExercise({
   exercise,
   number,
@@ -485,25 +490,48 @@ function ReviewExercise({
   const meta = exerciseMeta(exercise.type);
   const ui = meta ? EXERCISE_UI[meta.id] : undefined;
   const mode = checkMode(exercise.type);
-  const { answer, result } = restored(saved);
-  const verdicts = result ? Object.values(result.parts) : [];
-  const right = verdicts.filter((v) => v === true).length;
+  const restoredAnswer = restored(saved);
+  // The teacher's own try: its answer, its check, and the viewer key it started from.
+  const [draft, setDraft] = useState<{ answer: unknown; result: CheckResult | null; key: string } | null>(null);
+  const [checking, setChecking] = useState(false);
+  // Bumped when the teacher goes back to the student's answer: the viewer starts over.
+  const [resets, setResets] = useState(0);
+  const viewerKey = `${JSON.stringify(restoredAnswer.answer)}#${resets}`;
+  const answer = draft ? draft.answer : restoredAnswer.answer;
+  const result = draft ? draft.result : restoredAnswer.result;
+  const studentResult = restoredAnswer.result;
+  const verdicts = studentResult ? Object.values(studentResult.parts) : [];
+  const right = verdicts.filter((v) => v === true).length - (studentResult?.revealedParts?.length ?? 0);
   const content = exercise.content as Record<string, unknown>;
+  const canTry = isAutoChecked(exercise.type);
+
+  function onTry(next: unknown) {
+    // The viewer keeps its key: it isn't rebuilt while the teacher types.
+    setDraft((d) => ({ answer: next, result: null, key: d?.key ?? viewerKey }));
+  }
+  async function checkTry() {
+    if (!draft) return;
+    setChecking(true);
+    const r = await requestCheck(exercise.id, draft.answer);
+    setChecking(false);
+    if (!r.ok) return void toast.error(t("checkFailed"));
+    setDraft((d) => (d ? { ...d, result: r.result } : d));
+  }
+
   return (
     <li className="group list-none" id={`exercise-${exercise.id}`}>
-      <Card className={cn("relative gap-3 rounded-2xl px-4 py-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50", result?.correct && "border-emerald-500")}>
+      <Card className={cn("relative gap-3 rounded-2xl px-4 py-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50", studentResult?.correct && "border-emerald-500")}>
         <div className="flex items-start gap-2">
-          <Badge variant="secondary" className="mt-0.5 shrink-0 tabular-nums">
-            {number}
-          </Badge>
-          {exercise.title && <p className="flex-1 font-medium">{exercise.title}</p>}
+          <Badge className="mt-0.5 shrink-0 bg-primary/12 text-primary tabular-nums">{number}</Badge>
+          {/* The task's instruction: bold, so it stands out from the text of the task. */}
+          {exercise.title && <p className="flex-1 text-lg leading-snug font-bold">{exercise.title}</p>}
           {mode && (
             <span className="ml-auto shrink-0 text-sm text-muted-foreground tabular-nums">
               {!saved
                 ? t("noAnswerYet")
                 : mode === "manual"
                   ? t("awaitingTeacher")
-                  : result
+                  : studentResult
                     ? t("score", { right, total: verdicts.length })
                     : t("notChecked")}
             </span>
@@ -512,23 +540,69 @@ function ReviewExercise({
         </div>
         {meta?.group !== "material" && <AttachmentViewer value={content.attachment as Attachment | null | undefined} />}
         {ui && (
-          // Read-only. With hints the pointer must reach the exercise (hover shows them);
-          // its controls are disabled anyway.
-          <div className={cn(isAutoChecked(exercise.type) && hint === undefined && "pointer-events-none")}>
+          <div>
             <ui.Viewer
-              // Viewers keep their own copy of the answer: remount when it changes.
-              key={JSON.stringify(answer)}
+              // Viewers keep their own copy of the answer: remount when the student's changes.
+              key={draft ? draft.key : viewerKey}
               exerciseId={exercise.id}
               content={exercise.content}
               answer={answer}
               result={result}
               hint={hint}
+              onAnswer={canTry ? (next) => onTry(next) : undefined}
             />
           </div>
         )}
+        {draft && (
+          <div className="flex flex-wrap items-center gap-2 rounded-xl border border-dashed border-primary/40 bg-primary/5 p-2 text-sm" role="status">
+            <span className="flex-1 text-muted-foreground">{t("teacherTry.note")}</span>
+            <Button size="sm" onClick={() => void checkTry()} disabled={checking}>
+              {checking ? <Loader2 className="animate-spin" aria-hidden="true" /> : <Check aria-hidden="true" />}
+              {t("check")}
+            </Button>
+            <Button
+              size="sm"
+              variant="outline"
+              onClick={() => {
+                setDraft(null);
+                setResets((n) => n + 1);
+              }}
+            >
+              {t("teacherTry.back")}
+            </Button>
+          </div>
+        )}
+        {saved && <TriesSummary type={exercise.type} content={exercise.content} answer={saved.answer} />}
         {extra}
       </Card>
     </li>
+  );
+}
+
+/** The teacher's view: the student's wrong tries per part, and where the answer was shown. */
+function TriesSummary({ type, content, answer }: { type: string; content: unknown; answer: unknown }) {
+  const t = useTranslations("player.tries");
+  const rows = describeTries(type, content, answer, { yes: t("yes"), no: t("no") });
+  if (!rows.length) return null;
+  return (
+    <section className="rounded-xl bg-muted/60 p-3 text-sm" aria-label={t("title")}>
+      <h4 className="mb-1.5 font-semibold">{t("title")}</h4>
+      <ul className="flex flex-col gap-1">
+        {rows.map((r) => (
+          <li key={r.part} className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+            <span className="text-muted-foreground">
+              {"gap" in r.label ? t("gap", { n: r.label.gap }) : "task" in r.label ? t("task", { n: r.label.task }) : r.label.text}:
+            </span>
+            {r.tries.map((x, i) => (
+              <span key={i} className="rounded-md bg-red-50 px-1.5 text-red-800 line-through decoration-red-400/70">
+                {x}
+              </span>
+            ))}
+            {r.revealed && <span className="text-xs text-muted-foreground">{t("revealed")}</span>}
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
@@ -556,6 +630,8 @@ function AnswerExercise({
   const [checkedAnswer, setCheckedAnswer] = useState<unknown>(initial.checkedAnswer);
   const [result, setResult] = useState<CheckResult | null>(initial.result);
   const [pending, setPending] = useState(false);
+  // Bumped when the server changed the answer (e.g. put in a right answer after 3 tries): the viewer starts over.
+  const [revision, setRevision] = useState(0);
   const inFlight = useRef<AbortController | null>(null);
 
   /** Class lesson: the check goes through the save queue, after earlier saves of this exercise. */
@@ -573,6 +649,7 @@ function AnswerExercise({
       toast.error(t("checkFailed"));
       return null;
     }
+    if (withoutTries(r.answer) !== withoutTries(next)) setRevision((n) => n + 1);
     setAnswer(r.answer);
     setResult(r.result);
     setCheckedAnswer(r.answer);
@@ -618,7 +695,7 @@ function AnswerExercise({
   const content = exercise.content as Record<string, unknown>;
   const verdicts = result ? Object.values(result.parts) : [];
   const total = verdicts.length;
-  const right = verdicts.filter((v) => v === true).length;
+  const right = verdicts.filter((v) => v === true).length - (result?.revealedParts?.length ?? 0);
   const answeredSinceCheck = changedParts(checkedAnswer, answer).length > 0;
   const showCheckButton = mode === "button" && !(result?.correct && !answeredSinceCheck);
 
@@ -631,10 +708,9 @@ function AnswerExercise({
         )}
       >
         <div className="flex items-start gap-2">
-          <Badge variant="secondary" className="mt-0.5 shrink-0 tabular-nums">
-            {number}
-          </Badge>
-          {exercise.title && <p className="flex-1 font-medium">{exercise.title}</p>}
+          <Badge className="mt-0.5 shrink-0 bg-primary/12 text-primary tabular-nums">{number}</Badge>
+          {/* The task's instruction: bold, so it stands out from the text of the task. */}
+          {exercise.title && <p className="flex-1 text-lg leading-snug font-bold">{exercise.title}</p>}
           {(pending || (result && total > 0)) && (
             <span
               className={cn(
@@ -666,6 +742,7 @@ function AnswerExercise({
         {meta?.group !== "material" && <AttachmentViewer value={content.attachment as Attachment | null | undefined} />}
         {ui && (
           <ui.Viewer
+            key={revision}
             exerciseId={exercise.id}
             content={exercise.content}
             answer={answer}
@@ -673,6 +750,11 @@ function AnswerExercise({
             result={result}
             hint={hint}
           />
+        )}
+        {(result?.revealedParts?.length ?? 0) > 0 && (
+          <p className="text-sm text-muted-foreground" role="status">
+            {t("tries.shownAfter", { count: result!.revealedParts!.length })}
+          </p>
         )}
         {showCheckButton && (
           <div className="flex justify-end">
@@ -689,4 +771,14 @@ function AnswerExercise({
       </Card>
     </li>
   );
+}
+
+/** An answer without the server's notes about tries (to see whether the server changed the answer itself). */
+function withoutTries(answer: unknown): string {
+  if (!answer || typeof answer !== "object") return JSON.stringify(answer);
+  const rest = { ...(answer as Record<string, unknown>) };
+  delete rest.tries;
+  delete rest.revealed;
+  delete rest.attempts;
+  return JSON.stringify(rest);
 }

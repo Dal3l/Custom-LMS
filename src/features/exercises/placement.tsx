@@ -191,7 +191,7 @@ export function Slot({
         ready && "cursor-pointer border-primary/60 bg-accent/40",
         isOver && "border-primary bg-accent",
         empty && verdict === false && "border-destructive",
-        hinted && "border-solid border-emerald-400 bg-emerald-50 dark:bg-emerald-950/40",
+        hinted && "border-solid border-emerald-400 bg-emerald-50",
         className,
       )}
     >

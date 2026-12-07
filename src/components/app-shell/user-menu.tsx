@@ -1,11 +1,13 @@
 "use client";
 
-import { CreditCard, LogOut, ShieldCheck, UserRound } from "lucide-react";
+import { CreditCard, LogOut, ShieldCheck, TreePine, UserRound } from "lucide-react";
+import { isHolidaySeason, useDecor } from "@/components/new-year/decor-store";
 import { useLocale, useTranslations } from "next-intl";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
+  DropdownMenuCheckboxItem,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuLabel,
@@ -31,6 +33,7 @@ export function UserMenu({
 }) {
   const t = useTranslations();
   const locale = useLocale();
+  const decor = useDecor();
 
   return (
     <DropdownMenu>
@@ -76,6 +79,12 @@ export function UserMenu({
               )}
             </Link>
           </DropdownMenuItem>
+        )}
+        {isHolidaySeason() && (
+          <DropdownMenuCheckboxItem checked={!decor.hidden} onCheckedChange={(on) => decor.setHidden(!on)}>
+            <TreePine aria-hidden="true" />
+            {t("newYear.menu")}
+          </DropdownMenuCheckboxItem>
         )}
         <form action={signOut}>
           <input type="hidden" name="locale" value={locale} />
