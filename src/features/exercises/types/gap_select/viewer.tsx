@@ -46,7 +46,8 @@ export function GapSelectViewer({ content, answer, onAnswer, result, hint }: Exe
               </option>
               {part.options.map((option, index) => (
                 <option key={index} value={index}>
-                  {option}
+                  {/* The teacher sees the right option marked in the list. */}
+                  {right === index ? `✓ ${option}` : option}
                 </option>
               ))}
             </select>

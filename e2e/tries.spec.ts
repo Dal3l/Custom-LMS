@@ -90,6 +90,21 @@ test.describe("tries", () => {
     await expect(tries).toContainText("Madrid");
     await expect(tries).toContainText("ответ показан после 3 попыток");
     if (testInfo.project.name === "desktop") await page.screenshot({ path: testInfo.outputPath("teacher-tries.png") });
+
+    // The teacher does the task on their own screen: the student's answer stays.
+    await page.waitForLoadState("networkidle"); // the page is ready to react to clicks
+    await page.getByRole("radio", { name: "Rome" }).click();
+    const note = page.getByText("Вы выполняете задание у себя — у ученика ничего не меняется.");
+    await expect(note).toBeVisible();
+    await expect(page.getByRole("radio", { name: "Rome" })).toBeChecked();
+    await page.getByRole("button", { name: "Проверить" }).click();
+    await expect(page.getByRole("radio", { name: "Rome" })).toBeChecked();
+    if (testInfo.project.name === "desktop") await page.screenshot({ path: testInfo.outputPath("teacher-try.png") });
+    await page.getByRole("button", { name: "Ответ ученика" }).click();
+    await expect(note).toHaveCount(0);
+    await expect(page.getByRole("radio", { name: "Paris" })).toBeChecked();
+    await sp.reload();
+    await expect(sp.getByRole("radio", { name: "Paris" })).toBeChecked();
     await sp.context().close();
   });
 });

@@ -113,6 +113,7 @@ test.describe("teacher's answer hints", () => {
     await expect(page.getByText("Capital of France?")).toBeVisible();
 
     // Gap: all accepted answers above it on hover.
+    await page.waitForLoadState("networkidle"); // the page is ready to react to the pointer
     const gap = page.getByRole("textbox", { name: /Пропуск 1/ });
     if (testInfo.project.name === "phone") await gap.tap({ force: true });
     else await gap.hover();

@@ -775,6 +775,10 @@
       "no": "False",
       "revealed": "answer shown after 3 tries",
       "shownAfter": "{count, plural, one {The right answer was shown after 3 tries} other {The right answers were shown after 3 tries}} — not counted."
+    },
+    "teacherTry": {
+      "note": "You're doing the task on your screen — the student's answer doesn't change.",
+      "back": "Student's answer"
     }
   },
   "classes": {

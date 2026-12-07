@@ -132,7 +132,11 @@ export function TeacherClassLesson({
     const cards = [...document.querySelectorAll<HTMLElement>('[id^="exercise-"]')];
     // The first exercise below the part that stays at the top.
     const covered = document.querySelector("[data-sticky-lesson]")?.getBoundingClientRect().bottom ?? 160;
-    const first = cards.find((c) => c.getBoundingClientRect().bottom > covered + 8);
+    // Preferably one that starts on screen (a card cut at the top may change
+    // height itself, e.g. its list of the student's mistakes).
+    const first =
+      cards.find((c) => c.getBoundingClientRect().top >= covered && c.getBoundingClientRect().top < window.innerHeight) ??
+      cards.find((c) => c.getBoundingClientRect().bottom > covered + 8);
     anchor.current = first ? { id: first.id, top: first.getBoundingClientRect().top } : null;
     setViewing(studentId);
   }

@@ -466,7 +466,11 @@ function PointerDot({ x, y }: { x: number; y: number }) {
   );
 }
 
-/** A student's answer as the teacher sees it: read-only, refreshed whenever it changes. */
+/**
+ * A student's answer as the teacher sees it, refreshed whenever it changes.
+ * The teacher can also do the task themselves right here (to show or try it):
+ * that stays on the teacher's screen and never changes the student's answer.
+ */
 function ReviewExercise({
   exercise,
   number,
@@ -486,13 +490,37 @@ function ReviewExercise({
   const meta = exerciseMeta(exercise.type);
   const ui = meta ? EXERCISE_UI[meta.id] : undefined;
   const mode = checkMode(exercise.type);
-  const { answer, result } = restored(saved);
-  const verdicts = result ? Object.values(result.parts) : [];
-  const right = verdicts.filter((v) => v === true).length - (result?.revealedParts?.length ?? 0);
+  const restoredAnswer = restored(saved);
+  // The teacher's own try: its answer, its check, and the viewer key it started from.
+  const [draft, setDraft] = useState<{ answer: unknown; result: CheckResult | null; key: string } | null>(null);
+  const [checking, setChecking] = useState(false);
+  // Bumped when the teacher goes back to the student's answer: the viewer starts over.
+  const [resets, setResets] = useState(0);
+  const viewerKey = `${JSON.stringify(restoredAnswer.answer)}#${resets}`;
+  const answer = draft ? draft.answer : restoredAnswer.answer;
+  const result = draft ? draft.result : restoredAnswer.result;
+  const studentResult = restoredAnswer.result;
+  const verdicts = studentResult ? Object.values(studentResult.parts) : [];
+  const right = verdicts.filter((v) => v === true).length - (studentResult?.revealedParts?.length ?? 0);
   const content = exercise.content as Record<string, unknown>;
+  const canTry = isAutoChecked(exercise.type);
+
+  function onTry(next: unknown) {
+    // The viewer keeps its key: it isn't rebuilt while the teacher types.
+    setDraft((d) => ({ answer: next, result: null, key: d?.key ?? viewerKey }));
+  }
+  async function checkTry() {
+    if (!draft) return;
+    setChecking(true);
+    const r = await requestCheck(exercise.id, draft.answer);
+    setChecking(false);
+    if (!r.ok) return void toast.error(t("checkFailed"));
+    setDraft((d) => (d ? { ...d, result: r.result } : d));
+  }
+
   return (
     <li className="group list-none" id={`exercise-${exercise.id}`}>
-      <Card className={cn("relative gap-3 rounded-2xl px-4 py-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50", result?.correct && "border-emerald-500")}>
+      <Card className={cn("relative gap-3 rounded-2xl px-4 py-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50", studentResult?.correct && "border-emerald-500")}>
         <div className="flex items-start gap-2">
           <Badge className="mt-0.5 shrink-0 bg-primary/12 text-primary tabular-nums">{number}</Badge>
           {/* The task's instruction: bold, so it stands out from the text of the task. */}
@@ -503,7 +531,7 @@ function ReviewExercise({
                 ? t("noAnswerYet")
                 : mode === "manual"
                   ? t("awaitingTeacher")
-                  : result
+                  : studentResult
                     ? t("score", { right, total: verdicts.length })
                     : t("notChecked")}
             </span>
@@ -512,18 +540,36 @@ function ReviewExercise({
         </div>
         {meta?.group !== "material" && <AttachmentViewer value={content.attachment as Attachment | null | undefined} />}
         {ui && (
-          // Read-only. With hints the pointer must reach the exercise (hover shows them);
-          // its controls are disabled anyway.
-          <div className={cn(isAutoChecked(exercise.type) && hint === undefined && "pointer-events-none")}>
+          <div>
             <ui.Viewer
-              // Viewers keep their own copy of the answer: remount when it changes.
-              key={JSON.stringify(answer)}
+              // Viewers keep their own copy of the answer: remount when the student's changes.
+              key={draft ? draft.key : viewerKey}
               exerciseId={exercise.id}
               content={exercise.content}
               answer={answer}
               result={result}
               hint={hint}
+              onAnswer={canTry ? (next) => onTry(next) : undefined}
             />
+          </div>
+        )}
+        {draft && (
+          <div className="flex flex-wrap items-center gap-2 rounded-xl border border-dashed border-primary/40 bg-primary/5 p-2 text-sm" role="status">
+            <span className="flex-1 text-muted-foreground">{t("teacherTry.note")}</span>
+            <Button size="sm" onClick={() => void checkTry()} disabled={checking}>
+              {checking ? <Loader2 className="animate-spin" aria-hidden="true" /> : <Check aria-hidden="true" />}
+              {t("check")}
+            </Button>
+            <Button
+              size="sm"
+              variant="outline"
+              onClick={() => {
+                setDraft(null);
+                setResets((n) => n + 1);
+              }}
+            >
+              {t("teacherTry.back")}
+            </Button>
           </div>
         )}
         {saved && <TriesSummary type={exercise.type} content={exercise.content} answer={saved.answer} />}

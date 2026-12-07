@@ -40,7 +40,8 @@ export function HintTip({ text, className, children }: { text?: string | null; c
       const roomAbove = a.top - HEADERS;
       const roomBelow = window.innerHeight - a.bottom;
       const above = roomAbove >= h + GAP || roomAbove > roomBelow;
-      const top = above ? a.top - h - GAP : a.bottom + GAP;
+      // Whole on the screen, even when there's room neither above nor below.
+      const top = Math.max(GAP, Math.min(above ? a.top - h - GAP : a.bottom + GAP, window.innerHeight - h - GAP));
       const left = Math.min(Math.max(8, a.left + a.width / 2 - w / 2), window.innerWidth - w - 8);
       el.style.top = `${top}px`;
       el.style.left = `${left}px`;
