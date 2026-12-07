@@ -17,6 +17,11 @@ export type CheckResult = {
    * three wrong tries. Never filled before the student has tried.
    */
   reveal?: Record<string, string>;
+  /**
+   * Parts whose right answer was put in after MAX_ATTEMPTS wrong tries: shown
+   * as right, but not counted in the score (see tries.ts).
+   */
+  revealedParts?: string[];
 };
 
 export function summarize(parts: Record<string, boolean | null>, reveal?: Record<string, string>): CheckResult {
@@ -30,7 +35,7 @@ export function summarize(parts: Record<string, boolean | null>, reveal?: Record
   };
 }
 
-/** How many tries a student gets for a typed gap before the right answer is shown. */
+/** How many different wrong tries a part gets before the right answer is shown. */
 export const MAX_ATTEMPTS = 3;
 
 /**

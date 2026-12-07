@@ -766,7 +766,16 @@
     "awaitingTeacher": "Waiting for the teacher",
     "noExtraSections": "Empty for now",
     "note": "Note",
-    "noteHidden": "Hidden from students"
+    "noteHidden": "Hidden from students",
+    "tries": {
+      "title": "Student's mistakes",
+      "gap": "Gap {n}",
+      "task": "Task {n}",
+      "yes": "True",
+      "no": "False",
+      "revealed": "answer shown after 3 tries",
+      "shownAfter": "{count, plural, one {The right answer was shown after 3 tries} other {The right answers were shown after 3 tries}} — not counted."
+    }
   },
   "classes": {
     "title": "Classes",

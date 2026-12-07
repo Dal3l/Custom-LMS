@@ -3,6 +3,7 @@ import { z } from "zod";
 import type { CheckResult } from "@/features/exercises/checking";
 import { getDefinition } from "@/features/exercises/definitions";
 import type { SaveAnswerResponse } from "@/features/lessons/answers";
+import { keepTries } from "@/features/exercises/tries";
 import { gradeLoaded } from "@/features/lessons/grade";
 import { getUser } from "@/lib/auth";
 import type { Json } from "@/lib/supabase/database.types";
@@ -63,7 +64,8 @@ export async function saveHomeworkAnswer(body: unknown): Promise<SaveAnswerRespo
   if (check && !def?.grading) return { ok: false, error: "invalid" };
 
   let result: CheckResult | null = null;
-  let kept: unknown = answer;
+  // The tries are kept by the server only: a plain save carries the saved ones over.
+  let kept: unknown = keepTries(answer, saved.data?.answer);
   if (check) {
     const graded = await gradeLoaded(
       { id: exercise.data.id, type: exercise.data.type, content: exercise.data.content },

@@ -7,6 +7,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { toSavedAnswer, type SavedAnswer, type StudentAnswers } from "./answers-shared";
 import { getDefinition } from "@/features/exercises/definitions";
+import { keepTries } from "@/features/exercises/tries";
 import { gradeLoaded } from "./grade";
 
 export type { SavedAnswer, StudentAnswers };
@@ -85,7 +86,8 @@ export async function saveClassAnswer(body: unknown): Promise<SaveAnswerResponse
   if (check && !def?.grading) return { ok: false, error: "invalid" };
 
   let result: CheckResult | null = null;
-  let kept: unknown = answer;
+  // The tries are kept by the server only: a plain save carries the saved ones over.
+  let kept: unknown = keepTries(answer, saved.data?.answer);
   if (check) {
     const graded = await gradeLoaded(
       { id: exercise.data.id, type: exercise.data.type, content: exercise.data.content },

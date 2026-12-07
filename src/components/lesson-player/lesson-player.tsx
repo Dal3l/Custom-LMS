@@ -23,6 +23,7 @@ import { SaveQueue } from "@/features/lessons/save-queue";
 import type { StudentExercise, StudentSection } from "@/features/lessons/queries";
 import { exerciseNumbers } from "@/features/lessons/sections";
 import { cn } from "@/lib/utils";
+import { describeTries } from "@/features/exercises/describe-part";
 
 /**
  * A lesson as the student sees it: one section at a time, answers checked on the
@@ -487,7 +488,7 @@ function ReviewExercise({
   const mode = checkMode(exercise.type);
   const { answer, result } = restored(saved);
   const verdicts = result ? Object.values(result.parts) : [];
-  const right = verdicts.filter((v) => v === true).length;
+  const right = verdicts.filter((v) => v === true).length - (result?.revealedParts?.length ?? 0);
   const content = exercise.content as Record<string, unknown>;
   return (
     <li className="group list-none" id={`exercise-${exercise.id}`}>
@@ -525,9 +526,37 @@ function ReviewExercise({
             />
           </div>
         )}
+        {saved && <TriesSummary type={exercise.type} content={exercise.content} answer={saved.answer} />}
         {extra}
       </Card>
     </li>
+  );
+}
+
+/** The teacher's view: the student's wrong tries per part, and where the answer was shown. */
+function TriesSummary({ type, content, answer }: { type: string; content: unknown; answer: unknown }) {
+  const t = useTranslations("player.tries");
+  const rows = describeTries(type, content, answer, { yes: t("yes"), no: t("no") });
+  if (!rows.length) return null;
+  return (
+    <section className="rounded-xl bg-muted/60 p-3 text-sm" aria-label={t("title")}>
+      <h4 className="mb-1.5 font-semibold">{t("title")}</h4>
+      <ul className="flex flex-col gap-1">
+        {rows.map((r) => (
+          <li key={r.part} className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+            <span className="text-muted-foreground">
+              {"gap" in r.label ? t("gap", { n: r.label.gap }) : "task" in r.label ? t("task", { n: r.label.task }) : r.label.text}:
+            </span>
+            {r.tries.map((x, i) => (
+              <span key={i} className="rounded-md bg-red-50 px-1.5 text-red-800 line-through decoration-red-400/70">
+                {x}
+              </span>
+            ))}
+            {r.revealed && <span className="text-xs text-muted-foreground">{t("revealed")}</span>}
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
@@ -555,6 +584,8 @@ function AnswerExercise({
   const [checkedAnswer, setCheckedAnswer] = useState<unknown>(initial.checkedAnswer);
   const [result, setResult] = useState<CheckResult | null>(initial.result);
   const [pending, setPending] = useState(false);
+  // Bumped when the server changed the answer (e.g. put in a right answer after 3 tries): the viewer starts over.
+  const [revision, setRevision] = useState(0);
   const inFlight = useRef<AbortController | null>(null);
 
   /** Class lesson: the check goes through the save queue, after earlier saves of this exercise. */
@@ -572,6 +603,7 @@ function AnswerExercise({
       toast.error(t("checkFailed"));
       return null;
     }
+    if (withoutTries(r.answer) !== withoutTries(next)) setRevision((n) => n + 1);
     setAnswer(r.answer);
     setResult(r.result);
     setCheckedAnswer(r.answer);
@@ -617,7 +649,7 @@ function AnswerExercise({
   const content = exercise.content as Record<string, unknown>;
   const verdicts = result ? Object.values(result.parts) : [];
   const total = verdicts.length;
-  const right = verdicts.filter((v) => v === true).length;
+  const right = verdicts.filter((v) => v === true).length - (result?.revealedParts?.length ?? 0);
   const answeredSinceCheck = changedParts(checkedAnswer, answer).length > 0;
   const showCheckButton = mode === "button" && !(result?.correct && !answeredSinceCheck);
 
@@ -664,6 +696,7 @@ function AnswerExercise({
         {meta?.group !== "material" && <AttachmentViewer value={content.attachment as Attachment | null | undefined} />}
         {ui && (
           <ui.Viewer
+            key={revision}
             exerciseId={exercise.id}
             content={exercise.content}
             answer={answer}
@@ -671,6 +704,11 @@ function AnswerExercise({
             result={result}
             hint={hint}
           />
+        )}
+        {(result?.revealedParts?.length ?? 0) > 0 && (
+          <p className="text-sm text-muted-foreground" role="status">
+            {t("tries.shownAfter", { count: result!.revealedParts!.length })}
+          </p>
         )}
         {showCheckButton && (
           <div className="flex justify-end">
@@ -687,4 +725,14 @@ function AnswerExercise({
       </Card>
     </li>
   );
+}
+
+/** An answer without the server's notes about tries (to see whether the server changed the answer itself). */
+function withoutTries(answer: unknown): string {
+  if (!answer || typeof answer !== "object") return JSON.stringify(answer);
+  const rest = { ...(answer as Record<string, unknown>) };
+  delete rest.tries;
+  delete rest.revealed;
+  delete rest.attempts;
+  return JSON.stringify(rest);
 }
