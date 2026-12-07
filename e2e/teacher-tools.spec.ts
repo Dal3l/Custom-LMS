@@ -1,6 +1,7 @@
 import { createClient } from "@supabase/supabase-js";
 import { createTempStudent, removeTempStudents } from "./temp-student";
 import { expect as baseExpect, test, type BrowserContextOptions, type Page } from "@playwright/test";
+import { lessonTool } from "./tools";
 
 // Teacher tools in a live lesson, in two browsers: shared highlights in a text,
 // the pointer, "Show the right answers" and "Reset answers".
@@ -117,7 +118,7 @@ test.describe("teacher tools", () => {
     await expect(sp.locator('mark[data-color="#fed7aa"]')).toHaveText("fish");
 
     // The pointer: the student sees it over the exercise the teacher points at.
-    await page.getByRole("button", { name: "Указка" }).click();
+    await (await lessonTool(page, "Указка")).click();
     const card = page.locator(`#exercise-${ex!.id}`);
     // Below the part of the page that stays at the top.
     await card.evaluate((el) => el.scrollIntoView({ block: "end" }));

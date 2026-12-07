@@ -1,6 +1,7 @@
 import { createClient } from "@supabase/supabase-js";
 import { createTempStudent, removeTempStudents } from "./temp-student";
 import { expect as baseExpect, test, type BrowserContextOptions, type Page } from "@playwright/test";
+import { lessonTool } from "./tools";
 
 // A group lesson with two students: highlights of each student reach the
 // teacher, the students bar stays on screen, switching students keeps the
@@ -145,7 +146,7 @@ test.describe("group lesson", () => {
     await q2.scrollIntoViewIfNeeded();
     await page.mouse.wheel(0, 400);
     await expect(bar).toBeInViewport();
-    await expect(page.getByRole("button", { name: "Указка" })).toBeInViewport();
+    await expect(page.getByRole("button", { name: /^(Указка|Инструменты)$/ }).filter({ visible: true }).first()).toBeInViewport();
     // The sections stay on screen too.
     await expect(page.getByRole("navigation", { name: "Секции урока" })).toBeInViewport();
     const before = (await q2.boundingBox())!.y;
@@ -155,7 +156,7 @@ test.describe("group lesson", () => {
     expect(Math.abs(after - before)).toBeLessThan(40);
 
     // Overview: who did what; a cell opens that student's answer.
-    await page.getByRole("button", { name: "Обзор" }).click();
+    await (await lessonTool(page, "Обзор")).click();
     const sheet = page.getByRole("dialog", { name: "Обзор группы" });
     await expect(sheet.getByRole("button", { name: "Первый Ученик, 1.2: неверно" })).toBeVisible();
     await expect(sheet.getByRole("button", { name: "Второй Ученик, 1.2: нет ответа" })).toBeVisible();

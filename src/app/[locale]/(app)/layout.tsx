@@ -51,8 +51,9 @@ export default async function AppLayout({ children, params }: LayoutProps<"/[loc
           <div id="page-header-slot" className="flex min-w-0 flex-1 items-center gap-2" />
           <div className="ml-auto flex shrink-0 items-center gap-1">
             {teacherAccess && <AccessBadge access={teacherAccess} />}
-            <ThemeToggle />
-            <LanguageSwitcher signedIn />
+            {/* Phones: these two are in the account menu (no room in the bar). */}
+            <ThemeToggle className="max-sm:hidden" />
+            <LanguageSwitcher signedIn className="max-sm:hidden" />
             <NotificationBell userId={profile.id} initialUnread={unread} />
             <UserMenu name={name} role={profile.role} isAdmin={profile.is_admin} pendingPayments={pendingPayments} />
           </div>

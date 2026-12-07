@@ -1,6 +1,9 @@
 "use client";
 
-import { CreditCard, LogOut, ShieldCheck, TreePine, UserRound } from "lucide-react";
+import { Check, CreditCard, Languages, LogOut, Moon, ShieldCheck, Sun, TreePine, UserRound } from "lucide-react";
+import { useChooseLocale } from "@/components/language-switcher";
+import { useTheme } from "@/components/theme-toggle";
+import { locales } from "@/i18n/routing";
 import { isHolidaySeason, useDecor } from "@/components/new-year/decor-store";
 import { useLocale, useTranslations } from "next-intl";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
@@ -12,6 +15,9 @@ import {
   DropdownMenuItem,
   DropdownMenuLabel,
   DropdownMenuSeparator,
+  DropdownMenuSub,
+  DropdownMenuSubContent,
+  DropdownMenuSubTrigger,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { signOut } from "@/features/auth/actions";
@@ -34,6 +40,8 @@ export function UserMenu({
   const t = useTranslations();
   const locale = useLocale();
   const decor = useDecor();
+  const theme = useTheme();
+  const language = useChooseLocale(true);
 
   return (
     <DropdownMenu>
@@ -80,6 +88,28 @@ export function UserMenu({
             </Link>
           </DropdownMenuItem>
         )}
+        {/* Phones: the theme and the language live here (no room in the top bar). */}
+        <DropdownMenuItem className="sm:hidden" onSelect={(e) => {
+          e.preventDefault();
+          theme.toggle();
+        }}>
+          {theme.dark ? <Sun aria-hidden="true" /> : <Moon aria-hidden="true" />}
+          {theme.dark ? t("theme.toLight") : t("theme.toDark")}
+        </DropdownMenuItem>
+        <DropdownMenuSub>
+          <DropdownMenuSubTrigger className="sm:hidden">
+            <Languages aria-hidden="true" />
+            {t("language.label")}
+          </DropdownMenuSubTrigger>
+          <DropdownMenuSubContent>
+            {locales.map((l) => (
+              <DropdownMenuItem key={l} lang={l} onSelect={() => language.choose(l)}>
+                <span className="flex-1">{t(`language.${l}`)}</span>
+                {l === language.current && <Check aria-hidden="true" />}
+              </DropdownMenuItem>
+            ))}
+          </DropdownMenuSubContent>
+        </DropdownMenuSub>
         {isHolidaySeason() && (
           <DropdownMenuCheckboxItem checked={!decor.hidden} onCheckedChange={(on) => decor.setHidden(!on)}>
             <TreePine aria-hidden="true" />
