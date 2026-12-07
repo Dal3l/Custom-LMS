@@ -6,6 +6,7 @@ import { useState } from "react";
 import { cn } from "@/lib/utils";
 import type { ExerciseViewerProps } from "../../client-types";
 import { verdictClass } from "../../result-styles";
+import { PartTries } from "../../part-tries";
 import { HintTip } from "../../teacher-hint";
 import type { GapSelectAnswer, GapSelectContent } from "./schema";
 
@@ -23,7 +24,9 @@ export function GapSelectViewer({ content, answer, onAnswer, result, hint }: Exe
         const value = values[part.id];
         const right = hint?.values[part.id];
         return (
-          <HintTip key={part.id} text={right === undefined ? null : part.options[right]} className="mx-0.5 align-baseline">
+          <span key={part.id} className="inline-flex items-center gap-1 align-baseline">
+          <PartTries part={part.id} />
+          <HintTip text={right === undefined ? null : part.options[right]} className="mx-0.5 align-baseline">
           <span className="relative inline-block align-baseline">
             <select
               value={value ?? ""}
@@ -54,6 +57,7 @@ export function GapSelectViewer({ content, answer, onAnswer, result, hint }: Exe
             <ChevronDown className="pointer-events-none absolute top-1/2 right-2 size-4 -translate-y-1/2 opacity-60" aria-hidden="true" />
           </span>
           </HintTip>
+          </span>
         );
       })}
     </p>

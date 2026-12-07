@@ -1,5 +1,6 @@
 "use client";
 
+import { PartTries } from "../../part-tries";
 import { Check, Pause, Play, X } from "lucide-react";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
@@ -83,8 +84,9 @@ export function MatchingViewer({ content, answer, onAnswer, result, hint }: Exer
           {pairs.map((l, i) => {
             const verdict = result?.parts[l.id];
             return (
-              <li key={l.id}>
-                <HintTip text={rightOf(l.id)} className="flex w-full">
+              <li key={l.id} className="flex items-center gap-1.5">
+                <PartTries part={l.id} />
+                <HintTip text={rightOf(l.id)} className="flex w-full min-w-0">
                 <button
                   type="button"
                   disabled={disabled}

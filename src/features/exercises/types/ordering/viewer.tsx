@@ -8,6 +8,7 @@ import { useTranslations } from "next-intl";
 import { useId, useState } from "react";
 import { cn } from "@/lib/utils";
 import type { ExerciseViewerProps } from "../../client-types";
+import { PartTries } from "../../part-tries";
 import { HintTip } from "../../teacher-hint";
 import type { OrderingAnswer, OrderingContent } from "./schema";
 
@@ -32,7 +33,10 @@ export function OrderingViewer({ content, answer, onAnswer, result, hint }: Exer
     <ol className="flex flex-col gap-5">
       {content.tasks.map((task, i) => (
         <li key={task.id} className="flex flex-col gap-2">
-          {several && <span className="text-sm font-medium tabular-nums text-muted-foreground">{i + 1}.</span>}
+          <span className="flex items-center gap-1.5">
+            <PartTries part={task.id} />
+            {several && <span className="text-sm font-medium tabular-nums text-muted-foreground">{i + 1}.</span>}
+          </span>
           <HintTip text={hint && rightOrder(task.pieces, hint.values[task.id], content.mode)} className="flex w-full flex-col">
           <OrderTask
             pieces={task.pieces}

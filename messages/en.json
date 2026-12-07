@@ -774,7 +774,9 @@
       "yes": "True",
       "no": "False",
       "revealed": "answer shown after 3 tries",
-      "shownAfter": "{count, plural, one {The right answer was shown after 3 tries} other {The right answers were shown after 3 tries}} — not counted."
+      "shownAfter": "{count, plural, one {The right answer was shown after 3 tries} other {The right answers were shown after 3 tries}} — not counted.",
+      "open": "{count, plural, one {The student got this wrong # time — see} other {The student got this wrong # times — see}}",
+      "before": "The student's earlier answers"
     },
     "teacherTry": {
       "note": "You're doing the task on your screen — the student's answer doesn't change.",
@@ -1840,8 +1842,7 @@
   "newYear": {
     "lightsOn": "Turn the lights on",
     "lightsOff": "Turn the lights off",
-    "toss": "Toss a gift into the sleigh",
-    "gifts": "{count, plural, =0 {Santa's sleigh: empty so far} one {# gift in the sleigh} other {# gifts in the sleigh}}",
-    "menu": "New Year decorations"
+    "menu": "New Year decorations",
+    "snow": "Click to make it snow"
   }
 }

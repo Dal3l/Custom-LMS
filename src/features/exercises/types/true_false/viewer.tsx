@@ -1,5 +1,6 @@
 "use client";
 
+import { PartTries } from "../../part-tries";
 import { Check, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useLessonLanguage } from "../../lesson-language";
@@ -30,7 +31,8 @@ export function TrueFalseViewer({ content, answer, onAnswer, result, hint }: Exe
               verdict === false && "border-destructive bg-destructive/10",
             )}
           >
-            <span className="flex min-w-0 flex-1 gap-2">
+            <span className="flex min-w-0 flex-1 items-start gap-2">
+              <PartTries part={s.id} className="mt-0.5" />
               <span className="font-medium tabular-nums text-muted-foreground">{i + 1}.</span>
               <span>{s.text}</span>
             </span>

@@ -16,6 +16,7 @@ import {
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { Logo } from "@/components/logo";
+import { SantaHat } from "@/components/new-year/santa-hat";
 import { SupportDialog } from "@/components/support/support-dialog";
 import {
   Sidebar,
@@ -54,7 +55,10 @@ export function AppSidebar({ role }: { role: UserRole }) {
   return (
     <Sidebar>
       <SidebarHeader className="px-4 py-3">
-        <Logo href="/dashboard" />
+        <div className="relative w-fit">
+          <Logo href="/dashboard" />
+          <SantaHat />
+        </div>
       </SidebarHeader>
       <SidebarContent>
         <SidebarGroup>

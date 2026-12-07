@@ -1,5 +1,6 @@
 "use client";
 
+import { PartTries } from "../../part-tries";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import type { ExerciseViewerProps } from "../../client-types";
@@ -42,7 +43,9 @@ export function GapDragViewer({ content, answer, onAnswer, result, hint }: Exerc
             const n = Number(part.id.slice(1));
             const chosen = values[part.id];
             return (
-              <HintTip key={part.id} text={rightWord(part.id)} className="mx-0.5 align-middle">
+              <span key={part.id} className="inline-flex items-center gap-1 align-middle">
+              <PartTries part={part.id} />
+              <HintTip text={rightWord(part.id)} className="mx-0.5 align-middle">
                 <Slot
                   id={part.id}
                   label={t("gapLabel", { n })}
@@ -52,6 +55,7 @@ export function GapDragViewer({ content, answer, onAnswer, result, hint }: Exerc
                   {chosen && <Chip id={chosen} label={word.get(chosen) ?? ""} slot={part.id} verdict={result?.parts[part.id]} />}
                 </Slot>
               </HintTip>
+              </span>
             );
           })}
         </p>

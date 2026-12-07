@@ -3,9 +3,9 @@
 import { useSyncExternalStore } from "react";
 
 // The New Year decorations' settings, kept in this browser: shown or hidden,
-// lights on or off, how many gifts are in the sleigh.
+// lights on or off.
 
-const KEYS = { hidden: "linguaroom.ny.hidden", lights: "linguaroom.ny.lightsOff", gifts: "linguaroom.ny.gifts" } as const;
+const KEYS = { hidden: "linguaroom.ny.hidden", lights: "linguaroom.ny.lightsOff" } as const;
 const listeners = new Set<() => void>();
 
 function read(key: string): string | null {
@@ -40,13 +40,10 @@ export function isHolidaySeason(now: Date = new Date()): boolean {
 export function useDecor() {
   const hidden = useSyncExternalStore(subscribe, () => get(KEYS.hidden) === "1", () => true);
   const lightsOn = useSyncExternalStore(subscribe, () => get(KEYS.lights) !== "1", () => true);
-  const gifts = useSyncExternalStore(subscribe, () => Number(get(KEYS.gifts) ?? 0) || 0, () => 0);
   return {
     hidden,
     lightsOn,
-    gifts,
     setHidden: (v: boolean) => write(KEYS.hidden, v ? "1" : "0"),
     toggleLights: () => write(KEYS.lights, lightsOn ? "1" : "0"),
-    addGift: () => write(KEYS.gifts, String(gifts + 1)),
   };
 }

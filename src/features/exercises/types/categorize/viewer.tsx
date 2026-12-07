@@ -1,5 +1,6 @@
 "use client";
 
+import { PartTries } from "../../part-tries";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
@@ -31,7 +32,10 @@ export function CategorizeViewer({ content, answer, onAnswer, result, hint }: Ex
       <div className="flex flex-col gap-3" {...(hint ? hover.handlers : {})}>
         <Bank empty={free.length === 0}>
           {free.map((c) => (
-            <Chip key={c.id} id={c.id} label={c.text} />
+            <span key={c.id} className="relative inline-flex">
+              <Chip id={c.id} label={c.text} />
+              <PartTries part={c.id} className="absolute -top-2 -left-2 z-[1]" />
+            </span>
           ))}
         </Bank>
         {onAnswer && <PlaceHint />}
@@ -48,7 +52,10 @@ export function CategorizeViewer({ content, answer, onAnswer, result, hint }: Ex
                 {content.cards
                   .filter((c) => values[c.id] === g.id)
                   .map((c) => (
-                    <Chip key={c.id} id={c.id} label={c.text} slot={g.id} verdict={result?.parts[c.id]} />
+                    <span key={c.id} className="relative inline-flex">
+                      <Chip id={c.id} label={c.text} slot={g.id} verdict={result?.parts[c.id]} />
+                      <PartTries part={c.id} className="absolute -top-2 -left-2 z-[1]" />
+                    </span>
                   ))}
               </Slot>
             </div>
