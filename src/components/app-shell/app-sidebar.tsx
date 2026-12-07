@@ -55,7 +55,8 @@ export function AppSidebar({ role }: { role: UserRole }) {
   return (
     <Sidebar>
       <SidebarHeader className="px-4 py-3">
-        <div className="relative w-fit">
+        {/* Room above the logo for the holiday hat. */}
+        <div className="relative mt-2.5 w-fit">
           <Logo href="/dashboard" />
           <SantaHat />
         </div>
