@@ -31,7 +31,8 @@ async function login(page: Page, email: string, password: string) {
 async function scribble(page: Page, surface: ReturnType<Page["locator"]>) {
   await surface.scrollIntoViewIfNeeded();
   const box = (await surface.boundingBox())!;
-  const y = box.y + box.height * 0.6;
+  // A tall PDF page may go below the bottom of the screen: stay on it.
+  const y = Math.min(box.y + box.height * 0.6, page.viewportSize()!.height - 40);
   await page.mouse.move(box.x + box.width * 0.3, y);
   await page.mouse.down();
   for (let i = 1; i <= 8; i++) await page.mouse.move(box.x + box.width * (0.3 + i * 0.04), y + i * 2);

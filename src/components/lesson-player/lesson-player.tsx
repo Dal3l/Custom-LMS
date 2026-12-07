@@ -493,10 +493,9 @@ function ReviewExercise({
     <li className="group list-none" id={`exercise-${exercise.id}`}>
       <Card className={cn("relative gap-3 rounded-2xl px-4 py-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50", result?.correct && "border-emerald-500")}>
         <div className="flex items-start gap-2">
-          <Badge variant="secondary" className="mt-0.5 shrink-0 tabular-nums">
-            {number}
-          </Badge>
-          {exercise.title && <p className="flex-1 font-medium">{exercise.title}</p>}
+          <Badge className="mt-0.5 shrink-0 bg-primary/12 text-primary tabular-nums">{number}</Badge>
+          {/* The task's instruction: bold, so it stands out from the text of the task. */}
+          {exercise.title && <p className="flex-1 text-lg leading-snug font-bold">{exercise.title}</p>}
           {mode && (
             <span className="ml-auto shrink-0 text-sm text-muted-foreground tabular-nums">
               {!saved
@@ -631,10 +630,9 @@ function AnswerExercise({
         )}
       >
         <div className="flex items-start gap-2">
-          <Badge variant="secondary" className="mt-0.5 shrink-0 tabular-nums">
-            {number}
-          </Badge>
-          {exercise.title && <p className="flex-1 font-medium">{exercise.title}</p>}
+          <Badge className="mt-0.5 shrink-0 bg-primary/12 text-primary tabular-nums">{number}</Badge>
+          {/* The task's instruction: bold, so it stands out from the text of the task. */}
+          {exercise.title && <p className="flex-1 text-lg leading-snug font-bold">{exercise.title}</p>}
           {(pending || (result && total > 0)) && (
             <span
               className={cn(

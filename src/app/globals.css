@@ -3,6 +3,8 @@
 @import "shadcn/tailwind.css";
 
 @custom-variant dark (&:is(.dark *));
+/* Inside a class lesson (its page has data-lesson-focus): fewer things around the tasks. */
+@custom-variant in-lesson (&:where(body:has([data-lesson-focus]) *));
 
 /* Nunito (SIL Open Font License, public/fonts/nunito/OFL.txt): a rounded, friendly font.
    Stored on our own site (no request to Google); split by alphabet, so a page
@@ -602,6 +604,17 @@
     @apply font-sans;
     /* A little larger than 16px: easier to read in lessons, also on phones. */
     font-size: 106.25%;
+  }
+  /* Big monitors: everything a bit larger, so lessons aren't tiny in the middle of the screen. */
+  @media (min-width: 1680px) {
+    html {
+      font-size: 118.75%;
+    }
+  }
+  @media (min-width: 2200px) {
+    html {
+      font-size: 137.5%;
+    }
   }
   body {
     font-weight: 600;

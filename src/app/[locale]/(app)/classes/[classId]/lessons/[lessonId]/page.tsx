@@ -110,7 +110,8 @@ export default async function ClassLessonPage({
   };
 
   return (
-    <div className="flex w-full flex-col gap-4">
+    // data-lesson-focus: the app around it gets quieter (see the in-lesson variant in globals.css).
+    <div className="flex w-full flex-col gap-4" data-lesson-focus>
       {/* Title and buttons live in the app's top bar, leaving the page for the lesson. */}
       <HeaderPortal>
         <Link
@@ -120,7 +121,7 @@ export default async function ClassLessonPage({
           title={cls.name}
         >
           <ChevronLeft className="size-4" aria-hidden="true" />
-          <span className="max-w-28 truncate max-md:sr-only">{cls.name}</span>
+          <span className="sr-only">{cls.name}</span>
         </Link>
         {/* Phones: the title is under the top bar (there's no room for it next to the buttons). */}
         <h1
