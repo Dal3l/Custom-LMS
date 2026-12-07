@@ -1,6 +1,7 @@
 import { createClient } from "@supabase/supabase-js";
 import { createTempStudent, removeTempStudents } from "./temp-student";
 import { expect as baseExpect, test, type BrowserContextOptions, type Page } from "@playwright/test";
+import { lessonTool } from "./tools";
 
 // The dictionary: the teacher adds words for the student during a lesson (with
 // the Dictionary tool, and by selecting a word: translation shown, own variant);
@@ -103,7 +104,7 @@ test.describe("dictionary", () => {
     await fakeLookup(page);
     await page.goto(lessonUrl);
     // The lesson Dictionary: type a word → its translations right away → "+" on one.
-    await page.getByRole("button", { name: "Словарь" }).filter({ visible: true }).first().click();
+    await (await lessonTool(page, "Словарь")).click();
     const panel = page.getByRole("dialog", { name: "Словарь" });
     await panel.getByRole("textbox", { name: "Добавить слово" }).fill("apple");
     await panel.getByRole("button", { name: "Перевести" }).click();
@@ -127,7 +128,7 @@ test.describe("dictionary", () => {
     await expect(panel).toHaveCount(0);
 
     // Irregular verbs at the side of the lesson: search by any form.
-    await page.getByRole("button", { name: "Неправильные глаголы" }).filter({ visible: true }).first().click();
+    await (await lessonTool(page, "Неправильные глаголы")).click();
     const verbs = page.getByRole("complementary", { name: "Неправильные глаголы" });
     await verbs.getByRole("searchbox", { name: "Найти глагол или перевод" }).fill("went");
     await expect(verbs.getByRole("listitem")).toHaveCount(1);
@@ -182,7 +183,7 @@ test.describe("dictionary", () => {
     await expect(sp.getByText("«story» добавлено в словарь")).toBeVisible();
 
     // The lesson's Dictionary on the student's side: the lesson's words and "Learn words".
-    await sp.getByRole("button", { name: "Словарь" }).filter({ visible: true }).first().click();
+    await (await lessonTool(sp, "Словарь")).click();
     const myPanel = sp.getByRole("dialog", { name: "Словарь" });
     // The whole dictionary: words of this lesson and others; being learned / learned.
     await expect(myPanel.getByRole("tab", { name: "Учит · 4" })).toBeVisible();
@@ -196,7 +197,7 @@ test.describe("dictionary", () => {
     await expect(sp.getByRole("region", { name: "Карточки" })).toHaveCount(0);
 
     // The teacher's "Learn words" opens the trainer on the student's screen.
-    await page.getByRole("button", { name: "Словарь" }).filter({ visible: true }).first().click();
+    await (await lessonTool(page, "Словарь")).click();
     await page.getByRole("dialog", { name: "Словарь" }).getByRole("button", { name: "Учить слова" }).click();
     await expect(page.getByText("Тренажёр открыт у учеников")).toBeVisible();
     await expect(sp.getByRole("region", { name: "Карточки" })).toBeVisible();

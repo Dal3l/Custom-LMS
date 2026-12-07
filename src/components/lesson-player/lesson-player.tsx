@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, Check, CircleCheck, CloudOff, EyeOff, Loader2, StickyNote } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, CircleCheck, CloudOff, EyeOff, LayoutGrid, Loader2, StickyNote } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { toast } from "sonner";
@@ -192,11 +192,7 @@ export function LessonPlayer({
       >
         {stickyTop}
         <div className="flex items-center gap-2 xl:hidden">
-          {tools && (
-            <div className="flex shrink-0 items-center gap-1" role="group" aria-label={t("toolsLabel")}>
-              {tools}
-            </div>
-          )}
+          {tools && <ToolsMenu label={t("tools")}>{tools}</ToolsMenu>}
           <nav aria-label={t("sections")} className="flex min-w-0 flex-1 gap-2 overflow-x-auto pb-1">
             {sections.map((s, i) => (
               <Button
@@ -766,4 +762,67 @@ function withoutTries(answer: unknown): string {
   delete rest.revealed;
   delete rest.attempts;
   return JSON.stringify(rest);
+}
+
+/**
+ * The lesson's tools in the strip at the top. Tablets: in a row. Phones: one
+ * "Tools" button that opens a small list; picking a tool closes it (except a
+ * tool that opens its own little window next to it, like the timer). The tools
+ * stay mounted, so a panel a tool opened stays open.
+ */
+function ToolsMenu({ label, children }: { label: string; children: React.ReactNode }) {
+  const [open, setOpen] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: PointerEvent) => {
+      const target = e.target as Element | null;
+      // Inside the list, or in a window a tool opened from it: stays open.
+      if (box.current?.contains(target) || target?.closest("[data-radix-popper-content-wrapper]")) return;
+      setOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    document.addEventListener("pointerdown", onDown, true);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown, true);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  return (
+    <div ref={box} className="relative shrink-0">
+      <Button
+        type="button"
+        variant={open ? "default" : "outline"}
+        size="sm"
+        className="h-9 rounded-full md:hidden"
+        aria-expanded={open}
+        aria-label={label}
+        onClick={() => setOpen((o) => !o)}
+      >
+        <LayoutGrid aria-hidden="true" />
+        {label}
+      </Button>
+      <div
+        role="group"
+        aria-label={label}
+        onClickCapture={(e) => {
+          const button = (e.target as Element).closest("button");
+          // A tool with its own window (the timer) keeps the list open under it.
+          if (button && !button.hasAttribute("aria-haspopup")) setTimeout(() => setOpen(false), 0);
+        }}
+        className={cn(
+          "flex items-center gap-1",
+          // Phones: a small list under the button, each tool with its name.
+          "max-md:absolute max-md:top-full max-md:left-0 max-md:z-30 max-md:mt-2 max-md:w-60 max-md:flex-col max-md:items-stretch max-md:gap-0.5 max-md:rounded-2xl max-md:border max-md:bg-popover max-md:p-1.5 max-md:shadow-xl",
+          "max-md:[&_button]:h-auto max-md:[&_button]:min-h-10 max-md:[&_button]:w-full max-md:[&_button]:justify-start max-md:[&_button]:gap-3 max-md:[&_button]:border-0 max-md:[&_button]:px-3 max-md:[&_button]:py-2 max-md:[&_button]:text-left max-md:[&_button]:whitespace-normal max-md:[&_.tool-label]:inline",
+          !open && "max-md:hidden",
+        )}
+      >
+        {children}
+      </div>
+    </div>
+  );
 }

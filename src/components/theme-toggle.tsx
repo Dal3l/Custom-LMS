@@ -21,12 +21,13 @@ const subscribe = (fn: () => void) => {
 };
 const isDark = () => document.documentElement.classList.contains("dark");
 
-/** The sun / moon button: switches between the light and the dark theme. */
-export function ThemeToggle({ className }: { className?: string }) {
-  const t = useTranslations("theme");
+/** Whether the dark theme is on, and a switch (the button and the account menu on phones). */
+export function useTheme() {
   const dark = useSyncExternalStore(subscribe, isDark, () => false);
+  return { dark, toggle: toggleTheme };
+}
 
-  function toggle() {
+function toggleTheme() {
     const next = !isDark();
     document.documentElement.classList.toggle("dark", next);
     try {
@@ -35,7 +36,12 @@ export function ThemeToggle({ className }: { className?: string }) {
       // not saved: works until the page is closed
     }
     listeners.forEach((fn) => fn());
-  }
+}
+
+/** The sun / moon button: switches between the light and the dark theme. */
+export function ThemeToggle({ className }: { className?: string }) {
+  const t = useTranslations("theme");
+  const { dark, toggle } = useTheme();
 
   return (
     <Button

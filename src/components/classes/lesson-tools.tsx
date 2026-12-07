@@ -32,6 +32,8 @@ export const ToolButton = forwardRef<
       {...props}
     >
       {children}
+      {/* Shown only inside the phone's tools menu (see ToolsMenu in the lesson player). */}
+      <span className="tool-label hidden">{label}</span>
     </Button>
   );
 });

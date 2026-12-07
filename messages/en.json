@@ -781,7 +781,8 @@
     "teacherTry": {
       "note": "You're doing the task on your screen — the student's answer doesn't change.",
       "back": "Student's answer"
-    }
+    },
+    "tools": "Tools"
   },
   "classes": {
     "title": "Classes",
