@@ -737,3 +737,79 @@ input, textarea, select, [data-slot="input"] {
     transform: none !important;
   }
 }
+
+/* New Year decorations (components/new-year): the garland, the gift and the sleigh. */
+.ny-wire {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='10'%3E%3Cpath d='M0 1 Q24 9 48 1' fill='none' stroke='%2364748b' stroke-opacity='.55' stroke-width='1.2'/%3E%3C/svg%3E") repeat-x 0 0 / 48px 10px;
+}
+.ny-bulb {
+  display: block;
+  pointer-events: auto;
+  cursor: pointer;
+  width: 7px;
+  height: 10px;
+  border-radius: 50% 50% 45% 45%;
+  background: color-mix(in oklch, var(--c) 30%, #9aa1b5);
+  transition: background 0.3s, box-shadow 0.3s;
+}
+.ny-bulb-on {
+  background: var(--c);
+  box-shadow: 0 0 6px 1px var(--c);
+  animation: ny-twinkle 2.4s ease-in-out infinite;
+}
+@keyframes ny-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+.ny-gift {
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.ny-gift:hover {
+  transform: rotate(-12deg) scale(1.15);
+}
+.ny-gift-flying {
+  animation: ny-toss 0.7s cubic-bezier(0.3, 0.6, 0.4, 1) forwards;
+}
+@keyframes ny-toss {
+  0% { transform: translate(0, 0) rotate(0); }
+  50% { transform: translate(calc(var(--dx) * 0.5), -34px) rotate(200deg); }
+  100% { transform: translate(var(--dx), 0) rotate(360deg) scale(0.4); opacity: 0; }
+}
+.ny-sleigh {
+  position: relative;
+  font-size: 22px;
+  line-height: 1;
+}
+.ny-sleigh-bump {
+  animation: ny-bump 0.4s ease-out;
+}
+@keyframes ny-bump {
+  30% { transform: translateY(-4px) rotate(-8deg); }
+  60% { transform: translateY(1px) rotate(4deg); }
+}
+.ny-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  min-width: 16px;
+  border-radius: 999px;
+  background: #ff5c86;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 16px;
+  text-align: center;
+  padding: 0 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ny-bulb-on,
+  .ny-sleigh-bump {
+    animation: none;
+  }
+  .ny-gift-flying {
+    animation-duration: 0.01s;
+  }
+}

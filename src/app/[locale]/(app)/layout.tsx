@@ -5,6 +5,7 @@ import { NavigationProgress } from "@/components/app-shell/navigation-progress";
 import { UserMenu } from "@/components/app-shell/user-menu";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { NewYearDecor } from "@/components/new-year/new-year-decor";
 import { NotificationBell } from "@/components/notifications/notification-bell";
 import { countUnreadNotifications } from "@/features/notifications/actions";
 import { AppSidebarProvider } from "@/components/app-shell/app-sidebar-provider";
@@ -55,6 +56,7 @@ export default async function AppLayout({ children, params }: LayoutProps<"/[loc
             <NotificationBell userId={profile.id} initialUnread={unread} />
             <UserMenu name={name} role={profile.role} isAdmin={profile.is_admin} pendingPayments={pendingPayments} />
           </div>
+          <NewYearDecor />
         </header>
         <div className="app-content mx-auto w-full max-w-5xl flex-1 p-4 sm:p-6">
           <AccessGate blocked={blocked} role={profile.role}>

@@ -1836,5 +1836,12 @@
     "search": "Find a verb",
     "count": "{count} of {total}",
     "nothing": "No such verb in the list."
+  },
+  "newYear": {
+    "lightsOn": "Turn the lights on",
+    "lightsOff": "Turn the lights off",
+    "toss": "Toss a gift into the sleigh",
+    "gifts": "{count, plural, =0 {Santa's sleigh: empty so far} one {# gift in the sleigh} other {# gifts in the sleigh}}",
+    "menu": "New Year decorations"
   }
 }
