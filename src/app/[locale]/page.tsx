@@ -34,7 +34,7 @@ export default async function LandingPage({ params }: PageProps<"/[locale]">) {
   const start = user ? { href: "/dashboard", label: t("openApp") } : { href: "/signup", label: t("cta") };
 
   return (
-    <div className="flex min-h-svh flex-col overflow-x-clip bg-[#fff8f2] text-[#1f2335]">
+    <div className="force-light flex min-h-svh flex-col overflow-x-clip bg-[#fff8f2] text-[#1f2335]">
       <header className="mx-auto flex w-full max-w-6xl items-center justify-between gap-3 px-4 py-4 sm:px-6">
         <Logo />
         <nav className="flex items-center gap-1 sm:gap-5">

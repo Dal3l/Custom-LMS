@@ -412,13 +412,13 @@ function NoteCard({ exercise, menu }: { exercise: StudentExercise; menu?: React.
       <section
         className={cn(
           "flex flex-col gap-2 rounded-2xl border p-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50",
-          hidden ? "border-dashed border-amber-300 bg-amber-50/40 dark:bg-amber-950/20" : "border-amber-300 bg-amber-50 dark:bg-amber-950/40",
+          hidden ? "border-dashed border-amber-300 bg-amber-50/40" : "border-amber-300 bg-amber-50",
         )}
         aria-label={exercise.title || t("note")}
       >
         <div className="flex items-center gap-2">
           <StickyNote className="size-4 shrink-0 text-amber-700" aria-hidden="true" />
-          <h3 className="flex-1 text-sm font-medium text-amber-900 dark:text-amber-200">{exercise.title || t("note")}</h3>
+          <h3 className="flex-1 text-sm font-medium text-amber-900">{exercise.title || t("note")}</h3>
           {hidden && (
             <span className="flex items-center gap-1 text-xs text-muted-foreground">
               <EyeOff className="size-3.5" aria-hidden="true" />

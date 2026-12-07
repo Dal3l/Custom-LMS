@@ -4,6 +4,7 @@ import { AppSidebar } from "@/components/app-shell/app-sidebar";
 import { NavigationProgress } from "@/components/app-shell/navigation-progress";
 import { UserMenu } from "@/components/app-shell/user-menu";
 import { LanguageSwitcher } from "@/components/language-switcher";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { NotificationBell } from "@/components/notifications/notification-bell";
 import { countUnreadNotifications } from "@/features/notifications/actions";
 import { SidebarInset, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
@@ -47,6 +48,7 @@ export default async function AppLayout({ children, params }: LayoutProps<"/[loc
           <div id="page-header-slot" className="flex min-w-0 flex-1 items-center gap-2" />
           <div className="ml-auto flex shrink-0 items-center gap-1">
             {teacherAccess && <AccessBadge access={teacherAccess} />}
+            <ThemeToggle />
             <LanguageSwitcher signedIn />
             <NotificationBell userId={profile.id} initialUnread={unread} />
             <UserMenu name={name} role={profile.role} isAdmin={profile.is_admin} pendingPayments={pendingPayments} />

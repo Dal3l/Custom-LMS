@@ -1812,5 +1812,9 @@
         "action": "Go to courses"
       }
     }
+  },
+  "theme": {
+    "toDark": "Dark theme",
+    "toLight": "Light theme"
   }
 }

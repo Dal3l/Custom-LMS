@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 // the teacher's view gets the right answers, so nothing here reaches students.
 
 /** A light green mark on the right option, item or group. */
-export const HINT_MARK = "border-emerald-400 bg-emerald-50 dark:bg-emerald-950/40";
+export const HINT_MARK = "border-emerald-400 bg-emerald-50";
 /** The same, for things that already have their own colours (a chosen option). */
 export const HINT_RING = "ring-2 ring-emerald-400 ring-offset-1";
 
