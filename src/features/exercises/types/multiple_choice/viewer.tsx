@@ -1,5 +1,6 @@
 "use client";
 
+import { PartTries } from "../../part-tries";
 import { Check, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
@@ -36,6 +37,7 @@ export function MultipleChoiceViewer({
         return (
           <li key={q.id} className="flex flex-col gap-2">
             <div className="flex items-start gap-2">
+              <PartTries part={q.id} className="mt-0.5" />
               {several && <span className="font-medium tabular-nums text-muted-foreground">{qi + 1}.</span>}
               <span className="flex-1 font-medium">{q.text}</span>
               {verdict === true && <Check className="size-5 shrink-0 text-emerald-600" aria-label={t("right")} />}

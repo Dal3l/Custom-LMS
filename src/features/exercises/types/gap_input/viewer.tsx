@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 import { MAX_ATTEMPTS } from "../../checking";
 import type { ExerciseViewerProps } from "../../client-types";
 import { verdictClass } from "../../result-styles";
+import { PartTries, useHasPartTries } from "../../part-tries";
 import { HintTip } from "../../teacher-hint";
 import type { GapInputAnswer, GapInputContent } from "./schema";
 
@@ -17,6 +18,8 @@ import type { GapInputAnswer, GapInputContent } from "./schema";
  */
 export function GapInputViewer({ content, answer, onAnswer, result, hint }: ExerciseViewerProps<GapInputContent, GapInputAnswer>) {
   const t = useTranslations("exercises.gaps");
+  // The teacher sees the tries on the left of each gap (PartTries), not this counter.
+  const forTeacher = useHasPartTries();
   const values = answer?.values ?? {};
   const attempts = answer?.attempts ?? {};
 
@@ -36,6 +39,7 @@ export function GapInputViewer({ content, answer, onAnswer, result, hint }: Exer
         const value = shown ?? values[part.id] ?? "";
         return (
           <span key={part.id} className="mx-0.5 inline-flex items-center gap-1 align-baseline">
+            <PartTries part={part.id} />
             <HintTip text={hint?.values[part.id]}>
             <input
               type="text"
@@ -56,7 +60,7 @@ export function GapInputViewer({ content, answer, onAnswer, result, hint }: Exer
               )}
             />
             </HintTip>
-            {tries.length > 0 && !right && (
+            {tries.length > 0 && !right && !forTeacher && (
               <Popover>
                 <PopoverTrigger asChild>
                   <button

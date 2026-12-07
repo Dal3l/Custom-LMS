@@ -80,19 +80,19 @@ test.describe("tries", () => {
     await expect(sp.getByRole("radio", { name: "Paris" })).toBeChecked();
     await expect(sp.getByText(/Правильный ответ показан после 3 попыток/)).toBeVisible();
 
-    // The teacher sees the three tries.
+    // The teacher sees a mark to the left of the question; a click shows the three tries.
     await login(page, teacher.email!, teacher.password!);
     await page.goto(lessonUrl);
-    const tries = page.getByRole("region", { name: "Ошибки ученика" });
-    await expect(tries).toContainText("Capital of France?");
-    await expect(tries).toContainText("London");
-    await expect(tries).toContainText("Rome");
-    await expect(tries).toContainText("Madrid");
+    await page.waitForLoadState("networkidle");
+    await page.getByRole("button", { name: "Ученик ошибся 3 раза — посмотреть" }).click();
+    const tries = page.getByRole("dialog");
+    await expect(tries).toContainText("Ответы ученика до этого");
+    for (const w of ["London", "Rome", "Madrid"]) await expect(tries).toContainText(w);
     await expect(tries).toContainText("ответ показан после 3 попыток");
     if (testInfo.project.name === "desktop") await page.screenshot({ path: testInfo.outputPath("teacher-tries.png") });
+    await page.keyboard.press("Escape");
 
     // The teacher does the task on their own screen: the student's answer stays.
-    await page.waitForLoadState("networkidle"); // the page is ready to react to clicks
     await page.getByRole("radio", { name: "Rome" }).click();
     const note = page.getByText("Вы выполняете задание у себя — у ученика ничего не меняется.");
     await expect(note).toBeVisible();

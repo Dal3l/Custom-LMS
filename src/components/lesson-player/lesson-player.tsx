@@ -24,6 +24,7 @@ import type { StudentExercise, StudentSection } from "@/features/lessons/queries
 import { exerciseNumbers } from "@/features/lessons/sections";
 import { cn } from "@/lib/utils";
 import { describeTries } from "@/features/exercises/describe-part";
+import { PartTriesContext } from "@/features/exercises/part-tries";
 
 /**
  * A lesson as the student sees it: one section at a time, answers checked on the
@@ -504,6 +505,18 @@ function ReviewExercise({
   const right = verdicts.filter((v) => v === true).length - (studentResult?.revealedParts?.length ?? 0);
   const content = exercise.content as Record<string, unknown>;
   const canTry = isAutoChecked(exercise.type);
+  // The student's wrong tries per part: marks to the left of each part (not while the teacher tries it).
+  const t2 = useTranslations("player.tries");
+  const studentTries = useMemo(
+    () =>
+      Object.fromEntries(
+        describeTries(exercise.type, exercise.content, saved?.answer, { yes: t2("yes"), no: t2("no") }).map((r) => [
+          r.part,
+          { tries: r.tries, revealed: r.revealed },
+        ]),
+      ),
+    [exercise.type, exercise.content, saved?.answer, t2],
+  );
 
   function onTry(next: unknown) {
     // The viewer keeps its key: it isn't rebuilt while the teacher types.
@@ -540,7 +553,7 @@ function ReviewExercise({
         </div>
         {meta?.group !== "material" && <AttachmentViewer value={content.attachment as Attachment | null | undefined} />}
         {ui && (
-          <div>
+          <PartTriesContext.Provider value={draft ? null : studentTries}>
             <ui.Viewer
               // Viewers keep their own copy of the answer: remount when the student's changes.
               key={draft ? draft.key : viewerKey}
@@ -551,7 +564,7 @@ function ReviewExercise({
               hint={hint}
               onAnswer={canTry ? (next) => onTry(next) : undefined}
             />
-          </div>
+          </PartTriesContext.Provider>
         )}
         {draft && (
           <div className="flex flex-wrap items-center gap-2 rounded-xl border border-dashed border-primary/40 bg-primary/5 p-2 text-sm" role="status">
@@ -572,37 +585,9 @@ function ReviewExercise({
             </Button>
           </div>
         )}
-        {saved && <TriesSummary type={exercise.type} content={exercise.content} answer={saved.answer} />}
         {extra}
       </Card>
     </li>
-  );
-}
-
-/** The teacher's view: the student's wrong tries per part, and where the answer was shown. */
-function TriesSummary({ type, content, answer }: { type: string; content: unknown; answer: unknown }) {
-  const t = useTranslations("player.tries");
-  const rows = describeTries(type, content, answer, { yes: t("yes"), no: t("no") });
-  if (!rows.length) return null;
-  return (
-    <section className="rounded-xl bg-muted/60 p-3 text-sm" aria-label={t("title")}>
-      <h4 className="mb-1.5 font-semibold">{t("title")}</h4>
-      <ul className="flex flex-col gap-1">
-        {rows.map((r) => (
-          <li key={r.part} className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-            <span className="text-muted-foreground">
-              {"gap" in r.label ? t("gap", { n: r.label.gap }) : "task" in r.label ? t("task", { n: r.label.task }) : r.label.text}:
-            </span>
-            {r.tries.map((x, i) => (
-              <span key={i} className="rounded-md bg-red-50 px-1.5 text-red-800 line-through decoration-red-400/70">
-                {x}
-              </span>
-            ))}
-            {r.revealed && <span className="text-xs text-muted-foreground">{t("revealed")}</span>}
-          </li>
-        ))}
-      </ul>
-    </section>
   );
 }
 
