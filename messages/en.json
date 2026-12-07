@@ -1816,5 +1816,12 @@
   "theme": {
     "toDark": "Dark theme",
     "toLight": "Light theme"
+  },
+  "irregularVerbs": {
+    "title": "Irregular verbs",
+    "close": "Close",
+    "search": "Find a verb",
+    "count": "{count} of {total}",
+    "nothing": "No such verb in the list."
   }
 }

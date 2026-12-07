@@ -51,6 +51,7 @@ import type { SentHomework } from "@/features/homework/queries";
 import { GroupOverview } from "./group-overview";
 import { BoardDialog, BoardTool, HintsTool, TimerTool, ToolButton, useHintsOn } from "./lesson-tools";
 import { DictionaryTool, WordAdderProvider } from "@/components/vocabulary/dictionary-tool";
+import { IrregularVerbsTool } from "@/components/vocabulary/irregular-verbs";
 import { LiveStudentsBar } from "./live-students-bar";
 
 type CommonProps = {
@@ -327,6 +328,7 @@ export function TeacherClassLesson({
                 )}
                 {inClass && <TimerTool endsAt={props.timerEndsAt} teacher={{ classId, lessonId }} />}
                 <DictionaryTool />
+                {props.language === "en" && <IrregularVerbsTool />}
               </>
             }
             stickyTop={wide ? undefined : studentsBar(false)}
@@ -533,6 +535,7 @@ export function StudentClassLesson({
             <BoardTool open={boardOpen} onOpen={() => setBoardOpen(true)} />
             <TimerTool endsAt={props.timerEndsAt} />
             <DictionaryTool />
+                {props.language === "en" && <IrregularVerbsTool />}
           </>
         }
       />
