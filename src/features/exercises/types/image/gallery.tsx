@@ -21,7 +21,6 @@ export function ImageGallery({ images, alt }: { images: Item[]; alt: string }) {
   const touchX = useRef<number | null>(null);
   const count = images.length;
   const go = (next: number) => setIndex(((next % count) + count) % count);
-  const current = images[index]!;
 
   return (
     <div
@@ -36,7 +35,7 @@ export function ImageGallery({ images, alt }: { images: Item[]; alt: string }) {
       }}
     >
       <div
-        className="relative flex aspect-[4/3] max-h-[70vh] w-full items-center justify-center overflow-hidden rounded-xl border bg-muted/40 select-none"
+        className="relative flex aspect-[4/3] max-h-[70vh] w-full items-center justify-center overflow-hidden touch-manipulation rounded-xl border bg-muted/40 select-none"
         onTouchStart={(e) => (touchX.current = e.touches[0]?.clientX ?? null)}
         onTouchEnd={(e) => {
           const start = touchX.current;
@@ -46,17 +45,27 @@ export function ImageGallery({ images, alt }: { images: Item[]; alt: string }) {
           go(end < start ? index + 1 : index - 1);
         }}
       >
-        <Image
-          key={current.path}
-          src={mediaUrl(current.path)}
-          alt={`${alt} — ${t("imageOf", { n: index + 1, total: count })}`}
-          width={current.width ?? 1200}
-          height={current.height ?? 800}
-          sizes="(min-width: 1024px) 50rem, 100vw"
-          unoptimized
-          draggable={false}
-          className="max-h-full w-auto max-w-full object-contain"
-        />
+        {/* Every picture stays mounted and stacked; flipping only changes which
+            one is visible, so it is instant and nothing re-downloads. */}
+        {images.map((img, i) => (
+          <Image
+            key={img.path}
+            src={mediaUrl(img.path)}
+            alt={i === index ? `${alt} — ${t("imageOf", { n: i + 1, total: count })}` : ""}
+            aria-hidden={i === index ? undefined : true}
+            width={img.width ?? 1200}
+            height={img.height ?? 800}
+            sizes="(min-width: 1024px) 50rem, 100vw"
+            unoptimized
+            loading="eager"
+            fetchPriority={i === index ? "high" : "low"}
+            draggable={false}
+            className={cn(
+              "absolute inset-0 size-full object-contain transition-opacity duration-150",
+              i === index ? "opacity-100" : "pointer-events-none opacity-0",
+            )}
+          />
+        ))}
         <Button
           type="button"
           variant="secondary"

@@ -67,7 +67,8 @@ export type StudentLesson = {
  * The lesson as a student sees it. Deliberately does NOT select exercise_keys:
  * correct answers never leave the server; answers are checked by gradeExercise() (POST /api/check).
  */
-export async function getStudentLesson(lessonId: string, part: SectionKind = "lesson"): Promise<StudentLesson | null> {
+/** `part`: the class part, the homework part, or "all" (class part first, then homework). */
+export async function getStudentLesson(lessonId: string, part: SectionKind | "all" = "lesson"): Promise<StudentLesson | null> {
   const supabase = await createClient();
   const { data } = await supabase
     .from("lessons")
@@ -85,8 +86,8 @@ export async function getStudentLesson(lessonId: string, part: SectionKind = "le
     lesson: { id: data.id, title: data.title, is_test: data.is_test },
     // One part of the lesson: what is done in class, or the homework.
     sections: [...data.sections]
-      .filter((s) => s.kind === part)
-      .sort(byPosition)
+      .filter((s) => part === "all" || s.kind === part)
+      .sort((a, b) => (a.kind === b.kind ? byPosition(a, b) : a.kind === "lesson" ? -1 : 1))
       .map((s) => ({
         id: s.id,
         title: s.title,

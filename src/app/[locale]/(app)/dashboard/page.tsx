@@ -2,6 +2,7 @@ import { BookA, CalendarDays, ClipboardCheck, ClipboardList, Video } from "lucid
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
 import { ChatRows, Empty, LessonRows, Section, whenFormatter } from "@/components/dashboard/dashboard-parts";
 import { HomeworkStatusBadge } from "@/components/homework/status-badge";
+import { Coachmark } from "@/components/onboarding/coachmark";
 import { OnboardingCard } from "@/components/onboarding/onboarding-card";
 import { Button } from "@/components/ui/button";
 import { studentDashboard, teacherDashboard } from "@/features/dashboard/queries";
@@ -78,8 +79,9 @@ async function TeacherHome({ profile, timeZone }: { profile: ProfileWithRole; ti
 }
 
 async function StudentHome({ profile, timeZone }: { profile: ProfileWithRole; timeZone: string }) {
-  const [t, format, when, data] = await Promise.all([
+  const [t, tt, format, when, data] = await Promise.all([
     getTranslations("dashboard"),
+    getTranslations("tour"),
     getFormatter(),
     whenFormatter(timeZone),
     studentDashboard(profile),
@@ -101,7 +103,9 @@ async function StudentHome({ profile, timeZone }: { profile: ProfileWithRole; ti
             </p>
             <div className="flex flex-wrap gap-2">
               <Button asChild variant="outline" size="sm">
-                <Link href={next.href}>{t("openClass")}</Link>
+                <Link href={next.href} data-tour="open-class">
+                  {t("openClass")}
+                </Link>
               </Button>
               {next.callUrl && (
                 <Button asChild variant="outline" size="sm">
@@ -120,9 +124,10 @@ async function StudentHome({ profile, timeZone }: { profile: ProfileWithRole; ti
           <Empty>{t("homeworkDone")}</Empty>
         ) : (
           <ul className="flex flex-col gap-1">
-            {data.homework.slice(0, SHOW).map((h) => (
+            {data.homework.slice(0, SHOW).map((h, i) => (
               <li key={h.id}>
                 <Link
+                  data-tour={i === 0 ? "first-homework" : undefined}
                   href={`/classes/${h.classId}/lessons/${h.lessonId}?tab=homework`}
                   className="flex items-center gap-3 rounded-xl p-2 transition-colors hover:bg-accent"
                 >
@@ -180,6 +185,12 @@ async function StudentHome({ profile, timeZone }: { profile: ProfileWithRole; ti
         )}
       </Section>
       <ChatRows chats={data.chats} />
+      {/* First steps: the homework to do, else the class with its lessons. */}
+      {data.homework.length > 0 ? (
+        <Coachmark id="first-homework" userId={profile.id} targets={["first-homework"]} text={tt("homework")} />
+      ) : (
+        next && <Coachmark id="open-class" userId={profile.id} targets={["open-class"]} text={tt("openClass")} />
+      )}
     </div>
   );
 }

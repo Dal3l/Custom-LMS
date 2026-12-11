@@ -5,6 +5,7 @@ import { ClassHeader } from "@/components/classes/class-header";
 import { ClassLessonsList } from "@/components/classes/class-lessons-list";
 import { LessonPicker } from "@/components/classes/lesson-picker";
 import { InvitePanel } from "@/components/classes/invite-panel";
+import { Coachmark } from "@/components/onboarding/coachmark";
 import { RegisterStudentDialog } from "@/components/classes/register-student-dialog";
 import { ClassChat } from "@/components/chat/class-chat";
 import { ClassSettings } from "@/components/classes/class-settings";
@@ -32,9 +33,10 @@ export default async function ClassPage({ params, searchParams }: PageProps<"/[l
   setRequestLocale(locale);
   const profile = await requireProfile(locale);
   if (!idSchema.safeParse(classId).success) notFound();
-  const [t, tl, cls, classLessons] = await Promise.all([
+  const [t, tl, tt, cls, classLessons] = await Promise.all([
     getTranslations("classes"),
     getTranslations("classLessons"),
+    getTranslations("tour"),
     getClassPage(classId, profile),
     listClassLessons(classId),
   ]);
@@ -67,7 +69,10 @@ export default async function ClassPage({ params, searchParams }: PageProps<"/[l
             <LessonPicker classId={cls.id} label={tl("openLesson")} />
           </div>
         )}
-        <ClassLessonsList classId={cls.id} lessons={classLessons} />
+        <div data-tour="class-lessons">
+          <ClassLessonsList classId={cls.id} lessons={classLessons} />
+        </div>
+        {!cls.isTeacher && <Coachmark id="class-lessons" userId={profile.id} targets={["class-lessons"]} text={tt("classLessons")} />}
       </div>
     );
 
@@ -94,8 +99,16 @@ export default async function ClassPage({ params, searchParams }: PageProps<"/[l
                 </Link>
               </Button>
             )}
-            <LessonPicker classId={cls.id} label={tl("openLesson")} size={current ? "default" : "lg"} />
+            <span data-tour="open-lesson" className="inline-flex">
+              <LessonPicker classId={cls.id} label={tl("openLesson")} size={current ? "default" : "lg"} />
+            </span>
           </div>
+          {/* First steps: add a student, then open the first lesson. */}
+          {cls.students.length === 0 ? (
+            <Coachmark id="add-student" userId={profile.id} targets={["add-student"]} text={tt("addStudent")} />
+          ) : (
+            classLessons.length === 0 && <Coachmark id="open-lesson" userId={profile.id} targets={["open-lesson"]} text={tt("openLesson")} />
+          )}
         <Tabs defaultValue={tab === "homework" || tab === "settings" || tab === "chat" ? tab : "students"} className="gap-4">
           <TabsList>
             <TabsTrigger value="students">

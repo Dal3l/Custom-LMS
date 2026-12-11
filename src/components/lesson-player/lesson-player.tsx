@@ -177,7 +177,7 @@ export function LessonPlayer({
     <AnswerPlaceContext.Provider value={answerPlace}>
     {/* Wide screens: tools on the left, sections on the right, both always in view. */}
     <div className="xl:grid xl:grid-cols-[3rem_minmax(0,1fr)_12rem] xl:items-start xl:gap-6">
-      <aside className="hidden xl:sticky xl:top-20 xl:flex xl:flex-col xl:items-center xl:gap-2" aria-label={t("toolsLabel")}>
+      <aside className="hidden xl:sticky xl:top-20 xl:flex xl:flex-col xl:items-center xl:gap-2" aria-label={t("toolsLabel")} data-tour="lesson-tools">
         {tools}
       </aside>
     <div className="flex min-w-0 flex-col gap-5">
@@ -798,6 +798,7 @@ function ToolsMenu({ label, children }: { label: string; children: React.ReactNo
         variant={open ? "default" : "outline"}
         size="sm"
         className="h-9 rounded-full md:hidden"
+        data-tour="tools-menu"
         aria-expanded={open}
         aria-label={label}
         onClick={() => setOpen((o) => !o)}
@@ -808,10 +809,12 @@ function ToolsMenu({ label, children }: { label: string; children: React.ReactNo
       <div
         role="group"
         aria-label={label}
+        data-tour="lesson-tools"
         onClickCapture={(e) => {
           const button = (e.target as Element).closest("button");
-          // A tool with its own window (the timer) keeps the list open under it.
-          if (button && !button.hasAttribute("aria-haspopup")) setTimeout(() => setOpen(false), 0);
+          // A tool with its own window (the timer) keeps the list open under it,
+          // and so do the listening's buttons (several taps in a row).
+          if (button && !button.hasAttribute("aria-haspopup") && !button.closest("[data-keep-open]")) setTimeout(() => setOpen(false), 0);
         }}
         className={cn(
           "flex items-center gap-1",

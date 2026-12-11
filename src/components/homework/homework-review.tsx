@@ -37,7 +37,8 @@ export async function HomeworkReview({
     getTranslations("homework"),
     getTranslations("homework.review"),
     getFormatter(),
-    getStudentLesson(review.lessonId, "homework"),
+    // Homework may hold exercises of both parts of the lesson.
+    getStudentLesson(review.lessonId, "all"),
   ]);
 
   const ids = new Set(review.exerciseIds);
