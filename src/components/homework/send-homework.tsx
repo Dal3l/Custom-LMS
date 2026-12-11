@@ -1,6 +1,6 @@
 "use client";
 
-import { CircleCheck, ClipboardCheck, ClipboardList, Loader2, Send, Trash2 } from "lucide-react";
+import { CircleCheck, ClipboardCheck, ClipboardList, ListChecks, Loader2, Send, Trash2 } from "lucide-react";
 import { useFormatter, useTranslations } from "next-intl";
 import { useState, useTransition } from "react";
 import { toast } from "sonner";
@@ -50,6 +50,29 @@ export function HomeworkPick({
         <Checkbox checked={checked} onCheckedChange={(v) => onChange(v === true)} />
         {t("pick")}
       </Label>
+    </span>
+  );
+}
+
+/**
+ * Next to a lesson exercise's "…" menu: "To homework" once the teacher picked it
+ * there, or "Sent" once students got it.
+ */
+export function HomeworkMark({ picked, sentTo, students }: { picked: boolean; sentTo: number; students: number }) {
+  const t = useTranslations("homework");
+  if (picked) {
+    return (
+      <span className="flex shrink-0 items-center gap-1 rounded-full bg-violet-100 px-2 py-0.5 text-xs text-violet-800 dark:bg-violet-950 dark:text-violet-200">
+        <ClipboardList className="size-3.5" aria-hidden="true" />
+        {t("pick")}
+      </span>
+    );
+  }
+  if (sentTo === 0) return null;
+  return (
+    <span className="flex shrink-0 items-center gap-1 text-xs text-emerald-700" title={t("sentToHomework")}>
+      <CircleCheck className="size-3.5" aria-hidden="true" />
+      <span className="max-sm:sr-only">{sentTo >= students ? t("sentAll") : t("sentSome", { done: sentTo, total: students })}</span>
     </span>
   );
 }
@@ -105,9 +128,9 @@ export function HomeworkFooter({
 }
 
 /**
- * Sending homework: the exercises the teacher ticked in the Homework sections,
- * to whom (groups), an optional due date. Also what was already sent from this
- * lesson and how many handed it in.
+ * Sending homework: the exercises the teacher ticked (in the Homework sections
+ * or, from the "…" menu, in the lesson itself), or all of them at once; to whom,
+ * an optional due date. Also what was already sent and how many handed it in.
  */
 export function SendHomeworkDialog({
   open,
@@ -115,7 +138,9 @@ export function SendHomeworkDialog({
   classId,
   lessonId,
   chosen,
-  hasHomework,
+  lessonIds,
+  homeworkIds,
+  onPickAll,
   builderHref,
   students,
   sent,
@@ -127,8 +152,11 @@ export function SendHomeworkDialog({
   lessonId: string;
   /** ticked exercises, in the lesson's order */
   chosen: string[];
-  /** the lesson has a Homework part */
-  hasHomework: boolean;
+  /** the exercises of the lesson itself and of its Homework part */
+  lessonIds: string[];
+  homeworkIds: string[];
+  /** "All exercises": ticks these */
+  onPickAll: (ids: string[]) => void;
   builderHref: string | null;
   students: ClassStudent[];
   sent: SentHomework[];
@@ -183,51 +211,71 @@ export function SendHomeworkDialog({
       <DialogContent className="max-h-[90svh] overflow-y-auto sm:max-w-md">
         <DialogHeader>
           <DialogTitle>{t("sendTitle")}</DialogTitle>
-          <DialogDescription>{hasHomework ? t("sendHint") : t("noHomeworkPart")}</DialogDescription>
+          <DialogDescription>{t("sendHintAny")}</DialogDescription>
         </DialogHeader>
-        {!hasHomework ? (
-          builderHref && (
-            <Button asChild variant="outline" className="w-fit">
-              <Link href={builderHref}>{t("openBuilder")}</Link>
-            </Button>
-          )
-        ) : (
-          <div className="flex flex-col gap-4">
-            <p className="rounded-lg bg-muted px-3 py-2 text-sm">
-              {chosen.length ? t("chosenCount", { count: chosen.length }) : t("chooseFirst")}
-            </p>
-            {(students.length > 1 || received.length > 0) && (
-              <section className="flex flex-col gap-2" aria-label={t("to")}>
-                <h3 className="text-sm font-medium">{t("to")}</h3>
-                {students.map((s) => (
-                  <Label key={s.id} className="flex items-center gap-2 font-normal">
-                    <Checkbox
-                      checked={to.has(s.id)}
-                      onCheckedChange={(v) => {
-                        const next = new Set(to);
-                        if (v === true) next.add(s.id);
-                        else next.delete(s.id);
-                        setTo(next);
-                      }}
-                    />
-                    {s.fullName || t("noName")}
-                    {received.includes(s.id) && <span className="text-xs text-muted-foreground">· {t("alreadyGot")}</span>}
-                  </Label>
-                ))}
-              </section>
+        <div className="flex flex-col gap-4">
+          <p className="rounded-lg bg-muted px-3 py-2 text-sm">
+            {chosen.length ? t("chosenCount", { count: chosen.length }) : t("chooseFirstAny")}
+          </p>
+          {/* Quick choice: everything of the lesson, or of its Homework part. */}
+          <div className="flex flex-wrap gap-2">
+            {lessonIds.length > 0 && (
+              <Button type="button" variant="outline" size="sm" onClick={() => onPickAll(lessonIds)}>
+                <ListChecks aria-hidden="true" />
+                {t("pickAllLesson", { count: lessonIds.length })}
+              </Button>
             )}
-            <div className="flex flex-col gap-1.5">
-              <Label htmlFor="homework-due">{t("due")}</Label>
-              <Input id="homework-due" type="datetime-local" value={due} onChange={(e) => setDue(e.target.value)} />
-              <p className="text-xs text-muted-foreground">{t("dueHint")}</p>
-            </div>
-            {students.length === 0 && <p className="text-sm text-muted-foreground">{t("noStudents")}</p>}
-            <Button onClick={send} disabled={pending || chosen.length === 0 || to.size === 0 || students.length === 0}>
-              {pending ? <Loader2 className="animate-spin" aria-hidden="true" /> : <Send aria-hidden="true" />}
-              {t("send", { count: chosen.length })}
-            </Button>
+            {homeworkIds.length > 0 && (
+              <Button type="button" variant="outline" size="sm" onClick={() => onPickAll(homeworkIds)}>
+                <ListChecks aria-hidden="true" />
+                {t("pickAllHomework", { count: homeworkIds.length })}
+              </Button>
+            )}
+            {chosen.length > 0 && (
+              <Button type="button" variant="ghost" size="sm" onClick={() => onPickAll([])}>
+                {t("pickNone")}
+              </Button>
+            )}
           </div>
-        )}
+          {(students.length > 1 || received.length > 0) && (
+            <section className="flex flex-col gap-2" aria-label={t("to")}>
+              <h3 className="text-sm font-medium">{t("to")}</h3>
+              {students.map((s) => (
+                <Label key={s.id} className="flex items-center gap-2 font-normal">
+                  <Checkbox
+                    checked={to.has(s.id)}
+                    onCheckedChange={(v) => {
+                      const next = new Set(to);
+                      if (v === true) next.add(s.id);
+                      else next.delete(s.id);
+                      setTo(next);
+                    }}
+                  />
+                  {s.fullName || t("noName")}
+                  {received.includes(s.id) && <span className="text-xs text-muted-foreground">· {t("alreadyGot")}</span>}
+                </Label>
+              ))}
+            </section>
+          )}
+          <div className="flex flex-col gap-1.5">
+            <Label htmlFor="homework-due">{t("due")}</Label>
+            <Input id="homework-due" type="datetime-local" value={due} onChange={(e) => setDue(e.target.value)} />
+            <p className="text-xs text-muted-foreground">{t("dueHint")}</p>
+          </div>
+          {students.length === 0 && <p className="text-sm text-muted-foreground">{t("noStudents")}</p>}
+          <Button onClick={send} disabled={pending || chosen.length === 0 || to.size === 0 || students.length === 0}>
+            {pending ? <Loader2 className="animate-spin" aria-hidden="true" /> : <Send aria-hidden="true" />}
+            {t("send", { count: chosen.length })}
+          </Button>
+          {homeworkIds.length === 0 && builderHref && (
+            <p className="text-xs text-muted-foreground">
+              {t("noHomeworkPartShort")}{" "}
+              <Link href={builderHref} className="underline underline-offset-2">
+                {t("openBuilder")}
+              </Link>
+            </p>
+          )}
+        </div>
 
         {sent.length > 0 && (
           <section className="flex flex-col gap-2" aria-label={t("alreadySent")}>

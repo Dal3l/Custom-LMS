@@ -254,7 +254,8 @@ export default async function ClassLessonPage({
             classId={classId}
             userId={profile.id}
             language={lesson.course.language}
-            sections={homeworkPart?.sections ?? []}
+            // Homework may also hold exercises from the lesson itself.
+            sections={[...lesson.sections, ...(homeworkPart?.sections ?? [])]}
             homeworks={myHomeworks}
           />
         </WordAdderProvider>

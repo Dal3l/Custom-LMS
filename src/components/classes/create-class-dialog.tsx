@@ -18,7 +18,7 @@ export function CreateClassDialog({ size = "default" }: { size?: "default" | "lg
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <Button size={size}>
+        <Button size={size} data-tour="create-class">
           <Plus aria-hidden="true" />
           {t("newClass")}
         </Button>

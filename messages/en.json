@@ -493,7 +493,12 @@
       "hint": "Paste a YouTube or Vimeo link. The video can be “unlisted”."
     },
     "audio": {
-      "speed": "Playback speed"
+      "speed": "Playback speed",
+      "seek": "Rewind",
+      "back5": "Back 5 seconds",
+      "forward5": "Forward 5 seconds",
+      "play": "Play the audio",
+      "pause": "Pause"
     },
     "file": {
       "open": "Open",
@@ -1080,8 +1085,6 @@
     "lessonTab": "Lesson",
     "homeworkTab": "Homework",
     "sendTitle": "Send homework",
-    "sendHint": "The ticked exercises from this lesson's Homework go to your students.",
-    "noHomeworkPart": "This lesson has no homework yet. Add it in the lesson builder: the Homework tab.",
     "openBuilder": "Open the builder",
     "to": "To",
     "noName": "No name",
@@ -1114,7 +1117,6 @@
     "pick": "To homework",
     "partTitle": "Homework",
     "chosenCount": "{count, plural, one {# exercise chosen} other {# exercises chosen}}",
-    "chooseFirst": "First tick “To homework” on exercises in the Homework sections on the right.",
     "sendPicked": "Send homework · {count}",
     "teacherSubtitle": "Students' work from all classes: handed-in work waiting for a check comes first",
     "teacherEmptyText": "When you send homework to students, it will appear here.",
@@ -1158,7 +1160,16 @@
     "archiveEmptyText": "Homework moves here a week after it was reviewed.",
     "classEmptyText": "Send homework from a lesson — the students' work appears here, handed-in work to check first.",
     "toCheckCount": "{count, plural, one {# work to check} other {# works to check}}",
-    "answers": "Students' answers"
+    "answers": "Students' answers",
+    "unpick": "Remove from homework",
+    "sentToHomework": "Already sent as homework",
+    "sendHintAny": "Pick exercises: \"…\" → \"To homework\" on any lesson exercise, or the ticks in \"Homework\". Or choose them all at once.",
+    "chooseFirstAny": "Nothing chosen yet.",
+    "pickAllLesson": "All lesson exercises ({count})",
+    "pickAllHomework": "The whole homework part ({count})",
+    "pickNone": "Clear",
+    "noHomeworkPartShort": "You can add a separate \"Homework\" part in the lesson builder.",
+    "tourSend": "Homework is sent from here: choose all lesson exercises at once, or pick some in an exercise's \"…\" menu."
   },
   "notifications": {
     "title": "Notifications",
@@ -1845,5 +1856,16 @@
     "lightsOff": "Turn the lights off",
     "menu": "New Year decorations",
     "snow": "Click to make it snow"
+  },
+  "tour": {
+    "gotIt": "Got it",
+    "close": "Close the tip",
+    "createClass": "Press here to create your first class — a group, or one student for private lessons.",
+    "addStudent": "Press here to add a student. Or send them the invite link above — they will sign up themselves.",
+    "openLesson": "Your student is in the class! Press here to pick a course and open the first lesson.",
+    "classLessons": "These are your class lessons. Press a lesson to open it.",
+    "lessonTools": "Here are the lesson tools: board, timer, dictionary, audio rewind. Answers save by themselves — the teacher sees them at once.",
+    "homework": "Your teacher gave you homework! Press here to do it.",
+    "openClass": "Press here to open your class and its lessons."
   }
 }

@@ -40,7 +40,7 @@ export function RegisterStudentDialog({
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <Button variant="outline" disabled={disabled}>
+        <Button variant="outline" disabled={disabled} data-tour="add-student">
           <UserPlus aria-hidden="true" />
           {t("registerStudent")}
         </Button>

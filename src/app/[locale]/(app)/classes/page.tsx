@@ -2,6 +2,7 @@ import { Users } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ClassCard } from "@/components/classes/class-card";
 import { CreateClassDialog } from "@/components/classes/create-class-dialog";
+import { Coachmark } from "@/components/onboarding/coachmark";
 import { chatUnread } from "@/features/chat/actions";
 import { listClasses } from "@/features/classes/queries";
 import type { Locale } from "@/i18n/routing";
@@ -11,7 +12,7 @@ export default async function ClassesPage({ params }: PageProps<"/[locale]/class
   const { locale } = (await params) as { locale: Locale };
   setRequestLocale(locale);
   const profile = await requireProfile(locale);
-  const [t, classes, unread] = await Promise.all([getTranslations("classes"), listClasses(profile), chatUnread()]);
+  const [t, tt, classes, unread] = await Promise.all([getTranslations("classes"), getTranslations("tour"), listClasses(profile), chatUnread()]);
   const isTeacher = profile.role === "teacher";
 
   return (
@@ -34,6 +35,7 @@ export default async function ClassesPage({ params }: PageProps<"/[locale]/class
             <p className="text-muted-foreground">{isTeacher ? t("emptyText") : t("studentEmptyText")}</p>
           </div>
           {isTeacher && <CreateClassDialog size="lg" />}
+          {isTeacher && <Coachmark id="create-class" userId={profile.id} targets={["create-class"]} text={tt("createClass")} />}
         </div>
       ) : (
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

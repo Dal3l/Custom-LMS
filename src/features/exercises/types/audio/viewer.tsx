@@ -1,18 +1,22 @@
 "use client";
 
+import { RotateCcw, RotateCw } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import type { ExerciseViewerProps } from "../../client-types";
 import { Caption } from "../../caption-input";
 import { mediaUrl, type MediaFile } from "../../media";
+import { registerAudio, seekAudio } from "./active-audio";
 import { PLAYBACK_RATES, type AudioContent } from "./schema";
 
-/** Browser audio player (play, seek, volume) plus speed buttons. */
+/** Browser audio player (play, seek, volume) plus "−5 s / +5 s" and speed buttons. */
 export function AudioPlayer({ file }: { file: MediaFile }) {
   const t = useTranslations("exercises.audio");
   const audio = useRef<HTMLAudioElement>(null);
   const [rate, setRate] = useState<number>(1);
+  // Known to the lesson's tools, which can seek it from anywhere on the page.
+  useEffect(() => (audio.current ? registerAudio(audio.current) : undefined), []);
 
   function choose(next: number) {
     setRate(next);
@@ -31,7 +35,16 @@ export function AudioPlayer({ file }: { file: MediaFile }) {
         aria-label={file.name}
         onLoadedMetadata={(e) => (e.currentTarget.playbackRate = rate)}
       />
-      <div className="flex shrink-0 gap-1 self-end sm:self-auto" role="group" aria-label={t("speed")}>
+      <div className="flex shrink-0 items-center justify-between gap-1 sm:justify-end">
+      <div className="flex gap-1" role="group" aria-label={t("seek")}>
+        <Button type="button" size="sm" variant="ghost" aria-label={t("back5")} title={t("back5")} onClick={() => audio.current && seekAudio(audio.current, -1)}>
+          <RotateCcw aria-hidden="true" />5
+        </Button>
+        <Button type="button" size="sm" variant="ghost" aria-label={t("forward5")} title={t("forward5")} onClick={() => audio.current && seekAudio(audio.current, 1)}>
+          5<RotateCw aria-hidden="true" />
+        </Button>
+      </div>
+      <div className="flex gap-1" role="group" aria-label={t("speed")}>
         {PLAYBACK_RATES.map((r) => (
           <Button
             key={r}
@@ -45,6 +58,7 @@ export function AudioPlayer({ file }: { file: MediaFile }) {
             {r}×
           </Button>
         ))}
+      </div>
       </div>
     </div>
   );

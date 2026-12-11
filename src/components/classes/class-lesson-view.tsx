@@ -3,6 +3,9 @@
 import {
   Check,
   CircleCheck,
+  ClipboardList,
+  ClipboardPlus,
+  ClipboardX,
   CloudOff,
   Eye,
   EyeOff,
@@ -46,12 +49,14 @@ import { useStudentLive } from "@/features/live/student-live";
 import { useTeacherLive } from "@/features/live/teacher-live";
 import { useRouter } from "@/i18n/navigation";
 import { LessonPicker } from "./lesson-picker";
-import { HomeworkFooter, HomeworkPick, receivedBy, SendHomeworkDialog } from "@/components/homework/send-homework";
+import { HomeworkFooter, HomeworkMark, HomeworkPick, receivedBy, SendHomeworkDialog } from "@/components/homework/send-homework";
 import type { SentHomework } from "@/features/homework/queries";
 import { GroupOverview } from "./group-overview";
 import { BoardDialog, BoardTool, HintsTool, TimerTool, ToolButton, useHintsOn } from "./lesson-tools";
 import { DictionaryTool, WordAdderProvider } from "@/components/vocabulary/dictionary-tool";
 import { IrregularVerbsTool } from "@/components/vocabulary/irregular-verbs";
+import { ListeningTool } from "./listening-tool";
+import { Coachmark } from "@/components/onboarding/coachmark";
 import { LiveStudentsBar } from "./live-students-bar";
 
 type CommonProps = {
@@ -121,7 +126,15 @@ export function TeacherClassLesson({
   // The lesson's homework: shown as its own group of sections; ticked exercises are sent.
   const homeworkIds = homework.sections.flatMap((s) => s.exercises.map((e) => e.id));
   const homeworkSectionIds = new Set(homework.sections.map((s) => s.id));
+  // Exercises of the lesson itself can go to homework too (not notes: the teacher shows those).
+  const lessonExerciseIds = props.sections.flatMap((s) => s.exercises.filter((e) => e.type !== "note").map((e) => e.id));
   const [picked, setPicked] = useState<Set<string>>(new Set());
+  const togglePick = (exerciseId: string, on: boolean) => {
+    const next = new Set(picked);
+    if (on) next.add(exerciseId);
+    else next.delete(exerciseId);
+    setPicked(next);
+  };
   const [sending, setSending] = useState(false);
   const [focus, setFocus] = useState<{ sectionId: string; exerciseId: string; nonce: number } | null>(null);
 
@@ -331,8 +344,19 @@ export function TeacherClassLesson({
                   />
                 )}
                 {inClass && <TimerTool endsAt={props.timerEndsAt} teacher={{ classId, lessonId }} />}
+                {inClass && (
+                  <ToolButton label={th("sendTitle")} onClick={() => setSending(true)} data-tour="homework-tool">
+                    <ClipboardList aria-hidden="true" />
+                    {picked.size > 0 && (
+                      <span className="absolute -top-1.5 -right-1.5 min-w-5 rounded-full bg-violet-600 px-1 text-xs leading-5 text-white tabular-nums">
+                        {picked.size}
+                      </span>
+                    )}
+                  </ToolButton>
+                )}
                 <DictionaryTool />
                 {props.language === "en" && <IrregularVerbsTool />}
+                <ListeningTool />
               </>
             }
             stickyTop={wide ? undefined : studentsBar(false)}
@@ -364,12 +388,7 @@ export function TeacherClassLesson({
                     sentTo={receivedBy(homework.sent, exercise.id).size}
                     students={students.length}
                     checked={picked.has(exercise.id)}
-                    onChange={(on) => {
-                      const next = new Set(picked);
-                      if (on) next.add(exercise.id);
-                      else next.delete(exercise.id);
-                      setPicked(next);
-                    }}
+                    onChange={(on) => togglePick(exercise.id, on)}
                   />
                 );
               }
@@ -377,8 +396,10 @@ export function TeacherClassLesson({
               const checkable = isAutoChecked(exercise.type);
               const answerable = checkMode(exercise.type) !== null;
               const isRevealed = props.revealed.includes(exercise.id);
-              if (students.length === 0 && !checkable) return null;
+              const isPicked = picked.has(exercise.id);
               return (
+                <>
+                <HomeworkMark picked={isPicked} sentTo={receivedBy(homework.sent, exercise.id).size} students={students.length} />
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
                     <Button variant="ghost" size="icon-sm" className="-my-1 shrink-0" aria-label={tl("exerciseActions")} disabled={pending}>
@@ -386,6 +407,11 @@ export function TeacherClassLesson({
                     </Button>
                   </DropdownMenuTrigger>
                   <DropdownMenuContent align="end">
+                    {/* To homework: also exercises done in class, to do again at home. */}
+                    <DropdownMenuItem onSelect={() => togglePick(exercise.id, !isPicked)}>
+                      {isPicked ? <ClipboardX aria-hidden="true" /> : <ClipboardPlus aria-hidden="true" />}
+                      {isPicked ? th("unpick") : th("pick")}
+                    </DropdownMenuItem>
                     {students.length > 0 && (
                       <DropdownMenuItem onSelect={() => void showToStudents(sectionId, exercise.id)}>
                         <ScanEye aria-hidden="true" />
@@ -409,6 +435,7 @@ export function TeacherClassLesson({
                     )}
                   </DropdownMenuContent>
                 </DropdownMenu>
+                </>
               );
             }}
           />
@@ -416,14 +443,20 @@ export function TeacherClassLesson({
       </div>
       {wide && <SlotPortal id="lesson-students-slot">{studentsBar(true)}</SlotPortal>}
       <BoardDialog lessonId={lessonId} open={boardOpen} onOpenChange={setBoardOpen} />
+      {/* First steps: where homework is sent from (until the first one is sent). */}
+      {inClass && students.length > 0 && homework.sent.length === 0 && (
+        <Coachmark id="send-homework" userId={userId} targets={["homework-tool", "tools-menu"]} text={th("tourSend")} />
+      )}
       {inClass && (
         <SendHomeworkDialog
           open={sending}
           onOpenChange={setSending}
           classId={classId}
           lessonId={lessonId}
-          chosen={homeworkIds.filter((id) => picked.has(id))}
-          hasHomework={homeworkIds.length > 0}
+          chosen={[...lessonExerciseIds, ...homeworkIds].filter((id) => picked.has(id))}
+          lessonIds={lessonExerciseIds}
+          homeworkIds={homeworkIds}
+          onPickAll={(ids) => setPicked(new Set(ids))}
           builderHref={homework.builderHref}
           students={students}
           sent={homework.sent}
@@ -460,6 +493,7 @@ export function StudentClassLesson({
   const { classId, lessonId, userId } = props;
   const studentLive = useStudentLive();
   const tBoard = useTranslations("board");
+  const tTour = useTranslations("tour");
   const [done] = useSynced(props.doneSections);
   const [saved, setSaved] = useState(savedAnswers);
   const [resets, setResets] = useState<Record<string, number>>({});
@@ -539,11 +573,14 @@ export function StudentClassLesson({
             <BoardTool open={boardOpen} onOpen={() => setBoardOpen(true)} />
             <TimerTool endsAt={props.timerEndsAt} />
             <DictionaryTool />
-                {props.language === "en" && <IrregularVerbsTool />}
+            {props.language === "en" && <IrregularVerbsTool />}
+            <ListeningTool />
           </>
         }
       />
       <BoardDialog lessonId={lessonId} open={boardOpen} onOpenChange={setBoardOpen} />
+      {/* First visit: where the lesson's tools are. */}
+      <Coachmark id="lesson-tools" userId={userId} targets={["lesson-tools", "tools-menu"]} text={tTour("lessonTools")} />
     </BoardsProvider>
     </ClassMarksProvider>
     </WordAdderProvider>
