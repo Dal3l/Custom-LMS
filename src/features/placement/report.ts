@@ -25,12 +25,12 @@ export type PlacementReport = {
 /** The key of a lesson reference ("english-a2|6.1"). */
 export const refKey = (ref: LessonRef) => `${ref.course}|${ref.n}`;
 
-/** A level counts as passed with 60% right on the first try. */
-export const PASS = 0.6;
+/** A level counts as passed with half right on the first try (below it the test stops by itself). */
+export const PASS = 0.5;
 /** A topic is "known" with 2 of 3 right (and all answered). */
 export const KNOWN = 2 / 3;
-/** "+" when the next level already has 40% right. */
-export const PLUS = 0.4;
+/** "+" when the next level already has 30% right. */
+export const PLUS = 0.3;
 
 const levelIndex = (l: PlacementLevel) => LEVELS.indexOf(l);
 /** "6.1" → 6 * 100 + 1, for the course order. */
@@ -88,4 +88,44 @@ export function placementReport(items: ItemOutcome[]): PlacementReport {
     .sort((a, b) => levelIndex(a.level) - levelIndex(b.level) || a.right / a.total - b.right / b.total);
 
   return { levels, level, plus, start, gaps, answered: items.filter((i) => i.right !== null).length };
+}
+
+/** One part of the test as the student does it: its section and the first-try outcomes of its questions. */
+export type PartOutcomes = { sectionId: string; items: ItemOutcome[] };
+
+export type PlacementProgress = {
+  /** the parts the student sees (done ones and the current one); the rest are locked */
+  open: string[];
+  /** the part to do now (null when the test is over) */
+  current: { sectionId: string; answered: number; total: number } | null;
+  /** the test is over: every part done, or a part with less than half right */
+  finished: boolean;
+  /** the approximate level so far (null = not yet A1) */
+  level: PlacementLevel | null;
+  plus: boolean;
+};
+
+/**
+ * The test step by step: the next part opens only when every question of the
+ * current one is answered and at least half are right on the first try;
+ * otherwise the test ends there.
+ */
+export function placementProgress(parts: PartOutcomes[]): PlacementProgress {
+  const open: string[] = [];
+  let current: PlacementProgress["current"] = null;
+  let finished = true;
+  for (const part of parts) {
+    open.push(part.sectionId);
+    const total = part.items.length;
+    const answered = part.items.filter((i) => i.right !== null).length;
+    if (answered < total) {
+      current = { sectionId: part.sectionId, answered, total };
+      finished = false;
+      break;
+    }
+    const right = part.items.filter((i) => i.right === true).length;
+    if (total === 0 || right / total < PASS) break;
+  }
+  const report = placementReport(parts.flatMap((p) => p.items));
+  return { open, current, finished, level: report.level, plus: report.plus };
 }

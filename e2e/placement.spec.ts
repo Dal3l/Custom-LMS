@@ -102,4 +102,57 @@ test.describe("placement test", () => {
     // Part results: B1 started, all wrong.
     await expect(report.getByText(/^0 из \d+ · 0%$/)).toBeVisible();
   });
+  test("at home the parts open one by one and the test stops below half", async ({ browser }, testInfo) => {
+    const db = admin();
+    const stamp = `${Date.now()}-${testInfo.project.name}-home`;
+    const pupil = await createTempStudent(stamp, "Тест Дома");
+    const { data: users } = await db.auth.admin.listUsers({ perPage: 1000 });
+    const teacherId = users.users.find((u) => u.email === teacher.email)!.id;
+    const { data: mod } = await db.from("modules").select("id, lessons(id)").eq("course_id", PLACEMENT_COURSE).single();
+    const lessonId = mod!.lessons[0]!.id;
+    const { data: cls } = await db.from("classes").insert({ teacher_id: teacherId, name: `E2E уровень дома ${stamp}` }).select("id").single();
+    cleanup.classes.push(cls!.id);
+    await db.from("class_members").insert({ class_id: cls!.id, student_id: pupil.id });
+    await db.from("class_lessons").insert({ class_id: cls!.id, lesson_id: lessonId });
+    const { data: sections } = await db
+      .from("sections")
+      .select("title, exercises(id, type, title, content, position, exercise_keys(answer_key))")
+      .eq("lesson_id", lessonId);
+    // The whole test as homework.
+    const all = sections!.flatMap((s) => s.exercises);
+    const { data: hw } = await db.from("homeworks").insert({ class_id: cls!.id, lesson_id: lessonId }).select("id").single();
+    await db.from("homework_exercises").insert(all.map((e, position) => ({ homework_id: hw!.id, exercise_id: e.id, position })));
+    await db.from("homework_students").insert({ homework_id: hw!.id, student_id: pupil.id });
+    const answerPart = async (n: number, right: boolean) => {
+      const s = sections!.find((x) => x.title.startsWith(`Part ${n}`))!;
+      const rows = s.exercises.flatMap((e) => {
+        const key = (e.exercise_keys as unknown as { answer_key: Key } | null)?.answer_key;
+        if (!key || !["gap_select", "multiple_choice", "true_false"].includes(e.type)) return [];
+        return [{ homework_id: hw!.id, exercise_id: e.id, student_id: pupil.id, answer: answerFor(e.type, e.content as Content, key, right) }];
+      });
+      expect((await db.from("homework_answers").insert(rows)).error).toBeNull();
+    };
+
+    const sp = await (await browser.newContext(testInfo.project.use)).newPage();
+    await login(sp, pupil.email, pupil.password);
+    await sp.goto(`/ru/classes/${cls!.id}/lessons/${lessonId}?tab=homework`);
+    const gate = sp.getByTestId("placement-gate");
+    await expect(gate).toContainText("Part 1 · A1");
+    await expect(gate).toContainText("Отвечено 0 из");
+    // Part 2 is not even sent to the student yet.
+    await expect(sp.getByText("Task 16. Choose the correct option.")).toHaveCount(0);
+
+    // Part 1 all right → "Next part" opens part 2.
+    await answerPart(1, true);
+    await gate.getByRole("button", { name: "Следующая часть" }).click();
+    await expect(gate).toContainText("Part 2 · A2");
+    await expect(sp.getByRole("button", { name: /Part 2 · A2/ }).filter({ visible: true }).first()).toBeVisible();
+
+    // Part 2 all wrong → the test ends with level A1; part 3 never opens.
+    await answerPart(2, false);
+    await gate.getByRole("button", { name: "Следующая часть" }).click();
+    await expect(gate).toContainText("Тест завершён");
+    await expect(gate).toContainText("Ваш примерный уровень: A1");
+    await expect(sp.getByRole("button", { name: /Part 3 · B1/ })).toHaveCount(0);
+  });
 });

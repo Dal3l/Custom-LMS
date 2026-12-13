@@ -6,7 +6,7 @@ import { course as b2 } from "../content/english-b2/course";
 import { course as c1 } from "../content/english-c1/course";
 import { TAGGED } from "../content/english-placement/test";
 import { LEVELS, TOPICS, topicByKey } from "../content/english-placement/topics";
-import { placementReport, type ItemOutcome } from "@/features/placement/report";
+import { placementProgress, placementReport, type ItemOutcome } from "@/features/placement/report";
 import { placementMap, exerciseFingerprint, itemOutcomes } from "@/features/placement/map";
 
 // Every question of the test, answered right (true), wrong (false) or not at all (null) by level.
@@ -120,5 +120,42 @@ describe("placement report", () => {
     expect(r.level).toBe("C1");
     expect(r.start).toBeNull();
     expect(r.gaps).toEqual([]);
+  });
+});
+
+describe("placement test step by step", () => {
+  const part = (id: string, level: string, right: number, wrong: number, empty = 0) => ({
+    sectionId: id,
+    items: [
+      ...Array.from({ length: right }, () => ({ topic: `${level}-be`, right: true })),
+      ...Array.from({ length: wrong }, () => ({ topic: `${level}-be`, right: false })),
+      ...Array.from({ length: empty }, () => ({ topic: `${level}-be`, right: null })),
+    ],
+  });
+
+  it("shows only the first part until all of it is answered", () => {
+    const p = placementProgress([part("p1", "a1", 10, 0, 5), part("p2", "a2", 0, 0, 15)]);
+    expect(p.open).toEqual(["p1"]);
+    expect(p.current).toEqual({ sectionId: "p1", answered: 10, total: 15 });
+    expect(p.finished).toBe(false);
+  });
+
+  it("opens the next part with half or more right", () => {
+    const p = placementProgress([part("p1", "a1", 8, 7), part("p2", "a2", 0, 0, 15)]);
+    expect(p.open).toEqual(["p1", "p2"]);
+    expect(p.current?.sectionId).toBe("p2");
+  });
+
+  it("ends the test when a part has less than half right", () => {
+    const p = placementProgress([part("p1", "a1", 12, 3), part("p2", "a2", 5, 10), part("p3", "b1", 0, 0, 15)]);
+    expect(p.open).toEqual(["p1", "p2"]);
+    expect(p.finished).toBe(true);
+    expect(p.current).toBeNull();
+  });
+
+  it("ends after the last part", () => {
+    const p = placementProgress([part("p1", "a1", 15, 0), part("p2", "a2", 15, 0)]);
+    expect(p.finished).toBe(true);
+    expect(p.open).toEqual(["p1", "p2"]);
   });
 });

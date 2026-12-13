@@ -1946,6 +1946,19 @@
       "limit": "The AI requests for this month are used up.",
       "busy": "The AI is busy right now. Try again in a minute.",
       "failed": "The AI didn't answer. Please try again."
-    }
+    },
+    "gate": {
+      "part": "Current part",
+      "answered": "Answered: {done} of {total}",
+      "answerAll": "{count, plural, one {# question left to answer} other {# questions left to answer}}. Then press “Next part”.",
+      "ready": "All questions answered. With more than half right, the next part opens.",
+      "next": "Next part",
+      "finishedTitle": "Test complete! 🎉",
+      "level": "Your approximate level: {level}",
+      "belowA1": "Not A1 yet — we'll start from the very beginning, and that's fine!",
+      "finishedText": "Your teacher will look at the detailed report and choose your lessons.",
+      "finishedHomework": "Don't forget to press “Hand in”. Your teacher will look at the detailed report and choose your lessons."
+    },
+    "gapsFrom": "From English {level} — only these topics:"
   }
 }
