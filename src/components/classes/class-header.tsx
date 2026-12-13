@@ -54,7 +54,7 @@ export function ClassHeader({
   }
 
   return (
-    <header className="flex flex-col gap-3 sm:flex-row sm:items-center">
+    <header className="flex flex-wrap items-center gap-3">
       <div className="flex min-w-0 flex-1 items-center gap-3">
         <span className={cn("flex size-12 shrink-0 items-center justify-center rounded-2xl", tintFor(cls.id).icon)}>
           <Icon className="size-6" aria-hidden="true" />
@@ -67,8 +67,11 @@ export function ClassHeader({
           </div>
         </div>
       </div>
-      <div className="flex items-center gap-2">
+      {/* Phones: the call button wraps under the title; "…" stays at the title's end. */}
+      <div className="flex items-center gap-2 max-sm:order-last max-sm:w-full max-sm:empty:hidden">
         {cls.call_url && <CallButton url={cls.call_url} />}
+      </div>
+      <div className="flex items-center gap-2">
         {isTeacher && (
           <DropdownMenu>
             <DropdownMenuTrigger asChild>

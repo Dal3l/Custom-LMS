@@ -100,7 +100,7 @@ export default async function ClassPage({ params, searchParams }: PageProps<"/[l
               </Button>
             )}
             <span data-tour="open-lesson" className="inline-flex">
-              <LessonPicker classId={cls.id} label={tl("openLesson")} size={current ? "default" : "lg"} />
+              <LessonPicker classId={cls.id} label={tl("openLesson")} size={current ? "default" : "lg"} variant={current ? "outline" : undefined} />
             </span>
           </div>
           {/* First steps: add a student, then open the first lesson. */}

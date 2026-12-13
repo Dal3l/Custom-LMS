@@ -1,5 +1,6 @@
 import { BookOpen, Library } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Button } from "@/components/ui/button";
 import { CourseCard } from "@/components/courses/course-card";
 import { CreateCourseDialog } from "@/components/courses/create-course-dialog";
 import { sortedLanguages } from "@/features/courses/languages";
@@ -46,7 +47,7 @@ export default async function LibraryPage({ params, searchParams }: PageProps<"/
 }
 
 async function MyCourses({ teacherId, locale }: { teacherId: string; locale: Locale }) {
-  const [t, courses] = await Promise.all([getTranslations("courses"), listMyCourses(teacherId)]);
+  const [t, tl, courses] = await Promise.all([getTranslations("courses"), getTranslations("library"), listMyCourses(teacherId)]);
   const languages = sortedLanguages(locale);
   if (courses.length === 0) {
     return (
@@ -57,8 +58,17 @@ async function MyCourses({ teacherId, locale }: { teacherId: string; locale: Loc
         <div className="flex flex-col gap-1">
           <h2 className="font-medium">{t("emptyTitle")}</h2>
           <p className="text-muted-foreground">{t("emptyText")}</p>
+          <p className="text-muted-foreground">{tl("orReady")}</p>
         </div>
-        <CreateCourseDialog languages={languages} size="lg" />
+        <div className="flex flex-wrap justify-center gap-2">
+          <CreateCourseDialog languages={languages} size="lg" />
+          <Button asChild size="lg" variant="outline">
+            <Link href="/library?tab=ready">
+              <Library aria-hidden="true" />
+              {tl("seeReady")}
+            </Link>
+          </Button>
+        </div>
       </div>
     );
   }

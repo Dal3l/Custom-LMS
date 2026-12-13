@@ -237,7 +237,7 @@
     "noLessons": "No lessons in the schedule yet.",
     "openClass": "Open the class",
     "homework": "Homework",
-    "homeworkDone": "All homework handed in. Well done!",
+    "homeworkDone": "No homework right now. When your teacher sets some, it will be here.",
     "due": "due {date}",
     "words": "Words",
     "dictionary": "Dictionary",
@@ -919,7 +919,9 @@
     "mine": "My materials",
     "ready": "Ready-made courses",
     "mineSubtitle": "Your courses and lessons: create and edit them",
-    "tabs": "Library sections"
+    "tabs": "Library sections",
+    "orReady": "Or teach from the ready-made English A1–C1 courses — open them in a class right away.",
+    "seeReady": "Ready-made courses"
   },
   "classLessons": {
     "openLesson": "Open lesson",

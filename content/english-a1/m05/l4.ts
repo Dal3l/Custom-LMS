@@ -156,7 +156,7 @@ export default lesson("a1-5.4", "Practical: At a coffee shop", () => [
         { q: "Eat in or take away?", options: ["*eat in", "take away"] },
         { q: "How much?", options: ["*$10", "$12", "$7.50"] },
       ]),
-      video("Watch another slow coffee shop dialogue.", "HTM_jLz0gLE"),
+      video("Watch another slow coffee shop dialogue.", "SurfXQ_s6wU"),
     ],
     "Homework: Listening and video",
   ),
