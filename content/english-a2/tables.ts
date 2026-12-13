@@ -337,6 +337,21 @@ export const tables: GrammarTable[] = [
     ],
     note: "**don't have to** ≠ **mustn't**! · past: I **had to** get up early (not “musted”)",
   },
+  // 8.2 (School subjects)
+  {
+    name: "good-at",
+    title: "good at · interested in",
+    subtitle: "adjective + preposition + a noun or verb-ing",
+    color: "green",
+    columns: ["", "+ noun", "+ verb-ing"],
+    rows: [
+      ["**good at** 👍 · **bad at** 👎", "I'm **good at** maths.", "She's **bad at** drawing."],
+      ["**interested in** 🤓", "He's **interested in** history.", "I'm **interested in** learning Korean."],
+      ["**afraid of** 😨", "I was **afraid of** tests.", "I'm **afraid of** speaking in public."],
+      ["**bored with** 🥱", "We're **bored with** this book.", "I'm **bored with** doing the same exercises."],
+    ],
+    note: "After a preposition — **verb-ing**: good at **drawing** ✅ (not good at draw ❌) · **❓ What are you good at?**",
+  },
   // 8.2
   {
     name: "should",
@@ -518,6 +533,36 @@ export const tables: GrammarTable[] = [
       ["We'**ll go** to the beach", "**if** it's sunny. (if at the end — no comma)"],
     ],
     note: "**not** “If it will rain” ❌ — after **if** use the **present**: If it **rains** ✅",
+  },
+  // 12.2 (Zero conditional)
+  {
+    name: "zero-conditional",
+    title: "If you heat ice, it melts",
+    subtitle: "Zero Conditional: always true — facts, science, habits",
+    color: "teal",
+    columns: ["if / when + Present Simple", "Present Simple"],
+    rows: [
+      ["**If** you **heat** ice,", "it **melts**. 🧊"],
+      ["**If** you **mix** blue and yellow,", "you **get** green. 🎨"],
+      ["**When** I **drink** coffee at night,", "I **can't** sleep. ☕ (a habit)"],
+      ["**If** water **reaches** 100 °C,", "it **boils**. ♨️"],
+      ["**If** you'**re** tired,", "**take** a break! (advice — an imperative)"],
+    ],
+    note: "Here **if** = **when** = every time ✅ · Both parts in the **present** — no will!",
+  },
+  {
+    name: "zero-vs-first",
+    title: "Zero or First?",
+    subtitle: "always true — or one real situation in the future",
+    color: "blue",
+    columns: ["", "Form", "Example"],
+    rows: [
+      ["**0** 🔁 always / every time", "If + present, **present**", "If it **rains**, the roads **get** wet."],
+      ["**1** 🔮 one situation in the future", "If + present, **will**", "If it **rains** tomorrow, we**'ll stay** at home."],
+      ["**0** 🔁 a general habit", "If I'm late, I **take** a taxi.", "(every time I'm late)"],
+      ["**1** 🔮 this time", "If I'm late tonight, I**'ll take** a taxi.", "(only tonight)"],
+    ],
+    note: "Words like **tomorrow, tonight, next week, this time** → usually **first** · **always, usually, every time** → **zero**",
   },
   // 12.2
   {
