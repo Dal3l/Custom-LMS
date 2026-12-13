@@ -27,6 +27,7 @@ import type { ClassStudent } from "@/features/classes/queries";
 import type { VocabularySummary } from "@/features/trainer/progress";
 import { Link } from "@/i18n/navigation";
 import { initials } from "@/lib/initials";
+import { tintFor } from "@/lib/tint";
 
 export function StudentsList({
   classId,
@@ -61,7 +62,7 @@ export function StudentsList({
         {students.map((s) => (
           <li key={s.id} className="flex items-center gap-3 p-3">
             <Avatar className="size-10">
-              <AvatarFallback>{initials(s.fullName)}</AvatarFallback>
+              <AvatarFallback className={tintFor(s.id).icon}>{initials(s.fullName)}</AvatarFallback>
             </Avatar>
             <Link href={`/classes/${classId}/students/${s.id}`} className="flex min-w-0 flex-1 flex-col rounded-lg hover:underline-offset-2">
               <span className="truncate font-medium hover:underline">{s.fullName || t("noName")}</span>

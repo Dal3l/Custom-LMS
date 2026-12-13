@@ -33,6 +33,7 @@ import {
   resetExerciseAnswers,
   setClassLessonFinished,
   setExerciseRevealed,
+  setExerciseHidden,
   setNoteShown,
   setSectionFinished,
 } from "@/features/classes/lesson-actions";
@@ -56,6 +57,7 @@ import { BoardDialog, BoardTool, HintsTool, TimerTool, ToolButton, useHintsOn } 
 import { DictionaryTool, WordAdderProvider } from "@/components/vocabulary/dictionary-tool";
 import { IrregularVerbsTool } from "@/components/vocabulary/irregular-verbs";
 import { ListeningTool } from "./listening-tool";
+import { InkProvider, InkTool } from "@/components/lesson-player/ink-layer";
 import { Coachmark } from "@/components/onboarding/coachmark";
 import { LiveStudentsBar } from "./live-students-bar";
 
@@ -72,6 +74,10 @@ type CommonProps = {
   timerEndsAt: string | null;
   solutions: Record<string, Solution>;
   marks: ClassMark[];
+  /** the teacher's drawings, by exercise */
+  ink: Record<string, unknown>;
+  /** exercises the teacher hid from the students */
+  hidden: string[];
   userId: string;
   /** opened in the class before (false: the teacher is only looking at it) */
   inClass: boolean;
@@ -208,6 +214,22 @@ export function TeacherClassLesson({
     });
   }
 
+  // Hidden from the students: changes here at once, then on the server.
+  const [hidden, setHidden] = useSynced(props.hidden);
+  function hide(exerciseId: string, value: boolean) {
+    setHidden(value ? [...hidden, exerciseId] : hidden.filter((id) => id !== exerciseId));
+    startTransition(async () => {
+      const result = await setExerciseHidden(classId, lessonId, exerciseId, value);
+      if (result.ok) {
+        setHidden(result.data);
+        toast.success(value ? tl("exerciseHidden") : tl("exerciseShown"));
+      } else {
+        setHidden(props.hidden);
+        toast.error(t(`errors.${result.error}`));
+      }
+    });
+  }
+
   function reset(exerciseId: string) {
     startTransition(async () => {
       const result = await resetExerciseAnswers(classId, lessonId, exerciseId);
@@ -296,6 +318,7 @@ export function TeacherClassLesson({
       onTrainForAll={inClass && students.length > 0 ? live.openTrainerForAll : undefined}
     >
     <ClassMarksProvider classId={classId} userId={userId} otherUserId={viewing} isTeacher initial={props.marks}>
+    <InkProvider classId={classId} isTeacher={inClass} initial={props.ink}>
     <BoardsProvider classId={classId} userId={userId} isTeacher otherUserId={viewing} bringHere={inClass && students.length > 0 ? live.sendBoardView : undefined}>
       <div className="flex flex-col gap-4">
 
@@ -343,6 +366,7 @@ export function TeacherClassLesson({
                     }}
                   />
                 )}
+                {inClass && <InkTool />}
                 {inClass && <TimerTool endsAt={props.timerEndsAt} teacher={{ classId, lessonId }} />}
                 {inClass && (
                   <ToolButton label={th("sendTitle")} onClick={() => setSending(true)} data-tour="homework-tool">
@@ -397,8 +421,15 @@ export function TeacherClassLesson({
               const answerable = checkMode(exercise.type) !== null;
               const isRevealed = props.revealed.includes(exercise.id);
               const isPicked = picked.has(exercise.id);
+              const isHidden = hidden.includes(exercise.id);
               return (
                 <>
+                {isHidden && (
+                  <span className="flex shrink-0 items-center gap-1 rounded-full bg-muted px-2 py-0.5 text-xs text-muted-foreground">
+                    <EyeOff className="size-3.5" aria-hidden="true" />
+                    {tl("hiddenFromStudents")}
+                  </span>
+                )}
                 <HomeworkMark picked={isPicked} sentTo={receivedBy(homework.sent, exercise.id).size} students={students.length} />
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
@@ -407,6 +438,11 @@ export function TeacherClassLesson({
                     </Button>
                   </DropdownMenuTrigger>
                   <DropdownMenuContent align="end">
+                    {/* Hidden: the students don't see it in this lesson until it is shown again. */}
+                    <DropdownMenuItem onSelect={() => hide(exercise.id, !isHidden)}>
+                      {isHidden ? <Eye aria-hidden="true" /> : <EyeOff aria-hidden="true" />}
+                      {isHidden ? tl("showExercise") : tl("hideExercise")}
+                    </DropdownMenuItem>
                     {/* To homework: also exercises done in class, to do again at home. */}
                     <DropdownMenuItem onSelect={() => togglePick(exercise.id, !isPicked)}>
                       {isPicked ? <ClipboardX aria-hidden="true" /> : <ClipboardPlus aria-hidden="true" />}
@@ -467,6 +503,7 @@ export function TeacherClassLesson({
         />
       )}
     </BoardsProvider>
+    </InkProvider>
     </ClassMarksProvider>
     </WordAdderProvider>
   );
@@ -555,6 +592,7 @@ export function StudentClassLesson({
       trainer={{ open: trainerOpen, onOpenChange: setTrainerOpen }}
     >
     <ClassMarksProvider classId={classId} userId={userId} otherUserId={teacherId} isTeacher={false} initial={props.marks}>
+    <InkProvider classId={classId} isTeacher={false} initial={props.ink}>
     <BoardsProvider classId={classId} userId={userId} isTeacher={false} otherUserId={teacherId} incomingView={incomingView}>
       {studentLive?.status === "offline" && <StudentOffline />}
       <LessonPlayer
@@ -582,6 +620,7 @@ export function StudentClassLesson({
       {/* First visit: where the lesson's tools are. */}
       <Coachmark id="lesson-tools" userId={userId} targets={["lesson-tools", "tools-menu"]} text={tTour("lessonTools")} />
     </BoardsProvider>
+    </InkProvider>
     </ClassMarksProvider>
     </WordAdderProvider>
   );

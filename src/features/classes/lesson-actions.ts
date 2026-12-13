@@ -221,14 +221,30 @@ async function teacherExercise(classId: string, lessonId: string, exerciseId: st
   const [row, exercise] = await Promise.all([
     ctx.supabase
       .from("class_lessons")
-      .select("revealed")
+      .select("revealed, hidden")
       .eq("class_id", ids.data.classId)
       .eq("lesson_id", ids.data.lessonId)
       .maybeSingle(),
     ctx.supabase.from("exercises").select("id").eq("id", ids.data.exerciseId).eq("lesson_id", ids.data.lessonId).maybeSingle(),
   ]);
   if (!row.data || !exercise.data) return null;
-  return { ...ctx, ids: ids.data, revealed: row.data.revealed };
+  return { ...ctx, ids: ids.data, revealed: row.data.revealed, hidden: row.data.hidden };
+}
+
+/** Hide an exercise from the students of the class in this lesson (or show it again). */
+export async function setExerciseHidden(classId: string, lessonId: string, exerciseId: string, hidden: boolean): Promise<Result<string[]>> {
+  const ctx = await teacherExercise(classId, lessonId, exerciseId);
+  if (!ctx) return { ok: false, error: "forbidden" };
+  const next = toggleDoneSection(ctx.hidden, ctx.ids.exerciseId, hidden);
+  const { error } = await ctx.supabase
+    .from("class_lessons")
+    .update({ hidden: next })
+    .eq("class_id", ctx.ids.classId)
+    .eq("lesson_id", ctx.ids.lessonId);
+  if (error) return { ok: false, error: "generic" };
+  // Students' pages reload on the change and leave the exercise out.
+  refresh(ctx.ids.classId);
+  return { ok: true, data: next };
 }
 
 /** "Show the right answers" (or hide them again) for one exercise in the class. */

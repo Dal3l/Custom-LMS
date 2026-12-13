@@ -1011,7 +1011,12 @@
     "hintsOn": "Answer hints: on (only you see them)",
     "hintsOff": "Answer hints: off",
     "previousStudents": "Earlier students",
-    "moreStudents": "More students"
+    "moreStudents": "More students",
+    "hideExercise": "Hide from students",
+    "showExercise": "Unhide for students",
+    "hiddenFromStudents": "Hidden from students",
+    "exerciseHidden": "The exercise is hidden from students",
+    "exerciseShown": "Students see the exercise again"
   },
   "board": {
     "lessonBoard": "Lesson whiteboard",
@@ -1867,5 +1872,28 @@
     "lessonTools": "Here are the lesson tools: board, timer, dictionary, audio rewind. Answers save by themselves — the teacher sees them at once.",
     "homework": "Your teacher gave you homework! Press here to do it.",
     "openClass": "Press here to open your class and its lessons."
+  },
+  "ink": {
+    "draw": "Draw on exercises",
+    "toolbar": "Drawing",
+    "pen": "Pen",
+    "marker": "Marker",
+    "eraser": "Eraser (removes a whole line)",
+    "color": "Colour",
+    "width": "Thickness",
+    "widths": {
+      "0": "Thin line",
+      "1": "Medium line",
+      "2": "Thick line"
+    },
+    "colors": {
+      "e11d48": "Red",
+      "2563eb": "Blue",
+      "16a34a": "Green",
+      "111827": "Black",
+      "f59e0b": "Yellow"
+    },
+    "clear": "Erase all",
+    "done": "Done"
   }
 }

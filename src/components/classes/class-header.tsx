@@ -22,6 +22,8 @@ import type { ClassRow } from "@/features/classes/queries";
 import { useRouter } from "@/i18n/navigation";
 import { CallButton } from "./call-button";
 import { ClassFormFields } from "./class-form-fields";
+import { cn } from "@/lib/utils";
+import { tintFor } from "@/lib/tint";
 
 export function ClassHeader({
   cls,
@@ -54,7 +56,7 @@ export function ClassHeader({
   return (
     <header className="flex flex-col gap-3 sm:flex-row sm:items-center">
       <div className="flex min-w-0 flex-1 items-center gap-3">
-        <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-accent text-primary">
+        <span className={cn("flex size-12 shrink-0 items-center justify-center rounded-2xl", tintFor(cls.id).icon)}>
           <Icon className="size-6" aria-hidden="true" />
         </span>
         <div className="flex min-w-0 flex-col gap-1">

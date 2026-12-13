@@ -25,6 +25,7 @@ import type { MyClass, MyStudent } from "@/features/students/queries";
 import { Link, useRouter } from "@/i18n/navigation";
 import { initials } from "@/lib/initials";
 import { ClassPicker } from "./class-picker";
+import { tintFor } from "@/lib/tint";
 
 /**
  * The Students page: everyone the teacher teaches, with their classes; "Add a
@@ -103,7 +104,7 @@ export function StudentsDirectory({
           {shown.map((s) => (
             <li key={s.id} className="flex items-center gap-3 p-3">
               <Avatar className="size-10">
-                <AvatarFallback>{initials(s.fullName)}</AvatarFallback>
+                <AvatarFallback className={tintFor(s.id).icon}>{initials(s.fullName)}</AvatarFallback>
               </Avatar>
               <div className="flex min-w-0 flex-1 flex-col gap-1">
                 <span className="truncate font-medium">{s.fullName || t("noName")}</span>
