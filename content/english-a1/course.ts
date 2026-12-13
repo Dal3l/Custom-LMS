@@ -13,6 +13,7 @@ import l31 from "./m03/l1";
 import l32 from "./m03/l2";
 import l33 from "./m03/l3";
 import l34 from "./m03/l4";
+import l35 from "./m03/l5";
 import l41 from "./m04/l1";
 import l42 from "./m04/l2";
 import l43 from "./m04/l3";
@@ -41,6 +42,7 @@ import l101 from "./m10/l1";
 import l102 from "./m10/l2";
 import l103 from "./m10/l3";
 import l104 from "./m10/l4";
+import l10body from "./m10/l-body";
 import l111 from "./m11/l1";
 import l112 from "./m11/l2";
 import l113 from "./m11/l3";
@@ -57,18 +59,18 @@ export const course: CourseFile = {
   level: "A1",
   cover: "cover.png",
   description:
-    "English from zero for teens (12+) and adults: modern topics — social media, generations, AI, streaming, apps. 12 modules × 4 lessons, 60 minutes each + homework.",
+    "English from zero for teens (12+) and adults: modern topics — social media, generations, AI, streaming, apps. 12 modules × 4–5 lessons, 60 minutes each + homework.",
   modules: [
     { title: "Hello, world!", lessons: [l11, l12, l13, l14] },
     { title: "My stuff", lessons: [l21, l22, l23, l24] },
-    { title: "People in my life", lessons: [l31, l32, l33, l34] },
+    { title: "People in my life", lessons: [l31, l32, l33, l34, l35] },
     { title: "My space", lessons: [l41, l42, l43, l44] },
     { title: "Day by day", lessons: [l51, l52, l53, l54] },
     { title: "Habits", lessons: [l61, l62, l63, l64] },
     { title: "Skills and tech", lessons: [l71, l72, l73, l74] },
     { title: "Likes", lessons: [l81, l82, l83, l84] },
     { title: "My city", lessons: [l91, l92, l93, l94] },
-    { title: "Right now", lessons: [l101, l102, l103, l104] },
+    { title: "Right now", lessons: [l101, l102, l103, l10body, l104] },
     { title: "Food and money", lessons: [l111, l112, l113, l114] },
     { title: "Back in the day", lessons: [l121, l122, l123, l124] },
   ],

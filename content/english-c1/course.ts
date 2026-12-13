@@ -50,6 +50,7 @@ import l121 from "./m12/l1";
 import l122 from "./m12/l2";
 import l123 from "./m12/l3";
 import l124 from "./m12/l4";
+import l12wf from "./m12/l-wf";
 
 export const course: CourseFile = {
   id: "13794922-8171-4daa-a64a-00dab942e840",
@@ -73,6 +74,6 @@ export const course: CourseFile = {
     { title: "Language and communication", lessons: [l91, l92, l93, l94] },
     { title: "Power and influence", lessons: [l101, l102, l103, l104] },
     { title: "A global world", lessons: [l111, l112, l113, l114] },
-    { title: "Looking forward", lessons: [l121, l122, l123, l124] },
+    { title: "Looking forward", lessons: [l121, l122, l12wf, l123, l124] },
   ],
 };

@@ -233,6 +233,48 @@ export const tables: GrammarTable[] = [
     ],
     note: "Days always start with a **capital letter**: Monday, not monday.",
   },
+  // 3.5
+  {
+    name: "months",
+    title: "The months of the year",
+    subtitle: "always with a Capital letter",
+    color: "orange",
+    columns: ["❄️ Winter", "🌷 Spring", "☀️ Summer", "🍂 Fall (UK autumn)"],
+    rows: [
+      ["**December** (Dec)", "**March** (Mar)", "**June** (Jun)", "**September** (Sep)"],
+      ["**January** (Jan)", "**April** (Apr)", "**July** (Jul)", "**October** (Oct)"],
+      ["**February** (Feb)", "**May**", "**August** (Aug)", "**November** (Nov)"],
+    ],
+    note: "**in** + month: **in** May · **in** + season: **in** (the) winter",
+  },
+  {
+    name: "ordinals",
+    title: "First, second, third…",
+    subtitle: "ordinal numbers — for dates and floors",
+    color: "violet",
+    columns: ["1–5", "6–10", "11–20", "21–31"],
+    rows: [
+      ["1st **first**", "6th sixth", "11th eleventh", "21st twenty-**first**"],
+      ["2nd **second**", "7th seventh", "12th **twelfth**", "22nd twenty-**second**"],
+      ["3rd **third**", "8th **eighth**", "13th thirteenth", "23rd twenty-**third**"],
+      ["4th fourth", "9th **ninth**", "15th fifteenth", "30th **thirtieth**"],
+      ["5th **fifth**", "10th tenth", "20th **twentieth**", "31st thirty-**first**"],
+    ],
+    note: "Most numbers: + **th** (sixth, tenth). Learn the **bold** ones — they are different!",
+  },
+  {
+    name: "dates",
+    title: "How to say the date",
+    color: "blue",
+    columns: ["", "🇺🇸 American English", "🇬🇧 British English"],
+    rows: [
+      ["✍️ write", "May 5 · 5/5/2026 = **month / day**", "5 May · 5/5/2026 = **day / month**"],
+      ["🗣️ say", "May **fifth**", "the **fifth** of May"],
+      ["❓ ask", "**When's** your birthday?", "It's **on** May 5th. / It's **on** the 5th of May."],
+      ["📅 years", "2026 = twenty twenty-six", "2005 = two thousand (and) five"],
+    ],
+    note: "**on** + date: **on** March 22nd · **in** + month / year: **in** March, **in** 2026 · 06/07 = June 7 🇺🇸 but 6 July 🇬🇧!",
+  },
   // 4.1
   {
     name: "there-is",
@@ -553,6 +595,35 @@ export const tables: GrammarTable[] = [
       ["Example", "I usually **wear** jeans.", "Today I**'m wearing** a dress."],
       ["Example", "She **plays** tennis on Sunday.", "Look! She**'s playing** tennis now."],
     ],
+  },
+  // 10.4 (My body)
+  {
+    name: "body-plurals",
+    title: "One… two…",
+    subtitle: "body words: most add -s, some are different",
+    color: "teal",
+    columns: ["one", "two / many", ""],
+    rows: [
+      ["an eye · an ear · a hand", "eye**s** · ear**s** · hand**s**", "+ s ✅"],
+      ["a **foot**", "two **feet**", "⚠️ different!"],
+      ["a **tooth**", "**teeth**", "⚠️ different!"],
+      ["(no plural)", "**hair**", "She has long **hair**. (not hairs)"],
+    ],
+    note: "**my** / **your** / **his** / **her** + body: Touch **your** nose! · **His** arm hurts.",
+  },
+  {
+    name: "whats-wrong",
+    title: "What's wrong?",
+    subtitle: "say what hurts",
+    color: "pink",
+    columns: ["", "Example"],
+    rows: [
+      ["❓ ask", "**What's wrong?** · **Are you OK?**"],
+      ["🤕 my … hurts", "My head **hurts**. · My feet **hurt**."],
+      ["🤒 I have a …ache", "I have a **headache** / a **stomachache** / a **toothache**."],
+      ["💬 answer", "**Oh no! Feel better!** · Sit down. · Drink some water."],
+    ],
+    note: "one thing → **hurts** (my leg hurts) · two or more → **hurt** (my legs hurt)",
   },
   // 11.1
   {

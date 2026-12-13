@@ -61,10 +61,12 @@ async function main() {
   // 0) Pictures: "asset:" files become storage paths (in the owner's folder).
   const uploads = new Map<string, Upload>();
   const root = path.resolve(`content/${name}`);
-  for (const m of course.modules) {
-    m.lessons = m.lessons.map((l) => {
+  for (const [mi, m] of course.modules.entries()) {
+    m.lessons = m.lessons.map((l, li) => {
       const r = resolveAssets(l, { owner, root });
-      r.uploads.forEach((u) => uploads.set(u.storagePath, u));
+      // --only: just the files of the chosen lessons (the rest are already uploaded).
+      const n = `${mi + (course.firstModule ?? 1)}.${li + 1}`;
+      if (!only || only.has(n)) r.uploads.forEach((u) => uploads.set(u.storagePath, u));
       return r.lesson;
     });
   }
