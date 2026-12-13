@@ -11,6 +11,7 @@ import { MyHomeworkView } from "@/components/homework/my-homework";
 import { WordAdderProvider } from "@/components/vocabulary/dictionary-tool";
 import { Badge } from "@/components/ui/badge";
 import { getClassLessonState, listClassInk, listClassMarks } from "@/features/classes/lesson-queries";
+import { isPlacementLesson } from "@/features/placement/map";
 import { getClassPage } from "@/features/classes/queries";
 import { idSchema } from "@/features/classes/schemas";
 import { getClassLessonAnswers, getMyClassAnswers } from "@/features/lessons/answers";
@@ -247,6 +248,7 @@ export default async function ClassLessonPage({
           students={cls.students}
           hints={hints}
           initialAnswers={savedAnswers as Awaited<ReturnType<typeof getClassLessonAnswers>>}
+          placement={isPlacementLesson(lesson.sections.flatMap((s) => s.exercises))}
           homework={{
             sections: homeworkPart?.sections ?? [],
             sent: sentHomeworks,

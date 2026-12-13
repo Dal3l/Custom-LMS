@@ -87,6 +87,8 @@ export const SPEAKERS: Record<string, string> = {
   Agent: "Brian",
   Timur: "Will",
   Tim: "Charlie",
+  Speaker: "Matilda",
+  Lecturer: "Laura",
   "Speaker 1": "Matilda",
   "Speaker 2": "Charlie",
   "Speaker 3": "Lily",
