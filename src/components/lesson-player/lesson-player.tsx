@@ -25,6 +25,7 @@ import { exerciseNumbers } from "@/features/lessons/sections";
 import { cn } from "@/lib/utils";
 import { describeTries } from "@/features/exercises/describe-part";
 import { PartTriesContext } from "@/features/exercises/part-tries";
+import { InkLayer } from "./ink-layer";
 
 /**
  * A lesson as the student sees it: one section at a time, answers checked on the
@@ -389,6 +390,8 @@ function PlayerExercise({
       {solution && <SolutionBlock exercise={exercise} solution={solution} />}
       {note}
       {pointer && <PointerDot x={pointer.x} y={pointer.y} />}
+      {/* The teacher's drawing (a class lesson only). */}
+      <InkLayer exerciseId={exercise.id} />
     </>
   );
   if (review) return <ReviewExercise exercise={exercise} number={number} saved={review.saved} menu={menu} extra={extra} hint={hint} />;
@@ -409,7 +412,7 @@ function NoteCard({ exercise, menu }: { exercise: StudentExercise; menu?: React.
     <li className="group list-none" id={`exercise-${exercise.id}`}>
       <section
         className={cn(
-          "flex flex-col gap-2 rounded-2xl border p-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50",
+          "relative flex flex-col gap-2 rounded-2xl border p-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50",
           hidden ? "border-dashed border-amber-300 bg-amber-50/40" : "border-amber-300 bg-amber-50",
         )}
         aria-label={exercise.title || t("note")}
@@ -426,6 +429,7 @@ function NoteCard({ exercise, menu }: { exercise: StudentExercise; menu?: React.
           {menu}
         </div>
         <meta.Viewer content={exercise.content} />
+        <InkLayer exerciseId={exercise.id} />
       </section>
     </li>
   );

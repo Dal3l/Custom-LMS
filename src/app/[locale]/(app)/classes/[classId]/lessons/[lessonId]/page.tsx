@@ -10,7 +10,7 @@ import { MakeCurrentBanner } from "@/components/classes/make-current-banner";
 import { MyHomeworkView } from "@/components/homework/my-homework";
 import { WordAdderProvider } from "@/components/vocabulary/dictionary-tool";
 import { Badge } from "@/components/ui/badge";
-import { getClassLessonState, listClassMarks } from "@/features/classes/lesson-queries";
+import { getClassLessonState, listClassInk, listClassMarks } from "@/features/classes/lesson-queries";
 import { getClassPage } from "@/features/classes/queries";
 import { idSchema } from "@/features/classes/schemas";
 import { getClassLessonAnswers, getMyClassAnswers } from "@/features/lessons/answers";
@@ -59,7 +59,12 @@ export default async function ClassLessonPage({
     withNotes(lessonId, lesson.sections, noteOptions),
     homeworkPart ? withNotes(lessonId, homeworkPart.sections, noteOptions) : Promise.resolve(null),
   ]);
-  lesson.sections = lessonSections;
+  // Students don't get the exercises the teacher hid in this lesson (homework keeps them).
+  const hidden = state?.hidden ?? [];
+  const allLessonSections = lessonSections;
+  lesson.sections = cls.isTeacher
+    ? lessonSections
+    : lessonSections.map((s) => ({ ...s, exercises: s.exercises.filter((e) => !hidden.includes(e.id)) }));
   if (homeworkPart && homeworkSections) homeworkPart.sections = homeworkSections;
   const { section, show, tab, student } = await searchParams;
   const live = state?.status === "live";
@@ -68,11 +73,12 @@ export default async function ClassLessonPage({
   const exerciseIds = lesson.sections.flatMap((s) => s.exercises.map((e) => e.id));
   // Access to this lesson in the class is confirmed above (RLS + class lesson).
   const homeworkIds = homeworkPart?.sections.flatMap((s) => s.exercises.map((e) => e.id)) ?? [];
-  const [solutions, hints, marks, sentHomeworks, myHomeworks] = await Promise.all([
+  const [solutions, hints, marks, ink, sentHomeworks, myHomeworks] = await Promise.all([
     revealedSolutions(lessonId, revealed),
     // Right answers as hints: ONLY for the class's teacher, never for students.
     cls.isTeacher ? teacherHints(lessonId, [...exerciseIds, ...homeworkIds]) : Promise.resolve({}),
     listClassMarks(classId, exerciseIds),
+    listClassInk(classId, exerciseIds),
     cls.isTeacher && state ? listLessonHomeworks(classId, lessonId) : Promise.resolve([]),
     cls.isTeacher ? Promise.resolve([]) : getMyLessonHomeworks(classId, lessonId, profile.id),
   ]);
@@ -106,6 +112,8 @@ export default async function ClassLessonPage({
     inClass: Boolean(state),
     solutions,
     marks,
+    ink,
+    hidden,
     userId: profile.id,
   };
 
@@ -255,7 +263,7 @@ export default async function ClassLessonPage({
             userId={profile.id}
             language={lesson.course.language}
             // Homework may also hold exercises from the lesson itself.
-            sections={[...lesson.sections, ...(homeworkPart?.sections ?? [])]}
+            sections={[...allLessonSections, ...(homeworkPart?.sections ?? [])]}
             homeworks={myHomeworks}
           />
         </WordAdderProvider>

@@ -4,7 +4,10 @@ import { LessonPlayer } from "@/components/lesson-player/lesson-player";
 import { Button } from "@/components/ui/button";
 import { getHomeworkReview } from "@/features/homework/queries";
 import { homeworkStatus } from "@/features/homework/status";
+import { revealedSolutions } from "@/features/lessons/grade";
 import { getStudentLesson } from "@/features/lessons/queries";
+import { getProfile } from "@/lib/auth";
+import { createClient } from "@/lib/supabase/server";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 import { ReviewNote } from "./review-notes";
@@ -45,6 +48,14 @@ export async function HomeworkReview({
   const sections = (lesson?.sections ?? [])
     .map((s) => ({ ...s, exercises: s.exercises.filter((e) => ids.has(e.id)) }))
     .filter((s) => s.exercises.length > 0);
+  // The right answers under each exercise the student got wrong (or skipped) —
+  // only for the class's teacher (answer keys never reach students).
+  const profile = await getProfile();
+  const { data: teaches } = profile
+    ? await (await createClient()).from("classes").select("id").eq("id", review.classId).eq("teacher_id", profile.id).maybeSingle()
+    : { data: null };
+  const notRight = [...ids].filter((id) => !review.answers[id]?.result?.correct);
+  const solutions = teaches ? await revealedSolutions(review.lessonId, notRight) : {};
   const saved = Object.fromEntries(
     Object.entries(review.answers).map(([id, a]) => [id, { answer: a.answer, checkedAnswer: a.checkedAnswer, result: a.result }]),
   );
@@ -132,7 +143,7 @@ export async function HomeworkReview({
         </p>
       )}
 
-      <LessonPlayer language={review.language} sections={sections} review={saved} notes={notes} />
+      <LessonPlayer language={review.language} sections={sections} review={saved} notes={notes} solutions={solutions} />
 
       {/* After reading everything: mark it reviewed (the student sees "Reviewed"). */}
       {review.submittedAt && (

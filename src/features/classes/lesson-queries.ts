@@ -49,6 +49,8 @@ export type ClassLessonState = {
   doneSections: string[];
   /** exercises whose right answers the teacher revealed */
   revealed: string[];
+  /** exercises the teacher hid from the students */
+  hidden: string[];
   /** when the lesson timer ends (null: no timer) */
   timerEndsAt: string | null;
 };
@@ -58,7 +60,7 @@ export async function getClassLessonState(classId: string, lessonId: string): Pr
   const supabase = await createClient();
   const { data } = await supabase
     .from("class_lessons")
-    .select("status, opened_at, finished_at, done_sections, revealed, timer_ends_at")
+    .select("status, opened_at, finished_at, done_sections, revealed, hidden, timer_ends_at")
     .eq("class_id", classId)
     .eq("lesson_id", lessonId)
     .maybeSingle();
@@ -69,9 +71,18 @@ export async function getClassLessonState(classId: string, lessonId: string): Pr
         finishedAt: data.finished_at,
         doneSections: data.done_sections,
         revealed: data.revealed,
+        hidden: data.hidden,
         timerEndsAt: data.timer_ends_at,
       }
     : null;
+}
+
+/** The teacher's drawings on the lesson's exercises in this class (RLS: the class's teacher and students). */
+export async function listClassInk(classId: string, exerciseIds: string[]): Promise<Record<string, unknown>> {
+  if (exerciseIds.length === 0) return {};
+  const supabase = await createClient();
+  const { data } = await supabase.from("class_ink").select("exercise_id, strokes").eq("class_id", classId).in("exercise_id", exerciseIds);
+  return Object.fromEntries((data ?? []).map((r) => [r.exercise_id, r.strokes]));
 }
 
 export type ClassMark = { exerciseId: string; userId: string; ranges: unknown };

@@ -273,6 +273,7 @@ export type Database = {
           id: string
           lesson_id: string
           opened_at: string
+          hidden: string[]
           revealed: string[]
           status: string
           timer_ends_at: string | null
@@ -284,6 +285,7 @@ export type Database = {
           id?: string
           lesson_id: string
           opened_at?: string
+          hidden?: string[]
           revealed?: string[]
           status?: string
           timer_ends_at?: string | null
@@ -295,6 +297,7 @@ export type Database = {
           id?: string
           lesson_id?: string
           opened_at?: string
+          hidden?: string[]
           revealed?: string[]
           status?: string
           timer_ends_at?: string | null
@@ -312,6 +315,42 @@ export type Database = {
             columns: ["lesson_id"]
             isOneToOne: false
             referencedRelation: "lessons"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      class_ink: {
+        Row: {
+          class_id: string
+          exercise_id: string
+          strokes: Json
+          updated_at: string
+        }
+        Insert: {
+          class_id: string
+          exercise_id: string
+          strokes?: Json
+          updated_at?: string
+        }
+        Update: {
+          class_id?: string
+          exercise_id?: string
+          strokes?: Json
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "class_ink_class_id_fkey"
+            columns: ["class_id"]
+            isOneToOne: false
+            referencedRelation: "classes"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "class_ink_exercise_id_fkey"
+            columns: ["exercise_id"]
+            isOneToOne: false
+            referencedRelation: "exercises"
             referencedColumns: ["id"]
           },
         ]

@@ -5,14 +5,17 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import type { ClassListItem } from "@/features/classes/queries";
 import { Link } from "@/i18n/navigation";
+import { tintFor } from "@/lib/tint";
+import { cn } from "@/lib/utils";
 import { CallButton } from "./call-button";
 
 export async function ClassCard({ item, isTeacher, unread = 0 }: { item: ClassListItem; isTeacher: boolean; unread?: number }) {
   const t = await getTranslations("classes");
   const tc = await getTranslations("chat");
   const Icon = item.kind === "group" ? Users : User;
+  const tint = tintFor(item.id);
   return (
-    <Card className="h-full gap-3 rounded-2xl p-4 transition-shadow hover:shadow-md">
+    <Card className={cn("h-full gap-3 rounded-2xl border-t-4 p-4 transition-shadow hover:shadow-md", tint.edge)}>
       {/* Straight into the lesson: the one going on now (a teacher: else the last opened). */}
       <Link
         href={
@@ -21,7 +24,7 @@ export async function ClassCard({ item, isTeacher, unread = 0 }: { item: ClassLi
             : `/classes/${item.id}`
         }
         className="flex items-start gap-3 rounded-xl focus-visible:outline-2 focus-visible:outline-ring">
-        <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-accent text-primary">
+        <span className={cn("flex size-11 shrink-0 items-center justify-center rounded-xl", tint.icon)}>
           <Icon className="size-5" aria-hidden="true" />
         </span>
         <div className="flex min-w-0 flex-col gap-1">
