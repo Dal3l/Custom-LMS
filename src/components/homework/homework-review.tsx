@@ -7,6 +7,8 @@ import { homeworkStatus } from "@/features/homework/status";
 import { revealedSolutions } from "@/features/lessons/grade";
 import { getStudentLesson } from "@/features/lessons/queries";
 import { getProfile } from "@/lib/auth";
+import { PlacementReport } from "@/components/placement/placement-report";
+import { isPlacementLesson } from "@/features/placement/map";
 import { createClient } from "@/lib/supabase/server";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -141,6 +143,13 @@ export async function HomeworkReview({
           <CircleAlert className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
           {tr("notSubmitted")}
         </p>
+      )}
+
+      {/* The placement test sent as homework: its report above the answers. */}
+      {teaches && isPlacementLesson(sections.flatMap((s) => s.exercises)) && (
+        <section className="rounded-2xl border bg-card p-4">
+          <PlacementReport input={{ classId: review.classId, lessonId: review.lessonId, studentId: review.studentId, homeworkId: review.id }} />
+        </section>
       )}
 
       <LessonPlayer language={review.language} sections={sections} review={saved} notes={notes} solutions={solutions} />

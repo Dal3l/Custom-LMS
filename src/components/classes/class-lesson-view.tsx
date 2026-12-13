@@ -57,6 +57,7 @@ import { BoardDialog, BoardTool, HintsTool, TimerTool, ToolButton, useHintsOn } 
 import { DictionaryTool, WordAdderProvider } from "@/components/vocabulary/dictionary-tool";
 import { IrregularVerbsTool } from "@/components/vocabulary/irregular-verbs";
 import { ListeningTool } from "./listening-tool";
+import { PlacementReportTool } from "@/components/placement/placement-report";
 import { InkProvider, InkTool } from "@/components/lesson-player/ink-layer";
 import { Coachmark } from "@/components/onboarding/coachmark";
 import { LiveStudentsBar } from "./live-students-bar";
@@ -112,6 +113,8 @@ export function TeacherClassLesson({
   initialAnswers: StudentAnswers;
   /** the lesson's homework part and what was already sent */
   homework: { sections: StudentSection[]; sent: SentHomework[]; builderHref: string | null; answersHref?: string | null };
+  /** the lesson is the placement test: its report is in the tools */
+  placement?: boolean;
 }) {
   const { classId, lessonId, courseId, finished, userId, inClass } = props;
   const t = useTranslations("classLessons");
@@ -381,6 +384,9 @@ export function TeacherClassLesson({
                 <DictionaryTool />
                 {props.language === "en" && <IrregularVerbsTool />}
                 <ListeningTool />
+                {props.placement && students.length > 0 && (
+                  <PlacementReportTool classId={classId} lessonId={lessonId} students={students} viewing={viewing} />
+                )}
               </>
             }
             stickyTop={wide ? undefined : studentsBar(false)}
