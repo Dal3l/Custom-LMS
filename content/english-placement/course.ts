@@ -11,6 +11,7 @@ export const course: CourseFile = {
   language: "en",
   level: "A1–C1",
   firstModule: 0,
+  cover: "cover.png",
   description:
     "A placement test from A1 to C1 in five parts (about 10–12 minutes each): grammar by topic, vocabulary, reading and listening, all checked automatically. The teacher gets a report: the level, where to start in our English A1–C1 courses, and the student's gaps with the exact lessons to take.",
   modules: [{ title: "Placement test", lessons: [placementLesson] }],
