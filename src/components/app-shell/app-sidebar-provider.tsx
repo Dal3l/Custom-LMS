@@ -4,8 +4,8 @@ import { useState } from "react";
 import { SidebarProvider } from "@/components/ui/sidebar";
 import { usePathname } from "@/i18n/navigation";
 
-/** A class lesson: /classes/…/lessons/… */
-const LESSON = /^\/classes\/[^/]+\/lessons\/[^/]+/;
+/** A class lesson (/classes/…/lessons/…) or a lesson shown as the student sees it (library lesson, "Preview as student"). */
+const LESSON = /^\/(classes\/[^/]+\/lessons\/[^/]+|library\/[^/]+\/lessons\/[^/]+|courses\/[^/]+\/lessons\/[^/]+\/preview)/;
 
 /**
  * The app's menu on the left. In a lesson it starts folded away, so nothing
