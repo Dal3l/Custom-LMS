@@ -66,11 +66,13 @@ export function ImageGallery({ images, alt }: { images: Item[]; alt: string }) {
             )}
           />
         ))}
+        {/* Centred without a transform: a pressed button moves by a transform, and with
+            -translate-y-1/2 it would jump off the pointer and the press would be lost. */}
         <Button
           type="button"
           variant="secondary"
           size="icon"
-          className="absolute top-1/2 left-2 size-10 -translate-y-1/2 rounded-full bg-background/90 shadow"
+          className="absolute top-[calc(50%-1.25rem)] left-2 z-10 size-10 rounded-full bg-background/90 shadow"
           aria-label={t("prevImage")}
           onClick={() => go(index - 1)}
         >
@@ -80,14 +82,14 @@ export function ImageGallery({ images, alt }: { images: Item[]; alt: string }) {
           type="button"
           variant="secondary"
           size="icon"
-          className="absolute top-1/2 right-2 size-10 -translate-y-1/2 rounded-full bg-background/90 shadow"
+          className="absolute top-[calc(50%-1.25rem)] right-2 z-10 size-10 rounded-full bg-background/90 shadow"
           aria-label={t("nextImage")}
           onClick={() => go(index + 1)}
         >
           <ChevronRight aria-hidden="true" />
         </Button>
         <span
-          className="absolute top-2 right-2 rounded-full bg-background/90 px-2 py-0.5 text-xs font-medium tabular-nums shadow"
+          className="absolute top-2 right-2 z-10 rounded-full bg-background/90 px-2 py-0.5 text-xs font-medium tabular-nums shadow"
           aria-live="polite"
         >
           {index + 1} / {count}
@@ -100,7 +102,7 @@ export function ImageGallery({ images, alt }: { images: Item[]; alt: string }) {
             type="button"
             aria-label={t("goToImage", { n: i + 1 })}
             aria-current={i === index ? "true" : undefined}
-            onClick={() => go(i)}
+              onClick={() => go(i)}
             className={cn(
               "h-2.5 rounded-full transition-all",
               i === index ? "w-6 bg-primary" : "w-2.5 bg-muted-foreground/30 hover:bg-muted-foreground/60",
