@@ -12,6 +12,9 @@ import { WordAdderProvider } from "@/components/vocabulary/dictionary-tool";
 import { Badge } from "@/components/ui/badge";
 import { getClassLessonState, listClassInk, listClassMarks } from "@/features/classes/lesson-queries";
 import { isPlacementLesson } from "@/features/placement/map";
+import { gradePlacement } from "@/features/placement/grade";
+import { placementProgress, type PlacementProgress } from "@/features/placement/report";
+import { PlacementGate } from "@/components/placement/placement-gate";
 import { getClassPage } from "@/features/classes/queries";
 import { idSchema } from "@/features/classes/schemas";
 import { getClassLessonAnswers, getMyClassAnswers } from "@/features/lessons/answers";
@@ -85,6 +88,22 @@ export default async function ClassLessonPage({
   ]);
   const unread = await chatUnread();
   const showHomework = !cls.isTeacher && myHomeworks.length > 0 && tab === "homework";
+  // The placement test for a student: parts open one by one; a part with less
+  // than half right ends the test (see placementProgress). Locked parts are not sent at all.
+  let placement: { progress: PlacementProgress; partTitle: string | null } | null = null;
+  let studentSections = allLessonSections;
+  if (!cls.isTeacher && isPlacementLesson(allLessonSections.flatMap((s) => s.exercises))) {
+    const given = showHomework ? myHomeworks[0]!.saved : (savedAnswers as Record<string, { answer: unknown }>);
+    const graded = await gradePlacement(lessonId, new Map(Object.entries(given).map(([id, a]) => [id, a.answer])));
+    if (graded) {
+      const progress = placementProgress(graded);
+      const locked = new Set(graded.map((g) => g.sectionId).filter((id) => !progress.open.includes(id)));
+      studentSections = allLessonSections.filter((s) => !locked.has(s.id));
+      lesson.sections = lesson.sections.filter((s) => !locked.has(s.id));
+      const title = progress.current ? allLessonSections.find((s) => s.id === progress.current!.sectionId)?.title ?? null : null;
+      placement = { progress, partTitle: title };
+    }
+  }
   // The teacher: the lesson's homework (one per lesson) and whose answers to show.
   const sentHomework = sentHomeworks[0];
   const teacherHomework = cls.isTeacher && sentHomework && tab === "homework";
@@ -258,24 +277,30 @@ export default async function ClassLessonPage({
           }}
         />
       ) : showHomework ? (
-        // Words selected in the homework get a translation and "+" too.
+        <>
+        {placement && <PlacementGate {...placement} homework />}
+        {/* Words selected in the homework get a translation and "+" too. */}
         <WordAdderProvider place={{ language: lesson.course.language, courseId: lesson.course.id, lessonId, classId }}>
           <MyHomeworkView
             classId={classId}
             userId={profile.id}
             language={lesson.course.language}
             // Homework may also hold exercises from the lesson itself.
-            sections={[...allLessonSections, ...(homeworkPart?.sections ?? [])]}
+            sections={[...studentSections, ...(homeworkPart?.sections ?? [])]}
             homeworks={myHomeworks}
           />
         </WordAdderProvider>
+        </>
       ) : (
+        <>
+        {placement && <PlacementGate {...placement} homework={false} />}
         <StudentClassLesson
           {...common}
           savedAnswers={savedAnswers as Awaited<ReturnType<typeof getMyClassAnswers>>}
           initialShow={typeof show === "string" ? show : null}
           teacherId={cls.teacherId}
         />
+        </>
       )}
     </div>
   );

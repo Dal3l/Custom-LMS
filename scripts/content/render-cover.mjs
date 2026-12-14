@@ -14,8 +14,15 @@ const spots = [
   [1240, 90, -12], [1420, 260, 10], [1180, 380, 8], [1400, 560, -8],
   [1200, 690, 12], [1020, 120, 6], [1040, 560, -10], [1460, 760, 4],
 ];
-const stickers = c.stickers
-  .slice(0, spots.length)
+// Optional: a staircase of level steps on the right (the placement test), instead of some stickers.
+const steps = (c.steps ?? [])
+  .map((label, i) => {
+    const h = 120 + i * 95;
+    return `<div class="step" style="left:${1000 + i * 108}px;height:${h}px;opacity:${0.55 + i * 0.1}">${esc(label)}</div>`;
+  })
+  .join("");
+const stickers = (c.stickers ?? [])
+  .slice(0, c.steps ? 3 : spots.length)
   .map((s, i) => {
     const [x, y, r] = spots[i];
     return `<div class="sticker" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)">${esc(s)}</div>`;
@@ -29,7 +36,8 @@ body { width: 1600px; height: 900px; overflow: hidden; font-family: "Inter", "Se
 .blob { position: absolute; border-radius: 50%; background: rgba(255,255,255,.12); }
 .text { position: absolute; left: 110px; top: 0; bottom: 0; width: 860px; display: flex; flex-direction: column; justify-content: center; color: #fff; }
 .badge { align-self: flex-start; font-size: 34px; font-weight: 700; background: rgba(255,255,255,.22); padding: 10px 26px; border-radius: 999px; letter-spacing: 1px; }
-h1 { font-size: 168px; font-weight: 900; letter-spacing: -6px; line-height: 1; margin-top: 30px; }
+.step { position: absolute; bottom: 120px; width: 96px; border-radius: 22px 22px 10px 10px; background: ${c.stepColor ?? "#fff"}; color: ${c.from}; display: flex; align-items: flex-start; justify-content: center; padding-top: 18px; font-size: 34px; font-weight: 900; box-shadow: 0 18px 40px rgba(0,0,0,.25); }
+h1 { font-size: ${c.titleSize ?? 168}px; font-weight: 900; letter-spacing: -6px; line-height: 1; margin-top: 30px; }
 h1 span { color: ${c.accent}; }
 p { font-size: 46px; font-weight: 600; margin-top: 26px; line-height: 1.2; opacity: .95; }
 .meta { font-size: 32px; font-weight: 500; margin-top: 34px; opacity: .85; }
@@ -38,6 +46,7 @@ p { font-size: 46px; font-weight: 600; margin-top: 26px; line-height: 1.2; opaci
 <div class="bg"></div>
 <div class="blob" style="width:900px;height:900px;left:900px;top:-300px"></div>
 <div class="blob" style="width:500px;height:500px;left:-180px;top:560px"></div>
+${steps}
 ${stickers}
 <div class="text">
   <div class="badge">${esc(c.badge)}</div>

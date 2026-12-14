@@ -1,0 +1,14 @@
+{
+  "badge": "🎯 Where to start? Check the level first",
+  "title": "Placement",
+  "level": "test",
+  "titleSize": 128,
+  "subtitle": "Find the level — and the exact lessons to take",
+  "meta": "A1 → C1 · 5 parts · 30–60 minutes · teacher's report",
+  "from": "#0f172a",
+  "to": "#115e59",
+  "accent": "#5eead4",
+  "stepColor": "#5eead4",
+  "steps": ["A1", "A2", "B1", "B2", "C1"],
+  "stickers": []
+}

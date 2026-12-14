@@ -134,24 +134,33 @@ export function PlacementReport({ input }: { input: PlacementInput }) {
         {report.gaps.length === 0 ? (
           <p className="text-sm text-muted-foreground">{report.level ? t("noGaps") : t("noGapsYet")}</p>
         ) : (
-          <ul className="flex flex-col gap-2">
-            {report.gaps.map((g) => (
-              <li key={g.key} className="flex flex-col gap-1 rounded-xl border p-3 text-sm">
-                <span className="flex flex-wrap items-center gap-2">
-                  <Badge variant="outline">{g.level}</Badge>
-                  <span className="font-medium">{g.title}</span>
-                  <span className="text-xs text-muted-foreground">
-                    {t(`skills.${g.skill}`)} · {t("rightOfShort", { right: g.right, total: g.total })}
-                  </span>
-                </span>
-                <span className="flex flex-col gap-0.5 pl-1 text-xs">
-                  {g.lessons.map((ref) => (
-                    <span key={refKey(ref)}>→ {lessonLink(ref)}</span>
-                  ))}
-                </span>
-              </li>
+          <div className="flex flex-col gap-3">
+            {/* By course: "from English A1 — only these lessons", lower levels first. */}
+            {[...new Set(report.gaps.map((g) => g.level))].map((level) => (
+              <div key={level} className="flex flex-col gap-2">
+                <p className="text-sm font-medium">{t("gapsFrom", { level })}</p>
+                <ul className="flex flex-col gap-2">
+                  {report.gaps
+                    .filter((g) => g.level === level)
+                    .map((g) => (
+                      <li key={g.key} className="flex flex-col gap-1 rounded-xl border p-3 text-sm">
+                        <span className="flex flex-wrap items-center gap-2">
+                          <span className="font-medium">{g.title}</span>
+                          <span className="text-xs text-muted-foreground">
+                            {t(`skills.${g.skill}`)} · {t("rightOfShort", { right: g.right, total: g.total })}
+                          </span>
+                        </span>
+                        <span className="flex flex-col gap-0.5 pl-1 text-xs">
+                          {g.lessons.map((ref) => (
+                            <span key={refKey(ref)}>→ {lessonLink(ref)}</span>
+                          ))}
+                        </span>
+                      </li>
+                    ))}
+                </ul>
+              </div>
             ))}
-          </ul>
+          </div>
         )}
       </section>
 

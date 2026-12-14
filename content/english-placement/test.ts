@@ -20,17 +20,17 @@ const g = (topic: string, n: number, source: string) => t(topic, choose(`Task ${
 
 const stopRule = (next: string) =>
   tip(
-    `Stop rule: if the student clearly struggled with this part (fewer than about half right on the first try), stop the test here — the next parts would only measure guessing. Otherwise go on to ${next}. The report shows each part's score.`,
+    `How the student goes on: ${next} opens by itself only when every question of this part is answered and at least half are right on the first try. Otherwise the test ends here and the student sees their approximate level. (You, the teacher, always see all the parts.)`,
   );
 
 export const placementLesson = lesson("placement-en-1", "English placement test (A1–C1)", () => [
   section("Before you start", [
     box(
       "How the test works 📝",
-      "- 5 parts: **A1 → A2 → B1 → B2 → C1**. Each part is a little harder.\n- Choose the answer and press **Check** once. Your **first** answer counts — so think before you check.\n- No dictionary, no translator, no help — the result shows your real level and what to learn next. 🎯\n- If a part is too difficult, **stop** and tell your teacher. That's normal!\n- About 10–12 minutes per part.",
+      "- 5 parts: **A1 → A2 → B1 → B2 → C1**. Each part is a little harder.\n- Answer **every** question of the part and press **Check** once. Your **first** answer counts — so think before you check.\n- Then press **Next part** at the top of the page. The next part opens if you got at least half right.\n- If a part is too difficult, the test ends by itself and shows your approximate level. That's normal!\n- No dictionary, no translator, no help — the result shows your real level and what to learn next. 🎯\n- About 10–12 minutes per part.",
     ),
     tip(
-      "How to use it: open this lesson in the student's class (or send it as homework). The student does the parts in order and stops when a part is too hard. Then open **Placement report** (in the lesson's tools, or under the homework answers): it shows the level, where to start in our courses, the student's gaps with the exact lessons to take, and — on request — an explanation from the AI assistant. Only first-try answers count, so ask the student not to check the same task again and again.",
+      "How to use it: open this lesson in the student's class (or send it as homework). The student does the parts in order; each next part opens only with at least half right on the first try, otherwise the test ends and shows the student an approximate level. Then open **Placement report** (in the lesson's tools, or under the homework answers): it shows the level, where to start in our courses, the student's gaps with the exact lessons to take, and — on request — an explanation from the AI assistant. Only first-try answers count, so ask the student not to check the same task again and again.",
     ),
   ]),
 

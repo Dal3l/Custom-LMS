@@ -5,12 +5,11 @@ import { COURSE_IDS, FIRST_MODULE, type LessonRef } from "../../../content/engli
 import { getMyTeacherAccess } from "@/features/billing/access";
 import { aiMonthlyLimit, hasAccess } from "@/features/billing/plans";
 import { aiQuota } from "@/features/ai/actions";
-import { getDefinition } from "@/features/exercises/definitions";
 import { getProfile } from "@/lib/auth";
 import { generateWithGemini } from "@/lib/gemini";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
-import { exerciseFingerprint, itemOutcomes, MIN_BLOCKS, placementMap, readTries } from "./map";
+import { gradePlacement } from "./grade";
 import { placementReport, refKey, type ItemOutcome, type PlacementReport } from "./report";
 
 const input = z.object({
@@ -51,38 +50,13 @@ async function buildReport(raw: PlacementInput): Promise<{ ok: true; data: Place
   if (!cls.data || !member.data || !place.data) return { ok: false, error: "forbidden" };
 
   const admin = createAdminClient();
-  const { data: exercises, error } = await admin
-    .from("exercises")
-    .select("id, type, content, exercise_keys(answer_key)")
-    .eq("lesson_id", lessonId);
-  if (error || !exercises) return { ok: false, error: "generic" };
-  const map = placementMap();
-  const tagged = exercises.flatMap((e) => {
-    const topic = map.get(exerciseFingerprint(e.type, e.content));
-    return topic ? [{ ...e, topic }] : [];
-  });
-  if (tagged.length < MIN_BLOCKS) return { ok: false, error: "not_placement" };
-
-  const ids = tagged.map((e) => e.id);
   const answers = homeworkId
-    ? await admin.from("homework_answers").select("exercise_id, answer").eq("homework_id", homeworkId).eq("student_id", studentId).in("exercise_id", ids)
-    : await admin.from("class_answers").select("exercise_id, answer").eq("class_id", classId).eq("student_id", studentId).in("exercise_id", ids);
+    ? await admin.from("homework_answers").select("exercise_id, answer").eq("homework_id", homeworkId).eq("student_id", studentId)
+    : await admin.from("class_answers").select("exercise_id, answer").eq("class_id", classId).eq("student_id", studentId).eq("lesson_id", lessonId);
   if (answers.error) return { ok: false, error: "generic" };
-  const saved = new Map(answers.data.map((a) => [a.exercise_id, a.answer]));
-
-  const items: ItemOutcome[] = [];
-  for (const e of tagged) {
-    const def = getDefinition(e.type);
-    const content = def?.contentSchema.safeParse(e.content);
-    const key = def?.keySchema?.safeParse(e.exercise_keys?.answer_key);
-    if (!def?.grading || !content?.success || !key?.success) continue;
-    const k = key.data as { answers?: Record<string, unknown>; correct?: Record<string, unknown> };
-    const allParts = Object.keys(k.answers ?? k.correct ?? {});
-    const answer = saved.get(e.id);
-    const given = answer === undefined ? null : def.grading.answerSchema.safeParse(answer);
-    const parts = given?.success ? def.grading.check(content.data, key.data, given.data).parts : {};
-    items.push(...itemOutcomes(e.topic, parts, readTries(answer), allParts));
-  }
+  const graded = await gradePlacement(lessonId, new Map(answers.data.map((a) => [a.exercise_id, a.answer])));
+  if (!graded) return { ok: false, error: "not_placement" };
+  const items: ItemOutcome[] = graded.flatMap((p) => p.items);
   const report = placementReport(items);
 
   // The lessons the report points at, with their names on the platform now.
