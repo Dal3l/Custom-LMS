@@ -92,6 +92,16 @@ test.describe("paying by the Kaspi QR", () => {
     baseExpect(daysPaid).toBeGreaterThan(85);
     baseExpect(daysPaid).toBeLessThan(95);
 
+    // The admin sees the payment in the teacher's detailed activity.
+    await ap.reload();
+    const teachers = ap.locator("section").filter({ has: ap.getByRole("heading", { name: /Учител/ }) });
+    await teachers.getByRole("textbox").fill(teacher.email);
+    const teacherCard = teachers.locator('[data-slot="card"]').filter({ hasText: teacher.email, visible: true });
+    await teacherCard.getByRole("button", { name: "Подробнее" }).click();
+    await expect(teacherCard.getByText("Оплат подтверждено")).toBeVisible();
+    await expect(teacherCard.getByText(/25\s620\s₸/)).toBeVisible();
+    if (testInfo.project.name === "desktop") await ap.screenshot({ path: testInfo.outputPath("admin-activity.png"), fullPage: true });
+
     await page.goto("/ru/billing");
     await expect(page.getByText(/Тариф «Pro» оплачен до/).filter({ visible: true })).toBeVisible();
     await expect(page.getByText("Оплата проверяется")).toHaveCount(0);

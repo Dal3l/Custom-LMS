@@ -1492,6 +1492,13 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      admin_teacher_activity: {
+        Args: never
+        Returns: {
+          stats: Json
+          teacher_id: string
+        }[]
+      }
       copy_module_lessons: {
         Args: { p_from: string; p_to: string }
         Returns: undefined

@@ -1735,7 +1735,57 @@
       "homeworks": "{count, plural, one {# homework} other {# homeworks}}",
       "ai": "AI: {count}",
       "stuckOn": "Now on step: {step}",
-      "allDone": "All first steps done"
+      "allDone": "All first steps done",
+      "lastActive": "Last action: {date}",
+      "neverActive": "Nothing done yet",
+      "never": "—",
+      "liveNow": "Lesson in progress",
+      "more": "Details",
+      "less": "Hide",
+      "groups": {
+        "lessons": "Lessons",
+        "homework": "Homework",
+        "students": "Students",
+        "materials": "Own materials",
+        "chatAi": "Chat and AI",
+        "payments": "Payments"
+      },
+      "d": {
+        "lessonsOpened": "Lessons opened",
+        "lessonsFinished": "Finished",
+        "lessons7": "Last 7 days",
+        "lessons30": "Last 30 days",
+        "lastLesson": "Last lesson",
+        "schedules": "Scheduled classes",
+        "homeworks": "Homework sent",
+        "homeworks30": "Last 30 days",
+        "hwAssigned": "Given to students",
+        "hwSubmitted": "Handed in",
+        "hwReviewed": "Reviewed",
+        "lastHomework": "Last homework",
+        "studentsAll": "All students",
+        "members": "In classes",
+        "studentsActive7": "Signed in, 7 days",
+        "studentsNever": "Never signed in",
+        "classAnswers": "Answers in lessons",
+        "homeworkAnswers": "Answers in homework",
+        "wordsAdded": "Words added for students",
+        "wordReviews30": "Word reviews, 30 days",
+        "ownCourses": "Courses",
+        "ownLessons": "Lessons",
+        "ownExercises": "Exercises",
+        "chatTeacher": "Teacher messages",
+        "chatStudents": "Student messages",
+        "aiAll": "AI requests",
+        "ai30": "Last 30 days",
+        "aiKind": {
+          "generate": "Creating exercises",
+          "import": "Import",
+          "placement": "Test explanation"
+        },
+        "payments": "Payments confirmed",
+        "paidSum": "Total"
+      }
     },
     "payments": {
       "title": "Payment requests",
@@ -1754,6 +1804,12 @@
         "confirmed": "Confirmed",
         "rejected": "Rejected"
       }
+    },
+    "sort": {
+      "label": "Order",
+      "new": "Newest first",
+      "active": "Recently active",
+      "idle": "Idle the longest"
     }
   },
   "ai": {
