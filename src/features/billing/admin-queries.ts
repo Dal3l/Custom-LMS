@@ -18,50 +18,82 @@ export type AdminTeacherRow = {
   students: number;
   access: AccessState;
   /** What the teacher has done on the platform. */
-  activity: {
-    lastSignIn: string | null;
-    classes: number;
-    /** students in their classes */
-    members: number;
-    lessonsOpened: number;
-    homeworks: number;
-    aiRequests: number;
-    /** the first-steps step they are on (null: all done) */
-    nextStep: OnboardingStepKey | null;
-  };
+  activity: TeacherActivity;
 };
 
-/** How many rows each teacher has, from a list of teacher ids. */
-function countBy(ids: (string | undefined)[]) {
-  const m = new Map<string, number>();
-  for (const id of ids) if (id) m.set(id, (m.get(id) ?? 0) + 1);
-  return m;
+/** Counted in the database by admin_teacher_activity(). */
+export type TeacherStats = {
+  classes: number;
+  firstClassId: string | null;
+  /** distinct students in their classes */
+  members: number;
+  lessonsOpened: number;
+  homeworks: number;
+  aiRequests: number;
+  /** latest thing they did (lesson, homework, course edit, chat, AI) */
+  lastActive: string | null;
+  lastLesson: string | null;
+  lessonsFinished: number;
+  liveNow: number;
+  lessons7: number;
+  lessons30: number;
+  lastHomework: string | null;
+  homeworks30: number;
+  hwAssigned: number;
+  hwSubmitted: number;
+  hwReviewed: number;
+  ownCourses: number;
+  ownLessons: number;
+  ownExercises: number;
+  classAnswers: number;
+  homeworkAnswers: number;
+  wordsAdded: number;
+  wordReviews30: number;
+  chatTeacher: number;
+  chatStudents: number;
+  schedules: number;
+  studentsActive7: number;
+  studentsNever: number;
+  ai30: number;
+  aiByKind: Record<string, number>;
+  paidSum: number;
+  payments: number;
+};
+
+export type TeacherActivity = Omit<TeacherStats, "firstClassId"> & {
+  lastSignIn: string | null;
+  /** the first-steps step they are on (null: all done) */
+  nextStep: OnboardingStepKey | null;
+};
+
+const EMPTY_STATS: TeacherStats = {
+  classes: 0, firstClassId: null, members: 0, lessonsOpened: 0, homeworks: 0, aiRequests: 0,
+  lastActive: null, lastLesson: null, lessonsFinished: 0, liveNow: 0, lessons7: 0, lessons30: 0,
+  lastHomework: null, homeworks30: 0, hwAssigned: 0, hwSubmitted: 0, hwReviewed: 0,
+  ownCourses: 0, ownLessons: 0, ownExercises: 0, classAnswers: 0, homeworkAnswers: 0,
+  wordsAdded: 0, wordReviews30: 0, chatTeacher: 0, chatStudents: 0, schedules: 0,
+  studentsActive7: 0, studentsNever: 0, ai30: 0, aiByKind: {}, paidSum: 0, payments: 0,
+};
+
+/** The latest of two ISO dates (either may be missing). */
+function later(a: string | null, b: string | null) {
+  if (!a) return b;
+  if (!b) return a;
+  return new Date(a) > new Date(b) ? a : b;
 }
-type WithClass = { classes: { teacher_id: string } | null };
 
 export async function listTeachersForAdmin(): Promise<AdminTeacherRow[]> {
   const admin = createAdminClient();
-  const [{ data: subs }, { data: links }, users, classes, members, lessons, homeworks, ai] = await Promise.all([
+  const [{ data: subs }, { data: links }, users, { data: activity }] = await Promise.all([
     admin
       .from("subscriptions")
       .select("teacher_id, plan, trial_ends_at, paid_until, promo_code, note, created_at, profile:profiles!subscriptions_teacher_id_fkey(full_name, is_admin, created_at)")
       .order("created_at", { ascending: false }),
     admin.from("teacher_students").select("teacher_id"),
     listAllUsers(),
-    admin.from("classes").select("id, teacher_id, created_at").order("created_at"),
-    admin.from("class_members").select("classes!inner(teacher_id)"),
-    admin.from("class_lessons").select("classes!inner(teacher_id)"),
-    admin.from("homeworks").select("classes!inner(teacher_id)"),
-    admin.from("ai_usage").select("teacher_id"),
+    admin.rpc("admin_teacher_activity"),
   ]);
-  const byClass = (rows: unknown[] | null) => countBy(((rows ?? []) as WithClass[]).map((r) => r.classes?.teacher_id));
-  const classCount = countBy((classes.data ?? []).map((c) => c.teacher_id));
-  const firstClass = new Map<string, string>();
-  for (const c of classes.data ?? []) if (!firstClass.has(c.teacher_id)) firstClass.set(c.teacher_id, c.id);
-  const memberCount = byClass(members.data);
-  const lessonCount = byClass(lessons.data);
-  const homeworkCount = byClass(homeworks.data);
-  const aiCount = countBy((ai.data ?? []).map((a) => a.teacher_id));
+  const stats = new Map((activity ?? []).map((r) => [r.teacher_id, { ...EMPTY_STATS, ...(r.stats as Partial<TeacherStats>) }]));
   const lastSignIn = new Map(users.map((u) => [u.id, u.lastSignIn ?? null]));
   const studentCount = new Map<string, number>();
   for (const l of links ?? []) studentCount.set(l.teacher_id, (studentCount.get(l.teacher_id) ?? 0) + 1);
@@ -70,37 +102,36 @@ export async function listTeachersForAdmin(): Promise<AdminTeacherRow[]> {
   return (subs ?? []).map((s) => {
     const access = accessOf(s, s.profile?.is_admin ?? false);
     const id = s.teacher_id;
+    const { firstClassId, ...st } = stats.get(id) ?? EMPTY_STATS;
+    const signIn = lastSignIn.get(id) ?? null;
     const facts = {
-      classes: classCount.get(id) ?? 0,
-      members: memberCount.get(id) ?? 0,
-      lessons: lessonCount.get(id) ?? 0,
-      homeworks: homeworkCount.get(id) ?? 0,
-      aiRequests: aiCount.get(id) ?? 0,
+      classes: st.classes,
+      members: st.members,
+      lessons: st.lessonsOpened,
+      homeworks: st.homeworks,
+      aiRequests: st.aiRequests,
       hasAi: aiMonthlyLimit(access) > 0,
-      firstClassId: firstClass.get(id) ?? null,
+      firstClassId,
     };
     return {
-    id: s.teacher_id,
-    name: s.profile?.full_name ?? "",
-    email: email.get(s.teacher_id) ?? "",
-    createdAt: s.profile?.created_at ?? s.created_at,
-    plan: s.plan,
-    trialEndsAt: s.trial_ends_at,
-    paidUntil: s.paid_until,
-    promoCode: s.promo_code,
-    note: s.note,
-    students: studentCount.get(s.teacher_id) ?? 0,
-    access,
-    activity: {
-      lastSignIn: lastSignIn.get(id) ?? null,
-      classes: facts.classes,
-      members: facts.members,
-      lessonsOpened: facts.lessons,
-      homeworks: facts.homeworks,
-      aiRequests: facts.aiRequests,
-      nextStep: nextStep(onboardingSteps(facts))?.key ?? null,
-    },
-  };
+      id,
+      name: s.profile?.full_name ?? "",
+      email: email.get(id) ?? "",
+      createdAt: s.profile?.created_at ?? s.created_at,
+      plan: s.plan,
+      trialEndsAt: s.trial_ends_at,
+      paidUntil: s.paid_until,
+      promoCode: s.promo_code,
+      note: s.note,
+      students: studentCount.get(id) ?? 0,
+      access,
+      activity: {
+        ...st,
+        lastSignIn: signIn,
+        lastActive: later(st.lastActive, signIn),
+        nextStep: nextStep(onboardingSteps(facts))?.key ?? null,
+      },
+    };
   });
 }
 

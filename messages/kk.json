@@ -1735,7 +1735,57 @@
       "homeworks": "{count, plural, other {# үй тапсырмасы}}",
       "ai": "ЖИ: {count}",
       "stuckOn": "Қазіргі қадам: {step}",
-      "allDone": "Алғашқы қадамдардың бәрі өтілді"
+      "allDone": "Алғашқы қадамдардың бәрі өтілді",
+      "lastActive": "Соңғы әрекет: {date}",
+      "neverActive": "Әлі ештеңе істемеді",
+      "never": "—",
+      "liveNow": "Қазір сабақ жүріп жатыр",
+      "more": "Толығырақ",
+      "less": "Жасыру",
+      "groups": {
+        "lessons": "Сабақтар",
+        "homework": "Үй жұмысы",
+        "students": "Оқушылар",
+        "materials": "Өз материалдары",
+        "chatAi": "Чат және ЖИ",
+        "payments": "Төлемдер"
+      },
+      "d": {
+        "lessonsOpened": "Ашылған сабақтар",
+        "lessonsFinished": "Аяқталған",
+        "lessons7": "7 күнде",
+        "lessons30": "30 күнде",
+        "lastLesson": "Соңғы сабақ",
+        "schedules": "Кестедегі сабақтар",
+        "homeworks": "Жіберілген үй жұмысы",
+        "homeworks30": "30 күнде",
+        "hwAssigned": "Оқушыларға берілді",
+        "hwSubmitted": "Тапсырылды",
+        "hwReviewed": "Тексерілді",
+        "lastHomework": "Соңғы үй жұмысы",
+        "studentsAll": "Барлық оқушылар",
+        "members": "Сыныптарда",
+        "studentsActive7": "7 күнде кірген",
+        "studentsNever": "Бірде-бір рет кірмеген",
+        "classAnswers": "Сабақтағы жауаптар",
+        "homeworkAnswers": "Үй жұмысындағы жауаптар",
+        "wordsAdded": "Оқушыларға қосылған сөздер",
+        "wordReviews30": "30 күндегі сөз қайталау",
+        "ownCourses": "Курстар",
+        "ownLessons": "Сабақтар",
+        "ownExercises": "Тапсырмалар",
+        "chatTeacher": "Мұғалім хабарламалары",
+        "chatStudents": "Оқушы хабарламалары",
+        "aiAll": "ЖИ сұраулары",
+        "ai30": "30 күнде",
+        "aiKind": {
+          "generate": "Тапсырма жасау",
+          "import": "Импорт",
+          "placement": "Тест талдауы"
+        },
+        "payments": "Расталған төлемдер",
+        "paidSum": "Сомасы"
+      }
     },
     "payments": {
       "title": "Төлем өтінімдері",
@@ -1754,6 +1804,12 @@
         "confirmed": "Расталды",
         "rejected": "Қабылданбады"
       }
+    },
+    "sort": {
+      "label": "Реті",
+      "new": "Алдымен жаңалары",
+      "active": "Жақында белсенді",
+      "idle": "Ұзақ уақыт белсенді емес"
     }
   },
   "ai": {

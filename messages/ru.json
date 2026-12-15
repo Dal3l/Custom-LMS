@@ -1735,7 +1735,57 @@
       "homeworks": "{count, plural, one {# домашка} few {# домашки} many {# домашек} other {# домашки}}",
       "ai": "ИИ: {count}",
       "stuckOn": "Сейчас на шаге: {step}",
-      "allDone": "Все первые шаги пройдены"
+      "allDone": "Все первые шаги пройдены",
+      "lastActive": "Последнее действие: {date}",
+      "neverActive": "Ещё ничего не делал",
+      "never": "—",
+      "liveNow": "Сейчас идёт урок",
+      "more": "Подробнее",
+      "less": "Свернуть",
+      "groups": {
+        "lessons": "Уроки",
+        "homework": "Домашка",
+        "students": "Ученики",
+        "materials": "Свои материалы",
+        "chatAi": "Чат и ИИ",
+        "payments": "Оплаты"
+      },
+      "d": {
+        "lessonsOpened": "Открыто уроков",
+        "lessonsFinished": "Завершено",
+        "lessons7": "За 7 дней",
+        "lessons30": "За 30 дней",
+        "lastLesson": "Последний урок",
+        "schedules": "Занятий в расписании",
+        "homeworks": "Домашек отправлено",
+        "homeworks30": "За 30 дней",
+        "hwAssigned": "Выдано ученикам",
+        "hwSubmitted": "Сдано",
+        "hwReviewed": "Проверено",
+        "lastHomework": "Последняя домашка",
+        "studentsAll": "Всего учеников",
+        "members": "В классах",
+        "studentsActive7": "Заходили за 7 дней",
+        "studentsNever": "Ни разу не входили",
+        "classAnswers": "Ответов на уроках",
+        "homeworkAnswers": "Ответов в домашке",
+        "wordsAdded": "Слов добавлено ученикам",
+        "wordReviews30": "Повторений слов за 30 дней",
+        "ownCourses": "Курсов",
+        "ownLessons": "Уроков",
+        "ownExercises": "Заданий",
+        "chatTeacher": "Сообщений учителя",
+        "chatStudents": "Сообщений учеников",
+        "aiAll": "Запросов к ИИ",
+        "ai30": "За 30 дней",
+        "aiKind": {
+          "generate": "Создание заданий",
+          "import": "Импорт",
+          "placement": "Разбор теста"
+        },
+        "payments": "Оплат подтверждено",
+        "paidSum": "Сумма"
+      }
     },
     "payments": {
       "title": "Заявки на оплату",
@@ -1754,6 +1804,12 @@
         "confirmed": "Подтверждена",
         "rejected": "Отклонена"
       }
+    },
+    "sort": {
+      "label": "Порядок",
+      "new": "Сначала новые",
+      "active": "Недавно активные",
+      "idle": "Давно без дела"
     }
   },
   "ai": {
