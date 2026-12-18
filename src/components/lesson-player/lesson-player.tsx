@@ -26,6 +26,7 @@ import { cn } from "@/lib/utils";
 import { describeTries } from "@/features/exercises/describe-part";
 import { PartTriesContext } from "@/features/exercises/part-tries";
 import { InkLayer } from "./ink-layer";
+import { allAnswered, TestModeProvider, TestPartFooter, useTestQuestions, type TestMode } from "./test-mode";
 
 /**
  * A lesson as the student sees it: one section at a time, answers checked on the
@@ -52,6 +53,7 @@ export function LessonPlayer({
   extraGroup,
   notes,
   saveQueue,
+  test,
 }: {
   /** the language the course teaches */
   language: string;
@@ -94,6 +96,8 @@ export function LessonPlayer({
   notes?: Record<string, React.ReactNode>;
   /** The autosave queue, when the page must wait for it (e.g. before handing homework in). */
   saveQueue?: SaveQueue;
+  /** The placement test: each part is checked once, as a whole, and then can't be changed. */
+  test?: TestMode;
 }) {
   const t = useTranslations("player");
   const [queue] = useState(() => saveQueue ?? new SaveQueue());
@@ -126,6 +130,26 @@ export function LessonPlayer({
   const active = index >= 0 ? group[index]! : null;
   const next = index >= 0 ? group[index + 1] : undefined;
   const previous = index > 0 ? group[index - 1] : undefined;
+
+  // The test: after a part's check the page counts again; when the next part
+  // comes, it opens by itself (and the page goes up to its start).
+  const [advanceFrom, setAdvanceFrom] = useState<string | null>(null);
+  const [jumped, setJumped] = useState(0);
+  const sectionIds = sections.map((s) => s.id).join();
+  const [seenSections, setSeenSections] = useState(sectionIds);
+  if (sectionIds !== seenSections) {
+    setSeenSections(sectionIds);
+    const from = sections.findIndex((s) => s.id === advanceFrom);
+    const after = from >= 0 ? sections[from + 1] : undefined;
+    if (after) {
+      setAdvanceFrom(null);
+      setActiveId(after.id);
+      setJumped((n) => n + 1);
+    }
+  }
+  useEffect(() => {
+    if (jumped) window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [jumped]);
 
   // A reset exercise must not save its old answer after all.
   const resetKey = JSON.stringify(resets ?? {});
@@ -175,6 +199,7 @@ export function LessonPlayer({
 
   return (
     <LessonLanguageProvider value={language}>
+    <TestModeProvider mode={classAnswers ? test : undefined}>
     <AnswerPlaceContext.Provider value={answerPlace}>
     {/* Wide screens: tools on the left, sections on the right, both always in view. */}
     <div className="xl:grid xl:grid-cols-[3rem_minmax(0,1fr)_12rem] xl:items-start xl:gap-6">
@@ -260,6 +285,10 @@ export function LessonPlayer({
         </ol>
       )}
 
+      {test && classAnswers && !inExtra && (
+        <TestPartFooter mode={test} section={active} hasNext={Boolean(next)} onChecked={() => setAdvanceFrom(active.id)} />
+      )}
+
       {(next || previous || sectionFooter) && (
         <div className="flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap gap-2">
@@ -324,6 +353,7 @@ export function LessonPlayer({
       </aside>
     </div>
     </AnswerPlaceContext.Provider>
+    </TestModeProvider>
     </LessonLanguageProvider>
   );
 }
@@ -618,6 +648,12 @@ function AnswerExercise({
   // Bumped when the server changed the answer (e.g. put in a right answer after 3 tries): the viewer starts over.
   const [revision, setRevision] = useState(0);
   const inFlight = useRef<AbortController | null>(null);
+  // The placement test: no check per task; once its part is checked, the task can't be changed.
+  const test = useTestQuestions(exercise.id);
+  const testQuestions = persist ? (test?.questions ?? null) : null;
+  const locked = Boolean(testQuestions && result && allAnswered(testQuestions, checkedAnswer));
+  const register = test?.register;
+  const unregister = test?.unregister;
 
   /** Class lesson: the check goes through the save queue, after earlier saves of this exercise. */
   async function runSavedCheck(next: unknown, p: Persist): Promise<CheckResult | null> {
@@ -682,7 +718,16 @@ function AnswerExercise({
   const total = verdicts.length;
   const right = verdicts.filter((v) => v === true).length - (result?.revealedParts?.length ?? 0);
   const answeredSinceCheck = changedParts(checkedAnswer, answer).length > 0;
-  const showCheckButton = mode === "button" && !(result?.correct && !answeredSinceCheck);
+  const showCheckButton = mode === "button" && !testQuestions && !(result?.correct && !answeredSinceCheck);
+
+  // The test: the part's footer counts the answers and checks every task of the part at once.
+  useEffect(() => {
+    if (!testQuestions || !register) return;
+    register(exercise.id, { answer, locked, right: Math.max(right, 0), check: () => runCheck(answer) });
+    // runCheck uses the answer given here; the rest doesn't change.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [answer, locked, right, testQuestions, register, exercise.id]);
+  useEffect(() => () => unregister?.(exercise.id), [unregister, exercise.id]);
 
   return (
     <li className="group list-none" id={`exercise-${exercise.id}`}>
@@ -731,7 +776,7 @@ function AnswerExercise({
             exerciseId={exercise.id}
             content={exercise.content}
             answer={answer}
-            onAnswer={mode ? onAnswer : undefined}
+            onAnswer={mode && !locked ? onAnswer : undefined}
             result={result}
             hint={hint}
           />

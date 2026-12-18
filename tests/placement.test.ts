@@ -8,6 +8,7 @@ import { TAGGED } from "../content/english-placement/test";
 import { LEVELS, TOPICS, topicByKey } from "../content/english-placement/topics";
 import { placementProgress, placementReport, type ItemOutcome } from "@/features/placement/report";
 import { placementMap, exerciseFingerprint, itemOutcomes } from "@/features/placement/map";
+import { answeredPartIds } from "@/features/exercises/answer-diff";
 
 // Every question of the test, answered right (true), wrong (false) or not at all (null) by level.
 function answers(byLevel: Partial<Record<string, boolean | null | number>>): ItemOutcome[] {
@@ -157,5 +158,14 @@ describe("placement test step by step", () => {
     const p = placementProgress([part("p1", "a1", 15, 0), part("p2", "a2", 15, 0)]);
     expect(p.finished).toBe(true);
     expect(p.open).toEqual(["p1", "p2"]);
+  });
+});
+
+describe("the test's counter: answered questions", () => {
+  it("counts gaps and true/false with a value, and choices with a pick", () => {
+    expect(answeredPartIds({ values: { g1: 0, g2: 2, g3: undefined } }).sort()).toEqual(["g1", "g2"]);
+    expect(answeredPartIds({ values: { s1: false, s2: true } }).sort()).toEqual(["s1", "s2"]);
+    expect(answeredPartIds({ selected: { q1: ["a"], q2: [] } })).toEqual(["q1"]);
+    expect(answeredPartIds(null)).toEqual([]);
   });
 });

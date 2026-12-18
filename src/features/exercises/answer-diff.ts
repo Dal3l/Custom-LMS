@@ -28,3 +28,10 @@ export function withoutVerdicts(result: CheckResult, parts: string[]): CheckResu
 export function hasAnyAnswer(answer: unknown): boolean {
   return Object.values(partsOf(answer)).some((v) => (Array.isArray(v) ? v.length > 0 : v !== undefined && v !== ""));
 }
+
+/** The ids of the parts (gaps, questions…) that have an answer. */
+export function answeredPartIds(answer: unknown): string[] {
+  return Object.entries(partsOf(answer))
+    .filter(([, v]) => (Array.isArray(v) ? v.length > 0 : v !== undefined && v !== null && v !== ""))
+    .map(([k]) => k);
+}
