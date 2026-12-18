@@ -5,6 +5,7 @@ import { useFormatter, useTranslations } from "next-intl";
 import { useState, useTransition } from "react";
 import { toast } from "sonner";
 import { LessonPlayer } from "@/components/lesson-player/lesson-player";
+import type { TestMode } from "@/components/lesson-player/test-mode";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -36,6 +37,7 @@ export function MyHomeworkView({
   language,
   sections,
   homeworks,
+  test,
 }: {
   classId: string;
   userId: string;
@@ -43,6 +45,8 @@ export function MyHomeworkView({
   /** the homework part of the lesson that was sent to this student */
   sections: StudentSection[];
   homeworks: MyHomework[];
+  /** the placement test: parts checked as a whole, once */
+  test?: Omit<TestMode, "onPartChecked">;
 }) {
   const t = useTranslations("homework");
   const format = useFormatter();
@@ -126,6 +130,7 @@ export function MyHomeworkView({
         classAnswers={submitted ? undefined : { classId, userId, saved: hw.saved, homeworkId: hw.id }}
         saveQueue={queue}
         notes={notes}
+        test={test ? { ...test, onPartChecked: () => router.refresh() } : undefined}
       />
 
       {!submitted ? (

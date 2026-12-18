@@ -91,6 +91,8 @@ export default async function ClassLessonPage({
   // The placement test for a student: parts open one by one; a part with less
   // than half right ends the test (see placementProgress). Locked parts are not sent at all.
   let placement: { progress: PlacementProgress; partTitle: string | null } | null = null;
+  // The open parts' graded exercises → their question ids (for the counter under each part).
+  let testQuestions: Record<string, string[]> = {};
   let studentSections = allLessonSections;
   if (!cls.isTeacher && isPlacementLesson(allLessonSections.flatMap((s) => s.exercises))) {
     const given = showHomework ? myHomeworks[0]!.saved : (savedAnswers as Record<string, { answer: unknown }>);
@@ -102,6 +104,9 @@ export default async function ClassLessonPage({
       lesson.sections = lesson.sections.filter((s) => !locked.has(s.id));
       const title = progress.current ? allLessonSections.find((s) => s.id === progress.current!.sectionId)?.title ?? null : null;
       placement = { progress, partTitle: title };
+      testQuestions = Object.fromEntries(
+        graded.filter((g) => progress.open.includes(g.sectionId)).flatMap((g) => g.exercises.map((e) => [e.id, e.parts])),
+      );
     }
   }
   // The teacher: the lesson's homework (one per lesson) and whose answers to show.
@@ -288,6 +293,7 @@ export default async function ClassLessonPage({
             // Homework may also hold exercises from the lesson itself.
             sections={[...studentSections, ...(homeworkPart?.sections ?? [])]}
             homeworks={myHomeworks}
+            test={placement ? { questions: testQuestions, progress: placement.progress } : undefined}
           />
         </WordAdderProvider>
         </>
@@ -299,6 +305,7 @@ export default async function ClassLessonPage({
           savedAnswers={savedAnswers as Awaited<ReturnType<typeof getMyClassAnswers>>}
           initialShow={typeof show === "string" ? show : null}
           teacherId={cls.teacherId}
+          test={placement ? { questions: testQuestions, progress: placement.progress } : undefined}
         />
         </>
       )}

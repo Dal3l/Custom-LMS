@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, ChartColumn, CircleCheck, Loader2, Sparkles, Target } from "lucide-react";
+import { BookOpen, ChartColumn, CircleCheck, Hourglass, Loader2, Sparkles, Target } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useState, useTransition } from "react";
 import { ToolButton } from "@/components/classes/lesson-tools";
@@ -51,7 +51,7 @@ export function PlacementReport({ input }: { input: PlacementInput }) {
   }
   if (!state.data) return <p className="py-6 text-sm text-muted-foreground">{state.error === "not_placement" ? t("notPlacement") : t("failed")}</p>;
 
-  const { report, lessons } = state.data;
+  const { report, lessons, status } = state.data;
   const lessonLink = (ref: LessonRef) => {
     const l = lessons[refKey(ref)];
     if (!l) return <span>{ref.n}</span>;
@@ -64,6 +64,23 @@ export function PlacementReport({ input }: { input: PlacementInput }) {
 
   return (
     <div className="flex flex-col gap-5" data-testid="placement-report">
+      {status.finished ? (
+        <p className="flex items-center gap-2 rounded-xl bg-emerald-50 px-3 py-2 text-sm text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-100" role="status">
+          <CircleCheck className="size-4 shrink-0" aria-hidden="true" />
+          {t("status.finished")}
+        </p>
+      ) : (
+        <div className="flex items-start gap-2 rounded-xl bg-amber-50 px-3 py-2 text-sm text-amber-950 dark:bg-amber-950/40 dark:text-amber-100" role="status">
+          <Hourglass className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
+          <div className="flex flex-col gap-0.5">
+            <span className="font-semibold">{t("status.unfinished")}</span>
+            {status.current && (
+              <span>{t("status.onPart", { part: status.current.title, done: status.current.answered, total: status.current.total })}</span>
+            )}
+            <span className="opacity-80">{t("status.preliminary")}</span>
+          </div>
+        </div>
+      )}
       <section className="flex items-center gap-4 rounded-2xl border bg-primary/5 p-4" aria-label={t("level")}>
         <span className="flex size-16 shrink-0 items-center justify-center rounded-2xl bg-primary text-2xl font-bold text-primary-foreground">
           {report.level ? `${report.level}${report.plus ? "+" : ""}` : "<A1"}
@@ -90,7 +107,11 @@ export function PlacementReport({ input }: { input: PlacementInput }) {
               />
             </span>
             <span className="w-32 text-right text-muted-foreground tabular-nums">
-              {l.taken ? t("rightOf", { right: l.right, total: l.total, percent: Math.round(l.score * 100) }) : t("notTaken")}
+              {status.current?.level === l.level
+                ? t("inProgress", { done: status.current.answered, total: status.current.total })
+                : l.taken
+                  ? t("rightOf", { right: l.right, total: l.total, percent: Math.round(l.score * 100) })
+                  : t("notTaken")}
             </span>
           </div>
         ))}

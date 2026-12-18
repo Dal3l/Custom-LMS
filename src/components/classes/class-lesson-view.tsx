@@ -17,7 +17,7 @@ import {
   Undo2,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, useTransition } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, useTransition } from "react";
 import { SlotPortal } from "@/components/app-shell/header-portal";
 import { toast } from "sonner";
 import { LessonPlayer } from "@/components/lesson-player/lesson-player";
@@ -49,6 +49,7 @@ import { ClassMarksProvider } from "@/features/live/class-marks";
 import { useStudentLive } from "@/features/live/student-live";
 import { useTeacherLive } from "@/features/live/teacher-live";
 import { useRouter } from "@/i18n/navigation";
+import type { TestMode } from "@/components/lesson-player/test-mode";
 import { LessonPicker } from "./lesson-picker";
 import { HomeworkFooter, HomeworkMark, HomeworkPick, receivedBy, SendHomeworkDialog } from "@/components/homework/send-homework";
 import type { SentHomework } from "@/features/homework/queries";
@@ -531,10 +532,20 @@ export function StudentClassLesson({
   savedAnswers,
   initialShow,
   teacherId,
+  test,
   ...props
-}: CommonProps & { savedAnswers: Record<string, SavedAnswer>; initialShow: string | null; teacherId: string }) {
+}: CommonProps & {
+  savedAnswers: Record<string, SavedAnswer>;
+  initialShow: string | null;
+  teacherId: string;
+  /** the placement test: parts checked as a whole, once */
+  test?: Omit<TestMode, "onPartChecked">;
+}) {
   const { classId, lessonId, userId } = props;
   const studentLive = useStudentLive();
+  const router = useRouter();
+  // After a part of the test is checked: count again on the server (the next part opens).
+  const testMode = useMemo(() => (test ? { ...test, onPartChecked: () => router.refresh() } : undefined), [test, router]);
   const tBoard = useTranslations("board");
   const tTour = useTranslations("tour");
   const [done] = useSynced(props.doneSections);
@@ -612,6 +623,7 @@ export function StudentClassLesson({
         solutions={props.solutions}
         pointer={pointer}
         resets={resets}
+        test={testMode}
         tools={
           <>
             <BoardTool open={boardOpen} onOpen={() => setBoardOpen(true)} />

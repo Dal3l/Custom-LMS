@@ -1,7 +1,7 @@
 "use server";
 
 import { z } from "zod";
-import { COURSE_IDS, FIRST_MODULE, type LessonRef } from "../../../content/english-placement/topics";
+import { COURSE_IDS, FIRST_MODULE, topicByKey, type LessonRef, type PlacementLevel } from "../../../content/english-placement/topics";
 import { getMyTeacherAccess } from "@/features/billing/access";
 import { aiMonthlyLimit, hasAccess } from "@/features/billing/plans";
 import { aiQuota } from "@/features/ai/actions";
@@ -10,7 +10,7 @@ import { generateWithGemini } from "@/lib/gemini";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { gradePlacement } from "./grade";
-import { placementReport, refKey, type ItemOutcome, type PlacementReport } from "./report";
+import { placementProgress, placementReport, refKey, type ItemOutcome, type PlacementReport } from "./report";
 
 const input = z.object({
   classId: z.uuid(),
@@ -23,7 +23,12 @@ export type PlacementInput = z.infer<typeof input>;
 
 /** A lesson of our courses the report points at, as it is on the platform now. */
 export type LessonLink = { courseId: string; lessonId: string; title: string; courseTitle: string; moduleTitle: string };
-export type PlacementData = { report: PlacementReport; lessons: Record<string, LessonLink> };
+/** Where the student is in the test: finished, or the part they are on and how much of it is answered. */
+export type PlacementStatus = {
+  finished: boolean;
+  current: { title: string; level: PlacementLevel | null; answered: number; total: number } | null;
+};
+export type PlacementData = { report: PlacementReport; lessons: Record<string, LessonLink>; status: PlacementStatus };
 type Failure = { ok: false; error: "forbidden" | "not_placement" | "generic" };
 
 
@@ -58,6 +63,15 @@ async function buildReport(raw: PlacementInput): Promise<{ ok: true; data: Place
   if (!graded) return { ok: false, error: "not_placement" };
   const items: ItemOutcome[] = graded.flatMap((p) => p.items);
   const report = placementReport(items);
+  const progress = placementProgress(graded);
+  let current: PlacementStatus["current"] = null;
+  if (progress.current) {
+    const part = graded.find((g) => g.sectionId === progress.current!.sectionId);
+    const { data: section } = await admin.from("sections").select("title").eq("id", progress.current.sectionId).maybeSingle();
+    const topic = part?.items[0] ? topicByKey.get(part.items[0].topic) : undefined;
+    current = { title: section?.title ?? "", level: topic?.level ?? null, answered: progress.current.answered, total: progress.current.total };
+  }
+  const status: PlacementStatus = { finished: progress.finished, current };
 
   // The lessons the report points at, with their names on the platform now.
   const refs = [...report.gaps.flatMap((g) => g.lessons), ...(report.start?.lesson ? [report.start.lesson] : [])];
@@ -77,7 +91,7 @@ async function buildReport(raw: PlacementInput): Promise<{ ok: true; data: Place
       }
     }
   }
-  return { ok: true, data: { report, lessons } };
+  return { ok: true, data: { report, lessons, status } };
 }
 
 export async function getPlacementReport(raw: PlacementInput): Promise<{ ok: true; data: PlacementData } | Failure> {

@@ -787,7 +787,23 @@
       "note": "You're doing the task on your screen — the student's answer doesn't change.",
       "back": "Student's answer"
     },
-    "tools": "Tools"
+    "tools": "Tools",
+    "test": {
+      "answered": "Answered {done} of {total}",
+      "left": "{count, plural, one {# question left} other {# questions left}}. Then press “Check part”.",
+      "ready": "All questions answered — you can check now.",
+      "checkPart": "Check part",
+      "confirmTitle": "Check this part?",
+      "confirmText": "You can check only once: after that the answers can't be changed. If at least half is right, the next part opens right away.",
+      "cancel": "Not yet",
+      "checked": "Part checked: {right} of {total} right",
+      "nextOpen": "The next part is open — go on with the test.",
+      "finished": "The test is finished!",
+      "level": "Your approximate level: {level}.",
+      "belowA1": "Below A1 for now — we'll start from the very beginning, that's fine!",
+      "opening": "Opening the next part…",
+      "openNext": "Open the next part"
+    }
   },
   "classes": {
     "title": "Classes",
@@ -2005,16 +2021,20 @@
     },
     "gate": {
       "part": "Current part",
-      "answered": "Answered: {done} of {total}",
-      "answerAll": "{count, plural, one {# question left to answer} other {# questions left to answer}}. Then press “Next part”.",
-      "ready": "All questions answered. With more than half right, the next part opens.",
-      "next": "Next part",
       "finishedTitle": "Test complete! 🎉",
       "level": "Your approximate level: {level}",
       "belowA1": "Not A1 yet — we'll start from the very beginning, and that's fine!",
       "finishedText": "Your teacher will look at the detailed report and choose your lessons.",
-      "finishedHomework": "Don't forget to press “Hand in”. Your teacher will look at the detailed report and choose your lessons."
+      "finishedHomework": "Don't forget to press “Hand in”. Your teacher will look at the detailed report and choose your lessons.",
+      "howTo": "Answer every question of this part and press “Check part” at the bottom. You can check only once. If at least half is right, the next part opens right away."
     },
-    "gapsFrom": "From English {level} — only these topics:"
+    "gapsFrom": "From English {level} — only these topics:",
+    "status": {
+      "finished": "The test is finished — the level is final.",
+      "unfinished": "The test is not finished",
+      "onPart": "The student is on part “{part}”: {done} of {total} answered. The next parts open if at least half of this one is right.",
+      "preliminary": "The level below is preliminary — it may go up."
+    },
+    "inProgress": "in progress: {done} of {total}"
   }
 }

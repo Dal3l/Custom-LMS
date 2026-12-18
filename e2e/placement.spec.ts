@@ -93,6 +93,8 @@ test.describe("placement test", () => {
     await (await lessonTool(page, "Отчёт по тесту")).click();
     const report = page.getByTestId("placement-report");
     await expect(report.getByRole("heading", { name: "Уровень: A2" })).toBeVisible();
+    // Part 3 (B1) has less than half right: the test is over.
+    await expect(report.getByText("Тест завершён — уровень окончательный.")).toBeVisible();
     await expect(report.getByText("Курс English B1")).toBeVisible();
     await expect(report.getByRole("link", { name: /English B1 · .* · 1\. What have you been up to\?/ })).toBeVisible();
     // The gaps: the A1 topic answered wrong and the A2 task right only on the second try.
@@ -123,36 +125,64 @@ test.describe("placement test", () => {
     const { data: hw } = await db.from("homeworks").insert({ class_id: cls!.id, lesson_id: lessonId }).select("id").single();
     await db.from("homework_exercises").insert(all.map((e, position) => ({ homework_id: hw!.id, exercise_id: e.id, position })));
     await db.from("homework_students").insert({ homework_id: hw!.id, student_id: pupil.id });
-    const answerPart = async (n: number, right: boolean) => {
+    const answerPart = async (n: number, right: boolean, skip?: string) => {
       const s = sections!.find((x) => x.title.startsWith(`Part ${n}`))!;
       const rows = s.exercises.flatMap((e) => {
         const key = (e.exercise_keys as unknown as { answer_key: Key } | null)?.answer_key;
-        if (!key || !["gap_select", "multiple_choice", "true_false"].includes(e.type)) return [];
+        if (!key || e.id === skip || !["gap_select", "multiple_choice", "true_false"].includes(e.type)) return [];
         return [{ homework_id: hw!.id, exercise_id: e.id, student_id: pupil.id, answer: answerFor(e.type, e.content as Content, key, right) }];
       });
       expect((await db.from("homework_answers").insert(rows)).error).toBeNull();
     };
+    // One task of part 1 is answered on the page itself.
+    const part1 = sections!.find((x) => x.title.startsWith("Part 1"))!;
+    const byHand = [...part1.exercises].sort((a, b) => a.position - b.position).find((e) => e.type === "gap_select")!;
+    const byHandKey = (byHand.exercise_keys as unknown as { answer_key: Key }).answer_key;
 
     const sp = await (await browser.newContext(testInfo.project.use)).newPage();
     await login(sp, pupil.email, pupil.password);
     await sp.goto(`/ru/classes/${cls!.id}/lessons/${lessonId}?tab=homework`);
     const gate = sp.getByTestId("placement-gate");
     await expect(gate).toContainText("Part 1 · A1");
-    await expect(gate).toContainText("Отвечено 0 из");
+    await expect(gate).toContainText("Проверить часть");
     // Part 2 is not even sent to the student yet.
     await expect(sp.getByText("Task 16. Choose the correct option.")).toHaveCount(0);
 
-    // Part 1 all right → "Next part" opens part 2.
-    await answerPart(1, true);
-    await gate.getByRole("button", { name: "Следующая часть" }).click();
+    // Part 1: all right but one task, answered here. No "Check" on the tasks — one "Check part" under the part.
+    await answerPart(1, true, byHand.id);
+    await sp.reload();
+    await sp.getByRole("button", { name: /Part 1 · A1/ }).filter({ visible: true }).first().click();
+    const footer = sp.getByTestId("test-part");
+    await expect(footer).toContainText(/Отвечено \d+ из \d+/);
+    const checkPart = footer.getByRole("button", { name: "Проверить часть" });
+    await expect(checkPart).toBeDisabled();
+    const task = sp.locator(`#exercise-${byHand.id}`);
+    await expect(task.getByRole("button", { name: "Проверить" })).toHaveCount(0);
+    for (const [gap, v] of Object.entries(byHandKey.answers!)) {
+      await task.locator("select").nth(Object.keys(byHandKey.answers!).indexOf(gap)).selectOption(String(v));
+    }
+    await expect(checkPart).toBeEnabled();
+    await checkPart.click();
+    await sp.getByRole("alertdialog").getByRole("button", { name: "Проверить часть" }).click();
+    // Half right or more: part 2 opens by itself.
+    await expect(sp.getByRole("heading", { name: /\d\. Part 2 · A2/ })).toBeVisible();
     await expect(gate).toContainText("Part 2 · A2");
-    await expect(sp.getByRole("button", { name: /Part 2 · A2/ }).filter({ visible: true }).first()).toBeVisible();
+    if (testInfo.project.name === "desktop") await sp.screenshot({ path: testInfo.outputPath("part2.png") });
+    // Part 1 is checked: its answers can't be changed any more.
+    await sp.getByRole("button", { name: /Part 1 · A1/ }).filter({ visible: true }).first().click();
+    await expect(footer).toContainText("Часть проверена");
+    await expect(task.locator("select").first()).toBeDisabled();
+    if (testInfo.project.name === "desktop") await sp.screenshot({ path: testInfo.outputPath("part1-checked.png"), fullPage: true });
 
     // Part 2 all wrong → the test ends with level A1; part 3 never opens.
     await answerPart(2, false);
-    await gate.getByRole("button", { name: "Следующая часть" }).click();
+    await sp.reload();
+    await sp.getByRole("button", { name: /Part 2 · A2/ }).filter({ visible: true }).first().click();
+    await footer.getByRole("button", { name: "Проверить часть" }).click();
+    await sp.getByRole("alertdialog").getByRole("button", { name: "Проверить часть" }).click();
     await expect(gate).toContainText("Тест завершён");
     await expect(gate).toContainText("Ваш примерный уровень: A1");
+    await expect(footer).toContainText("Тест завершён!");
     await expect(sp.getByRole("button", { name: /Part 3 · B1/ })).toHaveCount(0);
   });
 });

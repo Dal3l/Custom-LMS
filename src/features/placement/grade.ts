@@ -5,7 +5,12 @@ import { exerciseFingerprint, itemOutcomes, MIN_BLOCKS, placementMap, readTries 
 import type { ItemOutcome } from "./report";
 
 /** The placement test's exercises of a lesson, graded: per section (part), the first-try outcome of every question. */
-export type GradedPart = { sectionId: string; items: ItemOutcome[] };
+export type GradedPart = {
+  sectionId: string;
+  items: ItemOutcome[];
+  /** the part's graded exercises with the ids of their questions (ids only, never the answers) */
+  exercises: { id: string; parts: string[] }[];
+};
 
 /**
  * Grades a student's answers to the placement test of a lesson with the answer
@@ -28,6 +33,7 @@ export async function gradePlacement(lessonId: string, answers: Map<string, unkn
   if (tagged.length < MIN_BLOCKS) return null;
 
   const parts = new Map<string, ItemOutcome[]>();
+  const questions = new Map<string, { id: string; parts: string[] }[]>();
   for (const e of tagged) {
     const def = getDefinition(e.type);
     const content = def?.contentSchema.safeParse(e.content);
@@ -41,11 +47,12 @@ export async function gradePlacement(lessonId: string, answers: Map<string, unkn
     const list = parts.get(e.section_id) ?? [];
     list.push(...itemOutcomes(e.topic, verdicts, readTries(answer), all));
     parts.set(e.section_id, list);
+    questions.set(e.section_id, [...(questions.get(e.section_id) ?? []), { id: e.id, parts: all }]);
   }
   // In the lesson's order (class part first).
   const order = (id: string) => {
     const s = sections.find((x) => x.id === id);
     return (s?.kind === "homework" ? 1000 : 0) + (s?.position ?? 0);
   };
-  return [...parts.entries()].sort((a, b) => order(a[0]) - order(b[0])).map(([sectionId, items]) => ({ sectionId, items }));
+  return [...parts.entries()].sort((a, b) => order(a[0]) - order(b[0])).map(([sectionId, items]) => ({ sectionId, items, exercises: questions.get(sectionId) ?? [] }));
 }
