@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -42,6 +43,7 @@ export default lesson("c1-5.4", "Practical: Presenting data", () => [
       "Talk to your teacher.",
       "- Do you work with numbers or charts at work or school? What kind?\n- What's the most boring presentation you've ever seen? What made it boring?\n- Think of a number that changed in your life (price of coffee, your salary, your city's population). Describe the trend!",
     ),
+    suggested("**Sample answers:**\n- *Yes — sales figures every month.*\n- *A presentation with forty slides of tiny numbers!*\n- *The price of coffee near my office rose sharply in 2023 and then leveled off.*"),
     tip("Pay attention to how the student describes numbers now — prepositions are a classic problem: *rose BY 10% / rose TO 5,000 / stood AT…* The table in the language section explains it."),
   ]),
 
@@ -94,6 +96,7 @@ export default lesson("c1-5.4", "Practical: Presenting data", () => [
       "After the video: talk about it.",
       "- What do the two axes of the chart show? What does the size of each bubble show?\n- Describe one trend from the video using the language of the lesson: *Life expectancy rose sharply after…*\n- Which of Aliya's tips does Rosling use?\n- Why do you think this video became so famous?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The x-axis shows income, the y-axis life expectancy, and the bubble size shows population.*\n- *Life expectancy rose sharply after 1950 in most countries.*\n- *He tells a story with the data and makes it visual and exciting.*\n- *Because he made statistics fun — like a sports commentator.*"),
     tip("Pause the video at around 1:30 and 3:30 and ask the student to describe what's happening, like a sports commentator. Focus on trend verbs and prepositions."),
   ]),
 
@@ -101,7 +104,7 @@ export default lesson("c1-5.4", "Practical: Presenting data", () => [
     table("trends"),
     choose(
       "Choose the correct option.",
-      "1. Sales rose [*by/to] 15% last year — from 2,000 to 2,300.\n2. The number of visitors fell [*to/by] 4,000 — its lowest level in ten years.\n3. Prices [*peaked/peaked at] in December.\n4. There was a [*sharp/sharply] increase in online orders.\n5. Profits rose [*slightly/slight] in the second quarter.\n6. Unemployment [*stood at/stood on] 5% in March.\n7. After two years of growth, sales [*leveled off/leveled down].\n8. The temperature [*fluctuated/fluctuates] throughout last week.",
+      "1. Sales rose [*by/to/at] 15% last year — from 2,000 to 2,300.\n2. The number of visitors fell [*to/by/on] 4,000 — its lowest level in ten years.\n3. Prices [*peaked/peaked at/peaked to] in December.\n4. There was a [*sharp/sharply/sharpen] increase in online orders.\n5. Profits rose [*slightly/slight/slightness] in the second quarter.\n6. Unemployment [*stood at/stood on/stood to] 5% in March.\n7. After two years of growth, sales [*leveled off/leveled down/leveled on].\n8. The temperature [*fluctuated/fluctuates/fluctuating] throughout last week.",
     ),
     gaps(
       "Rewrite the sentences. Use a noun instead of the verb (or the other way round).",
@@ -167,6 +170,8 @@ export default lesson("c1-5.4", "Practical: Presenting data", () => [
       "Complete the sentences from the presentation.",
       "1. In January, they [stood] at about four million tenge.\n2. And then, as you can see, they [peaked] in December at just over nine million.\n3. Sales fell [by] about eight percent in July.\n4. This bar chart compares profit year [on] year.\n5. The second one roughly broke [even] in its first six months.\n6. Online orders [soared] — from almost nothing in January to about fifteen percent of all sales.",
     ),
+    text("Talk about the listening.", "- What's the one-sentence summary of Asel's year?\n- Why did sales peak in December and dip in July?\n- Was it a good presentation? What made it clear?"),
+    suggested("**Answers:** *Sales grew strongly thanks to the second bakery; profit grew more slowly because opening it was expensive. December — New Year cakes (about 2,000 in two weeks); July fell by about 8% — summer, and the first bakery was closed for ten days for oven repairs.*\n\n**Sample opinion:** *Yes — a clear summary first, then the story behind each change.*"),
   ]),
 
   section("Role play: Present your figures", [
@@ -174,6 +179,7 @@ export default lesson("c1-5.4", "Practical: Presenting data", () => [
       "Present a report 💼",
       "Choose a set of figures (or use real ones from your work or school). Present them in **2 minutes**, then answer your teacher's questions.\n\n**A. A language school, students per year:** 2021 — 120 · 2022 — 180 · 2023 — 260 · 2024 — 250 · 2025 — 310. Online students: 10% in 2021 → 45% in 2025.\n\n**B. A café, coffee sold per day:** January 300 · April 420 · July 250 · October 450 · December 600. Price of a coffee: +15% in September.\n\n**C. A mobile app, active users (thousands):** Q1 — 20 · Q2 — 35 · Q3 — 34 · Q4 — 60. Users who leave after one month: from 40% to 25%.\n\nStructure:\n1. 🎯 your one-sentence message\n2. 📈 the main trends (with the right prepositions)\n3. 🔍 one detail or comparison\n4. ⚠️ the awkward figure — and your honest explanation\n5. ✅ your conclusion or recommendation",
     ),
+    suggested("**Sample presentation (A):** *Student numbers rose steadily from 120 in 2021 to 260 in 2023 — more than double. In 2024 they fell slightly to 250, before rising sharply to 310 in 2025. The share of online students increased dramatically, from 10% to 45%.*\n\n**Your questions:** *What caused the drop in 2024? Will online learning keep growing?*"),
     order(
       "Put the parts of a short data presentation in order.",
       [[
@@ -205,7 +211,7 @@ export default lesson("c1-5.4", "Practical: Presenting data", () => [
     [
       choose(
         "Choose.",
-        "1. The population rose [*to/by] two million — a record.\n2. There was a [*slight/slightly] drop in sales.\n3. Profits [*peaked/peaked to] in the third quarter.\n4. The number of users [*soared/soar] after the update.\n5. Prices remained [*stable/stably] all year.\n6. Unemployment [*stood at/stood in] 4.5%.",
+        "1. The population rose [*to/by/on] two million — a record.\n2. There was a [*slight/slightly/slighter] drop in sales.\n3. Profits [*peaked/peaked to/peaking] in the third quarter.\n4. The number of users [*soared/soar/soaring] after the update.\n5. Prices remained [*stable/stably/stability] all year.\n6. Unemployment [*stood at/stood in/stood to] 4.5%.",
       ),
       gaps(
         "Describe the figures. Complete with one word.",

@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -45,6 +46,7 @@ export default lesson("c1-2.1", "Had I known…", () => [
       "Talk to your teacher.",
       "- Compare your order with your teacher's. Where do you disagree most? Why?\n- What's the biggest risk you've ever taken? Was it worth it?\n- Are you a risk-taker or someone who plays it safe? Has that changed with age?",
     ),
+    suggested("**Sample answers:**\n- *We disagree about driving — you think it's riskier than flying, I think it's normal.*\n- *Moving abroad alone at nineteen — it was worth it.*\n- *I used to play it safe; I've become more of a risk-taker in my thirties.*"),
     tip("There's no single right order — the checking shows one possible answer. Use it to start the discussion and listen for conditionals: *If I'd done that, I would…* — the grammar section gives the student more formal options."),
   ]),
 
@@ -126,6 +128,7 @@ export default lesson("c1-2.1", "Had I known…", () => [
       "After the video: talk about it.",
       "- What's the difference between **relative** and **absolute** risk? Explain it with your own example.\n- Why can headlines about risk make people panic?\n- Which risks do people usually overestimate? Which do they underestimate?\n- What question would you ask the next time you read “X doubles the risk of Y”?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Relative risk is the change in percentage (\"doubles the risk\"); absolute risk is the real chance (from 1 in 10,000 to 2 in 10,000).*\n- *Because \"doubles\" sounds terrifying even when the real risk is tiny.*\n- *People overestimate plane crashes and shark attacks; they underestimate car accidents.*\n- *\"Doubles from what to what?\"*"),
     tip("Ask the student to summarize the main example from the video in 3–4 sentences. Link to the reading: loss aversion and risk numbers both show that our feelings and the facts don't always match."),
   ]),
 
@@ -138,7 +141,7 @@ export default lesson("c1-2.1", "Had I known…", () => [
     table("inverted-conditionals"),
     choose(
       "Choose the correct option.",
-      "1. [*Had I known/If had I known] about the traffic, I would have left earlier.\n2. [*Should you need/Should you to need] any help, just ask at reception.\n3. [*Were it not for/Weren't it for] the rescue team, they would have died.\n4. [*Had we not/Hadn't we] taken a map, we would have got lost.\n5. [*But for/Except] your advice, I'd never have applied.\n6. You can borrow the car [*provided/unless] you fill it up afterwards.\n7. Wear a helmet — [*otherwise/provided] you could be badly hurt.\n8. If I [*hadn't left/didn't leave] the bank, I'd be a manager now.",
+      "1. [*Had I known/If had I known/Had known I] about the traffic, I would have left earlier.\n2. [*Should you need/Should you to need/If should you need] any help, just ask at reception.\n3. [*Were it not for/Weren't it for/Were not it for] the rescue team, they would have died.\n4. [*Had we not/Hadn't we/Had not we] taken a map, we would have got lost.\n5. [*But for/Except/But of] your advice, I'd never have applied.\n6. You can borrow the car [*provided/unless/provide] you fill it up afterwards.\n7. Wear a helmet — [*otherwise/provided/unless] you could be badly hurt.\n8. If I [*hadn't left/didn't leave/wouldn't leave] the bank, I'd be a manager now.",
     ),
     gaps(
       "Rewrite the sentences without “if”. Start with the word given.",
@@ -177,6 +180,8 @@ export default lesson("c1-2.1", "Had I known…", () => [
       "Complete the sentences from the show.",
       "1. [Had] we continued, we would have been on the most exposed part of the ridge.\n2. [Should] it crash on the first day, nobody will ever trust us again.\n3. We'd launch with just twenty shops, [provided/providing] they agreed to give us feedback every day.\n4. [Were] anything to go seriously wrong, we could switch back in an hour.\n5. But [for] those twenty shops and their patience, we would never have found half the problems.\n6. [Otherwise] excitement makes your decisions for you.",
     ),
+    text("Talk about the listening.", "- Why did Ruslan turn back 200 meters from the summit?\n- What happened later that day?\n- Would you have turned back? Have you ever stopped just before a goal?"),
+    suggested("**Answers:** *He had a rule — if they weren't at the top by one o'clock, they'd turn back; the wind and clouds were changing faster than forecast. By three there was a full storm; had they continued, they would have been on the exposed ridge.*\n\n**Sample opinion:** *I'd like to think so — but it would be very hard.*"),
   ]),
 
   section("Let's talk: Decisions on the edge", [
@@ -184,6 +189,7 @@ export default lesson("c1-2.1", "Had I known…", () => [
       "Discuss 🗣️",
       "- Ruslan turned back; Kenji went ahead. Who took the bigger risk, in your opinion?\n- Tell the story of a decision you made under pressure. *Had I…, I would… / Were it not for…*\n- Asel says: imagine yourself at eighty. Does that test work for you? Try it with a decision you're facing now.\n- “It's better to regret something you did than something you didn't do.” Agree or disagree?\n\nTry to use at least **three** conditionals without *if*.",
     ),
+    suggested("**Sample answers:**\n- *Kenji — Ruslan's decision to turn back was actually the safer one.*\n- *Had I not booked the last train, I would have spent the night at the station.*\n- *Yes — at eighty I'd regret not trying more than failing.*\n- *I'd agree up to a point — but some risks aren't worth it.*"),
     tip("Let each answer run for 1–2 minutes. Note inverted conditionals and risk vocabulary; correct gently at the end (typical mistakes: *If had I known, Hadn't I known* for *Had I not known*). In a group: one student tells a story, the others ask “What would have happened had you…?”"),
   ]),
 
@@ -205,7 +211,7 @@ export default lesson("c1-2.1", "Had I known…", () => [
       video("Watch: Kathryn Schulz — Don't regret regret (TED).", "ka8L1YMR88U"),
       choose(
         "Choose.",
-        "1. [*Had she/If she had] listened, she wouldn't be in trouble now.\n2. [*Should anyone/Should anyone to] call, tell them I'm out.\n3. [*Were it not/Was it not] for the internet, I'd never have met my best friend.\n4. [*Had I not/Hadn't I] missed the bus, I'd never have met him.\n5. You can stay [*as long as/unless] you help with the cooking.\n6. Hurry up, [*otherwise/provided] we'll miss the train.\n7. If I [*had saved/saved] more money last year, I could travel now.\n8. [*But for/Without of] the bad weather, it would have been a perfect trip.",
+        "1. [*Had she/If she had/Had she been] listened, she wouldn't be in trouble now.\n2. [*Should anyone/Should anyone to/Should anyone will] call, tell them I'm out.\n3. [*Were it not/Was it not/Were not it] for the internet, I'd never have met my best friend.\n4. [*Had I not/Hadn't I/Had not I] missed the bus, I'd never have met him.\n5. You can stay [*as long as/unless/as long] you help with the cooking.\n6. Hurry up, [*otherwise/provided/unless] we'll miss the train.\n7. If I [*had saved/saved/would save] more money last year, I could travel now.\n8. [*But for/Without of/But of] the bad weather, it would have been a perfect trip.",
       ),
       gaps(
         "Rewrite the sentences without “if”.",

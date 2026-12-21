@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -40,6 +41,7 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
       "Talk to your teacher.",
       "- “Tsundoku” really means buying books and not reading them. Are you guilty? 📚\n- “Saudade” means a deep longing for someone or something that is absent. Is there a similar word in your language?\n- Think of a word in Kazakh or Russian that is hard to translate into English. How would you explain it?",
     ),
+    suggested("**Sample answers:**\n- *Guilty! I have a whole shelf of unread books.* 📚\n- *Yes — \"тоска\" in Russian is close to it.*\n- *\"Сағыныш\" in Kazakh — missing someone so much it hurts.*"),
     tip("Let the student enjoy explaining a word from their own language — it's the perfect lead-in to the question of the lesson: if a language has a word for something, do its speakers notice it more?"),
   ]),
 
@@ -118,6 +120,7 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
       "After the video: talk about it.",
       "- Which examples from the talk are also in the article? Which are new?\n- Which example impressed you most? Do you find it convincing?\n- The article says some findings failed to replicate. Should Boroditsky have mentioned that? Why / why not?\n- Has learning English changed the way you notice anything?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The Aboriginal community that uses north / south / east / west instead of left / right; grammatical gender changing descriptions of objects.*\n- *The direction example — it's very convincing.*\n- *Yes — it would be more honest to mention failed replications.*\n- *Yes — I notice articles and the difference between \"house\" and \"home\" now.*"),
     tip("Encourage critical reception with hedging: *The talk seems to suggest… However, the article points out that…* This is a good moment to connect with module 8 (replication)."),
   ]),
 
@@ -146,6 +149,8 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
       "Complete the sentences from the podcast.",
       "1. Portuguese is my mother [tongue].\n2. I learned it in situations where I had [to] be.\n3. If I'd learned it at a tax office, she'd be very [different].\n4. [Mind] you, after a year in Seoul, my English has become much more casual.\n5. It's our lingua [franca].\n6. Worrying is a mother-tongue [activity].",
     ),
+    text("Talk about the listening.", "- How is Lucas different in Portuguese, English and Korean?\n- How does Dana explain her \"different selves\"?\n- Are you a different person in English? How?"),
+    suggested("**Answers:** *Loud and joking in Portuguese, organized in English, very polite in Korean (\"Korean Lucas is the nicest\"). Dana is ironic in Russian and more dramatic in Spanish; she thinks it's mostly habits and memories — she learned Spanish in Barcelona at twenty.*\n\n**Sample opinion:** *Yes — in English I'm more direct and confident.*"),
   ]),
 
   section("Word building: language", [
@@ -158,7 +163,7 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
   section("Module review: ellipsis and register", [
     choose(
       "Choose.",
-      "1. Will Dana come? — [*I expect so./I expect it.]\n2. Do you want to try Korean food? — [*I'd love to./I'd love.]\n3. I prefer the old dictionary to the new [*one/it].\n4. Formal: [*We regret to inform you/Bad news, I'm afraid] that the course is full.\n5. The flat is tiny. [*Mind you/Mind it], it's very central.\n6. I'd like to live abroad. [*Then again/Again then], I'd miss my family.\n7. Is it going to rain? — [*I hope not./I don't hope so.]\n8. He's a poet, [*so to speak/so speaking] — he writes a lot of messages.",
+      "1. Will Dana come? — [*I expect so./I expect it./I expect.]\n2. Do you want to try Korean food? — [*I'd love to./I'd love./I'd love it to.]\n3. I prefer the old dictionary to the new [*one/it/ones].\n4. Formal: [*We regret to inform you/Bad news, I'm afraid/LOL, sorry,] that the course is full.\n5. The flat is tiny. [*Mind you/Mind it/Minding you], it's very central.\n6. I'd like to live abroad. [*Then again/Again then/Then again of], I'd miss my family.\n7. Is it going to rain? — [*I hope not./I don't hope so./I hope no.]\n8. He's a poet, [*so to speak/so speaking/so to speaking] — he writes a lot of messages.",
     ),
     drag(
       "Complete the message with the words.",
@@ -176,6 +181,7 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
       "Discuss 🗣️",
       "- Do you feel like a different person in English? In what way?\n- Which language do you count in? Swear in? Worry in? Dream in?\n- Is there a feeling you can express better in one language than another?\n- Should children learn two languages from birth? What are the advantages — and the challenges?\n\nUse short, natural replies where you can (*I think so / Not really / I'd rather not say!*) and the vocabulary of the lesson.",
     ),
+    suggested("**Sample answers:**\n- *Yes — in English I'm more direct and more relaxed.*\n- *I count in Russian, worry in Kazakh and dream in a mix!*\n- *I can express emotions better in my first language — English feels more neutral.*\n- *Yes, if parents can keep it up — the challenge is consistency.*"),
     tip("This is a personal discussion: share your own experience as a teacher too. Listen for extended answers with examples and for natural ellipsis. In a group: students interview each other in pairs, then report the most surprising answer."),
   ]),
 

@@ -4,14 +4,15 @@ import {
   drag,
   gaps,
   homework,
-  listening,
   lesson,
+  listening,
   match,
   order,
   quiz,
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -30,6 +31,7 @@ export default lesson("c1-0.1", "Entry test: B2 check", () => [
       "Hot takes 🔥",
       "Read the statements. How much do you agree? Give each one a number from 1 (*not at all*) to 5 (*completely*), then explain your two strongest answers.\n\n- You can't really know a language until you can make jokes in it.\n- Grammar matters less than confidence.\n- Adults learn languages faster than children.\n- Watching series in English is better than any textbook.\n- Everyone should learn at least two foreign languages.\n\nUseful phrases: *I couldn't agree more. / I see your point, but… / That's partly true, although… / It depends on what you mean by…*",
     ),
+    suggested("**Sample answers:**\n- *Jokes — 5. Humor depends on culture and wordplay; once you can joke, you really think in the language.*\n- *Grammar matters less than confidence — 3. Confidence gets you talking, but grammar mistakes can change the meaning.*\n- *Adults learn faster — 4. They're more disciplined, although children pick up pronunciation more easily.*\n\n**Ask more:** *Can you give an example? Has that been true for you?*"),
     tip(
       "Let the student talk for 3–4 minutes and note their range (linking words, hedging, idioms). Then the test — don't help during the tasks; mistakes are OK. Score guide: 80%+ → ready for C1; 60–80% → start C1 and review the weak topics in the warm-ups; under 60% → review modules of English B2 first.",
     ),
@@ -39,11 +41,11 @@ export default lesson("c1-0.1", "Entry test: B2 check", () => [
     tip("Part 1 of the test: 30 grammar questions in four tasks (1 point each)."),
     choose(
       "Conditionals and wishes. Choose.",
-      "1. If I hadn't missed that flight, I [*would be/would have been] in Seoul now.\n2. If she were more patient, she [*wouldn't have argued/wouldn't argue] with her boss yesterday.\n3. I wish my neighbors [*would turn/will turn] the music down at night.\n4. If only I [*had listened/listened] to my grandmother's advice last year!\n5. I wish I [*were/would be] taller — then I could reach the top shelf.\n6. [*Unless/Provided] you leave now, you'll miss the bus.\n7. You can borrow my car [*as long as/unless] you drive carefully.\n8. If it [*hadn't been/wasn't] for Asel's help, I would never have opened my studio.",
+      "1. If I hadn't missed that flight, I [*would be/would have been/will be] in Seoul now.\n2. If she were more patient, she [*wouldn't have argued/wouldn't argue/won't argue] with her boss yesterday.\n3. I wish my neighbors [*would turn/will turn/turning] the music down at night.\n4. If only I [*had listened/listened/have listened] to my grandmother's advice last year!\n5. I wish I [*were/would be/am] taller — then I could reach the top shelf.\n6. [*Unless/Provided/Unless if] you leave now, you'll miss the bus.\n7. You can borrow my car [*as long as/unless/as long] you drive carefully.\n8. If it [*hadn't been/wasn't/won't be] for Asel's help, I would never have opened my studio.",
     ),
     choose(
       "Past modals and the passive. Choose.",
-      "1. You [*needn't have bought/mustn't have bought] a cake — Asel had already brought one.\n2. Leo [*can't have been/mustn't have been] at the concert — he was with me all evening.\n3. My keys aren't in my bag. I [*must have left/should have left] them in the car.\n4. She's usually on time. She [*might have missed/must miss] the bus.\n5. I hate [*being told/telling] what to do.\n6. A new bridge [*is being built/is building] near our house at the moment.\n7. He hopes [*to be chosen/to choose] for the national team.\n8. The documents should [*have been sent/have sent] yesterday.",
+      "1. You [*needn't have bought/mustn't have bought/needn't bought] a cake — Asel had already brought one.\n2. Leo [*can't have been/mustn't have been/can't be been] at the concert — he was with me all evening.\n3. My keys aren't in my bag. I [*must have left/should have left/must left] them in the car.\n4. She's usually on time. She [*might have missed/must miss/might missed] the bus.\n5. I hate [*being told/telling/be told] what to do.\n6. A new bridge [*is being built/is building/is been built] near our house at the moment.\n7. He hopes [*to be chosen/to choose/being choose] for the national team.\n8. The documents should [*have been sent/have sent/have been send] yesterday.",
     ),
     gaps(
       "Report the words. Complete with two or three words.",
@@ -72,7 +74,7 @@ export default lesson("c1-0.1", "Entry test: B2 check", () => [
     ),
     choose(
       "Linking words. Choose.",
-      "1. [*Despite/Although] her illness, she went to work.\n2. He's very talented. [*Nevertheless/Therefore], he still practices every day.\n3. I'll take an umbrella [*in case/unless] it rains.\n4. Kenji loves early mornings, [*whereas/so that] Aliya prefers to work late.\n5. She saved money [*so that/in order] she could travel.\n6. [*As a result of/Due] the storm, all flights were canceled.",
+      "1. [*Despite/Although/In spite] her illness, she went to work.\n2. He's very talented. [*Nevertheless/Therefore/Because], he still practices every day.\n3. I'll take an umbrella [*in case/unless/in case of] it rains.\n4. Kenji loves early mornings, [*whereas/so that/despite] Aliya prefers to work late.\n5. She saved money [*so that/in order/so as] she could travel.\n6. [*As a result of/Due/Because] the storm, all flights were canceled.",
     ),
     sort("Formal or informal? Sort the words. 🧩", {
       "Formal": ["regarding", "however", "purchase", "assist", "require", "commence"],
@@ -101,6 +103,8 @@ export default lesson("c1-0.1", "Entry test: B2 check", () => [
       ["Teenagers in the project only collect rubbish.", false],
       ["Daniyar now trains new volunteers.", true],
     ]),
+    text("Talk about the listening.", "- How did Ruslan get lost? What did the rescuer tell him?\n- Why didn't he join the rescue team immediately?\n- Has a mistake ever led you to something good?"),
+    suggested("**Answers:** *He went hiking alone at twenty; the weather changed, fog came down and his phone was almost dead — he spent the night under a rock. An older rescuer gave him his jacket and said, \"Next time, tell someone where you're going.\" He felt ashamed for a year — he kept thinking he should have checked the forecast and taken a map.*\n\n**Sample opinion:** *Yes — failing an exam made me find a better way to study.*"),
   ]),
 
   section("Reading", [
@@ -171,6 +175,7 @@ export default lesson("c1-0.1", "Entry test: B2 check", () => [
       "Speaking: talk to your teacher for 4–5 minutes 🗣️",
       "- A decision you regret — or don't regret: *If I hadn't…, I wouldn't be… now.*\n- Something you wish were different about your town, school or job.\n- Comment on Laura's article: *Have you ever felt stuck? What helped?*\n- A short debate: *Should students be allowed to use AI translators in language exams?* Give your view, then argue the opposite side for one minute.\n\nYour teacher listens and makes notes. 📝",
     ),
+    suggested("**Sample answers:**\n- *I don't regret leaving my first job. If I hadn't left, I wouldn't be working in a field I love now.*\n- *I wish there were more green spaces in my town — and that the buses ran on time.*\n- *Yes, in my second year of university I felt stuck. What helped was changing my routine and talking to a mentor.*\n- *I'd argue that AI translators should be allowed for homework but not in exams — otherwise students never build their own skills.*\n\n**Notes for you:** check mixed conditionals, *wish + past*, hedging and debate language — the B2 base C1 builds on."),
     tip("Speaking and writing: look for range (mixed conditionals, hedging, linking words, a precise word instead of a general one) and for control on longer turns, not only for mistakes. Note 2–3 strong points and 2–3 things to work on."),
   ]),
 
@@ -192,7 +197,7 @@ export default lesson("c1-0.1", "Entry test: B2 check", () => [
       ),
       choose(
         "Choose.",
-        "1. Rarely [*do we see/we see] such talent in a young player.\n2. It's the noise [*that/what] I can't stand.\n3. She denied [*having broken/to have broken] the vase.\n4. If he [*were/would be] more organized, he wouldn't have missed the deadline.\n5. You [*needn't have/mustn't have] cooked — we'd already eaten.\n6. [*Despite/Although] the rain, the match went ahead.\n7. The bridge [*is said to be/says to be] the oldest in the city.\n8. [*Should you need/If you will need] any help, just call me.",
+        "1. Rarely [*do we see/we see/we do see] such talent in a young player.\n2. It's the noise [*that/what/who] I can't stand.\n3. She denied [*having broken/to have broken/to break] the vase.\n4. If he [*were/would be/will be] more organized, he wouldn't have missed the deadline.\n5. You [*needn't have/mustn't have/needn't] cooked — we'd already eaten.\n6. [*Despite/Although/In spite] the rain, the match went ahead.\n7. The bridge [*is said to be/says to be/is saying to be] the oldest in the city.\n8. [*Should you need/If you will need/Should you to need] any help, just call me.",
       ),
       drag(
         "Complete the email with the words.",

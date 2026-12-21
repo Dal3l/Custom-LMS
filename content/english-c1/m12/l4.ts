@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,13 +40,14 @@ export default lesson("c1-12.4", "Final revision", () => [
       "Talk to your teacher.",
       "- Which character's story did you like most? Why?\n- Which lesson of English C1 will you remember longest?\n- What can you do in English now that you couldn't do at the start of C1? 🎉",
     ),
+    suggested("**Sample answers:**\n- *Asel's story — from the bank to the bakery.*\n- *The debate lessons — I'll use those skills at work.*\n- *I can lead a discussion and adapt my register.* 🎉"),
     tip("Celebrate! If you have the entry test results (lesson 0), look at them together — the difference is usually impressive. Today is review plus the final project; the debate is optional."),
   ]),
 
   section("Grammar review: modules 1–6", [
     choose(
       "Choose. (Modules 1–6)",
-      "1. By the time I moved to Almaty, I [*had been learning/have been learning] English for years. (1)\n2. She [*will keep/is keeping] interrupting — it's so annoying! (1)\n3. [*Had I known/If I knew] about the risk, I wouldn't have gone. (2)\n4. It's high time we [*made/make] a decision. (2)\n5. It [*would appear/appears to be seem] that the data is wrong. (3)\n6. The president [*is to visit/is visiting to] Almaty next week. (4)\n7. The committee recommends that he [*be/is being] promoted. (5)\n8. [*However hard/How hard however] I try, I can't remember. (5)",
+      "1. By the time I moved to Almaty, I [*had been learning/have been learning/has been learning] English for years. (1)\n2. She [*will keep/is keeping/keeps interrupt] interrupting — it's so annoying! (1)\n3. [*Had I known/If I knew/If had I known] about the risk, I wouldn't have gone. (2)\n4. It's high time we [*made/make/will make] a decision. (2)\n5. It [*would appear/appears to be seem/would appearing] that the data is wrong. (3)\n6. The president [*is to visit/is visiting to/is to visiting] Almaty next week. (4)\n7. The committee recommends that he [*be/is being/being] promoted. (5)\n8. [*However hard/How hard however/Hard however] I try, I can't remember. (5)",
     ),
     gaps(
       "Say it differently. Use the word in brackets and 2–5 words.",
@@ -56,7 +58,7 @@ export default lesson("c1-12.4", "Final revision", () => [
   section("Grammar review: modules 7–12", [
     choose(
       "Choose. (Modules 7–12)",
-      "1. [*What I loved/That I loved] was the silence before the music. (7)\n2. So beautiful [*was the view/the view was] that we forgot the cold. (7)\n3. He [*can't have been told/mustn't have told] — he looked surprised. (8)\n4. [*Dare we/Do we dare to] hope for change? (8)\n5. Is it going to rain? — I hope [*not/no]. (9)\n6. The mayor is understood [*to have resigned/to resign] yesterday. (10)\n7. [*Having lived/Lived] in three countries, she adapts easily. (11)\n8. It worked, [*albeit/although] slowly. (12)",
+      "1. [*What I loved/That I loved/Which I loved] was the silence before the music. (7)\n2. So beautiful [*was the view/the view was/the view did] that we forgot the cold. (7)\n3. He [*can't have been told/mustn't have told/can't been told] — he looked surprised. (8)\n4. [*Dare we/Do we dare to/Dare we to] hope for change? (8)\n5. Is it going to rain? — I hope [*not/no/don't]. (9)\n6. The mayor is understood [*to have resigned/to resign/having resigned] yesterday. (10)\n7. [*Having lived/Lived/Have lived] in three countries, she adapts easily. (11)\n8. It worked, [*albeit/although/despite] slowly. (12)",
     ),
     sort("Which grammar? Sort the sentences. 🧩", {
       "🎯 emphasis (clefts, fronting, inversion)": [
@@ -127,6 +129,8 @@ export default lesson("c1-12.4", "Final revision", () => [
       "Complete the sentences from the podcast.",
       "1. [What] this year taught me is that saying no can be the most creative decision.\n2. Be that as it [may], I still check our bank account at three in the morning.\n3. [Having] learned that the hard way, I'd say: know where your things come from.\n4. I'm [nowhere] near fluent.\n5. [Albeit] with mistakes.\n6. Be curious, be brave, and keep [asking] good questions.",
     ),
+    text("Talk about the listening.", "- What have Leo, Asel and Ruslan learned this year?\n- Which lesson do you find most useful for your own life?\n- What has this course taught you? What's your next step? 🎉"),
+    suggested("**Answers:** *Leo: saying no can be creative — they turned down the contract and a film director used their song. Asel: know where your things come from — three suppliers and local produce. Ruslan: the best leaders ask and listen; delegating isn't weakness.*\n\n**Sample opinion:** *Ruslan's — I need to delegate more. Next step: C1 Advanced!*"),
   ]),
 
   section("Final debate (optional)", [
@@ -166,13 +170,14 @@ export default lesson("c1-12.4", "Final revision", () => [
       "lines",
     ),
     choose(
-      "Make it memorable. Choose the stronger option for your talk.",
-      "1. Opening: [*The first English sentence I ever said to a real person was a mistake.../Hello, today I will talk about my English.]\n2. Turning point: [*It wasn't until I failed my first exam that I started to really learn./Then I studied more.]\n3. Difficulty: [*Granted, I wanted to give up more than once. Be that as it may, …/It was difficult.]\n4. Value: [*What English has given me, above all, is friends I'd never have met./English is good and useful.]\n5. Plans: [*By this time next year, I'll have taken C1 Advanced./Maybe I will do an exam.]\n6. Ending: [*Never did I imagine that a language could change my life. ‖ It did./That's all, thank you.]",
+      "Make it memorable. Choose the strongest option for your talk.",
+      "1. Opening: [*The first English sentence I ever said to a real person was a mistake.../Hello, today I will talk about my English./My name is… and I am a student.]\n2. Turning point: [*It wasn't until I failed my first exam that I started to really learn./Then I studied more./Then something happened.]\n3. Difficulty: [*Granted, I wanted to give up more than once. Be that as it may, …/It was difficult./Bad. Hard. Difficult.]\n4. Value: [*What English has given me, above all, is friends I'd never have met./English is good and useful./English good.]\n5. Plans: [*By this time next year, I'll have taken C1 Advanced./Maybe I will do an exam./I don't know my plans.]\n6. Ending: [*Never did I imagine that a language could change my life. ‖ It did./That's all, thank you./OK. Bye.]",
     ),
     text(
       "📝 Notes for “My English story”",
       "Write short notes (not full sentences!) for each part:\n\n- 🪝 **Hook:** …\n- 🔙 **Start and turning points:** It wasn't until… that…\n- 🧗 **A difficulty:** Granted, … Be that as it may, …\n- 🌍 **What English gave me:** What I value most is…\n- 🔮 **Plans:** By this time next year, I'll have… / I'm to…\n- 💥 **Final line:** Never have I… / What I've learned is…\n\nThen give your talk to your teacher. Look at your notes, not a script. Pause before the final line. ⏸️",
     ),
+    suggested("**Sample notes:**\n- *Hook: \"The first English sentence I ever said to a real person was a mistake.\"*\n- *Turning point: failed first exam → started really learning*\n- *Difficulty: granted, wanted to give up; be that as it may…*\n- *Value: friends I'd never have met*\n- *Plans: C1 Advanced by next year*\n- *Ending: \"Never did I imagine that a language could change my life.\"*\n\n**Tip:** key words only; practice the first minute together."),
     tip("Give 10–15 minutes to prepare in class (or do it at home and present at the end). Record it if possible — a lovely “before and after” with the entry test. Feedback: celebrate first, then one thing to keep working on (for C2, or simply to keep the level)."),
   ]),
 
@@ -202,7 +207,7 @@ export default lesson("c1-12.4", "Final revision", () => [
     [
       choose(
         "Final review. Choose.",
-        "1. Not until I moved abroad [*did I understand/I understood] how much I'd learned.\n2. It [*was my teacher who/was my teacher which] encouraged me.\n3. I [*needn't have worried/didn't need worry] — the exam went well.\n4. The course is said [*to be/being] one of the hardest.\n5. [*Having finished/Finished] the course, I feel ready for anything.\n6. It was hard, [*albeit/although] worth it.",
+        "1. Not until I moved abroad [*did I understand/I understood/I did understand] how much I'd learned.\n2. It [*was my teacher who/was my teacher which/was my teacher whom] encouraged me.\n3. I [*needn't have worried/didn't need worry/needn't worried] — the exam went well.\n4. The course is said [*to be/being/having been] one of the hardest.\n5. [*Having finished/Finished/Have finished] the course, I feel ready for anything.\n6. It was hard, [*albeit/although/despite] worth it.",
       ),
       gaps(
         "Complete with one word.",

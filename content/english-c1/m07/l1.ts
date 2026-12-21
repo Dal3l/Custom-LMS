@@ -10,6 +10,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("c1-7.1", "What struck me most was…", () => [
       "Talk to your teacher.",
       "- Which story surprised you most?\n- When did you last go to a museum, a gallery, a concert or the theater? What do you remember most?\n- Is there a work of art — a painting, a song, a film, a building — that changed something in you?",
     ),
+    suggested("**Sample answers:**\n- *That the Mona Lisa became famous only after it was stolen!*\n- *A concert last month — what I remember most is the silence before the first note.*\n- *A song my father used to play — it made me want to learn the guitar.*"),
     tip("Statement 3: Munch made several versions of The Scream. Statement 4 is a popular myth: Michelangelo painted standing on scaffolding, with his head bent back. Listen to how the student describes their impressions — today's grammar gives them more elegant ways to do it."),
   ]),
 
@@ -121,6 +123,7 @@ export default lesson("c1-7.1", "What struck me most was…", () => [
       "After the video: talk about it.",
       "- Which professions does Amy Herman train? Why would they need to look at art?\n- What are the steps of looking carefully, according to the video?\n- How is the video connected to Madina's column?\n- Describe something you saw today in detail — then say what you think it means.",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Police officers, doctors, intelligence agents — they need to notice details.*\n- *Look, describe objectively, analyze, then communicate what you see.*\n- *Both say looking slowly teaches you to notice more.*\n- *\"A man was holding two coffees and looking at his watch — he was probably late to meet someone.\"*"),
     tip("Ask the student to use clefts when summarizing: *What the video argues is that… The reason why doctors study paintings is that…*"),
   ]),
 
@@ -133,7 +136,7 @@ export default lesson("c1-7.1", "What struck me most was…", () => [
     table("cleft-advanced"),
     choose(
       "Choose the correct option.",
-      "1. What I love about this film [*is/are] the music.\n2. What she did was [*leave/left] the theater in the interval.\n3. All you need [*is/are] a good pair of headphones.\n4. It wasn't until the second act [*that/when] I understood the story.\n5. The reason why I like it [*is that/is because of] it's honest.\n6. What happened [*was that/was] the lights went out during the last song.\n7. The person [*who/which] inspired me most was my art teacher.\n8. Silence [*is what/is that] makes this scene so powerful.",
+      "1. What I love about this film [*is/are/being] the music.\n2. What she did was [*leave/left/leaving] the theater in the interval.\n3. All you need [*is/are/being] a good pair of headphones.\n4. It wasn't until the second act [*that/when/which] I understood the story.\n5. The reason why I like it [*is that/is because of/is due] it's honest.\n6. What happened [*was that/was/was what] the lights went out during the last song.\n7. The person [*who/which/whom] inspired me most was my art teacher.\n8. Silence [*is what/is that/is which] makes this scene so powerful.",
     ),
     gaps(
       "Rewrite the sentences as cleft sentences. Start with the words given.",
@@ -172,6 +175,8 @@ export default lesson("c1-7.1", "What struck me most was…", () => [
       "Complete the sentences from the conversation.",
       "1. Honestly? What I liked [most] was the café.\n2. What I [saw] was a pile of old televisions.\n3. [All] anyone talked about for weeks was how much public money had been spent.\n4. The [reason] why I liked the televisions is that they made me think.\n5. That's [what] drives people away from galleries.\n6. It wasn't [until] you explained it that the televisions meant anything to me.",
     ),
+    text("Talk about the listening.", "- What did Kenji like? What did he find pretentious?\n- How does Laura defend the installation?\n- Have you ever seen art you didn't understand? How did you react?"),
+    suggested("**Answers:** *The photographs of old bus stops — evocative and understated. The pile of old televisions with a recording of breathing. Laura says it's about how it makes you feel — it was haunting; people said the same about the bricks in London.*\n\n**Sample opinion:** *Yes — at first I laughed, then I kept thinking about it.*"),
   ]),
 
   section("Let's talk: The critic's chair", [
@@ -179,6 +184,7 @@ export default lesson("c1-7.1", "What struck me most was…", () => [
       "Describe a work of art 🎭",
       "Choose a work you know well: a painting, a song, an album, a film, a building, a dance, a photograph.\n\nTalk for **2 minutes** like a critic:\n\n- **First impression:** *What struck me first was…*\n- **A detail:** *What most people don't notice is…*\n- **A turning point:** *It wasn't until… that I…*\n- **Why it works (or doesn't):** *The reason why… is that…*\n- **Your verdict:** *All it needs / All it lacks is…* — use at least three adjectives from the lesson.\n\nThen your teacher plays a critic who completely disagrees. Defend your opinion!",
     ),
+    suggested("**Sample answer (a song):** *I'd like to talk about \"Bohemian Rhapsody\". What struck me first was how it breaks every rule — it's an opera, a ballad and a rock song in six minutes. What most people don't notice is the quiet piano line that holds it all together. It wasn't until I heard it live on a recording that I understood the drama in it. What I value most is that it's still surprising after fifty years.*\n\n**Check:** cleft sentences: *What struck me… It wasn't until… that…*"),
     tip("Push for precise adjectives (*evocative*, not *nice*; *derivative*, not *boring*) and at least four different cleft patterns. In a group: students describe a work without naming it; others guess."),
   ]),
 
@@ -200,7 +206,7 @@ export default lesson("c1-7.1", "What struck me most was…", () => [
       video("Watch: BBC Learning English — Using “what” to give emphasis (English Masterclass).", "-80zSEMCrgw"),
       choose(
         "Choose.",
-        "1. What I need [*is/are] a break.\n2. What they did was [*cancel/canceled] the show.\n3. It wasn't until 2010 [*that/when] she became famous.\n4. All he wants [*is/are] some peace and quiet.\n5. The reason I left [*was that/was because of] I was tired.\n6. What happened [*was that/was] the singer forgot the words.\n7. The place [*where/which] I met her was a jazz club.\n8. Talent [*is what/is that] matters, not money.",
+        "1. What I need [*is/are/being] a break.\n2. What they did was [*cancel/canceled/canceling] the show.\n3. It wasn't until 2010 [*that/when/which] she became famous.\n4. All he wants [*is/are/being] some peace and quiet.\n5. The reason I left [*was that/was because of/was due] I was tired.\n6. What happened [*was that/was/was what] the singer forgot the words.\n7. The place [*where/which/what] I met her was a jazz club.\n8. Talent [*is what/is that/is which] matters, not money.",
       ),
       gaps(
         "Complete the cleft sentences with one word.",

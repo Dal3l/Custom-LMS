@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -37,6 +38,7 @@ export default lesson("c1-4.4", "Revision 3–4", () => [
       "Talk to your teacher.",
       "- Which lesson of modules 3–4 changed your mind about something?\n- Which grammar still feels tricky: hedging, comment adverbs, future forms or *be to*?\n- Have you used any negotiation or networking phrases in real life since then? 😊",
     ),
+    suggested("**Sample answers:**\n- *The lesson about work and purpose — I'd never thought about it that way.*\n- *\"Be to\" — it still sounds very formal to me.*\n- *Yes — \"Just to recap…\" in a meeting!* 😊"),
     tip("Every task gives points. Don't help during the tasks; check after each part and explain the exam tip. Score guide: 80%+ excellent; 65–80% good — review the weak topics in the next warm-ups; under 65% — go back to the grammar sections of modules 3–4."),
   ]),
 
@@ -115,12 +117,14 @@ export default lesson("c1-4.4", "Revision 3–4", () => [
       ["She says the psychological side of the job surprised her.", true],
       ["She finds the evenings with guests the best part of the job.", true],
     ]),
+    text("Talk about the listening.", "- What is a mountain hut keeper's job really like?\n- What's the most important part of her day? Why?\n- Would you like this job for one summer?"),
+    suggested("**Answers:** *Mostly logistics — food and gas come by helicopter twice a season, menus are planned four months ahead. Her day starts at 4:30. The most important part is talking to climbers — if someone looks exhausted or poorly equipped, she tells them they are not to go up.*\n\n**Sample opinion:** *For one summer — yes! The sunsets would be worth it.*"),
   ]),
 
   section("Grammar check", [
     choose(
       "Choose the correct option.",
-      "1. The suspect is thought [*to have left/to leave] the country last week.\n2. It would [*appear/appears] that the figures were wrong.\n3. [*Admittedly/Utterly], the price is high — but the quality is excellent.\n4. I was [*absolutely/very] furious.\n5. Unemployment is [*set to/set for] rise.\n6. The minister [*is to/is about] visit the region next week.\n7. The launch [*was to have taken/was to take] place in May, but it was delayed.\n8. If we [*are to/will] succeed, we need a clear plan.",
+      "1. The suspect is thought [*to have left/to leave/having left] the country last week.\n2. It would [*appear/appears/appearing] that the figures were wrong.\n3. [*Admittedly/Utterly/Admit], the price is high — but the quality is excellent.\n4. I was [*absolutely/very/quite much] furious.\n5. Unemployment is [*set to/set for/setting] rise.\n6. The minister [*is to/is about/is to be] visit the region next week.\n7. The launch [*was to have taken/was to take/was to having taken] place in May, but it was delayed.\n8. If we [*are to/will/are being] succeed, we need a clear plan.",
     ),
     trueFalse("Correct or not?", [
       ["There are said to be thousands of fake accounts.", true],
@@ -167,6 +171,7 @@ export default lesson("c1-4.4", "Revision 3–4", () => [
       "Discuss with your teacher 🗣️",
       "**How might these changes affect people's working lives in the future?**\n\n- 🤖 artificial intelligence\n- 🏠 working from home\n- 🗓️ a four-day week\n- 📵 a legal right to disconnect\n- 🎓 lifelong learning\n\nTalk for about **2 minutes** together. Then decide: **Which change would make the biggest positive difference — and why?** (1 minute)",
     ),
+    suggested("**Sample discussion:** *Let's start with AI — it's bound to change most jobs, taking over routine tasks. — I'd agree up to a point, but a right to disconnect might make a bigger difference to people's health. — Working from home has already changed a lot. — True, but a four-day week could affect everyone, not just office workers. — So shall we go for the four-day week?*\n\n**Useful:** *That's a good point — and building on that… I'd go along with that up to a point, but…*"),
     tip("About 3 minutes. In the exam, Part 3 tests interaction: the student should respond to the teacher's ideas, agree and disagree politely, invite opinions (*What do you think about…?*) and move the discussion towards a decision. Feedback on interaction first, then language (future forms, hedging, comment adverbs)."),
   ]),
 
@@ -206,7 +211,7 @@ export default lesson("c1-4.4", "Revision 3–4", () => [
       video("Watch: Juliet Schor — The case for a 4-day work week (TED).", "MyVfUaXyyqo"),
       choose(
         "Choose.",
-        "1. The report is said [*to contain/containing] serious errors.\n2. [*Frankly/Frank], I don't think it will work.\n3. The project was [*to have finished/to finish] last year.\n4. Experts say we are on the [*verge/edge] of a crisis.\n5. That's [*highly/utterly] unlikely.\n6. Employees [*are to/are about] submit their reports by Friday.",
+        "1. The report is said [*to contain/containing/containing to] serious errors.\n2. [*Frankly/Frank/Frankness], I don't think it will work.\n3. The project was [*to have finished/to finish/having finished] last year.\n4. Experts say we are on the [*verge/edge/brim] of a crisis.\n5. That's [*highly/utterly/absolutely] unlikely.\n6. Employees [*are to/are about/are being] submit their reports by Friday.",
       ),
       gaps(
         "Word formation. Complete with the right form of the word in brackets.",

@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("c1-8.2", "Dare we ask…?", () => [
       "Talk to your teacher.",
       "- Would you agree to have your DNA edited to cure a serious disease? What about to prevent one?\n- Should parents be allowed to choose their children's characteristics — eye color, height, intelligence?\n- Who should decide what scientists are allowed to do: scientists, governments, or the public?",
     ),
+    suggested("**Sample answers:**\n- *To cure a disease — yes. To prevent one — probably, if it's safe.*\n- *No — it could lead to \"designer babies\" and new inequality.*\n- *All three — scientists advise, governments regulate, the public debates.*"),
     tip("Statement 3: the scientist, He Jiankui, was widely condemned and sentenced to three years in prison. The reading explains the difference between editing a patient's own cells (not inherited) and editing embryos (passed on to future generations)."),
   ]),
 
@@ -82,7 +84,7 @@ export default lesson("c1-8.2", "Dare we ask…?", () => [
     table("need-dare"),
     choose(
       "Choose the correct option.",
-      "1. You [*needn't/don't need] come if you're busy.\n2. [*Dare we/Do we dare] ask what the long-term effects might be?\n3. She [*daren't/daren't to] tell her parents about the test results.\n4. [*Need we/Do we need] remind you that the deadline is tomorrow?\n5. Yesterday nobody [*dared to/dares to] question the director's decision.\n6. [*Ought we to/Should we to] allow companies to sell genetic data?\n7. We[*'d better not/'d not better] publish until we're sure.\n8. Researchers [*are supposed to/suppose to] get approval before starting.",
+      "1. You [*needn't/don't need/needn't to] come if you're busy.\n2. [*Dare we/Do we dare/Dare we to] ask what the long-term effects might be?\n3. She [*daren't/daren't to/doesn't dare] tell her parents about the test results.\n4. [*Need we/Do we need/Need we to] remind you that the deadline is tomorrow?\n5. Yesterday nobody [*dared to/dares to/dares] question the director's decision.\n6. [*Ought we to/Should we to/Ought we] allow companies to sell genetic data?\n7. We[*'d better not/'d not better/'d better not to] publish until we're sure.\n8. Researchers [*are supposed to/suppose to/are suppose to] get approval before starting.",
     ),
     gaps(
       "Rewrite the sentences. Use the word in brackets.",
@@ -161,6 +163,8 @@ export default lesson("c1-8.2", "Dare we ask…?", () => [
       "Complete the sentences from the meeting.",
       "1. Do we really [need] to build something we know doesn't work properly?\n2. [Dare] you show that you're stressed, if your boss is watching the numbers?\n3. [Need] we remind ourselves what happens when companies collect sensitive data?\n4. Employees are [supposed] to be informed.\n5. We [needn't] simply refuse.\n6. Then we'd [better] walk away politely.",
     ),
+    text("Talk about the listening.", "- What does the client want the app to do?\n- What are Aliya's two problems? What's Dias's counter-argument?\n- Should Kenji's company build it? Why (not)?"),
+    suggested("**Answers:** *Use webcams to score employees' emotions every ten minutes and send it to managers. Emotion recognition isn't accurate (tired vs concentrating), and people wouldn't dare show stress if the boss is watching. Dias: if it helped one person get help earlier, it might be for the greater good.*\n\n**Sample opinion:** *No — it would create fear, not wellbeing.*"),
   ]),
 
   section("Let's talk: Ethical dilemmas", [
@@ -172,6 +176,7 @@ export default lesson("c1-8.2", "Dare we ask…?", () => [
       "Discuss 🗣️",
       "Choose two dilemmas from the list above that you find hardest. For each:\n\n- **Dare we** do it? What are the possible benefits?\n- What **unintended consequences** might there be?\n- **Need we** any special safeguards? Who should provide oversight?\n- **Ought** this to be decided by scientists, governments, or everyone?\n\nThen your teacher plays devil's advocate. Defend your position!",
     ),
+    suggested("**Sample answers (gene editing of embryos):**\n- *Dare we do it? It could end inherited diseases.*\n- *Unintended consequences: changes passed to future generations, new health problems.*\n- *Need we safeguards? Absolutely — independent ethics boards and international rules.*\n- *It ought to be decided by society, not only by scientists.*\n\n**Your role:** push for both sides: *But who decides what counts as a \"disease\"?*"),
     tip("The sort shows a common view only; disagreement is welcome. Encourage nuanced answers (*It depends on… / provided that… / with strict safeguards*). Note need / dare / ought used naturally, and correct *needn't to / don't dare ask* → *needn't / daren't ask*. In a group: assign sides for a short mini-debate."),
   ]),
 
@@ -193,7 +198,7 @@ export default lesson("c1-8.2", "Dare we ask…?", () => [
       video("Watch: TED-Ed — Can humans be trusted with control over genetics? (Michael Vazquez and Raye Ploeger).", "SgtdVWEBXOM"),
       choose(
         "Choose.",
-        "1. You [*needn't/needn't to] bring anything.\n2. She [*didn't dare to/didn't dared] look at the results.\n3. [*Dare I/Do I dare to] say it? I think we were wrong.\n4. Students [*are supposed to/supposed to] arrive by nine.\n5. We[*'d better/'d rather better] check the data again.\n6. [*Ought we/Ought we to] accept this risk?\n7. How [*dare you/do you dare] read my messages!\n8. Do we [*need to/need] buy new equipment?",
+        "1. You [*needn't/needn't to/don't need] bring anything.\n2. She [*didn't dare to/didn't dared/didn't dares] look at the results.\n3. [*Dare I/Do I dare to/Dare I to] say it? I think we were wrong.\n4. Students [*are supposed to/supposed to/are suppose to] arrive by nine.\n5. We[*'d better/'d rather better/'d better to] check the data again.\n6. [*Ought we/Ought we to/Ought to we] accept this risk?\n7. How [*dare you/do you dare/dare you to] read my messages!\n8. Do we [*need to/need/needing] buy new equipment?",
       ),
       gaps(
         "Complete with one word.",

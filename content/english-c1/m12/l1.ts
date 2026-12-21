@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -44,6 +45,7 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
       "Talk to your teacher.",
       "- Which fact surprised you? Do you think it's harder to change direction now than it was for them?\n- Have you ever been at a crossroads? What did you choose — and why?\n- What's more dangerous: changing direction too often, or never changing at all?",
     ),
+    suggested("**Sample answers:**\n- *That Julia Child published her first book at 49 — it's never too late.*\n- *Yes — I chose to leave my safe job; I wanted to grow.*\n- *Never changing at all — you never learn who you could be.*"),
     tip("Vera Wang was a figure skater and a fashion editor before she designed her first dress at about 40; Mozart wrote his first symphony at around eight. Today's lesson is about decisions: how we make them, and how we explain them to others."),
   ]),
 
@@ -133,7 +135,7 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
     table("advanced-linkers"),
     choose(
       "Choose the correct option.",
-      "1. The job pays well. [*Be that as it may/Be it as that may], I'm not happy there.\n2. It was a success, [*albeit/although] a modest one.\n3. [*Notwithstanding/Notwithstanding that] the cost, we went ahead.\n4. It's a risk. [*Even so/Even], I think we should try.\n5. [*Granted/Granting], it's not perfect. But it's better than nothing.\n6. [*While/During] I respect your view, I can't agree.\n7. The plan was, [*nonetheless/none the more], approved.\n8. He agreed, [*albeit reluctantly/albeit he was reluctant].",
+      "1. The job pays well. [*Be that as it may/Be it as that may/Be that it may], I'm not happy there.\n2. It was a success, [*albeit/although/despite] a modest one.\n3. [*Notwithstanding/Notwithstanding that/Notwithstand] the cost, we went ahead.\n4. It's a risk. [*Even so/Even/Even if], I think we should try.\n5. [*Granted/Granting/Grant], it's not perfect. But it's better than nothing.\n6. [*While/During/Despite] I respect your view, I can't agree.\n7. The plan was, [*nonetheless/none the more/none the less of], approved.\n8. He agreed, [*albeit reluctantly/albeit he was reluctant/albeit reluctant he].",
     ),
     gaps(
       "Rewrite the sentences. Use the word in brackets. Two to five words.",
@@ -163,6 +165,7 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
       "After the video: talk about it.",
       "- Do you agree that some choices are “on a par”, neither better nor worse?\n- How would Ruth Chang explain Leo's decision?\n- Think of a hard choice you made. Did you choose the safer option, or did you decide who you wanted to be?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Yes — sometimes options are different but equally good.*\n- *Leo didn't choose the \"better\" option; he chose who he wanted to be — an independent musician.*\n- *I chose a creative job over a well-paid one — I decided who I wanted to be.*"),
     tip("The talk is about 15 minutes. If time is short, watch the first 8 minutes (her story and the idea of “on a par”). Ask the student to summarize her argument with concession linkers: *Granted, … Even so, … Be that as it may, …*"),
   ]),
 
@@ -191,6 +194,8 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
       "Complete the phrases from the conversation.",
       "1. [Granted], the salary is almost the same.\n2. Be that as it [may], I'd be doing the same work.\n3. [Even] so, they'll be better because of what I learn there.\n4. [Notwithstanding] the distance, I talk to you every day.\n5. Twice. [Albeit] badly.\n6. That [said], I think I'd regret it.",
     ),
+    text("Talk about the listening.", "- What has Daniyar decided? Why?\n- How does he answer Madina's objection?\n- Was it the right decision? What would you have chosen?"),
+    suggested("**Answers:** *To stay in Seoul for two years, then come home. In Seoul he's been offered his own project with Central Asian clients; in Almaty he'd do the same work. \"I'm not choosing Seoul instead of home — I'm choosing it so I can come home with something to bring.\"*\n\n**Sample opinion:** *Yes — two years is a clear plan.*"),
   ]),
 
   section("Let's talk: Justify a decision", [
@@ -198,6 +203,7 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
       "Explain an important decision 🧭",
       "Choose ONE important decision — one you've made, one you're facing now, or one from the lesson (Leo's or Daniyar's). Talk for **2–3 minutes**:\n\n1. What was the choice? What were the options?\n2. What did you (or they) gain and lose with each one?\n3. Which core values decided it?\n4. What would you say to someone who disagrees?\n5. Would you make the same choice again, for the same reasons?\n\nThen your teacher plays devil's advocate and challenges your decision. Defend it — politely.\n\nUse: *Granted, … · Be that as it may, … · Even so, … · …albeit… · Notwithstanding… · That said, … · In good conscience, I couldn't…*",
     ),
+    suggested("**Sample answer:** *The choice was between a well-paid job in a bank and a lower-paid job at a small design studio. With the bank I'd have gained security; with the studio, creativity. Granted, the money mattered. Be that as it may, my core value is doing something I'm proud of. In hindsight, I'd make the same choice — albeit with more savings first!*\n\n**Your questions:** *What did you have to sacrifice? Did you ever second-guess it?*"),
     tip("Challenge the student's decision firmly but kindly (*But wasn't that a huge risk? Didn't you burn your bridges?*). Reward concessions followed by a strong counterpoint — that's the C1 move. If the topic is personal, let the student choose a less sensitive decision (a course, a city, a purchase)."),
   ]),
 
@@ -219,7 +225,7 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
       video("Watch: BBC Learning English — Linking words of contrast (BBC English Class).", "PccESvY9H58"),
       choose(
         "Choose the correct option.",
-        "1. The flat is small, [*albeit/although] comfortable.\n2. [*Be that as it may/Be as it may], we still need more space.\n3. [*Notwithstanding/Despite of] the delay, the project was a success.\n4. [*Admittedly/Admitting], I was wrong.\n5. It's late. [*All the same/All same], let's finish the report.\n6. Leo writes the lyrics, [*whereas/whereby] Sanzhar writes the rhythms.",
+        "1. The flat is small, [*albeit/although/despite] comfortable.\n2. [*Be that as it may/Be as it may/Be that may], we still need more space.\n3. [*Notwithstanding/Despite of/Notwithstand] the delay, the project was a success.\n4. [*Admittedly/Admitting/Admit], I was wrong.\n5. It's late. [*All the same/All same/All of same], let's finish the report.\n6. Leo writes the lyrics, [*whereas/whereby/whereupon] Sanzhar writes the rhythms.",
       ),
       gaps(
         "Complete with one word.",

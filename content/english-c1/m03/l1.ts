@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -49,6 +50,7 @@ export default lesson("c1-3.1", "It would appear that…", () => [
       "Talk to your teacher.",
       "- Where do you usually get your news? How much do you trust it?\n- Have you ever shared something that turned out to be false? What happened?\n- Why do you think clickbait headlines work so well?",
     ),
+    suggested("**Sample answers:**\n- *News apps and Telegram channels. I trust them only partly.*\n- *Yes — a fake quote from a politician. I felt embarrassed.*\n- *They play on curiosity and emotions — you have to click to know.*"),
     tip("Point out the features of clickbait: capital letters, emotional words, missing information (*what this teacher did*), promises (*will change… forever*). Then ask how a careful journalist would rewrite one of them — a preview of hedging."),
   ]),
 
@@ -130,6 +132,7 @@ export default lesson("c1-3.1", "It would appear that…", () => [
       "After the video: talk about it.",
       "- What is “circular reporting”? Explain it in your own words.\n- What examples does the video give? Which one surprised you most?\n- How is the video connected to the research in Dana's article?\n- What can journalists — and ordinary readers — do to stop the cycle?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *A false claim is published, then other sources quote each other, and finally the original source quotes them back as \"proof\".*\n- *A fake fact on Wikipedia that ended up in newspapers.*\n- *Both show how unverified claims get repeated until they seem true.*\n- *Check the original source and be careful with \"reportedly\".*"),
     tip("Ask the student to retell the main example from the video using hedging: *It would appear that… The story was said to have… It later turned out that…*"),
   ]),
 
@@ -142,7 +145,7 @@ export default lesson("c1-3.1", "It would appear that…", () => [
     table("hedging"),
     choose(
       "Choose the correct option.",
-      "1. The minister is said [*to have known/to know] about the problem last year.\n2. There [*are thought to be/are thought being] about 500 people in the building.\n3. It would [*appear/appearing] that the photo was edited.\n4. The suspect is believed [*to be hiding/hiding] in the mountains at the moment.\n5. The singer [*reportedly/reportedly is] canceled the tour.\n6. This [*may well/may good] be the most important discovery of the decade.\n7. She is alleged [*to have taken/to take] the money while she was manager.\n8. The video [*seems to have been filmed/seems to film] in another country.",
+      "1. The minister is said [*to have known/to know/to knowing] about the problem last year.\n2. There [*are thought to be/are thought being/are thinking to be] about 500 people in the building.\n3. It would [*appear/appearing/appeared] that the photo was edited.\n4. The suspect is believed [*to be hiding/hiding/to hide being] in the mountains at the moment.\n5. The singer [*reportedly/reportedly is/is reportedly to] canceled the tour.\n6. This [*may well/may good/may to] be the most important discovery of the decade.\n7. She is alleged [*to have taken/to take/having taken] the money while she was manager.\n8. The video [*seems to have been filmed/seems to film/seems to has been filmed] in another country.",
     ),
     gaps(
       "Rewrite the sentences. Start with the words given.",
@@ -181,6 +184,8 @@ export default lesson("c1-3.1", "It would appear that…", () => [
       "Complete the sentences from the report.",
       "1. A video which [apparently] shows a snow leopard has been viewed more than two million times.\n2. The park is said to [have] been unusually empty today.\n3. It would [appear] that the same clip was posted online two years ago.\n4. Someone [seems] to have cut the beginning and the end.\n5. Could there [conceivably] be a leopard in the city, though?\n6. There is [thought] to be no danger to visitors.",
     ),
+    text("Talk about the listening.", "- What does the video seem to show? What happened in the city?\n- How did the fact-checker investigate it?\n- How do you check if a viral video is real?"),
+    suggested("**Answers:** *A snow leopard walking in a city park at dusk; some parents reportedly kept children at home and the park was empty. She asked where it came from: the account was new and had posted nothing else; a reverse image search showed the same clip had appeared before.*\n\n**Sample opinion:** *I check the source and search for the original.*"),
   ]),
 
   section("Let's talk: Tell it carefully", [
@@ -188,6 +193,7 @@ export default lesson("c1-3.1", "It would appear that…", () => [
       "Retell a disputed story 🎙️",
       "Choose a story: something from the news this week, a rumor at your school or work, or one of these:\n\n- A famous singer has supposedly bought an island.\n- A new diet claims to make people live to 120.\n- A local café was reportedly closed for using fake honey.\n\nTell it in **two ways** (1 minute each):\n\n1. 📢 as a sensationalist post — *BREAKING! You won't believe…*\n2. 🎙️ as a careful journalist — *It would appear that… X is said to have… There is thought to be… This may well…*\n\nThen discuss: **Is it ever right for a journalist to publish something they're not sure about?**",
     ),
+    suggested("**Sample (\"clickbait\"):** *SHOCKING! Café closed for FAKE honey — you won't believe what they did!*\n\n**Sample (\"careful\"):** *A local café was reportedly closed last week. It is alleged that the honey it sold was not genuine, although this has not been confirmed. The owner appears to deny the claims.*\n\n**Check:** hedging: *reportedly, is said to, appears to, allegedly, may well*."),
     tip("Contrast is the point: the first version should be fun and exaggerated, the second precise and calm. Note hedging and distancing in the second version; correct *is said that he* → *it is said that he / he is said to*. In a group: pairs prepare both versions, the class votes for the most professional report."),
   ]),
 
@@ -208,7 +214,7 @@ export default lesson("c1-3.1", "It would appear that…", () => [
     [
       choose(
         "Choose.",
-        "1. The company is believed [*to have lost/to lose] millions last year.\n2. There [*is said to be/is said being] a secret tunnel under the castle.\n3. [*Apparently/Apparent], the concert has been canceled.\n4. He appears [*to have forgotten/to forget] his password again.\n5. It is thought [*that/what] the fire started in the kitchen.\n6. That [*could conceivably/could conceivable] be true, but I doubt it.\n7. The singer is reported [*to be recording/recording] a new album at the moment.\n8. The photo [*seems to have been/seems being] edited.",
+        "1. The company is believed [*to have lost/to lose/having lost] millions last year.\n2. There [*is said to be/is said being/is saying to be] a secret tunnel under the castle.\n3. [*Apparently/Apparent/Apparence], the concert has been canceled.\n4. He appears [*to have forgotten/to forget/having forgotten] his password again.\n5. It is thought [*that/what/who] the fire started in the kitchen.\n6. That [*could conceivably/could conceivable/could to conceivably] be true, but I doubt it.\n7. The singer is reported [*to be recording/recording/to recording] a new album at the moment.\n8. The photo [*seems to have been/seems being/seem to have been] edited.",
       ),
       gaps(
         "Rewrite the headlines as careful reports. Start with the words given.",

@@ -10,6 +10,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("c1-7.2", "Strange though it may seem…", () => [
       "Talk to your teacher.",
       "- Do you know a film, book or song that was ignored at first and loved later — or the opposite?\n- Is there something you love that most people find strange or boring?\n- Do critics matter to you when you choose a film or a book?",
     ),
+    suggested("**Sample answers:**\n- *\"Blade Runner\" flopped at first and is now a classic.*\n- *I love old Soviet cartoons — my friends find them boring.*\n- *Not much — I trust friends more than critics.*"),
     tip("All four answers are “a” — the point is the pattern: many classics were flops first. Keep the second question: it leads into today's speaking task, defending an unpopular opinion."),
   ]),
 
@@ -86,7 +88,7 @@ export default lesson("c1-7.2", "Strange though it may seem…", () => [
     table("fronting"),
     choose(
       "Choose the correct option.",
-      "1. So loud [*was the applause/the applause was] that the band couldn't hear themselves.\n2. Such [*was the demand/the demand was] that they added another show.\n3. Little [*did she know/she knew] that the agent was in the audience.\n4. Only after the premiere [*did they realize/they realized] how good the film was.\n5. Gone [*are the days/the days are] when you had to wait a week for the next episode.\n6. That kind of music I [*can't stand/can't stand it].\n7. On the stage [*stood an old piano/an old piano stood it].\n8. Strange [*though it may seem/though may it seem], I enjoy sad films.",
+      "1. So loud [*was the applause/the applause was/the applause did] that the band couldn't hear themselves.\n2. Such [*was the demand/the demand was/the demand did] that they added another show.\n3. Little [*did she know/she knew/she did know] that the agent was in the audience.\n4. Only after the premiere [*did they realize/they realized/they did realize] how good the film was.\n5. Gone [*are the days/the days are/is the days] when you had to wait a week for the next episode.\n6. That kind of music I [*can't stand/can't stand it/can't standing].\n7. On the stage [*stood an old piano/an old piano stood it/stood it an old piano].\n8. Strange [*though it may seem/though may it seem/it may seem though], I enjoy sad films.",
     ),
     gaps(
       "Rewrite the sentences. Start with the words given.",
@@ -166,6 +168,8 @@ export default lesson("c1-7.2", "Strange though it may seem…", () => [
       "Complete the sentences from the podcast.",
       "1. [Strange] though it may seem, a mediocre book can be the perfect starting point.\n2. That I'll [admit]: most of the time, the film is a disappointment.\n3. [Gone] are the days when an audience stood up only for something extraordinary.\n4. [Little] do they realize that by standing up for everything, they take the meaning away.\n5. [Such] was the silence that you could hear the rain outside.\n6. [So] unpopular was your opinion that I've already had three angry messages.",
     ),
+    text("Talk about the listening.", "- What's Laura's unpopular opinion? How does she defend it?\n- What does she admit?\n- Book or film: which is usually better for you? Give an example."),
+    suggested("**Answers:** *The book is not always better than the film — films can use music, silence and faces; a mediocre book can be the perfect starting point for a great film. She admits that when a book is a true masterpiece, the film is usually a disappointment.*\n\n**Sample opinion:** *\"The Lord of the Rings\" — the films are as good as the books.*"),
   ]),
 
   section("Let's talk: Defend your unpopular opinion", [
@@ -173,6 +177,7 @@ export default lesson("c1-7.2", "Strange though it may seem…", () => [
       "Unpopular opinions 🔥",
       "Choose one — or bring your own:\n\n- Sequels are often better than the originals.\n- Live concerts are overrated; recordings sound better.\n- Reality TV is a form of art.\n- Classical music is boring for most people, and that's fine.\n- Subtitles are always better than dubbing.\n- It's OK to leave a film or a play in the middle.\n\nDefend it for **2 minutes**. Then your teacher argues against you — you must respond.\n\nUse: *Strange though it may seem… / Little do people realize that… / Gone are the days when… / So… is… that… / That I'll admit, but…*",
     ),
+    suggested("**Sample defense (\"Sequels are often better\"):** *Unpopular as it may be, I'd argue that sequels are often better. So strong is the pressure on a second film that studios invest more and take bigger risks. Take \"The Dark Knight\" — far better than the first. Little did audiences expect that.*\n\n**Your role:** disagree politely and push for examples: *But surely… What about…?*\n\n**Check:** fronting and inversion for emphasis."),
     tip("Encourage concession plus counter-argument (*That I'll admit — but…*). Note fronting used for effect and check word order after *Little / Only after / So + adjective* (inversion). In a group: run it like Zarina's game — each student defends an opinion, the group votes."),
   ]),
 
@@ -193,7 +198,7 @@ export default lesson("c1-7.2", "Strange though it may seem…", () => [
     [
       choose(
         "Choose.",
-        "1. So [*expensive were the tickets/the tickets were expensive] that we stayed at home.\n2. Such [*was his talent/his talent was] that he was famous at twenty.\n3. Little [*did I expect/I expected] to enjoy the opera.\n4. Only then [*did she understand/she understood] the ending.\n5. Gone [*are the days/the days are gone] when cinemas showed only one film.\n6. Into the room [*walked the director/the director walked it].\n7. Much as I [*admire/admiring] her, I don't like this film.\n8. That song I [*will never forget/will never forget it].",
+        "1. So [*expensive were the tickets/the tickets were expensive/the tickets expensive were] that we stayed at home.\n2. Such [*was his talent/his talent was/his talent did] that he was famous at twenty.\n3. Little [*did I expect/I expected/I did expect] to enjoy the opera.\n4. Only then [*did she understand/she understood/she did understand] the ending.\n5. Gone [*are the days/the days are gone/is the days] when cinemas showed only one film.\n6. Into the room [*walked the director/the director walked it/it walked the director].\n7. Much as I [*admire/admiring/admired] her, I don't like this film.\n8. That song I [*will never forget/will never forget it/never forget it will].",
       ),
       gaps(
         "Rewrite the sentences. Use the word in brackets.",

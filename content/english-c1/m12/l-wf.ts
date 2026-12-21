@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -97,7 +98,7 @@ export default lesson("c1-12.wf", "Word formation at C1", () => [
     }),
     choose(
       "Choose the best word.",
-      "1. Banning phones completely might be [*counterproductive/malproductive] — students will just hide them.\n2. The software update should [*simplify/simplicate] the whole process.\n3. These boots are fully [*waterproof/waterfree] — perfect for the Altai. 🥾\n4. The decision will have [*far-reaching/far-reached] consequences.\n5. Overfishing is [*endangering/dangering] several species.\n6. Each [*trainee/trainer] gets a mentor for the first six months.\n7. [*Cost-wise/Cost-proof], the second option is clearly better.\n8. It was a [*thought-provoking/thought-provoked] lecture.",
+      "1. Banning phones completely might be [*counterproductive/malproductive/counterproduction] — students will just hide them.\n2. The software update should [*simplify/simplicate/simple] the whole process.\n3. These boots are fully [*waterproof/waterfree/waterproofing] — perfect for the Altai. 🥾\n4. The decision will have [*far-reaching/far-reached/far-reach] consequences.\n5. Overfishing is [*endangering/dangering/endanger] several species.\n6. Each [*trainee/trainer/trainable] gets a mentor for the first six months.\n7. [*Cost-wise/Cost-proof/Costful], the second option is clearly better.\n8. It was a [*thought-provoking/thought-provoked/thought-provoke] lecture.",
     ),
     drag(
       "Complete the product review with the right word.",
@@ -134,6 +135,8 @@ export default lesson("c1-12.wf", "Word formation at C1", () => [
       ["Helen thinks English word families are completely logical.", false],
       ["She advises learning words in families.", true],
     ]),
+    text("Talk about the listening.", "- What are \"lost positives\"? Give two examples.\n- What is back-formation?\n- What's the lesson for learners?"),
+    suggested("**Answers:** *Words whose positive form disappeared: ruthless (ruth = pity), unkempt (kempt = combed), uncouth; Wodehouse joked with \"gruntled\". Back-formation: the longer word came first — editor → edit, burglar → burgle, donation → donate. Word families aren't perfectly logical — they're historical accidents.*\n\n**Sample opinion:** *I'd bring back \"ruthful\"!*"),
   ]),
 
   section("Let's talk: Words, rules and accidents", [
@@ -141,10 +144,12 @@ export default lesson("c1-12.wf", "Word formation at C1", () => [
       "Talk to your teacher.",
       "- Should English spelling be simplified (*nite, thru, tho*)? What would we gain and lose? 🔤\n- Which “lost positive” would you like to bring back? Use it in a sentence: *I'm feeling remarkably gruntled today.* 😏\n- Is it more efficient to learn words in families or one by one? Why?\n- Which words in your language have no obvious “partner” — or a funny etymology?",
     ),
+    suggested("**Sample answers:**\n- *No — we'd lose the history of words, but it would be easier for learners.* 🔤\n- *\"I'm feeling remarkably gruntled today.\"* 😏\n- *In families — you learn four words for the price of one.*\n- *\"Disinterested\" vs \"uninterested\" — confusing!*"),
     text(
       "Mini challenge: the word chain ⛓️",
       "Your teacher gives a root. You have 30 seconds to say as many members of its family as you can — with at least one prefix and one compound.\n\n*Example: **act** → action, active, activity, actively, inactive, interact, overact, counteract…*\n\nRoots: **sense · form · press · rely · able**",
     ),
+    suggested("**Sample answers:**\n- *sense: sensible, sensitive, senseless, insensitive, sensor, nonsense, common sense*\n- *form: formal, informal, formation, reform, transform, uniform, formula*\n- *press: pressure, impress, impressive, express, depression, oppress*\n- *rely: reliable, unreliable, reliance, reliability*\n- *able: ability, inability, unable, enable, disabled*"),
     tip("*If you have time:* the student writes three sentences with a deliberate word-formation mistake from their own list (*pronounciation, deepness, unresponsible*); you find and correct them — then swap roles."),
   ]),
 

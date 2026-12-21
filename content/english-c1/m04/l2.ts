@@ -10,6 +10,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -47,6 +48,7 @@ export default lesson("c1-4.2", "You are to report…", () => [
       "Talk to your teacher.",
       "- What rules does your workplace, school or family have? Which are written down, and which aren't?\n- Which rule do you find most annoying? Which do you think is the most useful?\n- Do you answer work or study messages in the evening or at the weekend? Should you have to?",
     ),
+    suggested("**Sample answers:**\n- *At work, the dress code is written; \"don't eat at your desk\" isn't.*\n- *Most annoying: signing in every hour. Most useful: no meetings on Fridays.*\n- *I do, but I shouldn't have to — there should be a right to disconnect.*"),
     tip("Ask the student to match the pairs mentally (the first official sentence goes with the first friendly one, and so on). Point out the features of the official style: *be to*, passives, formal words like *prior to* and *until further notice*."),
   ]),
 
@@ -59,7 +61,7 @@ export default lesson("c1-4.2", "You are to report…", () => [
     table("be-to"),
     choose(
       "Choose the correct option.",
-      "1. The president [*is to/is about] visit three countries next month.\n2. Passengers [*are not to/are not] leave their bags unattended.\n3. What [*am I to/I am to] do if the alarm goes off?\n4. If we [*are to/will] finish on time, we need two more people.\n5. Nobody knew then that she [*was to become/was becoming] a famous architect.\n6. The concert [*was to have taken/was to take] place on Friday, but it was canceled.\n7. We were [*about to/about] leave when the phone rang.\n8. I was on the [*point of/point to] calling you!",
+      "1. The president [*is to/is about/is to be] visit three countries next month.\n2. Passengers [*are not to/are not/are not to be] leave their bags unattended.\n3. What [*am I to/I am to/am I] do if the alarm goes off?\n4. If we [*are to/will/are being] finish on time, we need two more people.\n5. Nobody knew then that she [*was to become/was becoming/was become] a famous architect.\n6. The concert [*was to have taken/was to take/was to having taken] place on Friday, but it was canceled.\n7. We were [*about to/about/about of] leave when the phone rang.\n8. I was on the [*point of/point to/point for] calling you!",
     ),
     gaps(
       "Rewrite the sentences with be to.",
@@ -178,6 +180,8 @@ export default lesson("c1-4.2", "You are to report…", () => [
       "Complete the sentences from the conversation.",
       "1. Kenji was to [have] met you himself this morning.\n2. All employees are [to] wear their identification badges at all times.\n3. Internal meetings are not to be [scheduled] after 14:00.\n4. Each employee is [entitled] to one day per month for professional development.\n5. What am I [to] do with my first one?\n6. I was [about] to ask if I could take notes, actually.",
     ),
+    text("Talk about the listening.", "- What are the three rules Aliya explains? What do they mean \"in human\"?\n- Which rule would you like at your workplace or school?"),
+    suggested("**Answers:** *Wear your badge at all times; three months' probation (don't panic); no meetings after 2 p.m. — send a message instead.*\n\n**Sample opinion:** *No meetings after two — I'd get so much more done!*"),
   ]),
 
   section("Let's talk: Official and human", [
@@ -185,6 +189,7 @@ export default lesson("c1-4.2", "You are to report…", () => [
       "Rules — two ways 📜🙂",
       "Choose a place: your workplace, your school, your home, a gym, a library, or your own imaginary company.\n\n1. Write **four rules** in official style: *Members are to… Visitors are not to… Requests are to be submitted…*\n2. Read them aloud as an announcement.\n3. Now explain each rule “like a human”, the way Aliya did: *Translation: …*\n\nThen discuss:\n- Should there be a **legal right to disconnect** in your country? Why / why not?\n- Which is better: one clear rule for everyone, or flexible agreements for each person?",
     ),
+    suggested("**Sample official rules (a gym):** *Members are to show their card at reception. Visitors are not to use equipment without an instructor. Requests for personal training are to be submitted online. Towels are to be used at all times.*\n\n**Sample \"human\" version:** *Show your card when you come in. Don't use the machines on your own if you're new. Book a trainer online. And please, bring a towel!*"),
     tip("Make it fun: the official version can be pompous; the human version should be warm and natural. Note *be to* and formal vocabulary; correct *are to wearing* → *are to wear*. In a group: one student reads the official version, another translates."),
   ]),
 
@@ -205,7 +210,7 @@ export default lesson("c1-4.2", "You are to report…", () => [
     [
       choose(
         "Choose.",
-        "1. The prime minister [*is to/is about to] meet the president on Friday.\n2. Students [*are not to/are not to be] use phones during exams.\n3. What [*are we to/we are to] do now?\n4. The bridge [*was to have opened/was to open] last year, but there were delays.\n5. Little did she know that she [*was to marry/was marrying] him ten years later.\n6. We were [*about to/to about] give up when we found the solution.\n7. If you [*are to/will] get the job, you need to improve your English.\n8. The new rules are [*to come/coming to] into force next month.",
+        "1. The prime minister [*is to/is about to/is to be] meet the president on Friday.\n2. Students [*are not to/are not to be/are not] use phones during exams.\n3. What [*are we to/we are to/are we] do now?\n4. The bridge [*was to have opened/was to open/was to have open] last year, but there were delays.\n5. Little did she know that she [*was to marry/was marrying/was to marrying] him ten years later.\n6. We were [*about to/to about/about of] give up when we found the solution.\n7. If you [*are to/will/are being] get the job, you need to improve your English.\n8. The new rules are [*to come/coming to/to coming] into force next month.",
       ),
       gaps(
         "Rewrite the headlines as full sentences with be to.",

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("c1-3.4", "Practical: Negotiating", () => [
       "Talk to your teacher.",
       "- Do you enjoy negotiating, or do you avoid it? Why?\n- Where do people negotiate in your culture — markets, salaries, family decisions?\n- Tell me about a time you got a good deal — or a bad one.",
     ),
+    suggested("**Sample answers:**\n- *I avoid it — I feel awkward asking for more.*\n- *At markets, for car prices — and in family decisions about holidays!*\n- *I got a discount on a laptop by asking if they could include a bag.*"),
     tip("The “correct” answers reflect principled negotiation (the reading explains it). Accept other views if the student argues them well — in some markets, walking away is a classic move! Note how the student makes and refuses requests now."),
   ]),
 
@@ -92,7 +94,7 @@ export default lesson("c1-3.4", "Practical: Negotiating", () => [
     }),
     choose(
       "Choose the most natural option.",
-      "1. What [*if we/if will we] extended the deadline by a week?\n2. We could [*consider/considering] a discount, provided that you order more.\n3. [*If you can/If you could will] pay in advance, then we can lower the price.\n4. I'm [*afraid/scared] that's not something we can agree to.\n5. Let me [*think/thinking] about that and come back to you.\n6. So, just to [*recap/recapping]: we deliver on Monday, and you pay within 30 days.",
+      "1. What [*if we/if will we/if will] extended the deadline by a week?\n2. We could [*consider/considering/to considering] a discount, provided that you order more.\n3. [*If you can/If you could will/If can you] pay in advance, then we can lower the price.\n4. I'm [*afraid/scared/afraid of] that's not something we can agree to.\n5. Let me [*think/thinking/thought] about that and come back to you.\n6. So, just to [*recap/recapping/recapped]: we deliver on Monday, and you pay within 30 days.",
     ),
     gaps(
       "Make the sentences more diplomatic. Complete.",
@@ -163,6 +165,8 @@ export default lesson("c1-3.4", "Practical: Negotiating", () => [
       "Complete the sentences from the negotiation.",
       "1. Can I ask what [matters] most to you in this project?\n2. So what [if] we split the project into two stages?\n3. Could you be [flexible] on that?\n4. We could consider a lower price, [provided/providing] that we can use the project in our portfolio.\n5. Ten would be difficult for us, [unless] you pay half in advance.\n6. So, just to [recap]: stage one by the fifteenth of February.",
     ),
+    text("Talk about the listening.", "- What matters most to Asel? Which parts of the package are essential?\n- How does Madina find a solution?\n- Is it harder to negotiate with a friend? Why?"),
+    suggested("**Answers:** *The timing — the opening on 1 March can't move. The logo, sign and menus are essential; packaging can wait and she doesn't need social media templates. Madina asks questions and proposes splitting the project into two stages.*\n\n**Sample opinion:** *Yes — you don't want to damage the friendship.*"),
   ]),
 
   section("Role play: Let's make a deal", [
@@ -170,6 +174,7 @@ export default lesson("c1-3.4", "Practical: Negotiating", () => [
       "Negotiate! 💼",
       "Choose a situation. Your teacher plays the other side and has secret interests — find them out!\n\n- **A. The salary.** You've been offered a job. The salary is lower than you hoped. Negotiate the whole package (salary, days working from home, training, start date).\n- **B. The flat.** You want to rent a flat for a year. The rent is above your budget. The owner wants reliable tenants.\n- **C. The event.** You're organizing a conference and need a hotel for 100 people. The hotel's price is high, but your dates are in the low season.\n\nPrepare first (3 minutes): your **interests**, your **bottom line** and your **BATNA**.\n\nThen negotiate (5–7 minutes):\n1. 🎯 explore interests — *What matters most to you…?*\n2. 💡 propose — *What if…? We could consider… provided that…*\n3. 🔄 concede only with a condition — *If you…, then we…*\n4. ✋ say no politely if you need to\n5. ✅ recap and close",
     ),
+    suggested("**Your secret interests (examples):**\n- *Salary: the company can't raise the salary much, but can offer training and remote days.*\n- *Flat: the owner wants a long-term tenant more than a high rent.*\n\n**Sample student lines:** *What matters most to you here? What if we moved the start date to March? We could consider a lower salary, provided that I work from home twice a week. I'm afraid that's not something I can accept. So, just to recap…*"),
     drag(
       "Complete the negotiation with the words.",
       "A: The rent is a little above my budget, I'm [afraid].\nB: I understand. What [matters] most to you?\nA: A long contract. What [if] I signed for two years instead of one?\nB: We could consider a lower rent, [provided] that you pay two months in advance.\nA: That would be difficult, [unless] the first month is free.\nB: Let's meet [halfway]: two weeks free.",
@@ -196,7 +201,7 @@ export default lesson("c1-3.4", "Practical: Negotiating", () => [
       video("Watch: TED — 3 steps to getting what you want in a negotiation (The Way We Work).", "Z3HJCQJ2Lmo"),
       choose(
         "Choose the most natural option.",
-        "1. What [*matters/matter] most to you here?\n2. What if we [*moved/move] the deadline to Friday?\n3. We could [*consider/to consider] it, provided that you pay in advance.\n4. If you [*can/could will] guarantee delivery, we can sign today.\n5. I'm afraid that's [*not something/nothing something] we can do.\n6. That would be difficult, [*unless/provided] you change the dates.\n7. Let me [*check/to check] with my manager.\n8. So, just to [*recap/recaps]: we've agreed on the price.",
+        "1. What [*matters/matter/is matter] most to you here?\n2. What if we [*moved/move/will move] the deadline to Friday?\n3. We could [*consider/to consider/considering] it, provided that you pay in advance.\n4. If you [*can/could will/will can] guarantee delivery, we can sign today.\n5. I'm afraid that's [*not something/nothing something/not anything] we can do.\n6. That would be difficult, [*unless/provided/unless if] you change the dates.\n7. Let me [*check/to check/checking] with my manager.\n8. So, just to [*recap/recaps/recapping]: we've agreed on the price.",
       ),
       match("Match the words and the meanings.", [
         ["a deal-breaker", "something that ends the whole deal"],

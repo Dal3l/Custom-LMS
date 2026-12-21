@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -38,6 +39,7 @@ export default lesson("c1-6.4", "Revision 5–6", () => [
       "Talk to your teacher.",
       "- Which lesson of modules 5–6 made you think most?\n- Which grammar is still tricky: the subjunctive, -ever words, nominalization or cohesion?\n- Have you used any of the new phrases outside our lessons? 😊",
     ),
+    suggested("**Sample answers:**\n- *The rewilding lesson — I'd never heard of trophic cascades.*\n- *The subjunctive — it sounds strange without \"-s\".*\n- *\"Hence\" — in an email at work!* 😊"),
     tip("Every task gives points. Don't help during the tasks; check after each part and explain the exam tip. Score guide: 80%+ excellent; 65–80% good — review the weak topics in the next warm-ups; under 65% — go back to the grammar sections of modules 5–6."),
   ]),
 
@@ -142,12 +144,14 @@ export default lesson("c1-6.4", "Revision 5–6", () => [
       "Complete the phrases from the interview.",
       "1. … a garden designed for the weather we're [actually] going to have.\n2. A plant that thrives in a cool, wet climate will suffer in our summers, [however] much you water it.\n3. … replacing the rest with [drought-tolerant] plants, gravel paths or wildflower meadows.\n4. One garden won't change the planet. But that's not really the [point].\n5. That's how change spreads in a city — not through lectures, but through [example].\n6. Every gardener kills plants. The good ones learn [why].",
     ),
+    text("Talk about the listening.", "- What is a climate-ready garden?\n- How did Saltanat move from architecture to gardens?\n- What's the biggest mistake people make? Is there a garden you love?"),
+    suggested("**Answers:** *A garden designed for the weather we're going to have — hotter, drier summers. A client asked for a courtyard garden, and a landscape designer's questions about shade and water made her realize gardens are alive and changing. Choosing plants because they look nice in a photo.*\n\n**Sample opinion:** *My grandmother's garden — full of apples.*"),
   ]),
 
   section("Grammar and vocabulary check", [
     choose(
       "Choose the correct option.",
-      "1. The coach insisted that every player [*arrive/arrives] early.\n2. [*However/Whatever] you choose, choose carefully.\n3. Tired [*as/so] he was, he finished the report.\n4. The [*reduction/reducing of] waste is our main aim.\n5. Seoul and Paris: [*the former/the formerly] is in Asia.\n6. The new law cut emissions, [*thereby/hence] improving air quality.\n7. It's vital that she [*not be/isn't] disturbed.\n8. [*Owing to/Owing that] the strike, flights were canceled.",
+      "1. The coach insisted that every player [*arrive/arrives/arriving] early.\n2. [*However/Whatever/No matter] you choose, choose carefully.\n3. Tired [*as/so/very] he was, he finished the report.\n4. The [*reduction/reducing of/reduce] waste is our main aim.\n5. Seoul and Paris: [*the former/the formerly/the formal] is in Asia.\n6. The new law cut emissions, [*thereby/hence/therefore of] improving air quality.\n7. It's vital that she [*not be/isn't/not being] disturbed.\n8. [*Owing to/Owing that/Owing] the strike, flights were canceled.",
     ),
     gaps(
       "Complete with one word.",
@@ -180,6 +184,7 @@ export default lesson("c1-6.4", "Revision 5–6", () => [
       "Discuss with your teacher 🗣️",
       "Answer in 1–2 minutes each, giving reasons and examples:\n\n- Should governments force people to live more sustainably, or is it a personal choice?\n- Is it fair to ask poorer countries to cut emissions as quickly as richer ones?\n- Some people say that worrying about the climate is bad for young people's mental health. What do you think?\n- Which matters more for a healthy life: the city you live in or the choices you make?",
     ),
+    suggested("**Sample answers:**\n- *Governments should set the rules — individual choices alone aren't enough.*\n- *Not entirely — richer countries polluted for longer, so they should move first and help others.*\n- *Some worry is useful, but too much can paralyze people; it's better to focus on action.*\n\n**Tip:** opinion → reason → example → other side."),
     tip("About 4 minutes. In the exam, Part 4 rewards developed opinions: give a view, a reason, an example, and consider the other side (*Admittedly… However…*). Feedback on range: subjunctive, concession, nominalization, cohesion."),
   ]),
 
@@ -219,7 +224,7 @@ export default lesson("c1-6.4", "Revision 5–6", () => [
       video("Watch: BBC Learning English — Climate and extreme weather (6 Minute English).", "pEO9-iPZQWA"),
       choose(
         "Choose.",
-        "1. I recommend that he [*see/sees] a specialist.\n2. [*Whatever/However] happens, keep calm.\n3. [*Much as/As much] I like the idea, it's too expensive.\n4. There was a sharp [*rise in/rise of] prices.\n5. Fewer cars mean cleaner air, which [*in turn/in return] improves health.\n6. The dam kept the water in the north, [*thereby saving/thereby saved] the fishing industry.",
+        "1. I recommend that he [*see/sees/seeing] a specialist.\n2. [*Whatever/However/Whenever] happens, keep calm.\n3. [*Much as/As much/Much] I like the idea, it's too expensive.\n4. There was a sharp [*rise in/rise of/rising] prices.\n5. Fewer cars mean cleaner air, which [*in turn/in return/on turn] improves health.\n6. The dam kept the water in the north, [*thereby saving/thereby saved/thereby save] the fishing industry.",
       ),
       gaps(
         "Word formation. Complete with the right form of the word in brackets.",

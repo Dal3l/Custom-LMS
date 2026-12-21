@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -37,6 +38,7 @@ export default lesson("c1-2.4", "Revision 1–2", () => [
       "Talk to your teacher.",
       "- Which lesson of modules 1–2 did you find most interesting? Why?\n- Which grammar point still feels difficult: perfect forms, habits, inversion or the unreal past?\n- Tell me one word or phrase from the modules that you've already used outside our lessons. 😊",
     ),
+    suggested("**Sample answers:**\n- *The memory lesson — it changed how I think about my childhood.*\n- *Inversion — \"Had I known…\" still feels unnatural.*\n- *\"In hindsight\" — I used it at work last week.* 😊"),
     tip("Every task gives points. Don't help during the tasks; check after each part and explain the exam tip. Score guide: 80%+ excellent; 65–80% good — review the weak topics in the next warm-ups; under 65% — go back to the grammar sections of modules 1–2."),
   ]),
 
@@ -123,12 +125,14 @@ export default lesson("c1-2.4", "Revision 1–2", () => [
       "Complete the sentences from the extracts.",
       "1. I'd always [assumed] my childhood memories were basically accurate.\n2. Suppose they discover something their parents would [rather] they didn't know?\n3. It's high time I [did] something unpredictable.\n4. [Were] I to take a year off, I'd lose my place on the course.\n5. [Had] I taken one, I'd probably have chosen a different degree.\n6. By the third climb, you'll have [stopped] noticing half the things that scared you today.",
     ),
+    text("Talk about the listening.", "- How did the book about memory make each speaker feel? Why?\n- What's Student B's dilemma?\n- Which extract was the most difficult? Why?"),
+    suggested("**Answers:** *The man feels uneasy — as a teacher, he discovers his own memory is unreliable evidence; the woman finds it reassuring — it explains family disagreements. Student B keeps changing their mind about a gap year — it's high time they did something unpredictable.*\n\n**Tip:** listen for attitude: *uneasy, reassuring, coward…*"),
   ]),
 
   section("Grammar check", [
     choose(
       "Choose the correct option.",
-      "1. By the time she retires, she [*will have been teaching/will teach] for forty years.\n2. [*Having lived/Living] in Seoul for years, he found Almaty very quiet.\n3. My flatmate [*will/would] leave his shoes in the hall — it drives me mad!\n4. When we were kids, we [*would/used] spend every summer at Grandma's.\n5. [*Had I known/If I knew] you were ill, I would have visited you.\n6. [*Should you/Would you] need anything, just call reception.\n7. It's high time we [*left/leave] — it's nearly midnight.\n8. I'd rather you [*didn't mention/don't mention] it to anyone.",
+      "1. By the time she retires, she [*will have been teaching/will teach/will have been teach] for forty years.\n2. [*Having lived/Living/Have lived] in Seoul for years, he found Almaty very quiet.\n3. My flatmate [*will/would/is] leave his shoes in the hall — it drives me mad!\n4. When we were kids, we [*would/used/use] spend every summer at Grandma's.\n5. [*Had I known/If I knew/If I had know] you were ill, I would have visited you.\n6. [*Should you/Would you/Should you to] need anything, just call reception.\n7. It's high time we [*left/leave/will leave] — it's nearly midnight.\n8. I'd rather you [*didn't mention/don't mention/won't mention] it to anyone.",
     ),
     gaps(
       "Use of English Part 4: complete the second sentence so that it means the same as the first. Use the word in brackets.",
@@ -172,6 +176,7 @@ export default lesson("c1-2.4", "Revision 1–2", () => [
       "Answer your teacher's questions 🗣️",
       "Answer in 3–4 sentences each — give reasons and examples.\n\n- How have you changed in the last five years?\n- What kind of habits do you find hardest to change?\n- What's your earliest memory? How sure are you that it's accurate?\n- Would you describe yourself as someone who takes risks?\n- What's a decision you're glad you made — or wish you hadn't?",
     ),
+    suggested("**Sample answers:**\n- *I've become far more confident. Having moved cities, I learned to rely on myself.*\n- *Morning habits — I tend to snooze my alarm however hard I try.*\n- *Sitting on my grandmother's balcony. To be honest, I may have \"rebuilt\" it from photos.*\n- *Not really — I'd rather weigh things up first.*\n\n**Tip:** 3–4 sentences, a reason and an example."),
     tip("About 3 minutes. In the exam, Part 1 is short and personal; good answers are extended naturally (*Actually… / To be honest… / I'd say…*) without becoming a speech. Feedback: range of grammar from modules 1–2, and natural extension."),
   ]),
 
@@ -210,7 +215,7 @@ export default lesson("c1-2.4", "Revision 1–2", () => [
     [
       choose(
         "Choose.",
-        "1. By next month, I [*will have saved/will save] enough for the trip.\n2. He [*keeps/tends] forgetting his keys.\n3. [*Had we not/Hadn't we] left early, we'd have missed the plane.\n4. Suppose you [*were/are] offered a job abroad — would you take it?\n5. Do you [*recall/remind] where we parked?\n6. It's about time you [*apologized/apologize].",
+        "1. By next month, I [*will have saved/will save/will saving] enough for the trip.\n2. He [*keeps/tends/keep] forgetting his keys.\n3. [*Had we not/Hadn't we/Had not we] left early, we'd have missed the plane.\n4. Suppose you [*were/are/will be] offered a job abroad — would you take it?\n5. Do you [*recall/remind/recall of] where we parked?\n6. It's about time you [*apologized/apologize/will apologize].",
       ),
       gaps(
         "Word formation. Complete with the right form of the word in brackets.",

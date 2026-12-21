@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("c1-5.3", "Mind over matter?", () => [
       "Talk to your teacher.",
       "- Which result surprised you most? Do you believe it?\n- Have you ever felt better (or worse) just because you expected to?\n- Do you think your workplace or school cares about people's mental health? How can you tell?",
     ),
+    suggested("**Sample answers:**\n- *That fake pills worked even when people knew they were fake!*\n- *Yes — I felt less pain after an injection that was just water.*\n- *Partly — they offer counselling, but nobody talks about stress openly.*"),
     tip("All four results come from the reading. Don't explain them yet — let the student guess and argue. Keep the last question for the debate."),
   ]),
 
@@ -117,6 +119,7 @@ export default lesson("c1-5.3", "Mind over matter?", () => [
       "After the video: talk about it.",
       "- What factors can make a placebo stronger, according to the video?\n- How does the video explain the placebo effect in the brain?\n- Is it ethical for a doctor to give a patient a placebo without telling them? What about the 2010 study, where patients knew?\n- How could you use the video as evidence in today's debate?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Size, color, price, injections versus pills, and the doctor's confidence.*\n- *Expectation releases the brain's own painkillers.*\n- *Without telling — not really ethical. In open-label studies, patients knew and still felt better.*\n- *As evidence that the mind strongly affects health.*"),
     tip("Ask the student to summarize the video in 4–5 sentences using hedging from module 3: *It would appear that… The video seems to suggest that…* Then connect it with the reading."),
   ]),
 
@@ -145,6 +148,8 @@ export default lesson("c1-5.3", "Mind over matter?", () => [
       "Complete the sentences from the discussion.",
       "1. I'd insist that none of this [be] seen as charity.\n2. [Much] as I'd like to protect everyone, I can't.\n3. [Whatever] my employees feel at home is their business.\n4. Support should be [offered], never forced.\n5. There's still a [stigma], then?\n6. [Strange] as it may sound, I think small businesses are sometimes better at this.",
     ),
+    text("Talk about the listening.", "- What is presenteeism? What did Kenji change at work?\n- What's Asel's problem with the word \"responsible\"?\n- Who do you agree with? Why?"),
+    suggested("**Answers:** *Being at work in body but not in mind — e.g. an exhausted, depressed developer; it may cost more than sick leave. No meetings after two, no messages after seven, six free counseling sessions, trained managers. Asel cares about her staff but feels a small business can't be responsible for everything.*\n\n**Sample opinion:** *Kenji — small changes make a big difference.*"),
   ]),
 
   section("Debate preparation", [
@@ -174,13 +179,14 @@ export default lesson("c1-5.3", "Mind over matter?", () => [
       "Debate: This house believes that companies should be responsible for their employees' mental health ⚖️",
       "1. **First vote** — agree, disagree or undecided?\n2. **Prepare (8 min):** three arguments with evidence; two expected arguments from the other side.\n3. **Opening speeches (3 min each)** — with Points of Information.\n4. **Rebuttals (2 min each).**\n5. **Questions from the floor (2 min).**\n6. **Reply speeches (2 min each)** — the main clash, no new arguments.\n7. **Second vote** — who changed their mind?\n\nTry to use: *It is essential that employers… / I would insist that… / Whatever the cost… / Much as I sympathize with… / Admittedly…, however…*",
     ),
+    suggested("**Proposition — sample:** *Healthier, less stressed employees are more productive; it's cheaper than sick leave; companies have a duty of care.*\n\n**Opposition — sample:** *Health is a personal matter; companies shouldn't intrude in private life; the money should go to fair pay and reasonable hours instead.*\n\n**Your role:** take the other side; use POIs and ask for evidence."),
     tip("Scoring (1–5 each): arguments and evidence · structure · rebuttal and POIs · language range (subjunctive, concession, hedging) · delivery. One strength and one thing to improve. Compare the first and second votes."),
   ]),
 
   section("Module review: subjunctive and concession", [
     choose(
       "Choose.",
-      "1. The doctor insisted that he [*rest/rests] for a week.\n2. It's essential that no one [*be/is] left behind.\n3. [*However/Whatever] hard it is, don't give up.\n4. [*Much as/As much] I admire her, I disagree.\n5. Tired [*as/so] they were, they kept walking.\n6. I recommend that she [*not take/doesn't take] the job.\n7. [*Whoever/However] you ask, you'll get a different answer.\n8. The results were mixed. [*Even so/Even though], the idea is fascinating.",
+      "1. The doctor insisted that he [*rest/rests/resting] for a week.\n2. It's essential that no one [*be/is/being] left behind.\n3. [*However/Whatever/Whenever] hard it is, don't give up.\n4. [*Much as/As much/Much] I admire her, I disagree.\n5. Tired [*as/so/very] they were, they kept walking.\n6. I recommend that she [*not take/doesn't take/not takes] the job.\n7. [*Whoever/However/No matter] you ask, you'll get a different answer.\n8. The results were mixed. [*Even so/Even though/Even], the idea is fascinating.",
     ),
     drag(
       "Complete the paragraph with the words.",

@@ -10,6 +10,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("c1-8.1", "They might have been working on…", () => [
       "Talk to your teacher.",
       "- Which story surprised you most? Why do you think “happy accidents” happen to some people and not others?\n- Have you ever discovered something useful by accident?\n- Do you trust scientific studies you read about in the news? Why / why not?",
     ),
+    suggested("**Sample answers:**\n- *Penicillin — Fleming came back from holiday and noticed mold killing bacteria. Happy accidents happen to people who notice.*\n- *Yes — I burned some bread once and discovered it made great croutons!* 😄\n- *Only partly — one study is never enough.*"),
     tip("There's a lovely word for this: *serendipity* (it's in the vocabulary). Louis Pasteur's famous line fits too: *chance favors the prepared mind*. Keep the last question for the reading — it's about studies that couldn't be repeated."),
   ]),
 
@@ -118,6 +120,7 @@ export default lesson("c1-8.1", "They might have been working on…", () => [
       "After the video: talk about it.",
       "- What reasons for the crisis does the video give? Are they the same as Dr. Hart's?\n- What does the video say about p-values and “p-hacking”? Explain in simple words.\n- What solutions are mentioned?\n- Will this change the way you read science news? How?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Pressure to publish, small samples, journals preferring exciting results.*\n- *A p-value shows how likely a result is by chance; p-hacking means trying many analyses until something looks \"significant\".*\n- *Pre-registering studies, sharing data, repeating experiments.*\n- *Yes — I'll ask \"Has it been replicated?\"*"),
     tip("Ask the student to summarize the video using past modals: *The researchers might have been… The data can't have been… They should have been…*"),
   ]),
 
@@ -130,7 +133,7 @@ export default lesson("c1-8.1", "They might have been working on…", () => [
     table("complex-modals"),
     choose(
       "Choose the correct option.",
-      "1. The lights were on all night. Someone [*must have been working/must work] late.\n2. The file [*can't have been deleted/can't have deleted] — it's still in the folder.\n3. We [*needn't have bought/didn't need buy] so much equipment — half of it is still in boxes.\n4. Without the grant, the lab [*would have had to close/would have to closed].\n5. You [*should have been wearing/should wear] goggles during the experiment!\n6. She [*might have been told/might have told] about the change — check with her.\n7. They [*didn't need to/needn't to] book — the room was free.\n8. He looked exhausted. He [*must have been studying/must be studied] all night.",
+      "1. The lights were on all night. Someone [*must have been working/must work/must working] late.\n2. The file [*can't have been deleted/can't have deleted/can't been deleted] — it's still in the folder.\n3. We [*needn't have bought/didn't need buy/needn't bought] so much equipment — half of it is still in boxes.\n4. Without the grant, the lab [*would have had to close/would have to closed/will have had to close].\n5. You [*should have been wearing/should wear/should been wearing] goggles during the experiment!\n6. She [*might have been told/might have told/might been told] about the change — check with her.\n7. They [*didn't need to/needn't to/didn't needed to] book — the room was free.\n8. He looked exhausted. He [*must have been studying/must be studied/must been studying] all night.",
     ),
     gaps(
       "Complete with the right form of the verb in brackets.",
@@ -169,6 +172,8 @@ export default lesson("c1-8.1", "They might have been working on…", () => [
       "Complete the sentences from the conversation.",
       "1. It [can't] have failed completely, because by six it was working again.\n2. Then someone [must] have switched it off.\n3. I should have been [paying] more attention.\n4. They must have been [working] on the power at exactly the time the temperature went up.\n5. I [needn't] have spent the last hour suspecting the cleaners.\n6. If I'd known, I would have [had] to move the samples.",
     ),
+    text("Talk about the listening.", "- What happened to Daniyar's samples?\n- Why can't it have been Minho? Who else might have entered?\n- What's your theory?"),
+    suggested("**Answers:** *The cold room temperature went up to 25° at about 2 a.m. for four hours; nobody used a card. Minho was at a conference in Busan. The cleaners have keys, though they're not supposed to enter the cold room.*\n\n**Sample theory:** *A cleaner must have opened the door to unplug something — or the system might have been restarted for maintenance.*"),
   ]),
 
   section("Let's talk: What happened?", [
@@ -176,6 +181,7 @@ export default lesson("c1-8.1", "They might have been working on…", () => [
       "Build a hypothesis 🕵️",
       "Read the situations. Suggest at least **three** explanations for each, from most to least likely. Use advanced past modals.\n\n1. A famous study is retracted ten years after publication.\n2. Your neighbor's car has been parked in the same place for a month, covered in leaves.\n3. You arrive at the office, and all the plants have died over the weekend.\n4. A scientist's results are perfect — every experiment works exactly as predicted.\n5. A whole class gets 100% on a very difficult test.\n\nUse: *must have been -ing / can't have been + V3 / might have been told / would have had to / needn't have…*\n\nThen your teacher gives a “secret answer” for one situation — whose hypothesis was closest?",
     ),
+    suggested("**Sample answers:**\n1. *The data must have been faked. / The researchers might have made an honest mistake. / Other scientists can't have been able to repeat the results.*\n2. *The neighbor might have gone abroad. / He must have been taken to hospital. / The car could have broken down.*\n\n**Check:** advanced past modals: *must have been -ing, can't have been + past participle, might have had to…*"),
     tip("Situation 4 is a good link to the reading — perfect results are often a warning sign. Encourage the student to rank hypotheses by probability (*must > might > can't*) and to use the continuous and passive forms, not only *must have done*. In a group: teams compete for the most creative and the most likely explanation."),
   ]),
 
@@ -197,7 +203,7 @@ export default lesson("c1-8.1", "They might have been working on…", () => [
       video("Watch: BBC Learning English — How to use modals of deduction and speculation (6 Minute Grammar).", "TWw8We_ElLo"),
       choose(
         "Choose.",
-        "1. The road is wet. It [*must have been raining/must rain] during the night.\n2. The results [*can't have been checked/can't have checked] — there are obvious mistakes.\n3. We [*needn't have taken/didn't need take] a taxi — the hotel was next door.\n4. She [*might have been sleeping/might sleep] when you called.\n5. Without help, I [*would have had to/would had to] do everything myself.\n6. You [*should have been listening/should listen] instead of talking!\n7. The window [*must have been left/must have left] open by the cleaners.\n8. I [*didn't need to/needn't to] wake up early — it was Sunday.",
+        "1. The road is wet. It [*must have been raining/must rain/must been raining] during the night.\n2. The results [*can't have been checked/can't have checked/can't been checked] — there are obvious mistakes.\n3. We [*needn't have taken/didn't need take/needn't took] a taxi — the hotel was next door.\n4. She [*might have been sleeping/might sleep/might been sleeping] when you called.\n5. Without help, I [*would have had to/would had to/will have had to] do everything myself.\n6. You [*should have been listening/should listen/should been listening] instead of talking!\n7. The window [*must have been left/must have left/must been left] open by the cleaners.\n8. I [*didn't need to/needn't to/didn't needed to] wake up early — it was Sunday.",
       ),
       gaps(
         "Rewrite the sentences. Use the words in brackets.",

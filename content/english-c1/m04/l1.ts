@@ -10,6 +10,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       "Talk to your teacher.",
       "- Which of these jobs would you have liked to do? Which would you have hated?\n- What made these jobs disappear?\n- Name three jobs that exist today but didn't exist when your parents were young.\n- Which jobs do you think will disappear next?",
     ),
+    suggested("**Sample answers:**\n- *I'd have liked to be a lamplighter. I'd have hated being a switchboard operator.*\n- *Technology — electricity, automatic phones, computers.*\n- *Social media manager, app developer, drone pilot.*\n- *Cashiers, translators of simple texts, maybe drivers.*"),
     tip("The knocker-uppers worked in Britain and Ireland in the industrial era — and into the 20th century, before alarm clocks were cheap. Keep the last question for the end of the lesson and compare the answers."),
   ]),
 
@@ -119,6 +121,7 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       "After the video: talk about it.",
       "- How does Autor explain the ATM paradox? Is it the same as in Kenji's column?\n- What does he mean when he says machines complement human work?\n- Is he more optimistic or more worried than Kenji? Give examples.\n- What questions would you ask him about AI today?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *ATMs didn't kill bank teller jobs — banks opened more branches and tellers did more customer service.*\n- *Machines take over routine tasks and make human skills more valuable.*\n- *He's mostly optimistic — he believes new kinds of work appear.*\n- *\"Is AI different from earlier machines?\"*"),
     tip("Ask the student to summarize one argument from the talk using the grammar of the lesson: *According to Autor, routine jobs are bound to… / New kinds of work are likely to…* The talk is from 2016 — invite the student to discuss whether AI changes his argument."),
   ]),
 
@@ -131,7 +134,7 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
     table("future-probability"),
     choose(
       "Choose the correct option.",
-      "1. Scientists believe they are on the verge of [*finding/to find] a cure.\n2. The new law is [*due to/bound for] come into force in January.\n3. The company is on the [*brink/verge] of collapse — it may close next month.\n4. With so many cars, the traffic is [*bound to/due to] get worse.\n5. House prices are [*set to/set for] rise again this year.\n6. By 2030, Laura [*will have been teaching/will teach] in Almaty for years.\n7. This time next week, we [*'ll be presenting/'ll have presented] the design to the client.\n8. There's every [*chance/possibility of] that the plan will work.",
+      "1. Scientists believe they are on the verge of [*finding/to find/find] a cure.\n2. The new law is [*due to/bound for/set for] come into force in January.\n3. The company is on the [*brink/verge/brim] of collapse — it may close next month.\n4. With so many cars, the traffic is [*bound to/due to/bound for] get worse.\n5. House prices are [*set to/set for/setting to] rise again this year.\n6. By 2030, Laura [*will have been teaching/will teach/will be teach] in Almaty for years.\n7. This time next week, we [*'ll be presenting/'ll have presented/'ll presenting] the design to the client.\n8. There's every [*chance/possibility of/chances of] that the plan will work.",
     ),
     gaps(
       "Rewrite the sentences. Use the word in brackets.",
@@ -170,6 +173,8 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       "Complete the sentences from the show.",
       "1. Is artificial intelligence [about] to take our jobs?\n2. Some people were convinced we were on the [verge] of extinction.\n3. Some design jobs are [bound] to disappear.\n4. It's [set] to be a growing area.\n5. There's every [chance] that we'll see cheaper courses with fewer teachers.\n6. By then, I'll have [been] working with AI tools for over a decade.",
     ),
+    text("Talk about the listening.", "- How has Aliya's view of AI changed?\n- What's AI good at? What's still her job?\n- Is your job — or your future job — at risk? What would you do?"),
+    suggested("**Answers:** *A year ago she was worried; now she uses AI tools every day. They're good at producing many options quickly, not at knowing which is right for a client. She spends less time on boring parts and more on clients. Some routine design jobs are bound to disappear — her friend had to reskill.*\n\n**Sample opinion:** *Partly — I'd learn to use AI as a tool.*"),
   ]),
 
   section("Let's talk: My job in 2035", [
@@ -177,6 +182,7 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       "Make a forecast for your profession 📈",
       "Choose your job, your future job, or a job you know well. Talk for **2 minutes**:\n\n- **Now:** which tasks are routine? Which need a human?\n- **Soon:** *…is set to… / …is due to… / We're on the verge of…*\n- **Sure / probable:** *…is bound to… / …is likely to… / There's every chance that…*\n- **2035:** *By then, I'll have been… / I'll be…*\n- **Your plan:** what will you upskill in?\n\nThen your teacher asks: **Would you want a job that can't be automated — or one that uses the most technology?**",
     ),
+    suggested("**Sample forecast (teacher):** *Now, checking homework and grammar exercises is routine — AI can do it. Soon, AI tutors are set to become normal in schools. Teachers are bound to spend more time on speaking and motivation. There's every chance that classes will be smaller and more personal. I doubt that teachers will disappear — learning is social.*\n\n**Your questions:** *Which skills will you need? Are you worried?*"),
     tip("Push for precise degrees of certainty: *bound to* (sure) vs *likely to* (probable) vs *may well* (possible). Return to the warm-up question: which jobs will disappear next? In a group: students present forecasts, others challenge them with one question each."),
   ]),
 
@@ -198,7 +204,7 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       video("Watch: BBC Learning English — What is the future of work? (6 Minute English).", "s1HxJVusR2w"),
       choose(
         "Choose.",
-        "1. Scientists are on the verge of [*discovering/discover] a new planet.\n2. The film is [*due to/bound for] be released in May.\n3. He's so talented — he's [*bound to/due to] succeed.\n4. Petrol prices are [*set to/set] rise again.\n5. By next year, she [*will have been working/will work] here for a decade.\n6. This time tomorrow, I [*'ll be flying/'ll fly] to Seoul.\n7. The company is on the [*brink/edge to] of bankruptcy.\n8. It's highly [*likely/probable to] that they'll win.",
+        "1. Scientists are on the verge of [*discovering/discover/discovered] a new planet.\n2. The film is [*due to/bound for/set for] be released in May.\n3. He's so talented — he's [*bound to/due to/due for] succeed.\n4. Petrol prices are [*set to/set/setting] rise again.\n5. By next year, she [*will have been working/will work/will be work] here for a decade.\n6. This time tomorrow, I [*'ll be flying/'ll fly/'ll flying] to Seoul.\n7. The company is on the [*brink/edge to/brim] of bankruptcy.\n8. It's highly [*likely/probable to/likely to] that they'll win.",
       ),
       gaps(
         "Complete with one word.",

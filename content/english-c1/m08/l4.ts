@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -38,6 +39,7 @@ export default lesson("c1-8.4", "Revision 7–8", () => [
       "Talk to your teacher.",
       "- Which lesson of modules 7–8 did you find most memorable? Why?\n- Which grammar is still tricky: clefts, fronting, advanced past modals, or need / dare / ought?\n- Have you changed your mind about anything — music, art, science — during these modules?",
     ),
+    suggested("**Sample answers:**\n- *The Live Aid lesson — it made me watch the whole concert.*\n- *Need / dare / ought — I rarely use them.*\n- *Yes — I now check if a study has been replicated.*"),
     tip("Every task gives points. Don't help during the tasks; check after each part and explain the exam tip. Score guide: 80%+ excellent; 65–80% good — review the weak topics in the next warm-ups; under 65% — go back to the grammar sections of modules 7–8."),
   ]),
 
@@ -127,12 +129,14 @@ export default lesson("c1-8.4", "Revision 7–8", () => [
       "Complete the sentences from the recording.",
       "1. I went more or less out of [politeness].\n2. What actually [happened] was that I cried twice.\n3. I [needn't] have taken the afternoon off.\n4. So professional [was] the performance that I forgot they were children.\n5. I filled half a notebook during the [interval].\n6. [Little] did I know she'd written a whole section about me.",
     ),
+    text("Talk about the listening.", "- Why did Speaker 1 go to the opera? What happened?\n- Why was Speaker 2 disappointed?\n- Which event would you have enjoyed most?"),
+    suggested("**Answers:** *Her sister had a spare ticket; she expected to be bored but cried twice and has already bought tickets for the next production. The AI lecture started brilliantly but lost the audience after twenty minutes — too many graphs and too much jargon; she needn't have taken the afternoon off.*\n\n**Sample opinion:** *The opera — I'd love to be surprised like that.*"),
   ]),
 
   section("Grammar check", [
     choose(
       "Choose the correct option.",
-      "1. What I enjoyed most [*was/were] the costumes.\n2. It wasn't until the end [*that/when] I understood the title.\n3. So moving [*was the speech/the speech was] that people stood up.\n4. Little [*did she realize/she realized] that the critic was in the audience.\n5. The lab [*must have been left/must have left] unlocked.\n6. You [*needn't have cooked/didn't need cook] — we'd already eaten.\n7. [*Dare we/Do we dare] imagine a world without copyright?\n8. We [*ought not to/ought to not] rush the decision.",
+      "1. What I enjoyed most [*was/were/being] the costumes.\n2. It wasn't until the end [*that/when/which] I understood the title.\n3. So moving [*was the speech/the speech was/the speech did] that people stood up.\n4. Little [*did she realize/she realized/she did realize] that the critic was in the audience.\n5. The lab [*must have been left/must have left/must been left] unlocked.\n6. You [*needn't have cooked/didn't need cook/needn't cooked] — we'd already eaten.\n7. [*Dare we/Do we dare/Dare we to] imagine a world without copyright?\n8. We [*ought not to/ought to not/ought not rushing] rush the decision.",
     ),
     trueFalse("Correct or not?", [
       ["All it needs is a better ending.", true],
@@ -172,6 +176,7 @@ export default lesson("c1-8.4", "Revision 7–8", () => [
       "Compare two situations 🗣️",
       "In the exam, you see three pictures and talk about two of them for **1 minute**. Here, choose two of these situations:\n\n- 🎻 a musician performing alone in a huge concert hall\n- 🎤 a comedian performing in a small, crowded bar\n- 📺 a presenter reading the news in a TV studio\n\nAnswer: **Why might the people have chosen to perform in this way? How might they be feeling?**\n\nThen your teacher asks a short question about the third situation (about 30 seconds).",
     ),
+    suggested("**Sample answer (musician vs comedian):** *In the first picture, a musician is performing alone in a huge hall — it must take enormous concentration to fill that space. In the second, a comedian is in a tiny, crowded bar — the challenge there is that the audience is so close they can heckle. What the comedian probably finds hardest is keeping control of the room, whereas the musician might feel isolated.*\n\n**Tip:** compare, speculate (*must / might*), answer the question."),
     tip("About 1 minute + 30 seconds. Good Part 2 answers compare (*whereas, while, in contrast*) and speculate (*They might have been rehearsing for weeks… She must be feeling…*) rather than describing every detail. Feedback on comparison language and modals of speculation."),
   ]),
 
@@ -210,7 +215,7 @@ export default lesson("c1-8.4", "Revision 7–8", () => [
     [
       choose(
         "Choose.",
-        "1. What surprised me [*was/were] the ending.\n2. Rarely [*have I seen/I have seen] such a good production.\n3. He [*might have been working/might work] when you called.\n4. We [*needn't have/didn't need] worried.\n5. Students [*are supposed to/suppose to] cite their sources.\n6. It wasn't until 2003 [*that/when] the iTunes Store opened.",
+        "1. What surprised me [*was/were/being] the ending.\n2. Rarely [*have I seen/I have seen/I seen] such a good production.\n3. He [*might have been working/might work/might been working] when you called.\n4. We [*needn't have/didn't need/needn't had] worried.\n5. Students [*are supposed to/suppose to/are suppose to] cite their sources.\n6. It wasn't until 2003 [*that/when/which] the iTunes Store opened.",
       ),
       gaps(
         "Word formation. Complete with the right form of the word in brackets.",

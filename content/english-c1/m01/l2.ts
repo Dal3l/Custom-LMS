@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -37,6 +38,7 @@ export default lesson("c1-1.2", "She will keep doing that", () => [
       "Talk to your teacher.",
       "- Which of these habits do *you* have? Be honest! 🙈\n- Which habit in other people annoys you most? Why do you think it bothers you so much?\n- Can an annoying habit become endearing when you love someone? Give an example.",
     ),
+    suggested("**Sample answers:**\n- *I'm forever checking my phone during dinner.* 🙈\n- *People who will keep interrupting — it feels like they're not listening.*\n- *Yes — my grandfather will hum the same song all day, and now I find it sweet.*"),
     tip("The checking shows the most common answer — use disagreements to start the conversation: *Really? I find it really annoying when…* Note how the student talks about habits now; the grammar section gives them better tools."),
   ]),
 
@@ -48,8 +50,8 @@ export default lesson("c1-1.2", "She will keep doing that", () => [
     ]),
     table("habits"),
     choose(
-      "Choose the best option. Sometimes both are possible — choose the one that fits the meaning.",
-      "1. My flatmate [*will spend/is spending] hours in the bathroom every morning — it's just what he does.\n2. Ugh, he [*keeps borrowing/will have borrowed] my charger without asking!\n3. I [*tend to/use to] wake up early, even at weekends.\n4. When we were kids, Dad [*would/was used to] read to us every night.\n5. I [*used to/would] be really shy at school.\n6. She's [*forever complaining/forever complain] about her job.\n7. “Leo was late again.” — “Well, he [*would/will] be — he's always late!”\n8. People [*don't tend to/tend not] read long emails carefully.",
+      "Choose the best option — the one that fits the meaning.",
+      "1. My flatmate [*will spend/is spending/is spend] hours in the bathroom every morning — it's just what he does.\n2. Ugh, he [*keeps borrowing/will have borrowed/keeps borrow] my charger without asking!\n3. I [*tend to/use to/tends] wake up early, even at weekends.\n4. When we were kids, Dad [*would/was used to/will] read to us every night.\n5. I [*used to/would/use] be really shy at school.\n6. She's [*forever complaining/forever complain/forever complains] about her job.\n7. “Leo was late again.” — “Well, he [*would/will/is] be — he's always late!”\n8. People [*don't tend to/tend not/tend not to don't] read long emails carefully.",
     ),
     gaps(
       "Complete with the words in brackets in the right form.",
@@ -60,8 +62,8 @@ export default lesson("c1-1.2", "She will keep doing that", () => [
 
   section("Grammar: used to or would?", [
     choose(
-      "used to, would or both? Choose the form that is correct — if both are possible, the first one is fine.",
-      "1. I [*used to/would] live in a tiny flat near the station.\n2. Every evening, we [*would/were used to] sit on the balcony and talk.\n3. He [*used to/would] have a beard, but he shaved it off.\n4. My parents [*didn't use to/wouldn't used to] let me stay out late.\n5. We [*used to/would] own a dog called Rocky.\n6. In winter, Grandpa [*would/used] go fishing on the frozen lake.",
+      "Choose the right form — if two forms are possible, the first one is fine.",
+      "1. I [*used to/would/use] live in a tiny flat near the station.\n2. Every evening, we [*would/were used to/use to] sit on the balcony and talk.\n3. He [*used to/would/use] have a beard, but he shaved it off.\n4. My parents [*didn't use to/wouldn't used to/not used to] let me stay out late.\n5. We [*used to/would/use] own a dog called Rocky.\n6. In winter, Grandpa [*would/used/use] go fishing on the frozen lake.",
     ),
     drag(
       "Complete Laura's memories of Manchester with the words.",
@@ -170,6 +172,8 @@ export default lesson("c1-1.2", "She will keep doing that", () => [
       "Complete the sentences from the podcast.",
       "1. Leo [will] tune his guitar for twenty minutes before every rehearsal.\n2. He's [forever] losing his drumsticks.\n3. And he [keeps] tapping. On everything.\n4. My mum [would] hide the wooden spoons.\n5. I didn't [use] to play in front of anyone.\n6. He [tends] to play the same five albums.",
     ),
+    text("Talk about the listening.", "- What are Leo's and Sanzhar's annoying habits?\n- How did Sanzhar become a drummer?\n- What habit of yours would annoy someone on a three-week tour? 😄"),
+    suggested("**Answers:** *Leo will tune his guitar for twenty minutes before every rehearsal. Sanzhar is forever losing his drumsticks and keeps tapping on everything. As a child he used to drum on pots; his mum would hide the spoons, then bought him a cheap drum kit.*\n\n**Sample opinion:** *I'd keep asking \"Are we there yet?\"*"),
   ]),
 
   section("Let's talk: Who is it?", [
@@ -177,6 +181,7 @@ export default lesson("c1-1.2", "She will keep doing that", () => [
       "Describe someone without naming them 🕵️",
       "Think of a person everyone in the class knows — a famous person, a character from a series, or a character from this course (Asel, Ruslan, Kenji, Laura…).\n\nDescribe them for **1–2 minutes**, without saying their name or job:\n\n- **Character:** *She's incredibly resourceful, if a little outspoken…*\n- **Typical behavior:** *He'll… / She tends to… / He's forever…*\n- **The past:** *She used to… When he was younger, he would…*\n- **One annoying habit and one endearing one.**\n\nYour partner guesses. Then swap! 😊",
     ),
+    suggested("**Sample description (Asel):** *She's incredibly resourceful, if a little stubborn. She tends to get up before everyone else and she'll always find a way to solve a problem. She used to work somewhere very different — with numbers, not people. These days she's forever covered in flour!* 🕵️\n\n**Check:** *tend to, will (habit), keep -ing, used to / would*, softened adjectives (*if a little…*)."),
     tip("Encourage softening with adjectives: *a little, slightly, a bit of a perfectionist, if anything*. Note where the student could use a more precise adjective instead of *nice / good / bad*. In a group: play it as a team game, three guesses per description."),
   ]),
 
@@ -198,7 +203,7 @@ export default lesson("c1-1.2", "She will keep doing that", () => [
       video("Watch: BBC Learning English — Used to & would (6 Minute Grammar).", "V2quIYo41Ig"),
       choose(
         "Choose.",
-        "1. My dad [*would/used] take us camping every summer.\n2. I [*used to/would] have a blue bike.\n3. She [*keeps/tends] forgetting my birthday.\n4. He [*'s always/always is] leaving the door open!\n5. Teenagers [*tend to/are tending to] sleep later than adults.\n6. “He forgot again.” — “He [*would/will]! He always does.”\n7. Did you [*use to/used to] play any sports?\n8. My cat [*will/is going to] sit by the door for hours, waiting for me.",
+        "1. My dad [*would/used/use] take us camping every summer.\n2. I [*used to/would/use] have a blue bike.\n3. She [*keeps/tends/keep] forgetting my birthday.\n4. He [*'s always/always is/always] leaving the door open!\n5. Teenagers [*tend to/are tending to/tends] sleep later than adults.\n6. “He forgot again.” — “He [*would/will/is]! He always does.”\n7. Did you [*use to/used to/using to] play any sports?\n8. My cat [*will/is going to/is sit] sit by the door for hours, waiting for me.",
       ),
       gaps(
         "Rewrite the sentences. Use the word in brackets.",

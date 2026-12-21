@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -32,6 +33,7 @@ export default lesson("c1-3.3", "The science of deception", () => [
       "Two truths and a lie — C1 version 🎭",
       "Prepare three statements about your life: two true, one false. Make them **detailed** — at C1, a lie needs good details!\n\n- Use different structures: *I'd always assumed… / Had it not been for… / I'm said to have…*\n- Add a comment adverb: *Admittedly… / Frankly… / Embarrassingly…*\n\nYour teacher can ask **up to five questions** — then guesses the lie. Then swap.\n\nWhile you play, notice: **how did you decide** who was lying? Eye contact? Hesitation? Details?",
     ),
+    suggested("**Your three statements (example):** *I'd always assumed I'd be a doctor — I studied medicine for a year. Had it not been for a snowstorm, I'd never have met my best friend. I'm said to have sung on national TV as a child.* (the lie: TV)\n\n**Your questions for the student:** *When exactly? Who was there? What happened next?* — then guess the lie."),
     trueFalse("Lie myths: true or false? 🤔", [
       ["Liars usually avoid eye contact.", false],
       ["Most people can spot a lie only a little better than by guessing.", true],
@@ -125,6 +127,7 @@ export default lesson("c1-3.3", "The science of deception", () => [
       "After the video: talk about it.",
       "- What patterns in liars' **language** does the video describe?\n- How is this approach different from looking at body language?\n- The article says no method is fully reliable. Does the video agree? What would the article's writer say about it?\n- Would you feel comfortable if your emails were analyzed for signs of lying? Why / why not?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Liars tend to use fewer \"I\"s, more negative words, simpler explanations and more action verbs.*\n- *It looks at words, not gestures — body language is less reliable.*\n- *Probably — it's a pattern, not proof for one person.*\n- *No — it would feel like surveillance.*"),
     tip("Encourage critical comparison with hedging: *The video seems to suggest that… However, the article would appear to… It may well be that…* Point out that the patterns are averages, not proof — a good C1 discussion point."),
   ]),
 
@@ -153,12 +156,14 @@ export default lesson("c1-3.3", "The science of deception", () => [
       "Complete the sentences from the podcast.",
       "1. I'm [deeply] suspicious of anyone who says they can.\n2. When I started, I was [utterly] convinced I could.\n3. Every [telltale] sign in the book.\n4. That must have been a shock. — To say the [least].\n5. The idea is simple, though it's [admittedly] hard to do well.\n6. It's a machine that seems scientific, which is [arguably] more dangerous than no machine at all.",
     ),
+    text("Talk about the listening.", "- Can the detective tell when someone is lying?\n- What case changed his mind?\n- What does this tell us about \"gut feelings\"?"),
+    suggested("**Answers:** *No — and he's suspicious of anyone who says they can. A young man who sweated and couldn't look at him wasn't guilty — he was just terrified; the real burglar was caught two days later.*\n\n**Sample opinion:** *Nervousness isn't proof — we should trust evidence, not feelings.*"),
   ]),
 
   section("Module review: hedging and attitude", [
     choose(
       "Choose.",
-      "1. The suspect is believed [*to have left/to leave] the country last week.\n2. It would [*appear/appears] that the witness was mistaken.\n3. There [*are thought to be/are thought being] several versions of the story.\n4. [*Admittedly/Utterly], I was nervous — but I wasn't lying.\n5. The interview was long, to say the [*least/less].\n6. I was [*absolutely/very] terrified.\n7. It's [*highly/utterly] unlikely that he did it.\n8. The polygraph result [*may well/may good] be wrong.",
+      "1. The suspect is believed [*to have left/to leave/having left] the country last week.\n2. It would [*appear/appears/appearing] that the witness was mistaken.\n3. There [*are thought to be/are thought being/are thinking to be] several versions of the story.\n4. [*Admittedly/Utterly/Absolutely], I was nervous — but I wasn't lying.\n5. The interview was long, to say the [*least/less/lesser].\n6. I was [*absolutely/very/quite much] terrified.\n7. It's [*highly/utterly/absolutely] unlikely that he did it.\n8. The polygraph result [*may well/may good/may to] be wrong.",
     ),
     drag(
       "Complete the report with the words.",
@@ -179,6 +184,7 @@ export default lesson("c1-3.3", "The science of deception", () => [
       "Discuss 🗣️",
       "- After today, would you still trust your instinct about who is lying? Why / why not?\n- Should employers be allowed to use lie detectors or AI that “reads” faces in job interviews?\n- The detective says patience is the best tool. Is that true in families and friendships too?\n- Is a world where we trust too much better or worse than a world where we suspect everyone?\n\nUse: *It would appear that… / Research seems to suggest… / Admittedly… / Frankly… / to say the least*",
     ),
+    suggested("**Sample answers:**\n- *Not really — research shows we're barely better than chance.*\n- *No — it's highly unlikely to be accurate, and it's an invasion of privacy.*\n- *Yes — listening patiently works better than accusing.*\n- *A world with no lies would be utterly exhausting!*"),
     tip("Push for extended answers with evidence from the reading, the video and the podcast. In a group: a mini-debate on question 2 (two minutes per side, with one Point of Information each) — a short warm-up for the next debate in 5.3."),
   ]),
 

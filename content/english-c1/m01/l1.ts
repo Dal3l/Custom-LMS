@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
       "Talk to your teacher.",
       "- Which quote do you like most? Which one do you disagree with?\n- Think of yourself ten years ago. Name **three things** that have changed — and one thing that hasn't.\n- Do you think you'll change as much in the next ten years? Why / why not?",
     ),
+    suggested("**Sample answers:**\n- *\"The only constant is change\" — I agree. I disagree with \"people never change\".*\n- *Ten years ago I was shyer, I lived with my parents and I hated vegetables. What hasn't changed is my love of music.*\n- *Probably less — the big changes happen in your twenties. Then again, life can surprise you.*"),
     tip("Keep the last question in mind: the reading shows that most people say “not much” — and are wrong. Bonus: David Bowie's song “Changes” (1971) is about the same idea. 🎸"),
   ]),
 
@@ -122,6 +124,7 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
       "After the video: talk about it.",
       "- What does Gilbert say about the difference between remembering and imagining?\n- Which example from the talk did you find most convincing?\n- Name one decision you made years ago that your present self disagrees with.\n- What would you like your future self to thank you for?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *We find it easy to remember how much we've changed, but hard to imagine how much we will change — the \"end of history illusion\".*\n- *People pay much more to see their current favorite band in ten years than to see their old favorite band now.*\n- *I got a tattoo at eighteen — my present self isn't so sure about it!*\n- *For learning languages and saving money.*"),
     tip("Ask the student to explain the “end of history illusion” in 2–3 sentences without looking at the article. Then link the video and the reading: *Both Dana and Gilbert suggest…*"),
   ]),
 
@@ -134,7 +137,7 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
     table("perfect-looking-back"),
     choose(
       "Choose the best form.",
-      "1. When I finally met her, I realized I [*had seen/saw] her somewhere before.\n2. He was exhausted because he [*'d been working/'d worked] in the garden all day.\n3. By the time you get this letter, I [*will have left/will leave] the country.\n4. In June, Laura [*will have been teaching/will be teaching] in Almaty for six years.\n5. [*Having lived/Living] abroad for ten years, she found her hometown strange.\n6. She seems [*to have forgotten/to forget] our meeting — she isn't answering.\n7. Ten years ago, I [*would never have believed/never believed] that I'd enjoy running.\n8. I'd love [*to have seen/to see] Queen live, but I was born too late. 🎸",
+      "1. When I finally met her, I realized I [*had seen/saw/have seen] her somewhere before.\n2. He was exhausted because he [*'d been working/'d worked/'d been work] in the garden all day.\n3. By the time you get this letter, I [*will have left/will leave/will leaving] the country.\n4. In June, Laura [*will have been teaching/will be teaching/will have been teach] in Almaty for six years.\n5. [*Having lived/Living/Have lived] abroad for ten years, she found her hometown strange.\n6. She seems [*to have forgotten/to forget/having forgotten] our meeting — she isn't answering.\n7. Ten years ago, I [*would never have believed/never believed/will never believe] that I'd enjoy running.\n8. I'd love [*to have seen/to see/having seen] Queen live, but I was born too late. 🎸",
     ),
     gaps(
       "Complete with the right perfect form of the verb in brackets.",
@@ -183,6 +186,8 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
       "Complete the sentences from the conversation.",
       "1. I'd always [assumed] I would come back to Almaty after my degree.\n2. Having [struggled] so much in the first year, I feel like I've finally come into my own.\n3. If I had listened to everyone else, I [would] be sitting in that agency now.\n4. By this time next year, you'll have [finished] the internship.\n5. And now the picture seems to [have] changed without asking me.\n6. She's been [knitting] you a scarf for a month.",
     ),
+    text("Talk about the listening.", "- What's Daniyar's news? Why is it a problem?\n- How have his feelings about Seoul changed?\n- What would you advise him to do?"),
+    suggested("**Answers:** *A paid one-year internship in Seoul from September. He'd always assumed he'd come back to Almaty — and so had the family, especially Grandma. He was homesick at first, but now he has friends, good Korean and has \"come into his own\".*\n\n**Sample opinion:** *Take it — a year isn't forever, and Grandma can video-call.*"),
   ]),
 
   section("Let's talk: A turning point", [
@@ -190,6 +195,7 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
       "Tell the story of a turning point 🧭",
       "Think of a moment that changed you — a move, a person, a failure, a book, a trip. Prepare to talk for **2 minutes**:\n\n- **Before:** *I'd always assumed… / I'd been… for years.*\n- **The moment:** *Then, having…, I suddenly realized…*\n- **After:** *In hindsight… / Back then, I would never have imagined…*\n- **The future:** *By the time I'm…, I'll have…*\n\nYour teacher asks two follow-up questions. Then swap: ask your teacher about *their* turning point. 😊",
     ),
+    suggested("**Sample story:** *I'd always assumed I would become an engineer like my father. I'd been studying physics for two years when I volunteered at a summer camp abroad. Then, having spent a month teaching kids, I suddenly realized I loved working with people. In hindsight, it was the best decision I've made. Back then, I would never have guessed I'd become a teacher.*\n\n**Your questions:** *What did your family say? What would have happened if you hadn't gone?*"),
     tip("Let the student speak for the full two minutes without interruptions; note perfect forms (correct and incorrect) and vocabulary from the lesson. Then give feedback: one thing that was great, one thing to improve. In a group: students tell their stories in pairs, then the partner retells it to the group."),
   ]),
 
@@ -210,7 +216,7 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
     [
       choose(
         "Choose.",
-        "1. By the time the police arrived, the thieves [*had disappeared/disappeared].\n2. I [*'ll have finished/'ll finish] the report by Friday — I promise.\n3. [*Having been told/Having told] the news, she called her parents.\n4. They [*'d been arguing/'d argued] for hours when the neighbors complained.\n5. He's said [*to have been/to be] a brilliant student when he was young.\n6. By June, we [*'ll have been living/'ll be living] here for ten years.\n7. I [*would never have guessed/never would guess] that he was a musician.\n8. She claims [*to have met/to meet] Bowie in the 1990s.",
+        "1. By the time the police arrived, the thieves [*had disappeared/disappeared/has disappeared].\n2. I [*'ll have finished/'ll finish/'ll finishing] the report by Friday — I promise.\n3. [*Having been told/Having told/Having telling] the news, she called her parents.\n4. They [*'d been arguing/'d argued/'d been argue] for hours when the neighbors complained.\n5. He's said [*to have been/to be/having been] a brilliant student when he was young.\n6. By June, we [*'ll have been living/'ll be living/'ll living] here for ten years.\n7. I [*would never have guessed/never would guess/will never guess] that he was a musician.\n8. She claims [*to have met/to meet/having met] Bowie in the 1990s.",
       ),
       gaps(
         "Rewrite the sentences. Use the word in brackets.",

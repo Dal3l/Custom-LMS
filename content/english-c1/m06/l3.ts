@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -39,6 +40,7 @@ export default lesson("c1-6.3", "Rewilding", () => [
       "Talk to your teacher.",
       "- Which story surprised you most?\n- Which wild animals live near your town? Have any disappeared — or come back?\n- Would you be happy if wolves or bears returned to the forests near your home? Why / why not?",
     ),
+    suggested("**Sample answers:**\n- *The saiga comeback — from 40,000 to over a million!*\n- *Foxes and eagles near my town; snow leopards are rarely seen.*\n- *Honestly, I'd be nervous about wolves — but it's good for nature.*"),
     tip("Statement 2: the saiga has recovered strongly — there are now well over a million. Statement 5: in 2020, white storks bred in the wild in Britain for the first time in over 600 years. The reading explains all five."),
   ]),
 
@@ -131,6 +133,7 @@ export default lesson("c1-6.3", "Rewilding", () => [
       "After the video: talk about it.",
       "- What is a “trophic cascade”? Explain it with the example from the video.\n- How does the video's view of Yellowstone compare with the article's more cautious view?\n- Which other animals does Monbiot mention? Which surprised you?\n- Would rewilding work in your region? Which species could return?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *A chain of effects through the food web — wolves changed deer behavior, which let trees grow back, which changed the rivers.*\n- *The video is enthusiastic; the article is more cautious about how big the effect was.*\n- *Beavers, whales…*\n- *Maybe — the saiga or the Turan tiger project.*"),
     tip("A good critical-thinking moment: the video presents the Yellowstone story confidently, while the article says the size of the effect is debated. Ask the student to express this with hedging: *The video seems to suggest… However, some researchers argue…*"),
   ]),
 
@@ -159,12 +162,14 @@ export default lesson("c1-6.3", "Rewilding", () => [
       "Complete the sentences from the podcast.",
       "1. [Owing] to tougher laws and more patrols, it's much rarer now.\n2. Saigas are remarkably [resilient].\n3. When protection is good, the [population] can grow very fast.\n4. We're not introducing something new. We're bringing something [home].\n5. If people see conservation as something done [to] them, they'll resist it.\n6. The steppe isn't [empty].",
     ),
+    text("Talk about the listening.", "- What does Askar do in spring? Why?\n- Why is poaching less of a problem now?\n- What happened in 2015? Would you like Askar's job?"),
+    suggested("**Answers:** *Protects the females gathering to give birth — from poachers, disturbance and tourists' drones. Owing to tougher laws, more patrols and people's dedication. In 2015 huge numbers of saigas died suddenly across the steppe — the worst experience of his life.*\n\n**Sample opinion:** *It sounds meaningful — but very lonely.*"),
   ]),
 
   section("Module review: academic style and cohesion", [
     choose(
       "Choose.",
-      "1. The [*reintroduction/reintroducing of] wolves was controversial.\n2. There has been a dramatic [*increase in/increase of] the saiga population.\n3. [*Owing to/Owing] poaching, numbers fell sharply.\n4. Wolves and saigas live on the steppe; [*the latter/the later] eat grass.\n5. Protection improved, [*thereby allowing/thereby allowed] the herds to grow.\n6. More trees mean more birds, which [*in turn/as such] attract predators.\n7. A [*long-term/long-terms] plan is needed.\n8. Not only [*did the saigas recover/the saigas recovered], but horses also returned.",
+      "1. The [*reintroduction/reintroducing of/reintroduce] wolves was controversial.\n2. There has been a dramatic [*increase in/increase of/increasing] the saiga population.\n3. [*Owing to/Owing/Owing that] poaching, numbers fell sharply.\n4. Wolves and saigas live on the steppe; [*the latter/the later/the lately] eat grass.\n5. Protection improved, [*thereby allowing/thereby allowed/thereby allow] the herds to grow.\n6. More trees mean more birds, which [*in turn/as such/on turn] attract predators.\n7. A [*long-term/long-terms/longly-term] plan is needed.\n8. Not only [*did the saigas recover/the saigas recovered/the saigas did recover], but horses also returned.",
     ),
     drag(
       "Complete the summary with the words.",
@@ -178,6 +183,7 @@ export default lesson("c1-6.3", "Rewilding", () => [
       "Design a project 🗺️",
       "Work with your teacher. Design a rewilding project for your region (real or imagined) and present it in **2–3 minutes**.\n\n- **The place:** a river, a forest, a mountain valley, an old farm, a city park…\n- **What's missing:** a species, a habitat, clean water…\n- **The plan:** what will be reintroduced or restored? Who will be involved?\n- **Concerns:** farmers, safety, money — and how you'll answer them\n- **Success:** how will you know it's working in five years?\n\nUse academic style for the plan (*the restoration of…, the involvement of local communities…*) and cohesion devices (*the former / the latter, in turn, thereby*).\n\nThen your teacher plays a worried farmer. Persuade them!",
     ),
+    suggested("**Sample project:** *The place: a dried river valley near the steppe. What's missing: wetlands and birds. The plan: reintroduce beavers and restore the river banks. Benefits: more water, birds and tourism. Risks: farmers may lose land — so we'd involve them from the start.*\n\n**Your questions:** *Who pays? How will you measure success?*"),
     tip("The farmer should raise realistic concerns: livestock, grazing land, compensation, tourists. Look for respectful persuasion and specific answers. In a group: teams present different projects; the class votes for the one they would fund."),
   ]),
 

@@ -10,6 +10,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -42,6 +43,7 @@ export default lesson("c1-11.3", "Lost in translation", () => [
       "Talk to your teacher.",
       "- Why do you think the myths are so popular, even though they're not true?\n- Have you ever been misunderstood because of a gesture, a joke or a translation?\n- What is the hardest thing to explain about your culture to a foreigner?",
     ),
+    suggested("**Sample answers:**\n- *They're simple and make good stories.*\n- *Yes — I nodded in Bulgaria, which means \"no\"!*\n- *Our hospitality rules — why you must eat a lot and never leave too early.*"),
     tip("Kennedy's sentence was correct German, and the crowd cheered. The Nova sold reasonably well in Mexico and Venezuela. These stories spread because they're funny and flattering to us — a good example of why “facts” about other cultures deserve a quick check."),
   ]),
 
@@ -140,6 +142,7 @@ export default lesson("c1-11.3", "Lost in translation", () => [
       "After the video: talk about it.",
       "- What examples does Riccardi give of cultural differences? Which one did you find funniest?\n- How does he describe culture — and how can people “cross” it?\n- Which of his ideas connects to Dana's column?\n- Think of your own country: what would Riccardi notice first?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Gestures, personal space, how people queue or greet. The funniest was…*\n- *Culture is like an iceberg; you cross it with curiosity and humor.*\n- *Both say misunderstandings come from hidden rules.*\n- *He'd notice how much food guests are given!*"),
     tip("The talk is about 20 minutes. If time is short, watch the first 10 minutes. Ask the student to retell one of his stories using participle clauses: *Having moved to Norway, he noticed… Not knowing the rules, …*"),
   ]),
 
@@ -168,6 +171,8 @@ export default lesson("c1-11.3", "Lost in translation", () => [
       "Complete the phrases from the conversation.",
       "1. [Having] read a few hundred emails like this, I'd say it's a polite no.\n2. Nobody wants to lose [face].\n3. They don't want to close the [door] forever.\n4. Not [knowing] what to say, I apologized about ten times.\n5. It took me a while to stop [misconstruing] that.\n6. So, all things [considered], the whole world is high-context.",
     ),
+    text("Talk about the listening.", "- What does the agent's email really mean, according to Kenji?\n- Why don't they just say no?\n- How do people say \"no\" politely in your culture?"),
+    suggested("**Answers:** *\"A little difficult\" is a polite no. A direct no is uncomfortable and can damage the relationship — nobody wants to lose face; \"keep in touch\" means they don't want to close the door forever.*\n\n**Sample opinion:** *We say \"We'll see\" or \"Maybe later\".*"),
   ]),
 
   section("Let's talk: What gets lost in translation?", [
@@ -175,13 +180,14 @@ export default lesson("c1-11.3", "Lost in translation", () => [
       "Discuss 🗣️",
       "1. **What gets lost in translation?** Words, humor, politeness, values — or something else? Give examples.\n2. Is your culture more high-context or low-context? More hierarchical or egalitarian? Give real situations.\n3. Tell the story of a cultural misunderstanding you've had or heard about. What was misconstrued?\n4. Is it better to adapt to the local style abroad, or to stay yourself? Where's the line?\n5. Can AI translation ever understand context? Why / why not?\n\nUse: *Having lived / worked…, I've noticed… · Not knowing the rules, … · …is nowhere near as direct as… · …is every bit as polite as… · All things considered, …*",
     ),
+    suggested("**Sample answers:**\n1. *Humor and politeness get lost most — jokes depend on shared culture.*\n2. *High-context and quite hierarchical — you don't contradict older people in public.*\n3. *A German colleague thought I was rude for being late — for me, 10 minutes was normal.*\n\n**Your role:** ask *What would you do differently now?*"),
     tip("Aim for Speaking Part 4 answers: 1–2 minutes, an opinion, an example and a qualification (*That said, it depends on the person…*). Watch for stereotypes — praise answers that use relative comparisons (*more direct than…*) rather than absolute labels. In a group: each student explains one rule of their culture that nobody tells foreigners."),
   ]),
 
   section("Module review: participles and comparison", [
     choose(
       "Choose the correct option.",
-      "1. [*Having worked/Worked] in three countries, she understands different styles.\n2. [*Not wanting/Not wanted] to offend anyone, he said nothing.\n3. The dinner [*over/overed], we started discussing business.\n4. British English is [*nowhere near/nowhere] as direct as Dutch.\n5. A direct no is [*by far/far by] the hardest thing to say in some cultures.\n6. [*The more/More] you travel, the more you notice small differences.",
+      "1. [*Having worked/Worked/Have worked] in three countries, she understands different styles.\n2. [*Not wanting/Not wanted/Not want] to offend anyone, he said nothing.\n3. The dinner [*over/overed/overing], we started discussing business.\n4. British English is [*nowhere near/nowhere/nowhere near of] as direct as Dutch.\n5. A direct no is [*by far/far by/by farther] the hardest thing to say in some cultures.\n6. [*The more/More/Most] you travel, the more you notice small differences.",
     ),
   ]),
 

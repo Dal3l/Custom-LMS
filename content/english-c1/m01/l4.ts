@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("c1-1.4", "Practical: Networking with confidence", () => [
       "Talk to your teacher.",
       "- Do you enjoy meeting new people at events, or do you find it exhausting? Why?\n- What's the best way to start a conversation with a stranger, in your opinion?\n- Have you ever met someone by chance who later became important in your life or work?",
     ),
+    suggested("**Sample answers:**\n- *I enjoy it at first, but after an hour I'm exhausted.*\n- *Comment on something you share — the event, the food, a talk.*\n- *Yes — I met my current boss at a conference coffee break.*"),
     tip("If the student doesn't go to conferences, any event works: a wedding, a parents' meeting, a course, a party where you only know the host. The language is the same."),
   ]),
 
@@ -93,7 +95,7 @@ export default lesson("c1-1.4", "Practical: Networking with confidence", () => [
     }),
     choose(
       "Choose the most natural option.",
-      "1. I was wondering [*whether you'd/if you will] be interested in a short meeting.\n2. It might be [*worth/value] us having a quick chat about it.\n3. Would you be [*open to/opened to] a call next week?\n4. Sorry to [*interrupt/interrupting], but are you Priya?\n5. I [*won't keep/don't hold] you any longer — it's been lovely talking to you.\n6. I'd better let you [*mingle/mixing] — I'm sure lots of people want to talk to you.",
+      "1. I was wondering [*whether you'd/if you will/that you] be interested in a short meeting.\n2. It might be [*worth/value/worthy] us having a quick chat about it.\n3. Would you be [*open to/opened to/open for] a call next week?\n4. Sorry to [*interrupt/interrupting/interrupted], but are you Priya?\n5. I [*won't keep/don't hold/won't keeping] you any longer — it's been lovely talking to you.\n6. I'd better let you [*mingle/mixing/mingled] — I'm sure lots of people want to talk to you.",
     ),
     gaps(
       "Make the requests softer. Complete.",
@@ -163,6 +165,8 @@ export default lesson("c1-1.4", "Practical: Networking with confidence", () => [
       "Complete the phrases from the conversation.",
       "1. Sorry — [mind] if I share your table?\n2. So what [brings] you to London?\n3. How did you get [into] publishing, Dana?\n4. I was wondering [whether/if] you'd be open to sending me a sample?\n5. It might be [worth] us having a proper call next week.\n6. Now, I won't [keep] you any longer.",
     ),
+    text("Talk about the listening.", "- Why does Dana work from Almaty?\n- What is she looking for in London? Who could help her?\n- How would you start a conversation at a professional event?"),
+    suggested("**Answers:** *She went for a month and stayed four years — her job became remote and she lives near the best bakery. Central Asian writers to translate into Spanish; Marco introduces her to Priya Shah, an agent building that kind of list.*\n\n**Sample opinion:** *Ask to share a table — then \"What brings you here?\"*"),
   ]),
 
   section("Role play: The networking evening", [
@@ -170,6 +174,7 @@ export default lesson("c1-1.4", "Practical: Networking with confidence", () => [
       "A networking evening 🍷",
       "You're at an evening event for professionals in your city. You have **one goal** — choose a card:\n\n- **A.** You're starting a small business (choose what) and you need a good designer.\n- **B.** You'd like to find a mentor in your field.\n- **C.** You're organizing a charity concert and need a venue.\n- **D.** You want to work abroad next year and need contacts.\n\nYour teacher plays different guests. In each conversation:\n\n1. 👋 **open** — use the situation\n2. 🔄 **keep it going** — ask *how*, not only *what*\n3. 🎯 **get to the point softly** — *I was wondering whether… / It might be worth…*\n4. 🚪 **leave gracefully** — and swap details\n\nThen swap roles: you're the guest, your teacher has the goal.",
     ),
+    suggested("**Your role (example):** *a designer with a small studio.*\n\n**Sample student lines:** *Sorry to interrupt — mind if I join you? So, what brings you here? How did you get into design? I was wondering whether you'd be interested in a short meeting. Would Tuesday suit you? Anyway, I won't keep you any longer — I'd better let you mingle. Let's keep in touch!*\n\n**Your lines:** answer naturally, ask back, and leave the next step open so the student must suggest one."),
     drag(
       "Complete the conversation with the words.",
       "A: Mind if I [join] you? I don't know anyone here yet.\nB: Of course. Is this your first [time] at one of these evenings?\nA: It is. So how did you get [into] event planning?\nB: Completely by accident, actually!\nA: I was [wondering] whether you'd be open to a quick call next week. I'm organizing a charity concert.\nB: Sure. Shall we [swap] details?\nA: Great. I won't [keep] you any longer — it's been lovely talking to you.",
@@ -196,7 +201,7 @@ export default lesson("c1-1.4", "Practical: Networking with confidence", () => [
       video("Watch: TED-Ed — Networking for the networking averse (Lisa Green Chau).", "garadDEgkwU"),
       choose(
         "Choose the most natural option.",
-        "1. [*Mind if I/Do I can] join you?\n2. So, what [*brings/carries] you here?\n3. How did you get [*into/onto] journalism?\n4. I was wondering [*whether/what] you'd be free for a coffee.\n5. It might be [*worth/worthy] contacting her directly.\n6. Would Tuesday [*suit/fit] you?\n7. I'd better [*let you mingle/let you to mingle].\n8. Let's keep in [*touch/contact].",
+        "1. [*Mind if I/Do I can/May I can] join you?\n2. So, what [*brings/carries/bringing] you here?\n3. How did you get [*into/onto/at] journalism?\n4. I was wondering [*whether/what/that] you'd be free for a coffee.\n5. It might be [*worth/worthy/worthwhile] contacting her directly.\n6. Would Tuesday [*suit/fit/suits] you?\n7. I'd better [*let you mingle/let you to mingle/let mingle you].\n8. Let's keep in [*touch/contact/touching].",
       ),
       order("Make sentences.", [
         "Would you be open to meeting next week?",

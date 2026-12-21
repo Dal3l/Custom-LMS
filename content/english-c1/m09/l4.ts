@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -51,6 +52,7 @@ export default lesson("c1-9.4", "Practical: The tough interview", () => [
       "Talk to your teacher.",
       "- What's the toughest question you've ever been asked — in an interview, an exam, or by your family?\n- How do you usually react when you don't know the answer?\n- Should candidates always be completely honest in interviews? Where's the line?",
     ),
+    suggested("**Sample answers:**\n- *\"Why should we hire you rather than someone with more experience?\"*\n- *I buy time — \"That's a good question, let me think.\"*\n- *Honest, yes — but you can choose what to emphasize.*"),
     tip("“I'm a perfectionist” is a famous red flag — interviewers hear it so often that it sounds rehearsed and evasive. Good answers name a real weakness and show what the candidate is doing about it."),
   ]),
 
@@ -136,7 +138,7 @@ export default lesson("c1-9.4", "Practical: The tough interview", () => [
     table("tough-questions"),
     choose(
       "Choose the best response.",
-      "1. A question you weren't expecting: [*That's a good question — let me think for a second./Er… next question, please.]\n2. You're not sure what they mean: [*Could I just check what you mean by “leadership”?/What?]\n3. A weakness: [*Something I've been working on is my public speaking./I'm too perfect.]\n4. A gap in your résumé: [*To be honest, that year taught me a lot about…/I'd rather not talk about it.]\n5. A failure: [*Looking back, I'd do it differently — I'd ask for help earlier./It wasn't my fault.]\n6. The end of the interview: [*Could I ask what the biggest challenge for the team is right now?/No questions, thanks.]",
+      "1. A question you weren't expecting: [*That's a good question — let me think for a second./Er… next question, please./That question is stupid.]\n2. You're not sure what they mean: [*Could I just check what you mean by “leadership”?/What?/Speak normally, please.]\n3. A weakness: [*Something I've been working on is my public speaking./I'm too perfect./Weaknesses? None.]\n4. A gap in your résumé: [*To be honest, that year taught me a lot about…/I'd rather not talk about it./That's private, next.]\n5. A failure: [*Looking back, I'd do it differently — I'd ask for help earlier./It wasn't my fault./I never fail.]\n6. The end of the interview: [*Could I ask what the biggest challenge for the team is right now?/No questions, thanks./How much is the salary? That's all.]",
     ),
     order(
       "Put the parts of a STAR answer in order.",
@@ -181,6 +183,8 @@ export default lesson("c1-9.4", "Practical: The tough interview", () => [
       "Complete the phrases from the interview.",
       "1. That's a [fair] question.\n2. So I've [started] asking colleagues to summarize decisions in writing.\n3. What I [did] was check the logs.\n4. That's… a difficult question. Can I take a [moment]?\n5. I'd [rather] be honest: I don't know exactly.\n6. What would success look [like] in the first six months?",
     ),
+    text("Talk about the listening.", "- Why should the company choose Daniyar?\n- How does he describe his weakness? What is he doing about it?\n- What did you think of his answers? What would you have said?"),
+    suggested("**Answers:** *He already knows their systems (almost a year in testing), speaks Russian and Kazakh for Central Asian clients, and his Korean is good enough to work in. He sometimes misses jokes and details in fast informal talk — he asks for written summaries and takes Korean classes twice a week. His failure story: three weeks of samples ruined overnight.*\n\n**Sample opinion:** *Honest and specific — very convincing.*"),
   ]),
 
   section("Role play: The tough interview", [
@@ -188,6 +192,7 @@ export default lesson("c1-9.4", "Practical: The tough interview", () => [
       "Survive the interview 😈",
       "Choose a job you'd really like (or a university place, or a scholarship). Your teacher is a tough interviewer and will ask:\n\n1. Why should we choose you rather than the other candidates?\n2. Tell me about a weakness.\n3. Tell me about a time something went wrong. (STAR!)\n4. There's a gap in your résumé / you seem overqualified — explain.\n5. 🎲 A curveball (you won't know it in advance!)\n6. Where do you see yourself in five years?\n7. Do you have any questions for us?\n\nUse: *That's a good question — let me think… / Do you mean…? / Something I've been working on is… / What I did was… / Looking back… / Could I ask…?*",
     ),
+    suggested("**Your questions (tough interviewer):** *Why should we choose you rather than the other candidates? Tell me about a weakness. Tell me about a time something went wrong. There's a gap in your CV — what happened? Where do you see yourself in five years? Any questions for us?*\n\n**Sample student lines:** *That's a good question — let me think for a second. Something I've been working on is my public speaking… Looking back, I'd do it differently — I'd ask for help earlier. To be honest, that year taught me a lot about… Could I ask what the biggest challenge for the team is right now?*"),
     drag(
       "Complete the candidate's answers with the words.",
       "That's a good [question] — let me think for a second. Something I've been [working] on is my time management. In my last job, the [task] was to launch a website in a month. What I [did] was split the work into weekly goals. As a [result], we finished early. Could I [ask] what the team's biggest challenge is right now?",
@@ -214,7 +219,7 @@ export default lesson("c1-9.4", "Practical: The tough interview", () => [
       video("Watch: BBC Learning English — Answering interview questions (English at Work).", "sj-dX3fZmq0"),
       choose(
         "Choose the best response.",
-        "1. To buy time: [*Let me think about that for a moment./I don't know.]\n2. To clarify: [*Do you mean in my studies or at work?/Say again.]\n3. A weakness: [*I used to… so now I…/I have no weaknesses.]\n4. A failure: [*Looking back, I'd…/It was my colleague's fault.]\n5. To ask back: [*Could I ask what a typical day looks like?/When do I get paid?]\n6. To finish: [*Thank you for your time — I really enjoyed our conversation./Bye.]",
+        "1. To buy time: [*Let me think about that for a moment./I don't know./Next question.]\n2. To clarify: [*Do you mean in my studies or at work?/Say again./What do you want from me?]\n3. A weakness: [*I used to… so now I…/I have no weaknesses./I'm perfect.]\n4. A failure: [*Looking back, I'd…/It was my colleague's fault./I never make mistakes.]\n5. To ask back: [*Could I ask what a typical day looks like?/When do I get paid?/How many holidays do I get?]\n6. To finish: [*Thank you for your time — I really enjoyed our conversation./Bye./OK, finished. Bye.]",
       ),
       match("Match the words and the meanings.", [
         ["put someone on the spot", "force an immediate answer"],
