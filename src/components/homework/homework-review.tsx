@@ -121,7 +121,7 @@ export async function HomeworkReview({
         </nav>
       )}
 
-      <div className="flex flex-wrap items-center gap-2 rounded-2xl border bg-card p-3">
+      <div className="flex flex-wrap items-center gap-2 surface p-3">
         <HomeworkStatusBadge status={status} forTeacher />
         <span className="text-sm text-muted-foreground">
           {review.submittedAt
@@ -144,7 +144,7 @@ export async function HomeworkReview({
 
       {/* The placement test sent as homework: its report above the answers. */}
       {teaches && isPlacementLesson(sections.flatMap((s) => s.exercises)) && (
-        <section className="rounded-2xl border bg-card p-4">
+        <section className="surface p-4">
           <PlacementReport input={{ classId: review.classId, lessonId: review.lessonId, studentId: review.studentId, homeworkId: review.id }} />
         </section>
       )}

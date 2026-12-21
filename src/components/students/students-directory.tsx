@@ -100,7 +100,7 @@ export function StudentsDirectory({
           <p className="max-w-md text-muted-foreground">{t("emptyText")}</p>
         </div>
       ) : (
-        <ul className="flex flex-col divide-y rounded-2xl border bg-card" aria-label={t("title")}>
+        <ul className="flex flex-col divide-y surface" aria-label={t("title")}>
           {shown.map((s) => (
             <li key={s.id} className="flex items-center gap-3 p-3">
               <Avatar className="size-10">

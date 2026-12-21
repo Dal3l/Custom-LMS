@@ -19,7 +19,7 @@ export default async function ClassesPage({ params }: PageProps<"/[locale]/class
     <div className="flex flex-col gap-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold">{t("title")}</h1>
+          <h1 className="text-[26px] leading-tight font-black tracking-tight">{t("title")}</h1>
           <p className="text-muted-foreground">{isTeacher ? t("subtitle") : t("studentSubtitle")}</p>
         </div>
         {isTeacher && classes.length > 0 && <CreateClassDialog />}

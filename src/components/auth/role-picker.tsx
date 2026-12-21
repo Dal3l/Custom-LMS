@@ -32,7 +32,7 @@ export function RolePicker({
         <label
           key={role}
           htmlFor={`role-${role}`}
-          className="flex cursor-pointer items-start gap-3 rounded-xl border bg-card p-4 transition-colors hover:bg-accent has-[[data-state=checked]]:border-primary has-[[data-state=checked]]:bg-accent"
+          className="flex cursor-pointer items-start gap-3 surface p-4 transition-colors hover:bg-accent has-[[data-state=checked]]:border-primary has-[[data-state=checked]]:bg-accent"
         >
           <RadioGroupItem id={`role-${role}`} value={role} className="mt-1" />
           <span className="flex flex-col gap-1">

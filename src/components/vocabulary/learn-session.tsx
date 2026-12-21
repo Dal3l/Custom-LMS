@@ -110,7 +110,7 @@ export function LearnSession({
   if (finished) {
     const withMistakes = words.filter((w) => (session.mistakes[w.id] ?? 0) > 0);
     return (
-      <div className="mx-auto flex w-full max-w-xl flex-col items-center gap-4 rounded-2xl border bg-card p-8 text-center">
+      <div className="mx-auto flex w-full max-w-xl flex-col items-center gap-4 surface p-8 text-center">
         <PartyPopper className="size-10 text-primary" aria-hidden="true" />
         <h2 className="text-xl font-semibold">{t("doneTitle")}</h2>
         {saved === "saving" && (
@@ -233,7 +233,7 @@ function NextButton({ onClick }: { onClick: () => void }) {
 function CardTask({ word, onDone }: { word: SessionWord; onDone: () => void }) {
   const t = useTranslations("vocabulary.learn");
   return (
-    <section className="flex flex-col items-center gap-5 rounded-2xl border bg-card p-6 text-center" aria-label={t("step.card")}>
+    <section className="flex flex-col items-center gap-5 surface p-6 text-center" aria-label={t("step.card")}>
       <WordLine word={word} />
       <p className="text-2xl">{word.translation}</p>
       {word.example && (
@@ -252,7 +252,7 @@ function ChoiceTask({ word, task, onDone }: { word: SessionWord; task: Task; onD
   const [picked, setPicked] = useState<string | null>(null);
   const right = word.translation.trim();
   return (
-    <section className="flex flex-col gap-5 rounded-2xl border bg-card p-6" aria-label={t("step.choice")}>
+    <section className="flex flex-col gap-5 surface p-6" aria-label={t("step.choice")}>
       <WordLine word={word} />
       <div className="grid gap-2 sm:grid-cols-2" role="group" aria-label={t("options")}>
         {task.options.map((o) => {
@@ -312,7 +312,7 @@ function WriteTask({ word, byEar, onDone }: { word: SessionWord; byEar: boolean;
   }
 
   return (
-    <form onSubmit={submit} className="flex flex-col items-center gap-5 rounded-2xl border bg-card p-6 text-center" aria-label={t(byEar ? "step.listen" : "step.write")}>
+    <form onSubmit={submit} className="flex flex-col items-center gap-5 surface p-6 text-center" aria-label={t(byEar ? "step.listen" : "step.write")}>
       {byEar ? (
         <Button type="button" variant="outline" size="lg" onClick={() => speak(word.term, word.language, word.audioUrl)}>
           <Volume2 aria-hidden="true" />

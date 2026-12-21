@@ -70,7 +70,7 @@ export function AppSidebar({ role }: { role: UserRole }) {
                 const active = isActive(item, pathname);
                 return (
                   <SidebarMenuItem key={item.key}>
-                    <SidebarMenuButton asChild isActive={active} size="lg">
+                    <SidebarMenuButton asChild isActive={active} size="lg" className="rounded-xl font-semibold data-[active=true]:font-extrabold">
                       <Link href={item.href} onClick={() => setOpenMobile(false)}>
                         <Icon aria-hidden="true" />
                         <span>{t(item.key)}</span>

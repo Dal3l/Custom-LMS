@@ -37,7 +37,7 @@ export default async function LibraryCoursePage({ params }: PageProps<"/[locale]
           priority
         />
         <div className="flex min-w-0 flex-1 flex-col gap-3">
-          <h1 className="text-2xl font-semibold break-words">{course.title}</h1>
+          <h1 className="text-[26px] leading-tight font-black tracking-tight break-words">{course.title}</h1>
           <div className="flex flex-wrap gap-2">
             <Badge variant="secondary">{languageName(course.language, uiLocale)}</Badge>
             {course.level && <Badge variant="outline">{course.level}</Badge>}

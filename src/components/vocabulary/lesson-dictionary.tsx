@@ -220,7 +220,7 @@ function PanelBody({
       </form>
 
       {found && (
-        <div className="flex flex-col gap-1 rounded-xl border bg-card p-2 shadow-sm" role="group" aria-label={t("variants", { term: found.term })}>
+        <div className="flex flex-col gap-1 surface p-2 shadow-sm" role="group" aria-label={t("variants", { term: found.term })}>
           <div className="flex items-center gap-1 px-1">
             <span className="min-w-0 truncate font-semibold" lang={place.language}>
               {found.term}

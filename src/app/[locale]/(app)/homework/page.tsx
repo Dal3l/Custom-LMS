@@ -106,7 +106,7 @@ async function StudentHomework({ studentId, filters }: { studentId: string; filt
   return (
     <div className="flex flex-col gap-6">
       <div>
-        <h1 className="text-2xl font-semibold">{t("title")}</h1>
+        <h1 className="text-[26px] leading-tight font-black tracking-tight">{t("title")}</h1>
         <p className="text-muted-foreground">{t("subtitle")}</p>
       </div>
       {all.length > 0 && <FilterBar filters={filters} classes={classesOf(all)} />}
@@ -122,7 +122,7 @@ async function StudentHomework({ studentId, filters }: { studentId: string; filt
             <li key={h.id}>
               <Link
                 href={`/classes/${h.classId}/lessons/${h.lessonId}?tab=homework`}
-                className="flex flex-col gap-1 rounded-2xl border bg-card p-3 transition-colors hover:bg-accent sm:flex-row sm:items-center sm:gap-3"
+                className="flex flex-col gap-1 surface p-3 transition-colors hover:bg-accent sm:flex-row sm:items-center sm:gap-3"
               >
                 <span className="flex min-w-0 flex-1 flex-col">
                   <span className="font-medium break-words">{h.lessonTitle}</span>

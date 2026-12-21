@@ -49,7 +49,7 @@ export default async function StudentPage({ params }: PageProps<"/[locale]/class
         {cls.name}
       </Link>
       <div>
-        <h1 className="text-2xl font-semibold break-words">{student.fullName || t("noName")}</h1>
+        <h1 className="text-[26px] leading-tight font-black tracking-tight break-words">{student.fullName || t("noName")}</h1>
         <p className="text-muted-foreground">{t("subtitle")}</p>
       </div>
 
@@ -59,7 +59,7 @@ export default async function StudentPage({ params }: PageProps<"/[locale]/class
 
       <dl className="grid grid-cols-2 gap-2 sm:grid-cols-4" aria-label={t("summary")}>
         {tiles.map((tile) => (
-          <div key={tile.label} className="flex flex-col items-center rounded-2xl border bg-card p-3 text-center">
+          <div key={tile.label} className="flex flex-col items-center surface p-3 text-center">
             <tile.icon className={`size-5 ${tile.tone}`} aria-hidden="true" />
             <dd className="text-2xl font-semibold tabular-nums">{tile.value}</dd>
             <dt className="text-xs text-muted-foreground">{tile.label}</dt>
@@ -67,7 +67,7 @@ export default async function StudentPage({ params }: PageProps<"/[locale]/class
         ))}
       </dl>
 
-      <section className="flex flex-col gap-2 rounded-2xl border bg-card p-4" aria-label={t("activity")}>
+      <section className="flex flex-col gap-2 surface p-4" aria-label={t("activity")}>
         <h2 className="font-medium">{t("activity")}</h2>
         {p.lastTrainedAt ? (
           <ul className="flex flex-col gap-1 text-sm">

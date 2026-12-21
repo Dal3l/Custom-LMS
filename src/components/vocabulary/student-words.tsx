@@ -137,7 +137,7 @@ export function StudentWords({
       ) : (
         <ul className="flex flex-col gap-2" aria-label={tp("words")}>
           {shown.map((w) => (
-            <li key={w.id} className="flex gap-2 rounded-2xl border bg-card p-3">
+            <li key={w.id} className="flex gap-2 surface p-3">
               <div className="flex min-w-0 flex-1 flex-col gap-1">
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                   <span className="font-semibold break-words" lang={w.language}>

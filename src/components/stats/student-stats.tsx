@@ -43,7 +43,7 @@ export async function StudentStats({ stats }: { stats: ClassStats }) {
       <h2 className="text-lg font-semibold">{t("title")}</h2>
       <dl className="grid grid-cols-2 gap-2 sm:grid-cols-4">
         {tiles.map((x) => (
-          <div key={x.label} className="flex flex-col items-center rounded-2xl border bg-card p-3 text-center">
+          <div key={x.label} className="flex flex-col items-center surface p-3 text-center">
             <x.icon className="size-5 text-primary" aria-hidden="true" />
             <dd className="text-xl font-semibold tabular-nums">{x.value}</dd>
             <dt className="text-xs text-muted-foreground">{x.label}</dt>
@@ -61,7 +61,7 @@ export async function StudentStats({ stats }: { stats: ClassStats }) {
       )}
 
       <div className="grid gap-4 lg:grid-cols-2">
-        <section className="flex flex-col gap-2 rounded-2xl border bg-card p-4" aria-label={t("byHomework")}>
+        <section className="flex flex-col gap-2 surface p-4" aria-label={t("byHomework")}>
           <h3 className="font-medium">{t("byHomework")}</h3>
           {stats.homework.length === 0 ? (
             <p className="text-sm text-muted-foreground">{t("noHomework")}</p>
@@ -95,7 +95,7 @@ export async function StudentStats({ stats }: { stats: ClassStats }) {
           )}
         </section>
 
-        <section className="flex flex-col gap-2 rounded-2xl border bg-card p-4" aria-label={t("byLesson")}>
+        <section className="flex flex-col gap-2 surface p-4" aria-label={t("byLesson")}>
           <h3 className="font-medium">{t("byLesson")}</h3>
           {stats.lessons.length === 0 ? (
             <p className="text-sm text-muted-foreground">{t("noLessons")}</p>

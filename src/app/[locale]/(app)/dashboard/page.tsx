@@ -24,7 +24,7 @@ export default async function DashboardPage({ params }: PageProps<"/[locale]/das
 
   return (
     <div className="flex flex-col gap-6">
-      <h1 className="text-2xl font-semibold">{firstName ? t("greeting", { name: firstName }) : t("greetingNoName")}</h1>
+      <h1 className="text-[26px] leading-tight font-black tracking-tight">{firstName ? t("greeting", { name: firstName }) : t("greetingNoName")}</h1>
       {profile.role === "teacher" ? (
         <TeacherHome profile={profile} timeZone={timeZone} />
       ) : (
