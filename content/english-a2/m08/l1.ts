@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -36,6 +37,7 @@ export default lesson("a2-8.1", "School and work rules", () => [
       "Talk to your teacher.",
       "- What rule at school did you hate the most? Why? 🏫\n- What rules do you have at work or at school now? Which one is the strangest? 💼\n- Does your family have rules at home? (no phones at dinner, take off your shoes…) 🏠\n- Are you a person who follows rules or breaks them? 😇😈",
     ),
+    suggested("**Sample answers:**\n- *We had to wear a uniform — I hated it!* 🏫\n- *We have to wear a badge. The strangest: we mustn't eat at our desks.* 💼\n- *Yes — we have to take off our shoes.* 🏠\n- *I follow rules — mostly!* 😇"),
     tip("Tell the student about a strange rule from your own school days — it always works. Write their rules on the board in simple English; after the grammar, you'll make them better: *We have to… We mustn't…*"),
   ]),
 
@@ -100,6 +102,7 @@ export default lesson("a2-8.1", "School and work rules", () => [
       { q: "What do pilots have to do before every flight?", options: ["*check the plane with a checklist", "do a medical test", "train in a simulator"] },
     ]),
     text("Talk to your teacher.", "- Which job has the most rules? Which rules are the most important?\n- Would you like to work in Max's company? Why / why not? 🐶💻"),
+    suggested("**Sample answers:**\n- *The pilot has the most rules. Safety rules are the most important.*\n- *Yes! You can bring your dog and you don't have to wear a suit.* 🐶💻"),
   ]),
 
   section("Grammar: have to, must, mustn't", [
@@ -115,7 +118,7 @@ export default lesson("a2-8.1", "School and work rules", () => [
     }),
     choose(
       "Choose.",
-      "1. In my school we [*have to/has to] wear a uniform.\n2. She [*has to/have to] work on Saturdays.\n3. You [*mustn't/don't have to] smoke here — it's a hospital!\n4. It's Sunday! I [*don't have to/mustn't] get up early. 😴\n5. [*Do/Does] you have to work tomorrow?\n6. He [*doesn't have to/don't have to] wear a tie.\n7. You [*must/have] wear a seatbelt in a car.\n8. Yesterday I [*had to/must] stay late at work.",
+      "1. In my school we [*have to/has to/having to] wear a uniform.\n2. She [*has to/have to/having to] work on Saturdays.\n3. You [*mustn't/don't have to/doesn't have to] smoke here — it's a hospital!\n4. It's Sunday! I [*don't have to/mustn't/doesn't have to] get up early. 😴\n5. [*Do/Does/Are] you have to work tomorrow?\n6. He [*doesn't have to/don't have to/isn't have to] wear a tie.\n7. You [*must/have/has] wear a seatbelt in a car.\n8. Yesterday I [*had to/must/have to] stay late at work.",
     ),
     gaps(
       "Complete with have to, has to, don't have to, doesn't have to or mustn't.",
@@ -170,6 +173,8 @@ export default lesson("a2-8.1", "School and work rules", () => [
       ["When people work from home, they don't have to answer messages.", false],
       ["The new recipes are a secret.", true],
     ]),
+    text("Talk about the listening.", "- What time can Mia start work? How many coffees can she have?\n- What's the most important rule?\n- Which rule do you like? Which would you change?"),
+    suggested("**Answers:** *Between eight and ten (8 hours a day). Three cups a day. She mustn't share the recipes; and she mustn't be late for the Monday meeting at ten.*\n\n**Sample opinion:** *I like working from home on Wednesdays!*"),
   ]),
 
   section("Let's talk: Rules, rules, rules", [
@@ -177,10 +182,12 @@ export default lesson("a2-8.1", "School and work rules", () => [
       "Talk about your rules 📋",
       "Tell your teacher about the rules where **you** work or study (or where you studied):\n\n- What do you **have to** do? (wear something, be on time, work at weekends…)\n- What **don't** you **have to** do?\n- What **mustn't** you do?\n- Which rule is the most useful? Which is the most stupid? 🤪\n\nThen your teacher tells you about their work!",
     ),
+    suggested("**Sample answer:** *At my school we have to be on time and wear a uniform. We don't have to stay after 3. We mustn't use our phones in class. The most useful rule: be on time. The most stupid: no colored hair!* 📋\n\n**Check:** *have to / don't have to / mustn't* — the difference in meaning."),
     text(
       "Design the perfect workplace 🏢",
       "You're the boss! Make 6 rules for your perfect company or school:\n\n*Employees don't have to… Everyone has to… Nobody must… You can…*\n\nYour teacher is a new employee and asks: *Do I have to…? Can I…?* 😄",
     ),
+    suggested("**Sample rules:** *Employees don't have to wear a suit. Everyone has to drink coffee at 11! Nobody must work after 6. You can bring your pet. You can work from home on Fridays.* 🏢\n\n**Your questions (the new employee):** *Do I have to come at 9? Can I listen to music? Do I have to work on Saturdays? Can I bring my cat?* 😄"),
     tip("*If you have time:* family rules — *What rules did you have to follow as a child? Which rules will you have for your own kids (or have now)?* This often brings great stories."),
   ]),
 
@@ -216,7 +223,7 @@ export default lesson("a2-8.1", "School and work rules", () => [
       video("Watch: have to and must (BBC — The Grammar Gameshow).", "O-jJPd5ZYo4"),
       choose(
         "Choose.",
-        "1. You [*mustn't/don't have to] touch the paintings in the museum.\n2. Tomorrow is a holiday — we [*don't have to/mustn't] go to work.\n3. He [*has to/have to] wear glasses for driving.\n4. [*Do/Have] you have to show your passport?\n5. Last year I [*had to/must] take the bus every day.\n6. Students [*mustn't/don't have to] cheat in exams!",
+        "1. You [*mustn't/don't have to/doesn't have to] touch the paintings in the museum.\n2. Tomorrow is a holiday — we [*don't have to/mustn't/doesn't have to] go to work.\n3. He [*has to/have to/having to] wear glasses for driving.\n4. [*Do/Have/Are] you have to show your passport?\n5. Last year I [*had to/must/have to] take the bus every day.\n6. Students [*mustn't/don't have to/doesn't have to] cheat in exams!",
       ),
       gaps(
         "Complete with the right form of have to, don't have to or mustn't.",

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -29,6 +30,7 @@ export default lesson("a2-3.3", "City vs country", () => [
       "Game: Would you rather…? 🤔",
       "Choose and say why — fast!\n\n- … live in a flat in the center or in a house in a village? 🏢🏡\n- … go to work by metro or by bike through a forest? 🚇🚲\n- … have 100 neighbours or 2 neighbours and 10 cows? 🐄😄\n- … hear cars at night or birds at 5 a.m.? 🚗🐦\n- … have 50 cafés near your home or 1 shop that closes at 6? ☕🏪",
     ),
+    suggested("**Sample answers:**\n- *A flat in the center — it's more convenient.* 🏢\n- *By bike through a forest — it's healthier!* 🚲\n- *Two neighbours and ten cows — it's quieter!* 🐄😄\n- *Birds — they're nicer than cars.*\n- *Fifty cafés — I love coffee!*"),
     tip("Answer the questions too — and choose differently from the student sometimes. Ask *Why?* after every answer, so the student starts giving reasons."),
   ]),
 
@@ -101,6 +103,7 @@ export default lesson("a2-3.3", "City vs country", () => [
       ["“My flat is tiny, but I don't care.”", "Kenji"],
     ]),
     text("Talk to your teacher.", "- Who do you agree with most? Why?\n- Is your city more like Aliya's Almaty, Mark's village or Kenji's Tokyo? 🤔"),
+    suggested("**Sample answers:**\n- *Mark — the village is quieter and cleaner.*\n- *My city is like Aliya's Almaty — busy but beautiful.* 🤔"),
   ]),
 
   section("Listening: Radio phone-in", [
@@ -121,17 +124,20 @@ export default lesson("a2-3.3", "City vs country", () => [
       ["Daniyar grows his own vegetables.", true],
       ["Daniyar goes to Almaty once a week.", false],
     ]),
+    text("Talk about the listening.", "- Why does Madina prefer the city?\n- Why did Daniyar move to the village? What does he miss?\n- Who do you agree with? Why?"),
+    suggested("**Answers:** *More jobs, better hospitals and schools, theaters and shopping centers. Life is slower and healthier there; he misses his friends and good coffee.*\n\n**Sample opinion:** *Daniyar — I like his balance: village life and a city trip once a month.*"),
   ]),
 
   section("Video: Life in the countryside", [
     video("Watch the first 3–4 minutes. People talk about relaxing in the countryside. What do they like doing there?", "Z6pHAPhiQqM"),
     text("Talk to your teacher.", "- What do the people like about the countryside? 🌳\n- Do you go to the countryside? What do you do there?"),
+    suggested("**Help (check with the video):**\n- *The fresh air, the quiet and the nature.* 🌳\n- *Yes, in summer. I visit my grandparents and swim in the river.*"),
   ]),
 
   section("Review: Module 3", [
     choose(
       "Choose.",
-      "1. The city is [*noisier/more noisy] than the village.\n2. Life in the country is [*more peaceful/peacefuller].\n3. Tokyo is one of [*the biggest/the bigger] cities in the world.\n4. The internet in the village isn't as fast [*as/than] in London.\n5. Almaty is [*more expensive/expensiver] than Taraz.\n6. It's the [*best/better] decision of my life!\n7. Public transport is [*better/more good] in the city.\n8. My village is [*the most beautiful/the beautifulest] place I know.",
+      "1. The city is [*noisier/more noisy/noisiest] than the village.\n2. Life in the country is [*more peaceful/peacefuller/peacefullest].\n3. Tokyo is one of [*the biggest/the bigger/the most big] cities in the world.\n4. The internet in the village isn't as fast [*as/than/like] in London.\n5. Almaty is [*more expensive/expensiver/most expensive] than Taraz.\n6. It's the [*best/better/goodest] decision of my life!\n7. Public transport is [*better/more good/gooder] in the city.\n8. My village is [*the most beautiful/the beautifulest/the more beautiful] place I know.",
     ),
     gaps(
       "Complete with the right form.",
@@ -164,8 +170,10 @@ export default lesson("a2-3.3", "City vs country", () => [
       "Debate: city or country? 🎙️",
       "Your teacher chooses your side — even if you don't agree! 😄\n\n**Team City 🏙️** vs **Team Country 🌳**\n\n1. Prepare 3 reasons (1 minute).\n2. Say your reasons: *I think… because… It's better / cheaper / more… than…*\n3. Answer the other side: *That's true, but… I don't agree, because…*",
     ),
+    suggested("**Team City:** *There are more jobs. Transport is better. There are more cafés, cinemas and shops.*\n\n**Team Country:** *The air is cleaner. Life is cheaper and quieter. People are friendlier.*\n\n**Answering:** *That's true, but the city is noisier. / I don't agree, because…*"),
     tip("Take the other side and argue a little harder than the student — it makes them speak more. At the end, say what the student said well and 2 useful phrases they can add: *That's a good point, but… On the other hand…*"),
     text("Talk to your teacher.", "- Where do you want to live in 10 years? Why? 🏡\n- What's the best and the worst thing about your city?\n- What would make your city better? 🛠️"),
+    suggested("**Sample answers:**\n- *In a big city abroad. / In a house near the mountains.* 🏡\n- *The best — the mountains. The worst — the traffic.*\n- *More parks and a better metro.* 🛠️"),
   ]),
 
   section("Wrap-up", [
@@ -206,7 +214,7 @@ export default lesson("a2-3.3", "City vs country", () => [
     [
       choose(
         "Review: choose.",
-        "1. My town is [*smaller/more small] than Astana.\n2. This is [*the worst/the baddest] traffic jam ever!\n3. The country isn't as [*exciting/more exciting] as the city.\n4. Is life [*healthier/more healthy] in a village?\n5. Almaty is the [*biggest/bigger] city in Kazakhstan.\n6. The air here is [*cleaner/more clean] than in my city.",
+        "1. My town is [*smaller/more small/smallest] than Astana.\n2. This is [*the worst/the baddest/the worse] traffic jam ever!\n3. The country isn't as [*exciting/more exciting/most exciting] as the city.\n4. Is life [*healthier/more healthy/healthyer] in a village?\n5. Almaty is the [*biggest/bigger/big] city in Kazakhstan.\n6. The air here is [*cleaner/more clean/cleanest] than in my city.",
       ),
     ],
     "Homework: Grammar",

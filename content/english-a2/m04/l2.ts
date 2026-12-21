@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,10 +30,12 @@ export default lesson("a2-4.2", "My week ahead", () => [
       "Game: Two plans and a lie 🤥",
       "Your teacher says 3 plans for this week. Two are true, one is a lie. Ask questions and find the lie!\n\n*Who are you going with? What time? Where?*\n\nThen it's your turn: tell your teacher 3 plans for your week — one is a lie. 😄",
     ),
+    suggested("**Your 3 plans (example):** *I'm meeting my sister for lunch on Wednesday. I'm going to a yoga class on Thursday. I'm flying to Dubai on Saturday.* (the lie: Dubai)\n\n**Sample student questions:** *Who are you going with? What time is your flight? Where are you meeting her?*\n\n**Then the student tells 3 plans — you find the lie.**"),
     text(
       "Talk to your teacher.",
       "- What's the busiest day of your week? Why? 📅\n- Do you use a calendar app, a paper planner or just your memory? 🧠\n- Who is the most organized person in your family? And the least? 😄\n- What's the best part of your week? Something you always wait for?",
     ),
+    suggested("**Sample answers:**\n- *Wednesday — I have school, training and English.* 📅\n- *A calendar app. / Just my memory!* 🧠\n- *My mom is the most organized. My brother is the least.* 😄\n- *Friday evening — I meet my friends.*"),
     tip("Make your “lie” funny but possible: *I'm having dinner with a famous actor on Thursday.* Use the Present Continuous naturally (*I'm meeting… I'm going…*) — don't explain it yet."),
   ]),
 
@@ -111,7 +114,7 @@ export default lesson("a2-4.2", "My week ahead", () => [
     table("pc-future"),
     choose(
       "Choose.",
-      "1. I [*'m meeting/meet] Dana at 7 tonight.\n2. What [*are you doing/do you do] this weekend?\n3. We [*'re flying/fly] to Turkey next Monday — we have the tickets!\n4. She [*isn't coming/doesn't coming] to the party on Saturday.\n5. [*Are you working/Do you work] tomorrow?\n6. My parents [*are visiting/visits] us next week.\n7. I [*'m going to/'m] learn Spanish one day. (a plan, no date)\n8. Sorry, I can't — I [*'m having/have] dinner with my grandma tonight.",
+      "1. I [*'m meeting/meet/meets] Dana at 7 tonight.\n2. What [*are you doing/do you do/you are doing] this weekend?\n3. We [*'re flying/fly/flies] to Turkey next Monday — we have the tickets!\n4. She [*isn't coming/doesn't coming/not coming] to the party on Saturday.\n5. [*Are you working/Do you work/Is you working] tomorrow?\n6. My parents [*are visiting/visits/visiting] us next week.\n7. I [*'m going to/'m/'m going] learn Spanish one day. (a plan, no date)\n8. Sorry, I can't — I [*'m having/have/has] dinner with my grandma tonight.",
     ),
     gaps(
       "Write about Aigerim's week. Use the Present Continuous.",
@@ -163,11 +166,14 @@ export default lesson("a2-4.2", "My week ahead", () => [
       ["Mia is visiting her grandma.", true],
       ["Mia is booking a table.", false],
     ]),
+    text("Talk about the listening.", "- Why can't Mia meet on Thursday and Friday?\n- When and where are they meeting in the end?\n- Are you as busy as Mia and Leo? Which day is your busiest?"),
+    suggested("**Answers:** *Thursday — a meeting with her project team; Friday — her cousin's birthday party. On Sunday at four, at the new café near the park.*\n\n**Sample opinion:** *Yes! My busiest day is Monday.*"),
   ]),
 
   section("Video: Weekend plans", [
     video("Watch: people in London talk about their weekend plans (BBC Real Easy English). Write down 3 plans you hear.", "lrTRNbC3BDQ"),
     text("Talk to your teacher.", "- Which plan from the video is the most interesting for you? Why?\n- Are your weekends usually planned or spontaneous? 🎲"),
+    suggested("**Sample answers:**\n- *The camping trip — I love nature.*\n- *Spontaneous — I decide on Saturday morning!* 🎲"),
   ]),
 
   section("Let's talk: Find a time!", [
@@ -175,11 +181,13 @@ export default lesson("a2-4.2", "My week ahead", () => [
       "Game: Find a time 📅",
       "**1.** Write your real plans for next week: 3–5 arrangements (lessons, work, sport, meetings, family…).\n\n**2.** Your teacher wants to meet you for a coffee ☕ (or a film, a walk…). Your teacher asks: *Are you free on…? What are you doing on…?*\n\n**3.** Answer with your real plans: *Sorry, I'm… on Tuesday. How about…?*\n\n**4.** Find a time when you are both free! 🎉",
     ),
+    suggested("**Your lines:** *Are you free on Monday? — What are you doing on Wednesday evening? — How about Friday? — Great! Let's meet at the café at 6.*\n\n**Sample student answers:** *Sorry, I'm going to the gym on Monday. On Wednesday I'm having dinner with my parents. I'm free on Friday after 5!*\n\n**Check:** the Present Continuous for arrangements."),
     tip("Make your own week very busy, so it's hard to find a time — the student has to ask and suggest a lot. Then change roles: the student invites you."),
     text(
       "Talk to your teacher.",
       "- What are you doing this weekend? Who with? 🎉\n- Do you like having every day planned, or do you like free days? Why?\n- When did you last cancel a plan? Why? 😅\n- Is it OK to cancel plans an hour before? How do you feel when a friend does it? 😤",
     ),
+    suggested("**Sample answers:**\n- *I'm visiting my cousins on Saturday. On Sunday I'm staying at home.* 🎉\n- *I like free days — I can relax.*\n- *Last week — I was sick.* 😅\n- *No, it isn't OK. I feel angry.* 😤"),
     tip("*If you have time:* “The perfect Saturday” — the student plans a perfect Saturday for you both, with times: *At 10 we're having breakfast at… At 12 we're going to…* You can say *Sorry, I can't!* to one thing."),
   ]),
 
@@ -215,7 +223,7 @@ export default lesson("a2-4.2", "My week ahead", () => [
       video("Watch: be going to or the Present Continuous? (BBC, 1 minute)", "K7jtbc8jYGc"),
       choose(
         "Choose.",
-        "1. I [*'m meeting/meet] Sara tomorrow at 10.\n2. [*Are you coming/Do you come] to my party on Saturday?\n3. We [*'re having/have] a test on Monday.\n4. He [*isn't working/doesn't working] next week.\n5. One day I'm [*going to/going] write a book.\n6. What time [*is she arriving/she is arriving]?",
+        "1. I [*'m meeting/meet/meets] Sara tomorrow at 10.\n2. [*Are you coming/Do you come/Is you coming] to my party on Saturday?\n3. We [*'re having/have/has] a test on Monday.\n4. He [*isn't working/doesn't working/not working] next week.\n5. One day I'm [*going to/going/go to] write a book.\n6. What time [*is she arriving/she is arriving/does she arriving]?",
       ),
       gaps(
         "Complete with the Present Continuous.",

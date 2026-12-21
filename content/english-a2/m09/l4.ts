@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -28,6 +29,7 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
       "Talk to your teacher.",
       "- Have you ever had a job interview (or an interview for a school, a club, a visa)? How did you feel? 😰\n- What's the worst thing you can do at an interview? 😱 (be late? check your phone?)\n- What was your first job — or what job would you like to try for the summer? 🍦☕🏕️\n- Do you like talking about yourself? Is it easy or difficult? Why?",
     ),
+    suggested("**Sample answers:**\n- *Yes, for a visa. I was very nervous.* 😰\n- *Be late or not know anything about the company.* 😱\n- *I worked in a café. / I'd like to work at a summer camp.* 🍦☕🏕️\n- *No — I don't like talking about myself.*"),
     tip("Share a funny or scary interview story of your own — it relaxes the student. Write their “interview nightmares” on the board; you'll use them later as *Don'ts*."),
   ]),
 
@@ -52,6 +54,7 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
       },
     ),
     text("Talk to your teacher.", "- Which job would you choose? Why? Which one isn't for you?\n- Is it a good idea to work for free as a volunteer? Why / why not? 🤔"),
+    suggested("**Sample answers:**\n- *The summer camp — I love kids. Not the café — I'm bad at early mornings.*\n- *Yes — you get experience. / No — people need money.* 🤔"),
   ]),
 
   section("Vocabulary: Jobs and skills", [
@@ -94,8 +97,8 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
       "🙋 candidate": ["I'm good at working in a team.", "I've worked as a waiter for a year.", "I'm interested in history.", "Is there any training?"],
     }),
     choose(
-      "Choose the better answer.",
-      "1. — Tell me about yourself. — [*I'm 19, I'm a student, and I love working with people./I don't know. Read my CV.]\n2. — Why do you want this job? — [*I love coffee and I want to learn new skills./I need money.]\n3. — What are your weaknesses? — [*I get nervous sometimes, but I'm working on it./I don't have any.]\n4. — Have you got any experience? — [*Not in a café, but I've helped at my uncle's shop./No.]\n5. — Do you have any questions? — [*Yes — is there any training?/No. When do I get money?]\n6. — When can you start? — [*Next Monday, if that's OK./Maybe. I'll see.]",
+      "Choose the best answer.",
+      "1. — Tell me about yourself. — [*I'm 19, I'm a student, and I love working with people./I don't know. Read my CV./I'm fine, thank you.]\n2. — Why do you want this job? — [*I love coffee and I want to learn new skills./I need money./Because it's near my home and I'm bored.]\n3. — What are your weaknesses? — [*I get nervous sometimes, but I'm working on it./I don't have any./I'm perfect. I never make mistakes.]\n4. — Have you got any experience? — [*Not in a café, but I've helped at my uncle's shop./No./Yes, I've drunk a lot of coffee.]\n5. — Do you have any questions? — [*Yes — is there any training?/No. When do I get money?/Can I bring my friends to work?]\n6. — When can you start? — [*Next Monday, if that's OK./Maybe. I'll see./I don't want to start.]",
     ),
     gaps(
       "Complete the answers.",
@@ -125,11 +128,13 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
       ["Aigerim asks about training.", true],
     ]),
     text("Talk to your teacher.", "- Who should get the job? Why? (Easy question! 😄)\n- Give Leo 3 pieces of advice for his next interview: *You should… You shouldn't…*"),
+    suggested("**Sample answers:**\n- *Anna should get the job — she was on time and prepared.*\n- *You should be on time. You shouldn't look at your phone. You should learn about the company.*"),
   ]),
 
   section("Video: A job interview", [
     video("Watch an example job interview in easy English. Write down 2 questions and 2 good answers.", "0k0Uc9uAJwk"),
     text("Talk to your teacher.", "- Which question from the video is the most difficult for you? Why?\n- How would you answer it?"),
+    suggested("**Sample answers:**\n- *\"What's your weakness?\" — it's difficult to be honest.*\n- *\"Sometimes I'm too slow, because I check everything twice. I'm learning to work faster.\"*"),
   ]),
 
   section("Let's talk: Your interview", [
@@ -137,6 +142,7 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
       "Prepare (5 minutes) ✍️",
       "Choose a job from the ads — or your real dream job. Prepare your answers:\n\n1. *Tell me about yourself.* (3 sentences)\n2. *Why do you want this job?*\n3. *What are your strengths?* (2 strengths + an example)\n4. *What's your weakness?* (+ what you do about it)\n5. *Have you got any experience?* (*I've… I've worked as… I've helped…*)\n6. Your question for the interviewer ❓",
     ),
+    suggested("**Sample answers:**\n1. *I'm Dana. I'm 19. I'm a student and I love working with children.*\n2. *I want this job because I want experience and I love being outside.*\n3. *I'm friendly and organized. For example, I organized a party for 50 people.*\n4. *Sometimes I'm too shy, but I'm working on it — I go to a speaking club.*\n5. *Yes, I've worked at a summer camp before.*"),
     order(
       "Put the start of the interview in order.",
       ["Good morning. Please sit down.\nThank you. Nice to meet you.\nNice to meet you too. So, tell me about yourself.\nI'm 22 and I've just graduated from university.\nGreat. And why do you want this job?"],
@@ -146,6 +152,7 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
       "The interview 🎤",
       "Your teacher is the interviewer — a real, serious interview! Then your teacher gives you feedback: what was great, and what you should say differently.\n\nThen change roles: you interview your teacher for a crazy job — *a professional sleeper, a chocolate tester, a cat sitter for a millionaire* 😄",
     ),
+    suggested("**Your questions (the interviewer):** *Tell me about yourself. — Why do you want this job? — What are your strengths? — What's your weakness? — Have you got any experience? — When can you start? — Do you have any questions for us?*\n\n**Feedback phrases:** *That was great — you gave examples. Next time, you should smile more / speak slower / give a longer answer.*\n\n**Your answers for the crazy job:** *I'm perfect for this job — I've slept 10 hours a day for years! My strength: I can sleep anywhere.* 😄"),
     tip("Play it seriously the first time — sit up, shake hands, use a “job interview” voice. Feedback: 2 strengths + 1 thing to improve. The crazy-job role swap at the end makes it fun."),
   ]),
 
@@ -167,7 +174,7 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
       ),
       choose(
         "Choose.",
-        "1. I'm good [*at/in] working with people.\n2. I'm interested [*in/on] design.\n3. I've [*worked/work] as a waiter.\n4. [*Could/Can to] you tell me about the salary?\n5. She's very [*organized/organize].\n6. When [*can you/you can] start?",
+        "1. I'm good [*at/in/on] working with people.\n2. I'm interested [*in/on/at] design.\n3. I've [*worked/work/working] as a waiter.\n4. [*Could/Can to/Are] you tell me about the salary?\n5. She's very [*organized/organize/organization].\n6. When [*can you/you can/do you can] start?",
       ),
     ],
     "Homework: Vocabulary and phrases",

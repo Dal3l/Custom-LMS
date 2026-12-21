@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -28,10 +29,12 @@ export default lesson("a2-9.2", "Too much screen time", () => [
       "Your balance wheel ⚖️",
       "Give yourself a score from 1 to 10 for each part of your life this month:\n\n😴 sleep · 🏃 sport and movement · 📱 screen time (10 = very healthy!) · 🥗 food · 👫 friends and family · 💼 work / study · 🎨 hobbies and fun\n\nTell your teacher your scores. Your teacher asks: *Why only 4 for sleep? What's the problem?*",
     ),
+    suggested("**Sample answer:** *Sleep — 4. I go to bed too late. Sport — 6. Screen time — 3. Food — 7. Friends and family — 9. Work — 5. Hobbies — 6.* ⚖️\n\n**Your follow-ups:** *Why only 4 for sleep? What's the problem? What's going well?*"),
     text(
       "Talk to your teacher.",
       "- Which part of your life has the lowest score? Why? 🤔\n- What time did you go to bed yesterday? What were you doing before you slept? 🌙\n- When do you feel the most stressed in your week? 😫\n- What one small change would make your week better?",
     ),
+    suggested("**Sample answers:**\n- *Sleep — I watch series until 2.* 🤔\n- *At midnight. I was scrolling on my phone.* 🌙\n- *On Monday — so much work!* 😫\n- *Going for a walk every evening.*"),
     tip("Do the wheel yourself too and share your scores — it makes the conversation real. Keep notes: you'll use the student's problems later in the role-play."),
   ]),
 
@@ -89,6 +92,8 @@ export default lesson("a2-9.2", "Too much screen time", () => [
       "Listen again. Complete the doctor's phrases.",
       "1. Most people don't get [enough] sleep.\n2. Many people sleep [only] five or six hours.\n3. I drink [too] much coffee.\n4. I'm too [tired] to exercise.\n5. Your body isn't tired [enough].\n6. Your phone can [wait] until the morning.",
     ),
+    text("Talk about the listening.", "- How many hours of sleep do adults and teenagers need?\n- What advice does the doctor give Leo and Saule?\n- Which of the doctor's three tips is the most difficult for you?"),
+    suggested("**Answers:** *Adults 7–9, teenagers 8–10. Leo: no coffee after 3 p.m., the same bedtime every night, phone in another room. Saule: 30 minutes of exercise five days a week — walk, take the stairs.*\n\n**Sample opinion:** *No screens in bed — very difficult!* 📱"),
   ]),
 
   section("Grammar: too much, not enough", [
@@ -104,7 +109,7 @@ export default lesson("a2-9.2", "Too much screen time", () => [
     }),
     choose(
       "Choose.",
-      "1. I drink [*too much/too many] coffee.\n2. I have [*too many/too much] apps on my phone.\n3. I'm [*too tired/tired too] to go out.\n4. I don't get [*enough sleep/sleep enough].\n5. This bag isn't [*big enough/enough big].\n6. There are [*too many/too much] people here!\n7. She isn't old [*enough/too] to drive.\n8. It's [*too/enough] cold to swim today. 🥶",
+      "1. I drink [*too much/too many/too few] coffee.\n2. I have [*too many/too much/too little] apps on my phone.\n3. I'm [*too tired/tired too/enough tired] to go out.\n4. I don't get [*enough sleep/sleep enough/enough of sleep].\n5. This bag isn't [*big enough/enough big/too much big].\n6. There are [*too many/too much/too little] people here!\n7. She isn't old [*enough/too/very] to drive.\n8. It's [*too/enough/so much] cold to swim today. 🥶",
     ),
     gaps(
       "Complete with too, too much, too many or enough.",
@@ -138,14 +143,17 @@ export default lesson("a2-9.2", "Too much screen time", () => [
       "Role-play: Life coach 🧑‍⚕️",
       "**Student A** has a problem — use your real problems from the balance wheel or a card:\n\n- 😴 *I don't get enough sleep. I stay up too late.*\n- 📱 *I spend too much time on my phone.*\n- 💼 *I have too much work and not enough free time.*\n- 🪑 *I sit too much. I'm out of shape.*\n- ☕ *I drink too much coffee.*\n\n**Student B** is a life coach: ask questions (*How many hours…? How much…? Why?*) and give 3 solutions: *You should… Why don't you…? Try to…*\n\nThen change roles! 🔁",
     ),
+    suggested("**Sample student lines (with a problem):** *I don't get enough sleep. I stay up too late because I play games.*\n\n**Your lines (the life coach):** *How many hours do you sleep? Why don't you…? You should stop using your phone an hour before bed. You shouldn't drink coffee after 4. Try to go to bed at the same time every day.*\n\n**Then change roles:** you have the problem — e.g. *I drink too much coffee. I have too much work.*\n\n**Check:** *too much / too many / not enough*."),
     text(
       "Talk to your teacher.",
       "- Do you have enough free time? What do you do with it? 🎨\n- Is there too much pressure on people your age? What kind? 😫\n- Have you ever felt burned out? What helped you? 🔥\n- What's your perfect evening routine before sleep? 🌙",
     ),
+    suggested("**Sample answers:**\n- *Not enough. I watch series and see friends.* 🎨\n- *Yes — exams and social media.* 😫\n- *Yes, last year. A holiday helped me.* 🔥\n- *A shower, a book and no phone.* 🌙"),
     text(
       "Debate: Agree or disagree? 🗳️",
       "- “Phones should be banned in schools.”\n- “Teenagers spend too much time online — it's their parents' fault.”\n- “Working from home is healthier than working in an office.”\n- “Naps at work are a good idea.” 😴",
     ),
+    suggested("**Sample arguments:**\n- *Phones: \"I agree — students can't concentrate.\" / \"I disagree — phones are useful for study.\"*\n- *Online: \"Partly — parents should set rules.\"*\n- *Working from home: \"It's healthier — no traffic, more sleep.\"*\n- *Naps: \"Great idea — people work better after a nap!\"* 😴\n\n**Your side:** take the opposite view."),
     tip("*If you have time:* “7-day challenge” — the student chooses ONE change for next week (*no phone in bed, 30 minutes of walking a day…*). Next lesson: *How did it go?*"),
   ]),
 
@@ -167,7 +175,7 @@ export default lesson("a2-9.2", "Too much screen time", () => [
       ),
       choose(
         "Choose.",
-        "1. There's [*too much/too many] sugar in this cake.\n2. I'm [*too/enough] busy to see you today.\n3. Are you old [*enough/too] to drive?\n4. We have [*too many/too much] meetings at work.\n5. I don't have [*enough money/money enough].\n6. The music is [*too loud/loud too]!",
+        "1. There's [*too much/too many/too few] sugar in this cake.\n2. I'm [*too/enough/so much] busy to see you today.\n3. Are you old [*enough/too/very] to drive?\n4. We have [*too many/too much/too little] meetings at work.\n5. I don't have [*enough money/money enough/enough of money].\n6. The music is [*too loud/loud too/enough loud]!",
       ),
     ],
     "Homework: Vocabulary and grammar",

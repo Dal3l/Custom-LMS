@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -30,6 +31,7 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
       "Talk to your teacher.",
       "- What was the best or the worst place you stayed in? What happened? 🏨\n- Hotel, hostel or apartment — where do you like to stay? Why?\n- What's important for you in a hotel: breakfast, Wi-Fi, a pool, the view? 🍳📶🏊🌇",
     ),
+    suggested("**Sample answers:**\n- *The best place was a small hotel by the sea — the view was amazing. The worst was a hostel — it was noisy and dirty.* 🏨\n- *An apartment — there's a kitchen. / A hotel — I like breakfast.*\n- *Wi-Fi and breakfast!* 🍳📶"),
   ]),
 
   section("Vocabulary: At the hotel", [
@@ -72,8 +74,8 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
       "🛎️ Receptionist": ["Can I see your passport?", "Here's your key card.", "Enjoy your stay!", "Breakfast is from 7 to 10."],
     }),
     choose(
-      "Choose the more polite request.",
-      "1. [*Could you/You must] call a taxi for me, please?\n2. [*Could I/I want to] have an extra towel?\n3. [*Would you mind/Please you] waiting a moment?\n4. [*Could you/You will] tell me the Wi-Fi password?\n5. [*Could I/I need to] pay by card?\n6. [*Can you/You can] help me with my bags, please?",
+      "Choose the most polite request.",
+      "1. [*Could you/You must/Are you] call a taxi for me, please?\n2. [*Could I/I want to/Do I] have an extra towel?\n3. [*Would you mind/Please you/Could you] waiting a moment?\n4. [*Could you/You will/Could I] tell me the Wi-Fi password?\n5. [*Could I/I need to/Do I can] pay by card?\n6. [*Can you/You can/Can I] help me with my bags, please?",
     ),
     gaps(
       "Complete the requests.",
@@ -130,11 +132,14 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
       "Listen again. Complete the phrases.",
       "1. I'm sorry, but there's a [problem].\n2. The air conditioning doesn't [work].\n3. [Could] I have a late checkout?\n4. Oh, I'm [sorry] about that.\n5. Could you [wait] ten minutes?\n6. We'll bring some towels right [away].",
     ),
+    text("Talk about the listening.", "- What problems does Aigerim have in her room?\n- Why does she want a late checkout? What time can she leave?\n- Have you ever had a problem in a hotel? What happened?"),
+    suggested("**Answers:** *The air conditioning doesn't work and there aren't any towels. Her flight is at 6 p.m., so she asks for a late checkout — she can check out at 2.*\n\n**Sample opinion:** *Yes — the Wi-Fi didn't work. They gave me a new room.*"),
   ]),
 
   section("Video: At a hotel", [
     video("Watch an easy hotel conversation. What does the guest ask for?", "1IP-3kudS80"),
     text("Talk to your teacher.", "- What questions does the guest ask?\n- What phrases from today's lesson do you hear? 👂"),
+    suggested("**Help (check with the video):**\n- *\"Could I have a late checkout?\" \"What's the Wi-Fi password?\" \"Is breakfast included?\"*\n- *\"Could you…?\", \"Would you mind…?\", \"Could I…?\"* 👂"),
   ]),
 
   section("Let's talk: Hotel role-play", [
@@ -142,7 +147,9 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
       "Role-play: the hotel 🎭",
       "**1. Check in.** Student A — the receptionist: greet, ask for the name and passport, give the key card, tell about breakfast.\nStudent B — the guest: say you have a reservation, ask for a room with a view and the Wi-Fi password.\n\n**2. A problem.** The guest calls the reception: *I'm sorry, but… doesn't work / there isn't any…* The receptionist apologizes and helps.\n\nThen change roles! Use *Could you…? Could I…?* 🙂",
     ),
+    suggested("**Your lines (the receptionist):** *Good evening! Welcome to the Grand Hotel. Do you have a reservation? Can I see your passport, please? Here's your key card — room 412. Breakfast is from 7 to 10 on the first floor. The Wi-Fi password is on the card. Enjoy your stay!*\n\n**A problem (you as the receptionist):** *I'm so sorry about that. I'll send someone right away. / Would you like a different room?*\n\n**Sample student lines (the guest):** *Hi, I have a reservation. My name is Dana Bekova. Could I have a room with a view, please? What's the Wi-Fi password? — I'm sorry, but the air conditioning doesn't work. Could you send someone, please?*"),
     text("Talk to your teacher.", "- What was your best hotel? Your worst? 🏨\n- Do you read hotel reviews before you book? ⭐\n- What do you ask for at a hotel? (late checkout, extra pillow, a quiet room…)"),
+    suggested("**Sample answers:**\n- *My best hotel was in Antalya — there was a big pool. My worst was in a small town — no hot water!* 🏨\n- *Yes, always! / No, never.* ⭐\n- *A late checkout and an extra pillow.*"),
   ]),
 
   section("Wrap-up", [
@@ -158,7 +165,7 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
   homework(
     [
       gaps("Complete.", "1. I have a [reservation/booking] for two nights.\n2. Check-[out] is at 12.\n3. A room with two beds is a [twin] room.\n4. 🇺🇸 elevator = 🇬🇧 [lift]\n5. Food to your room: room [service] 🍽️\n6. You open your door with a key [card] 💳"),
-      choose("Choose.", "1. [*Could/Do] you help me?\n2. [*Could I/Can you I] have a towel?\n3. The Wi-Fi [*doesn't/isn't] work.\n4. Breakfast is [*included/including].\n5. Could I have a [*late/later] checkout?\n6. [*Would you mind/Could you mind] waiting?"),
+      choose("Choose.", "1. [*Could/Do/Are] you help me?\n2. [*Could I/Can you I/Could you I] have a towel?\n3. The Wi-Fi [*doesn't/isn't/don't] work.\n4. Breakfast is [*included/including/include].\n5. Could I have a [*late/later/lately] checkout?\n6. [*Would you mind/Could you mind/Would you] waiting?"),
     ],
     "Homework: Vocabulary",
   ),

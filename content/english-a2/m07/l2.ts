@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,10 +30,12 @@ export default lesson("a2-7.2", "How long…?", () => [
       "Game: Guess how long! 🤔",
       "Your teacher says 5 facts — guess the time!\n\n- I've had my phone for… (1 year? 5 years?) 📱\n- I've lived in my flat / house since… 🏠\n- I've known my best friend for… 👯\n- I've taught English since… 📚\n- I've had my favorite piece of clothes for… 👕\n\nThen your teacher guesses about you!",
     ),
+    suggested("**Your facts (example):** *I've had my phone for 2 years. I've lived in my flat since 2019. I've known my best friend for 20 years. I've taught English since 2015. I've had my favorite jacket for 6 years.*\n\n**Sample student answers:** *I've had my phone for one year. I've lived in my house since I was born. I've known my best friend since school.*\n\n**Check:** *for* + a period, *since* + a point in time."),
     text(
       "Talk to your teacher.",
       "- Who's your oldest friend? How did you meet? 👫\n- Do you still have friends from school? Do you see them often?\n- Is it easy for you to make new friends as an adult? Why / why not?",
     ),
+    suggested("**Sample answers:**\n- *Aigerim. We met at kindergarten!* 👫\n- *Yes, but not often — maybe twice a year.*\n- *It's difficult — people are busy.*"),
     tip("Give real answers about yourself — the student will be curious. When the student guesses, help them say it: *You've had it for three years!* — don't explain the grammar yet."),
   ]),
 
@@ -97,6 +100,7 @@ export default lesson("a2-7.2", "How long…?", () => [
       { q: "Where do Rosa and Ben work?", options: ["*in a hospital", "in a school", "in an office"] },
     ]),
     text("Talk to your teacher.", "- Which friendship is the most interesting for you? Why?\n- Can online friends be real friends? 🎮\n- Is it possible to be best friends with a colleague? 💼"),
+    suggested("**Sample answers:**\n- *Tom and Jin — they've been friends for three years, but they've never met!*\n- *Yes — they share music and jokes, like real friends.* 🎮\n- *Yes — like Rosa and Ben. They've worked together for twenty years.* 💼"),
   ]),
 
   section("Grammar: for and since", [
@@ -112,7 +116,7 @@ export default lesson("a2-7.2", "How long…?", () => [
     }),
     choose(
       "Choose.",
-      "1. I've lived in Astana [*since/for] 2020.\n2. She's had her cat [*for/since] six years.\n3. We've known each other [*since/for] we were kids.\n4. How long [*have you had/do you have] this phone?\n5. They've been married [*for/since] ten years.\n6. I [*'ve worked/work] here for two years.\n7. He hasn't called me [*since/for] Friday.\n8. I've studied English [*for/since] a long time.",
+      "1. I've lived in Astana [*since/for/during] 2020.\n2. She's had her cat [*for/since/during] six years.\n3. We've known each other [*since/for/during] we were kids.\n4. How long [*have you had/do you have/you have had] this phone?\n5. They've been married [*for/since/during] ten years.\n6. I [*'ve worked/work/'m worked] here for two years.\n7. He hasn't called me [*since/for/during] Friday.\n8. I've studied English [*for/since/during] a long time.",
     ),
     gaps(
       "Write questions and answers.",
@@ -167,6 +171,8 @@ export default lesson("a2-7.2", "How long…?", () => [
       ["Ruslan didn't talk to Daniyar for a month after the wedding.", false],
       ["Daniyar came to apologize with a cake.", true],
     ]),
+    text("Talk about the listening.", "- How long have Daniyar and Ruslan been friends? How did they meet?\n- What was their big argument about? How did they make up?\n- What's their secret of a long friendship? Do you agree?"),
+    suggested("**Answers:** *For 25 years — since they were seven; Daniyar asked the new kid to play football. Daniyar missed Ruslan's wedding (his flight was canceled). He came with a cake and a long apology. Keep in touch and forgive.*\n\n**Sample opinion:** *Yes — and be honest.*"),
   ]),
 
   section("Let's talk: My people", [
@@ -174,10 +180,12 @@ export default lesson("a2-7.2", "How long…?", () => [
       "Talk about your friends 👫",
       "Think of 2–3 important people in your life (a friend, a colleague, a cousin…). Your teacher asks:\n\n- How long have you known them? How did you meet?\n- What do you have in common? 🎯\n- How often do you see each other or talk?\n- Have you ever had an argument? What about? How did you make up? 🤝\n- What's the best thing you've done together?",
     ),
+    suggested("**Sample answer:** *My best friend is Madina. I've known her for ten years. We met at school. We both love music and travelling. We talk every day and see each other at weekends. We had an argument once about a boy! We made up after a week.* 👫\n\n**Ask more:** *What do you like most about them? Have they changed?*"),
     text(
       "Talk to your teacher.",
       "- How long have you lived in your city? Do you want to stay? 🏙️\n- How long have you had your favorite hobby? How did you start? 🎸\n- Have you ever lost touch with a good friend? Why? Would you like to find them again?\n- What's the secret of a long friendship for you? 🔑",
     ),
+    suggested("**Sample answers:**\n- *I've lived here for 5 years. Yes, I want to stay.* 🏙️\n- *I've played the guitar since I was 12. My dad taught me.* 🎸\n- *Yes, my friend moved abroad. Yes, I'd like to find her.*\n- *Honesty and time.* 🔑"),
     tip("*If you have time:* “Life timeline” 📈 — the student draws a line from birth to now with 5 events (moved, started school, met a best friend, got a pet, started English…). You ask *How long have you…? When did you…?*"),
   ]),
 
@@ -209,7 +217,7 @@ export default lesson("a2-7.2", "How long…?", () => [
       video("Watch: since or for? What's the difference?", "WX8-MPuv5gs"),
       choose(
         "Choose.",
-        "1. I've had this bag [*for/since] two years.\n2. She's lived in Paris [*since/for] 2018.\n3. How long [*have you known/do you know] Leo?\n4. We haven't eaten [*since/for] breakfast!\n5. They've been together [*for/since] ages.\n6. He [*'s worked/works] in the bank since May.",
+        "1. I've had this bag [*for/since/during] two years.\n2. She's lived in Paris [*since/for/during] 2018.\n3. How long [*have you known/do you know/you have known] Leo?\n4. We haven't eaten [*since/for/during] breakfast!\n5. They've been together [*for/since/during] ages.\n6. He [*'s worked/works/worked] in the bank since May.",
       ),
       gaps(
         "Complete with the Present Perfect and for or since.",

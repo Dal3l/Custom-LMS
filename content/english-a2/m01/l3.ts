@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -28,6 +29,7 @@ export default lesson("a2-1.3", "Travel fails", () => [
       "Talk to your teacher.",
       "- When did you last travel? Where did you go? 🧳\n- Did anything go wrong? 😬\n- What's the worst thing that can happen on a trip?\n- Do you pack the night before or one hour before? ⏰😄",
     ),
+    suggested("**Sample answers:**\n- *I went to Astana in May. / I went to Istanbul last summer.* 🧳\n- *Yes! My flight was late. / We lost our bag.* 😬\n- *You lose your passport.*\n- *One hour before!* ⏰😄"),
   ]),
 
   section("Vocabulary: When things go wrong", [
@@ -96,6 +98,7 @@ export default lesson("a2-1.3", "Travel fails", () => [
       ["“My plane wasn't there.”", "Ali"],
     ]),
     text("Talk to your teacher.", "- Whose trip was the worst? Why? 🏆\n- What did these people do right? What can you learn from them? 💡"),
+    suggested("**Sample answers:**\n- *Ben's trip — his suitcase went to another country!* 🏆\n- *They didn't panic. Ali took the next flight. Lesson: don't sleep near your gate!* 💡"),
   ]),
 
   section("Video: Travel fails", [
@@ -104,13 +107,14 @@ export default lesson("a2-1.3", "Travel fails", () => [
       { q: "What kinds of problems are in the video?", options: ["*lost luggage and language problems", "only problems with food", "only problems with money"] },
     ]),
     text("Talk to your teacher.", "- What was the funniest fail in the video? 😂\n- What tip from the video is useful for you?"),
+    suggested("**Help (answers depend on the video):**\n- *The funniest fail was when… / I laughed when he…* 😂\n- *A useful tip: take a photo of your passport. / Always check the date of your flight.*"),
     tip("Natural fast English — it's OK to understand the main idea. Pause after each story and ask *What happened?*"),
   ]),
 
   section("Review: Past Simple", [
     choose(
       "Choose.",
-      "1. We [*missed/missd] the train.\n2. I [*didn't find/didn't found] my passport.\n3. [*Did/Was] you get lost?\n4. Who [*helped/did help] Sofia?\n5. My phone [*died/dead] in the middle of the city.\n6. Where [*did Ben's suitcase go/went Ben's suitcase]?\n7. Ali [*fell/falled] asleep at the gate.\n8. They [*didn't speak/didn't spoke] Italian.",
+      "1. We [*missed/missd/missing] the train.\n2. I [*didn't find/didn't found/not found] my passport.\n3. [*Did/Was/Were] you get lost?\n4. Who [*helped/did help/help] Sofia?\n5. My phone [*died/dead/death] in the middle of the city.\n6. Where [*did Ben's suitcase go/went Ben's suitcase/Ben's suitcase went]?\n7. Ali [*fell/falled/felt] asleep at the gate.\n8. They [*didn't speak/didn't spoke/not spoke] Italian.",
     ),
     gaps("Complete with the past.", "1. I [forgot] my charger. (forget)\n2. My suitcase [broke]. (break)\n3. We [woke] up late. (wake)\n4. He [fell] asleep at the airport. (fall)\n5. They [lost] their tickets. (lose)\n6. We [got] lost in the old town. (get)\n7. She [left] her bag on the bus. (leave)\n8. I [didn't sleep/did not sleep] on the plane. (not sleep)"),
     drag(
@@ -136,7 +140,9 @@ export default lesson("a2-1.3", "Travel fails", () => [
       "Story chain 🔗",
       "Tell a travel story together — one sentence each!\n\n*Teacher:* Last year I went to Paris.\n*You:* First, I…\n*Teacher:* Then…\n\nUse *first, then, after that, unfortunately, luckily, in the end*. Make it funny! 😄",
     ),
+    suggested("**Your sentences (example):** *Last year I went to Paris. — Then I wanted to see the Eiffel Tower. — Unfortunately, it was raining. — Luckily, I met a nice French girl with an umbrella…*\n\n**Sample student sentences:** *First, I lost my phone at the airport. After that, I couldn't find my hotel. In the end, a taxi driver helped me.* 😄"),
     text("Talk to your teacher.", "- What do you always take on a trip? 🎒\n- Plane, train or car — what's your favorite? Why?\n- What's your dream trip? 🌍"),
+    suggested("**Sample answers:**\n- *My phone, a charger, my passport and snacks.* 🎒\n- *The plane — it's fast. / The train — I can sleep.*\n- *Japan! / A road trip around Europe.* 🌍"),
   ]),
 
   section("Wrap-up", [
@@ -152,7 +158,7 @@ export default lesson("a2-1.3", "Travel fails", () => [
   homework(
     [
       gaps("Complete.", "1. I [missed] my train. 🚆❌\n2. We got [lost] in the old town.\n3. The flight was [delayed] for two hours. ⏳\n4. [Luckily], a kind man helped us. 🍀\n5. I [forgot] my charger at home. 🔌\n6. My suitcase [broke] at the airport. 💔"),
-      choose("Choose.", "1. I [*forgot/forgetted] my passport!\n2. [*Did/Do] you lose your bag?\n3. He [*didn't miss/didn't missed] the bus.\n4. We [*woke/waked] up late.\n5. She [*fell/felt] asleep on the train.\n6. [*Unfortunately/Luckily], it rained all week. 😞"),
+      choose("Choose.", "1. I [*forgot/forgetted/forgotten] my passport!\n2. [*Did/Do/Were] you lose your bag?\n3. He [*didn't miss/didn't missed/not missed] the bus.\n4. We [*woke/waked/woken] up late.\n5. She [*fell/felt/falled] asleep on the train.\n6. [*Unfortunately/Luckily/Happily], it rained all week. 😞"),
     ],
     "Homework: Vocabulary and grammar",
   ),

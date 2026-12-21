@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,6 +30,7 @@ export default lesson("a2-1.2", "Famous firsts", () => [
     order("Put the inventions in order: the oldest first ⏳", ["the telephone\nthe airplane\nthe first person in space\nthe first text message\nthe first YouTube video"], "lines"),
     tip("Let the student guess the order before checking. Answers: telephone 1876 → airplane 1903 → space 1961 → text message 1992 → YouTube video 2005."),
     text("Talk to your teacher.", "- Which invention is the most important for you? Why?\n- What can't you live without: your phone, the internet or planes? 📱🌐✈️"),
+    suggested("**Sample answers:**\n- *The internet — I use it every day for study and work.*\n- *I can't live without my phone!* 📱 / *Planes — I love travelling.*\n\n**Ask more:** *Which invention is the most useless?*"),
   ]),
 
   section("Vocabulary: Inventions and records", [
@@ -128,7 +130,7 @@ export default lesson("a2-1.2", "Famous firsts", () => [
     table("subject-q"),
     choose(
       "Choose.",
-      "1. Who [*invented/did invent] the telephone?\n2. What [*happened/did happen] in 1969?\n3. What did Bell [*invent/invented]?\n4. Who [*sent/did send] the first text message?\n5. Who [*did Bell call/called Bell]? — Mr. Watson.\n6. Who [*walked/did walk] on the Moon first?\n7. What [*did the Wright brothers build/built the Wright brothers]?\n8. Who [*uploaded/did upload] “Me at the zoo”?",
+      "1. Who [*invented/did invent/invent] the telephone?\n2. What [*happened/did happen/happen] in 1969?\n3. What did Bell [*invent/invented/invents]?\n4. Who [*sent/did send/send] the first text message?\n5. Who [*did Bell call/called Bell/Bell called]? — Mr. Watson.\n6. Who [*walked/did walk/walk] on the Moon first?\n7. What [*did the Wright brothers build/built the Wright brothers/the Wright brothers built]?\n8. Who [*uploaded/did upload/upload] “Me at the zoo”?",
     ),
     order("Make questions.", ["Who flew into space first?", "What did the Wright brothers build?", "Who uploaded the first YouTube video?", "What happened in 1961?", "Who did Gagarin meet?"]),
     quiz("Choose the right question for the answer.", [
@@ -150,6 +152,7 @@ export default lesson("a2-1.2", "Famous firsts", () => [
   section("Video: The first person in space", [
     video("Watch a NASA video about Yuri Gagarin. What happened on 12 April 1961?", "DULAzpmmJkg"),
     text("Talk to your teacher.", "- What did you learn about Gagarin's flight?\n- Do you want to go to space? Why / why not? 🚀"),
+    suggested("**Help (check with the video):**\n- *He flew in 1961. The flight was 108 minutes.*\n- *Yes — it's a dream! / No, it's too dangerous.* 🚀"),
     video("Fun! Watch the first YouTube video ever — 19 seconds. What does Jawed say?", "jNQXAC9IVRw"),
   ]),
 
@@ -158,7 +161,9 @@ export default lesson("a2-1.2", "Famous firsts", () => [
       "Quiz show: famous firsts 🎤",
       "Make 3 questions about the timeline for your teacher: *Who…? What…? When…?*\n\n*Who flew for 12 seconds? What did Papworth send?*\n\nThen your teacher asks you. Who gets more points? 🏆",
     ),
+    suggested("**Sample questions:** *Who flew for 12 seconds? (the Wright brothers) — What did Papworth send? (the first text message) — When did Gagarin fly into space? (in 1961) — Who made the first phone call? (Bell)*\n\n**Your questions for the student:** *Who walked on the Moon first? What did people upload in 2005? When did the first plane fly?*"),
     text("Talk to your teacher.", "- What's the most important invention of the last 20 years? 📱🤖\n- What “first” do you remember in your life? (first phone, first trip, first concert…)\n- What do you want to be the first in your family to do? 🥇"),
+    suggested("**Sample answers:**\n- *The smartphone. / AI — it can do a lot.* 📱🤖\n- *My first phone — I was 10. / My first concert.*\n- *I want to be the first in my family to study abroad.* 🥇"),
   ]),
 
   section("Wrap-up", [
@@ -188,7 +193,7 @@ export default lesson("a2-1.2", "Famous firsts", () => [
   homework(
     [
       video("Watch: the Past Simple of irregular verbs.", "rVrrpC2xqI0"),
-      choose("Choose.", "1. Who [*made/did make] the first call?\n2. What did they [*build/built]?\n3. She [*took/taked] a lot of photos.\n4. We [*bought/buyed] new phones.\n5. Who [*did you see/saw you] at the party?\n6. He [*thought/thinked] it was a good idea."),
+      choose("Choose.", "1. Who [*made/did make/make] the first call?\n2. What did they [*build/built/builded]?\n3. She [*took/taked/take] a lot of photos.\n4. We [*bought/buyed/boughted] new phones.\n5. Who [*did you see/saw you/you saw] at the party?\n6. He [*thought/thinked/think] it was a good idea."),
     ],
     "Homework: Grammar video",
   ),

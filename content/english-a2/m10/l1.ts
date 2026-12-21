@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,10 +30,12 @@ export default lesson("a2-10.1", "Fast or slow?", () => [
       "Game: Adverb charades 🎭",
       "Your teacher (or you!) chooses an action and a “how” — and acts it out without words. Guess both!\n\n**Actions:** eat · walk · sing · dance · type on a phone · read · drive · brush your teeth\n\n**How:** fast 🏃 · slowly 🐢 · happily 😄 · angrily 😠 · quietly 🤫 · loudly 📢 · carefully 🧐 · badly 😬\n\n*You're eating… angrily!* 😂",
     ),
+    suggested("**Sample guesses:** *You're eating fast! · You're singing loudly! · You're walking slowly! · You're typing angrily!*\n\n**Tip:** the student must say both the action and the adverb."),
     text(
       "Talk to your teacher.",
       "- Are you a fast or a slow person? Do you eat, walk and talk fast? 🏃🐢\n- What do you do really well? And really badly? 😅\n- Who in your family drives / cooks / sings the best? And the worst?",
     ),
+    suggested("**Sample answers:**\n- *I'm fast — I eat and walk fast.* 🏃\n- *I cook really well. I sing really badly!* 😅\n- *My dad drives the best. My brother sings the worst!*"),
     tip("Start the charades yourself — exaggerate! The student will guess with adjectives at first (*angry!*); that's fine — after the grammar, the guesses become *angrily!*"),
   ]),
 
@@ -78,7 +81,7 @@ export default lesson("a2-10.1", "Fast or slow?", () => [
     table("adverbs"),
     choose(
       "Choose.",
-      "1. She speaks English very [*well/good].\n2. He drives too [*fast/fastly]. 🚗\n3. Please talk [*quietly/quiet] — the baby is sleeping. 👶\n4. It was an [*easy/easily] test.\n5. I passed the test [*easily/easy].\n6. They work very [*hard/hardly].\n7. She's a [*careful/carefully] driver.\n8. He answered the question [*politely/polite].",
+      "1. She speaks English very [*well/good/goodly].\n2. He drives too [*fast/fastly/speed]. 🚗\n3. Please talk [*quietly/quiet/quietness] — the baby is sleeping. 👶\n4. It was an [*easy/easily/ease] test.\n5. I passed the test [*easily/easy/ease].\n6. They work very [*hard/hardly/hardness].\n7. She's a [*careful/carefully/care] driver.\n8. He answered the question [*politely/polite/politeness].",
     ),
     gaps(
       "Write the adverb.",
@@ -136,6 +139,8 @@ export default lesson("a2-10.1", "Fast or slow?", () => [
       "Listen again. Complete the judge's comments.",
       "1. Arman danced [brilliantly].\n2. Look at the audience [confidently]!\n3. Mia sang beautifully, but very [quietly].\n4. Sing [loudly] — be proud of it!\n5. You spoke too [fast].\n6. Speak slowly and [clearly].",
     ),
+    text("Talk about the listening.", "- What did the judge say about Arman, Mia and Leo?\n- Who won?\n- Do you agree with the judge? Would you go on a talent show? 🎤"),
+    suggested("**Answers:** *Arman danced brilliantly but should look at the audience; Mia sang beautifully but too quietly; Leo was funny but spoke too fast. Arman won.*\n\n**Sample opinion:** *No way — I'm too shy!*"),
   ]),
 
   section("Let's talk: How do you do it?", [
@@ -143,10 +148,12 @@ export default lesson("a2-10.1", "Fast or slow?", () => [
       "Talk to your teacher.",
       "- Do you drive (or ride a bike)? How? Carefully, fast, nervously? 🚗🚲\n- What do you do quickly — and what do you do very slowly? Why? 🐢\n- Who do you know that speaks English well? How did they learn? 🇬🇧\n- Do you work hard or hardly work? 😄 When do you work the hardest?\n- What can you do perfectly? What do you do badly but love doing anyway? 🎤",
     ),
+    suggested("**Sample answers:**\n- *I ride a bike carefully.* 🚗🚲\n- *I eat quickly. I get up very slowly!* 🐢\n- *My cousin speaks English well — she watched a lot of films.* 🇬🇧\n- *I work hard before exams!* 😄\n- *I can make pancakes perfectly.*\n\n**Check:** *hard* vs *hardly*, *good → well*."),
     text(
       "Game: Be the judge ⭐",
       "Watch your teacher do 3 short “performances”: read a poem, sing a line of a song, tell a joke (or do it yourself!).\n\nGive feedback like a judge: *You sang beautifully, but too quietly. You told the joke quickly — speak slowly!*\n\nThen change roles!",
     ),
+    suggested("**Sample feedback:** *You read the poem beautifully, but too fast. You sang loudly — great! You told the joke badly — speak more slowly!* ⭐\n\n**Check:** adverbs after the verb: *sing beautifully*, not *beautifully sing*."),
     tip("*If you have time:* “Describe a person without naming them” — the student describes a famous person or a family member with adverbs (*She sings beautifully, she dances energetically…*). You guess who it is."),
   ]),
 
@@ -182,7 +189,7 @@ export default lesson("a2-10.1", "Fast or slow?", () => [
       video("Watch the grammar video: adverbs of manner.", "N9_8l4MgJzU"),
       choose(
         "Choose.",
-        "1. He's a [*good/well] cook.\n2. He cooks very [*well/good].\n3. She walked [*slowly/slow] to the door.\n4. It's a [*quiet/quietly] street.\n5. They're playing [*loudly/loud] — I can't sleep!\n6. I got up [*late/lately] this morning.",
+        "1. He's a [*good/well/goodly] cook.\n2. He cooks very [*well/good/goodly].\n3. She walked [*slowly/slow/slowness] to the door.\n4. It's a [*quiet/quietly/quietness] street.\n5. They're playing [*loudly/loud/loudness] — I can't sleep!\n6. I got up [*late/lately/lateness] this morning.",
       ),
     ],
     "Homework: Grammar",

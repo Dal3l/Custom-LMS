@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -34,6 +35,7 @@ export default lesson("a2-3.2", "The best in the world", () => [
     ]),
     tip("Let the student guess first, then press “Check”. Ask: *Were you surprised? Which one did you know?* The reading later gives more facts about each record."),
     text("Talk to your teacher.", "- Which of these places do you want to see? 🗺️\n- What's the most beautiful place in your country? 🏞️"),
+    suggested("**Sample answers:**\n- *Everest and Baikal!* 🗺️\n- *Kolsai Lakes. / Charyn Canyon.* 🏞️"),
   ]),
 
   section("Vocabulary: Our planet", [
@@ -113,7 +115,7 @@ export default lesson("a2-3.2", "The best in the world", () => [
     table("superlatives"),
     choose(
       "Choose.",
-      "1. Everest is [*the highest/the higher] mountain in the world.\n2. This is [*the most expensive/the expensivest] hotel in the city.\n3. Summer is [*the best/the goodest] time to visit.\n4. It was [*the worst/the baddest] day of my life! 😩\n5. Baikal is the deepest lake [*in/of] the world.\n6. Who is [*the funniest/the most funny] person in your family?\n7. Monday is the [*busiest/most busy] day of the week.\n8. That's the most beautiful place I've [*ever/never] seen.",
+      "1. Everest is [*the highest/the higher/the most high] mountain in the world.\n2. This is [*the most expensive/the expensivest/the more expensive] hotel in the city.\n3. Summer is [*the best/the goodest/the better] time to visit.\n4. It was [*the worst/the baddest/the worse] day of my life! 😩\n5. Baikal is the deepest lake [*in/of/at] the world.\n6. Who is [*the funniest/the most funny/the funnier] person in your family?\n7. Monday is the [*busiest/most busy/busier] day of the week.\n8. That's the most beautiful place I've [*ever/never/still] seen.",
     ),
     gaps(
       "Write the superlative.",
@@ -131,7 +133,7 @@ export default lesson("a2-3.2", "The best in the world", () => [
     video("Watch: “as … as” in one minute (BBC Learning English).", "5qI6meJ2kpc"),
     choose(
       "Choose.",
-      "1. My brother is [*as tall as/as taller as] my dad now.\n2. Astana isn't [*as warm as/so warm than] Almaty.\n3. This phone is as good [*as/than] the expensive one.\n4. The test wasn't as [*difficult/more difficult] as I thought.\n5. I'm not as [*fast/faster] as my sister.\n6. Is Baikal as big [*as/like] the Caspian Sea? — No, it isn't.",
+      "1. My brother is [*as tall as/as taller as/so tall than] my dad now.\n2. Astana isn't [*as warm as/so warm than/warmer as] Almaty.\n3. This phone is as good [*as/than/like] the expensive one.\n4. The test wasn't as [*difficult/more difficult/most difficult] as I thought.\n5. I'm not as [*fast/faster/fastest] as my sister.\n6. Is Baikal as big [*as/like/than] the Caspian Sea? — No, it isn't.",
     ),
     order("Make sentences.", [
       "My phone is as fast as yours.",
@@ -172,11 +174,14 @@ export default lesson("a2-3.2", "The best in the world", () => [
       ["The winner had three points.", false],
       ["The last question was the most difficult.", true],
     ]),
+    text("Talk about the listening.", "- What's the biggest ocean? Which is longer — the Volga or the Danube?\n- Who won and why wasn't Arman surprised?\n- Would you like to be on a quiz show? What topic? 🏆"),
+    suggested("**Answers:** *The Pacific. The Volga — it's the longest river in Europe. Dana won with two points; her mom is a geography teacher.*\n\n**Sample opinion:** *Yes — about films!*"),
   ]),
 
   section("Video: The tallest and the shortest", [
     video("Watch: the world's tallest woman meets the world's shortest woman (Guinness World Records).", "SnustNWncu8"),
     text("Talk to your teacher.", "- Describe the two women. Use *taller, shorter, the tallest, the shortest*.\n- What world record do you want to have? 🏆 *the fastest… the longest… the most…*"),
+    suggested("**Help (check with the video):**\n- *One woman is the tallest in the world, the other is the shortest. The tall woman is much taller than the short woman.*\n- *The longest hair! / The fastest runner in my city.* 🏆"),
   ]),
 
   section("Let's talk: Quiz master", [
@@ -184,10 +189,12 @@ export default lesson("a2-3.2", "The best in the world", () => [
       "Make a quiz! 🎤",
       "Write 4 questions for your teacher with superlatives — about the world, your country or your city.\n\n*What's the biggest city in Kazakhstan? What's the most popular food in your family? Who's the oldest person you know?*\n\nAsk your teacher. Who gets more points? 🏆",
     ),
+    suggested("**Sample questions:** *What's the biggest city in Kazakhstan? (Almaty) — What's the longest river in the world? (the Nile) — Who's the oldest person in your family? — What's the most expensive thing in your home?*\n\n**Your questions for the student:** *What's the highest mountain in Kazakhstan? What's the smallest country in the world? What's the most popular sport in your country?*"),
     text(
       "Talk to your teacher.",
       "- What's the best place you've ever visited? Why? 🌍\n- What's the most beautiful place in your city?\n- Is your city as big as Almaty? As old? As green? 🌳\n- What's the most useful thing in your bag right now? 🎒",
     ),
+    suggested("**Sample answers:**\n- *Istanbul — it's the most interesting city.* 🌍\n- *The park by the river.*\n- *No, it isn't as big as Almaty, but it's greener.* 🌳\n- *My phone!* 🎒"),
     tip("*If you have time:* “The most… in my life”: the student finishes 4 sentences — *The best day… The scariest moment… The most delicious food… The worst trip…* — and you ask one more question about each."),
   ]),
 
@@ -222,7 +229,7 @@ export default lesson("a2-3.2", "The best in the world", () => [
       video("Watch the grammar video: superlative adjectives.", "K1Rs793CjqE"),
       choose(
         "Choose.",
-        "1. It's [*the coldest/the colder] day of the year.\n2. She's [*the most famous/the famousest] singer in Korea.\n3. This is [*the best/the better] pizza in town!\n4. My phone isn't [*as new as/as newer as] yours.\n5. He's the [*youngest/most young] in our class.\n6. Who is the [*most/more] popular blogger in your country?",
+        "1. It's [*the coldest/the colder/the most cold] day of the year.\n2. She's [*the most famous/the famousest/the more famous] singer in Korea.\n3. This is [*the best/the better/the goodest] pizza in town!\n4. My phone isn't [*as new as/as newer as/newer as] yours.\n5. He's the [*youngest/most young/younger] in our class.\n6. Who is the [*most/more/much] popular blogger in your country?",
       ),
       gaps(
         "Complete with the superlative.",

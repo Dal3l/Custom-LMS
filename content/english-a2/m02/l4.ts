@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -32,6 +33,7 @@ export default lesson("a2-2.4", "Revision 1–2", () => [
       "Game: Past tense ping-pong 🏓",
       "Your teacher says a verb, you say the past — fast! Then change roles.\n\n*go → went · see → saw · fly → flew · buy → bought · think → thought · fall → fell · wake → woke · lose → lost · break → broke · become → became*\n\nWho makes a mistake loses a point! 🏆",
     ),
+    suggested("**More verbs for you:** *drink → drank, write → wrote, swim → swam, take → took, eat → ate, give → gave, speak → spoke, choose → chose, catch → caught, teach → taught.*\n\n**Tip:** speed up after 5 verbs; the student says a verb for you to answer too."),
     matchPictures("Remember? Match the photos.", [
       ["photos/gagarin.jpg", "the first person in space"],
       ["photos/hotel-reception.jpg", "check in"],
@@ -65,12 +67,12 @@ export default lesson("a2-2.4", "Revision 1–2", () => [
   section("Grammar", [
     choose(
       "Past Simple: choose.",
-      "1. [*Did/Were] you go out last night?\n2. I [*didn't see/didn't saw] the match.\n3. Who [*invented/did invent] the telephone?\n4. What did she [*buy/bought]?\n5. We [*didn't have/didn't had] breakfast.\n6. Where [*did you go/you went] on holiday?\n7. Who [*did you meet/met you] at the café?\n8. The Wright brothers [*built/builded] the first plane.",
+      "1. [*Did/Were/Was] you go out last night?\n2. I [*didn't see/didn't saw/not saw] the match.\n3. Who [*invented/did invent/invent] the telephone?\n4. What did she [*buy/bought/buys]?\n5. We [*didn't have/didn't had/not had] breakfast.\n6. Where [*did you go/you went/you did go] on holiday?\n7. Who [*did you meet/met you/you met] at the café?\n8. The Wright brothers [*built/builded/builted] the first plane.",
     ),
     gaps("Write the past.", "1. fly → [flew]\n2. think → [thought]\n3. fall → [fell]\n4. build → [built]\n5. lose → [lost]\n6. become → [became]"),
     choose(
-      "Past Continuous or Past Simple? Choose.",
-      "1. I [*was having/had] a shower when the power went off.\n2. When the teacher came in, we [*stopped/were stopping] talking.\n3. [*While/When] I was waiting for the bus, I met an old friend.\n4. What [*were you doing/did you doing] at 9 p.m.?\n5. It [*was snowing/snowed] when we woke up.\n6. They [*weren't/didn't] listening to the teacher.\n7. When I heard the news, I [*called/was calling] my mom.\n8. My dad [*was cooking/cooked] while we were cleaning.",
+      "Choose the right form.",
+      "1. I [*was having/had/have] a shower when the power went off.\n2. When the teacher came in, we [*stopped/were stopping/stop] talking.\n3. [*While/When/During] I was waiting for the bus, I met an old friend.\n4. What [*were you doing/did you doing/was you doing] at 9 p.m.?\n5. It [*was snowing/snowed/snows] when we woke up.\n6. They [*weren't/didn't/wasn't] listening to the teacher.\n7. When I heard the news, I [*called/was calling/calls] my mom.\n8. My dad [*was cooking/cooked/cooks] while we were cleaning.",
     ),
     drag(
       "Complete the story.",
@@ -134,6 +136,8 @@ export default lesson("a2-2.4", "Revision 1–2", () => [
       { q: "1. Why didn't the man go to Italy?", options: ["*The tickets were too expensive.", "The weather was bad.", "He didn't have a passport."] },
       { q: "2. How long did the girl wait for the bus?", options: ["*30 minutes", "10 minutes", "an hour"] },
     ]),
+    text("Talk about the listening.", "- Why didn't the man go to Italy?\n- Why was the girl late for school?\n- Why didn't the woman answer the phone?"),
+    suggested("**Answers:** *The tickets were too expensive. She waited for the bus for 30 minutes — then her dad took her. She was making a cake at her grandma's and her phone was in her bag.*"),
   ]),
 
   section("Writing", [
@@ -153,6 +157,7 @@ export default lesson("a2-2.4", "Revision 1–2", () => [
       "Speaking: talk for 1 minute about each topic 🗣️",
       "1. Your last holiday or weekend: *Where did you go? What did you do?*\n2. A time something went wrong: *What were you doing when…?*\n3. A famous person from history: *Who was he / she? What did he / she do?*",
     ),
+    suggested("**Sample answers:**\n1. *Last summer I went to Turkey with my family. We swam in the sea and visited Istanbul. It was great.*\n2. *Last month I was cooking dinner when the power went off. I couldn't see anything!*\n3. *Yuri Gagarin was a pilot. He was the first person in space. He flew around the Earth in 1961.*\n\n**Check:** Past Simple, Past Continuous, *when / while*."),
     order("Make questions.", [
       "Where did you go on your last holiday?",
       "What were you doing when I called?",
@@ -170,6 +175,7 @@ export default lesson("a2-2.4", "Revision 1–2", () => [
     ),
     video("Tips: how to tell a story in English (Bob the Canadian).", "NH2GfNTfqsE"),
     text("Plan your project. Talk to your teacher.", "- Which story will you tell? 🤔\n- Story or video? ✍️🎥\n- What's the title? Make it interesting!"),
+    suggested("**Sample answers:**\n- *My story about the day I got lost in Almaty.* 🤔\n- *A video — I can show photos. / A story.* ✍️🎥\n- *\"The worst day in the mountains\"!*"),
   ]),
 
   homework(
@@ -206,7 +212,7 @@ export default lesson("a2-2.4", "Revision 1–2", () => [
   homework(
     [
       gaps("Review: complete.", "1. [Did] you see the news? — No, I [didn't/did not].\n2. I [was sleeping] when the alarm rang. (sleep)\n3. Who [made] the first phone call? (make)\n4. While we [were walking], it started to snow. (walk)\n5. We [didn't go/did not go] out last night. (not go)\n6. When I [saw] the spider, I screamed. (see)"),
-      choose("Choose.", "1. Gagarin [*flew/flied] into space in 1961.\n2. She [*was reading/read] when the lights went off.\n3. What [*happened/did happen] in 1969?\n4. I [*lost/losed] my keys yesterday.\n5. [*Were/Did] you working at 6?\n6. [*While/During] I was cooking, the phone rang."),
+      choose("Choose.", "1. Gagarin [*flew/flied/flown] into space in 1961.\n2. She [*was reading/read/reads] when the lights went off.\n3. What [*happened/did happen/happen] in 1969?\n4. I [*lost/losed/lose] my keys yesterday.\n5. [*Were/Did/Was] you working at 6?\n6. [*While/During/Then] I was cooking, the phone rang."),
     ],
     "Homework: Review",
   ),

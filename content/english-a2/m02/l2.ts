@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,8 +30,10 @@ export default lesson("a2-2.2", "And then…", () => [
       "Game: Story dice 🎲",
       "Your teacher “throws the dice” — chooses 3 pictures. Make a short story with them!\n\n🌧️ rain · 🐶 a dog · 📱 a phone · 🚌 a bus · 🎂 a cake · 🔑 keys · 🏃 run · 🌙 night · 🎁 a present · 🚲 a bike · 🍕 pizza · 👻 a strange noise\n\n*Example:* 🌧️ 🐶 🔑 → *Last Friday it was raining. I lost my keys, and a dog found them!*",
     ),
+    suggested("**Sample story:** 🎂 📱 🚌 → *It was my birthday. I was waiting for the bus when my phone rang. It was my best friend. While we were talking, the bus came and I missed it! In the end, my friend came and we had cake at the bus stop.*\n\n**Help:** use *was / were + -ing* for the background and the Past Simple for what happened."),
     tip("Use the numbers 1–12: the student says 3 numbers, you name the pictures. Tell a story first yourself, then the student. Don't correct grammar now — just enjoy the stories."),
     text("Talk to your teacher.", "- Who tells the best stories in your family? 👵\n- Do you like stories: films, books, podcasts, TikTok “storytime”? 🎬📚🎧"),
+    suggested("**Sample answers:**\n- *My grandpa. His stories about the army are very funny.* 👵\n- *Yes, I love TikTok storytime and horror podcasts.* 🎬🎧"),
   ]),
 
   section("Vocabulary: Telling a story", [
@@ -116,7 +119,7 @@ export default lesson("a2-2.2", "And then…", () => [
     table("when-while"),
     choose(
       "Choose.",
-      "1. I was sleeping [*when/while] the phone rang.\n2. [*While/When] we were having dinner, the lights went off.\n3. She [*was walking/walked] to school when she saw an accident.\n4. When he [*opened/was opening] the door, the dog ran in.\n5. They were talking [*while/when] the teacher was writing.\n6. I [*dropped/was dropping] my phone while I was running.\n7. What were you doing [*when/while] I called?\n8. While she [*was cooking/cooked], she burned her finger.",
+      "1. I was sleeping [*when/while/during] the phone rang.\n2. [*While/When/During] we were having dinner, the lights went off.\n3. She [*was walking/walked/walks] to school when she saw an accident.\n4. When he [*opened/was opening/opens] the door, the dog ran in.\n5. They were talking [*while/when/during] the teacher was writing.\n6. I [*dropped/was dropping/drop] my phone while I was running.\n7. What were you doing [*when/while/during] I called?\n8. While she [*was cooking/cooked/cooks], she burned her finger.",
     ),
     gaps(
       "Past Simple or Past Continuous? Write the verbs.",
@@ -168,11 +171,14 @@ export default lesson("a2-2.2", "And then…", () => [
       ["Kate told the host the name of the song.", false],
       ["Sam was having a video call when his cat jumped on the table.", true],
     ]),
+    text("Talk about the listening.", "- What was Kate doing when everyone started looking at her?\n- What happened during Sam's video call? What did his boss say?\n- Which story is funnier? Have you had a moment like this? 😳"),
+    suggested("**Answers:** *She was waiting for a bus and singing loudly. Sam was wearing pajama trousers; his cat jumped on the table, he stood up and the boss saw everything. The boss laughed: \"Nice pajamas!\"*\n\n**Sample opinion:** *Sam's story! Yes — I once called my teacher \"Mom\".*"),
   ]),
 
   section("Video: A story on the road", [
     video("Watch a travel story with the Past Simple and the Past Continuous. What problems did the travelers have?", "rgHYy90qj2w"),
     text("Talk to your teacher.", "- What problems happened in the video? 🧳\n- Find 2 sentences with *when* or *while*. Say them."),
+    suggested("**Help (answers depend on the video):**\n- *First… then… The problem was that…* 🧳\n- *Model: \"When we were driving, the car stopped.\" \"While we were waiting, it started to rain.\"*"),
   ]),
 
   section("Let's talk: Tell a story", [
@@ -180,8 +186,10 @@ export default lesson("a2-2.2", "And then…", () => [
       "Your story 🎙️",
       "Tell a short story about one of these. Use *at first, suddenly, when, while, in the end* and say how you felt.\n\n- an embarrassing moment 😳\n- a time you were really scared 😨\n- a lucky day 🍀\n- a strange thing you saw in the street 👀\n\n*It was… I was… when suddenly… At first I felt… In the end…*",
     ),
+    suggested("**Sample story:** *It was last winter. I was walking to school when suddenly I fell on the ice in front of my whole class! At first I felt really embarrassed. In the end, everybody laughed — and I laughed too.* 😳\n\n**Reactions for you:** *Really? No way! Oh no! What happened next?*"),
     tip("Give 1 minute to prepare. While the student is telling the story, react like a friend: *No way! Really? And then what?* — and teach these reactions at the end."),
     text("Talk to your teacher.", "- What do you say when a friend tells a story? *Really? No way! Oh no!* 😮\n- Do you tell stories well? What makes a story interesting?"),
+    suggested("**Sample answers:**\n- *\"Really?\", \"No way!\", \"Oh no!\", \"And then?\"* 😮\n- *Not really. / Yes! A good story is short and has a surprise at the end.*"),
   ]),
 
   section("Wrap-up", [
@@ -211,7 +219,7 @@ export default lesson("a2-2.2", "And then…", () => [
   homework(
     [
       video("Watch the grammar video: when and while.", "VnsFJsmAmgk"),
-      choose("Choose.", "1. He was reading [*when/while] the lights went off.\n2. I [*was running/ran] when I fell.\n3. While she [*was waiting/waited] for the bus, she called her mom.\n4. When the teacher came in, we [*stopped/were stopping] talking.\n5. [*While/When] I was cooking, my brother was cleaning.\n6. It [*was snowing/snowed] when we left the house."),
+      choose("Choose.", "1. He was reading [*when/while/during] the lights went off.\n2. I [*was running/ran/runs] when I fell.\n3. While she [*was waiting/waited/waits] for the bus, she called her mom.\n4. When the teacher came in, we [*stopped/were stopping/stop] talking.\n5. [*While/When/During] I was cooking, my brother was cleaning.\n6. It [*was snowing/snowed/snows] when we left the house."),
     ],
     "Homework: Grammar",
   ),

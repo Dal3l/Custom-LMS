@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -33,6 +34,7 @@ export default lesson("a2-8.3", "Rules around the world", () => [
       "Talk to your teacher.",
       "- Have you ever made a mistake with manners in another country or another family? What happened? 😅\n- What do foreigners find strange in your country, do you think? 🇰🇿\n- What's the rudest thing a person can do at the table, for you? 🍽️",
     ),
+    suggested("**Sample answers:**\n- *Yes — in Japan I gave a tip and they refused it!* 😅\n- *That we take off our shoes and drink so much tea!* 🇰🇿\n- *Using your phone at the table.* 🍽️"),
   ]),
 
   section("Vocabulary: Manners", [
@@ -99,6 +101,7 @@ export default lesson("a2-8.3", "Rules around the world", () => [
   section("Video: Polite or rude?", [
     video("Watch a short video about manners around the world. Which rule surprised you most?", "HLtI3PoRzPI"),
     text("Talk to your teacher.", "- Which customs from the video are the same in your country?\n- Which one would be the most difficult for you to remember? 😅"),
+    suggested("**Help (answers depend on the video):**\n- *Taking off your shoes at home is the same in Kazakhstan.*\n- *The rule about… would be difficult for me to remember.* 😅"),
   ]),
 
   section("Listening: Kenji in Kazakhstan", [
@@ -119,12 +122,14 @@ export default lesson("a2-8.3", "Rules around the world", () => [
       ["Taking off shoes is different in Japan.", false],
       ["In Japan, people arrive before the meeting starts.", true],
     ]),
+    text("Talk about the listening.", "- What surprised Kenji about food and greetings in Kazakhstan?\n- What's the same as in Japan? What's difficult for him?\n- What would surprise a foreigner in your home?"),
+    suggested("**Answers:** *There's so much food, and you should leave a little on the plate; men shake hands with everyone, but not across the door. Taking off shoes is the same. People are often late.*\n\n**Sample opinion:** *How much tea we drink!*"),
   ]),
 
   section("Review: Module 8", [
     choose(
       "Choose.",
-      "1. In Japan you [*have to/don't have to] take off your shoes at home.\n2. You [*mustn't/don't have to] give a clock as a gift in China.\n3. You [*should/should to] bring a small gift for the host.\n4. In the USA, you [*have to/mustn't] leave a tip.\n5. Kenji [*has to/have to] eat a lot when he visits families.\n6. You [*don't have to/mustn't] bow in Kazakhstan — you can shake hands.\n7. What [*should I/I should] wear to a Kazakh wedding?\n8. You [*shouldn't/don't should] touch people's heads in Thailand.",
+      "1. In Japan you [*have to/don't have to/has to] take off your shoes at home.\n2. You [*mustn't/don't have to/doesn't have to] give a clock as a gift in China.\n3. You [*should/should to/shoulds] bring a small gift for the host.\n4. In the USA, you [*have to/mustn't/has to] leave a tip.\n5. Kenji [*has to/have to/having to] eat a lot when he visits families.\n6. You [*don't have to/mustn't/doesn't have to] bow in Kazakhstan — you can shake hands.\n7. What [*should I/I should/do I should] wear to a Kazakh wedding?\n8. You [*shouldn't/don't should/not should] touch people's heads in Thailand.",
     ),
     gaps(
       "Complete with have to, don't have to, mustn't, should or shouldn't.",
@@ -157,6 +162,7 @@ export default lesson("a2-8.3", "Rules around the world", () => [
       "Talk to your teacher.",
       "- Which custom from today would be the most difficult for you? Why? 🤔\n- What are the rules for guests in your family? (food, gifts, shoes, time…) 🏠\n- Are young people in your country more relaxed about manners than their grandparents? Give examples.\n- Have you ever felt offended by someone from another culture — or offended someone by mistake? 😬",
     ),
+    suggested("**Sample answers:**\n- *Not tipping in Japan — I'd forget!* 🤔\n- *Guests always get the best food. You should bring a small gift.* 🏠\n- *Yes — young people don't always stand up for older people.*\n- *Yes — a tourist laughed at our food. I felt offended.*"),
     tip("*If you have time:* “Explain my country” 🗺️ — you play a tourist who knows nothing. The student explains 5 customs, and you ask *Why? What happens if I don't?*"),
   ]),
 
@@ -190,7 +196,7 @@ export default lesson("a2-8.3", "Rules around the world", () => [
     [
       choose(
         "Choose.",
-        "1. You [*should/should to] learn some words in the local language.\n2. In some countries you [*have to/must to] cover your shoulders in temples.\n3. You [*don't have to/mustn't] speak perfect English — just try!\n4. Tourists [*mustn't/don't have to] climb on old monuments.\n5. [*Should I/Do I should] bring flowers?\n6. Yesterday we [*had to/must] wait for an hour.",
+        "1. You [*should/should to/shoulds] learn some words in the local language.\n2. In some countries you [*have to/must to/has to] cover your shoulders in temples.\n3. You [*don't have to/mustn't/doesn't have to] speak perfect English — just try!\n4. Tourists [*mustn't/don't have to/doesn't have to] climb on old monuments.\n5. [*Should I/Do I should/Should I to] bring flowers?\n6. Yesterday we [*had to/must/have to] wait for an hour.",
       ),
     ],
     "Homework: Grammar",

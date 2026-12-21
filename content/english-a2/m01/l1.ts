@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -31,6 +32,7 @@ export default lesson("a2-1.1", "What did you do?", () => [
       "Talk about the photo.",
       "- Do you like active weekends like this? Why / why not? ⛰️\n- What did you do last weekend? Was it a good weekend? Why?\n- What's a perfect weekend for you: active or lazy? 🛋️\n- What do you always want to do at the weekend — but never do? 😅",
     ),
+    suggested("**Sample answers:**\n- *Yes, I love them — fresh air and sport! / No, I'm too lazy.* ⛰️\n- *I visited my grandparents and watched a film. It was a good weekend — relaxing.*\n- *Lazy! I sleep and watch series.* 🛋️ / *Active — I go hiking.*\n- *I always want to clean my room — but I never do!* 😅\n\n**Ask more:** *What time did you get up on Saturday?*"),
     tip("Quick A1 review: *Where were you last Saturday? Was it fun?* The student answers with was / were."),
   ]),
 
@@ -99,6 +101,7 @@ export default lesson("a2-1.1", "What did you do?", () => [
       { q: "Where did Mia meet her best friend?", options: ["*at a café", "at the cinema", "at her grandparents' house"] },
     ]),
     text("Talk to your teacher.", "- Whose weekend is the best for you? Why?\n- Did you have a weekend like Dana's, Arman's or Mia's? 🤔"),
+    suggested("**Sample answers:**\n- *Dana's weekend — camping and the stars sound amazing! / Mia's — friends and family.*\n- *Yes, like Arman's! I stayed in and binge-watched a series.* 🤔"),
   ]),
 
   section("Grammar: Did you…? I didn't…", [
@@ -110,7 +113,7 @@ export default lesson("a2-1.1", "What did you do?", () => [
     table("ps-did"),
     choose(
       "Choose.",
-      "1. I [*didn't go/didn't went] out last night.\n2. [*Did you see/Did you saw] the match?\n3. She [*didn't like/not liked] the film.\n4. Did they have fun? — Yes, they [*did/had].\n5. What [*did you do/you did] on Sunday?\n6. We [*didn't have/didn't had] a lie-in.\n7. Where [*did he go/did he went] last summer?\n8. Did you clean the flat? — No, I [*didn't/don't].",
+      "1. I [*didn't go/didn't went/not went] out last night.\n2. [*Did you see/Did you saw/Do you saw] the match?\n3. She [*didn't like/not liked/didn't liked] the film.\n4. Did they have fun? — Yes, they [*did/had/were].\n5. What [*did you do/you did/do you did] on Sunday?\n6. We [*didn't have/didn't had/not had] a lie-in.\n7. Where [*did he go/did he went/he did go] last summer?\n8. Did you clean the flat? — No, I [*didn't/don't/wasn't].",
     ),
     gaps(
       "Make it negative ❌.",
@@ -151,11 +154,14 @@ export default lesson("a2-1.1", "What did you do?", () => [
       ["Sara didn't take any photos.", false],
       ["Leo had a lie-in on Saturday.", false],
     ]),
+    text("Talk about the listening.", "- What did Sara do at the weekend? What about Leo?\n- What was the best part of Leo's weekend?\n- Whose weekend is more like your weekends? Why?"),
+    suggested("**Answers:** *Sara went to an Imagine Dragons concert and got home at 2 a.m. Leo stayed at home, cleaned the flat and did the shopping. The best part — a lie-in until 11 on Sunday.*\n\n**Sample opinion:** *Leo's — I usually stay at home and clean!* 😄"),
   ]),
 
   section("Video: Last weekend", [
     video("Watch an easy conversation about the weekend. What did they do?", "11Gs31yzlPk"),
     text("Talk to your teacher.", "- What did the people do last weekend?\n- What questions did they ask? Write 2 on the board. ✍️"),
+    suggested("**Help (check with the video):**\n- *They met friends, went shopping, watched films and did sport.*\n- *\"What did you do last weekend?\" \"Did you have a good time?\"* ✍️"),
   ]),
 
   section("Let's talk: Find someone who…", [
@@ -163,7 +169,9 @@ export default lesson("a2-1.1", "What did you do?", () => [
       "Game: Find someone who… last weekend 🔍",
       "Ask your teacher, then answer yourself: *Did you…?*\n\n- … have a lie-in?\n- … binge-watch a series?\n- … go out with friends?\n- … cook something?\n- … do sport?\n- … visit relatives?\n- … spend more than 3 hours on your phone? 📱😅\n\nAsk one more question for every *Yes*: *What did you watch? Where did you go?*",
     ),
+    suggested("**Your answers (example):** *Yes, I had a lie-in on Sunday. No, I didn't binge-watch a series. Yes, I went out with friends — we went to a café.*\n\n**Sample student answers:** *Yes, I did! I watched five episodes. — What did you watch? — Stranger Things.* / *No, I didn't do sport.*\n\n**Follow-ups:** *What did you cook? Who did you visit? Where did you go?*"),
     text("Talk to your teacher.", "- What was the best weekend of your life? Why?\n- What did you do on your last holiday? 🏖️\n- What didn't you do last weekend — but wanted to?"),
+    suggested("**Sample answers:**\n- *My best weekend was in the mountains with my friends. We swam in a lake.*\n- *I went to Turkey with my family. We swam and ate a lot.* 🏖️\n- *I wanted to go to the gym, but I didn't. I was tired.*"),
     tip("*If you have time:* “Two truths and a lie” — the student says 3 sentences about last weekend, one is false. You ask *Did you really…?* and guess the lie."),
   ]),
 
@@ -180,7 +188,7 @@ export default lesson("a2-1.1", "What did you do?", () => [
   homework(
     [
       gaps("Complete the phrases.", "1. go [hiking] ⛰️\n2. have a [lie-in] 😴\n3. catch [up] with friends\n4. [visit] relatives\n5. binge-[watch] a series\n6. do the [shopping] 🛒\n7. go [camping] ⛺\n8. [stay] in 🏠"),
-      choose("Choose.", "1. [*Did/Do] you see Mia yesterday?\n2. We [*didn't/don't] go to school last Sunday.\n3. What did he [*buy/bought]?\n4. She [*didn't/wasn't] watch the match.\n5. [*Did/Were] they go camping?\n6. I didn't [*have/had] breakfast today."),
+      choose("Choose.", "1. [*Did/Do/Were] you see Mia yesterday?\n2. We [*didn't/don't/weren't] go to school last Sunday.\n3. What did he [*buy/bought/buys]?\n4. She [*didn't/wasn't/don't] watch the match.\n5. [*Did/Were/Was] they go camping?\n6. I didn't [*have/had/has] breakfast today."),
     ],
     "Homework: Vocabulary",
   ),

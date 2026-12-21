@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -31,6 +32,7 @@ export default lesson("a2-3.1", "Which is better?", () => [
       "Talk to your teacher.",
       "- How old were you when you got your first phone? What was it like? 📱\n- Is your phone now better than your first one? What's better — and what was better before?\n- Some people buy simple, old-style phones today. Why, do you think? Would you? 🤔\n- A 10-year-old wants a phone. Smartphone or a simple phone — what's better? Why?",
     ),
+    suggested("**Sample answers:**\n- *I was 11. It was an old Samsung with a small screen.* 📱\n- *Yes — the camera is better. But the battery was better before!*\n- *They want less screen time. Maybe I would try it for a week.* 🤔\n- *A simple phone — it's safer.*"),
     tip("Answer the questions too — tell about your first phone! Write 2–3 of the student's comparisons on the board as they say them (*My first phone was small… my phone now is big*) — after the grammar, make them better together: *My first phone was smaller than my phone now.*"),
   ]),
 
@@ -98,6 +100,7 @@ export default lesson("a2-3.1", "Which is better?", () => [
       { q: "What is NOT a smartphone in your pocket, says the writer?", options: ["*a kitchen", "a camera", "a bank"] },
     ]),
     text("Talk to your teacher.", "- Old phone or smartphone: which is better for you? Why?\n- Can you live one week with a “dumb phone”? 😅"),
+    suggested("**Sample answers:**\n- *A smartphone — it's more useful. / An old phone — the battery is better.*\n- *No, I can't! / Yes — it would be relaxing.* 😅"),
   ]),
 
   section("Grammar: bigger, more expensive, better", [
@@ -109,7 +112,7 @@ export default lesson("a2-3.1", "Which is better?", () => [
     table("comparatives"),
     choose(
       "Choose.",
-      "1. My phone is [*cheaper/more cheap] than yours.\n2. This app is [*more useful/usefuller] than that one.\n3. Tablets are [*bigger/biger] than phones.\n4. The new model is [*better/gooder] than the old one.\n5. My old laptop was [*heavier/heavyer] than this one.\n6. Is Instagram [*more popular/popularer] than TikTok in your country?\n7. My internet is [*worse/badder] today than yesterday.\n8. This phone is faster [*than/that] my old one.",
+      "1. My phone is [*cheaper/more cheap/cheapest] than yours.\n2. This app is [*more useful/usefuller/most useful] than that one.\n3. Tablets are [*bigger/biger/biggest] than phones.\n4. The new model is [*better/gooder/best] than the old one.\n5. My old laptop was [*heavier/heavyer/heaviest] than this one.\n6. Is Instagram [*more popular/popularer/most popular] than TikTok in your country?\n7. My internet is [*worse/badder/worst] today than yesterday.\n8. This phone is faster [*than/that/as] my old one.",
     ),
     gaps(
       "Write the comparative.",
@@ -161,11 +164,14 @@ export default lesson("a2-3.1", "Which is better?", () => [
       ["Grandma often forgets to charge her phone.", true],
       ["Leo and Mia buy the Pixel.", false],
     ]),
+    text("Talk about the listening.", "- Which phone is cheaper? Which has a better camera?\n- Why did they choose the Galaxy for their grandma?\n- What's the most important thing for you in a phone? 📱"),
+    suggested("**Answers:** *The Galaxy A is cheaper ($150); the Pixel has a better camera. The Galaxy has a bigger screen, bigger buttons, a longer battery life, and it's easier to use and lighter.*\n\n**Sample opinion:** *The battery — I'm always out!*"),
   ]),
 
   section("Video: Comparative adjectives", [
     video("Watch a short grammar video. Write down 3 comparisons from the video.", "wXiD0FdON7k"),
     text("Talk to your teacher.", "- Read your 3 sentences. Are they correct? ✅\n- Make 2 more comparisons about things in your room."),
+    suggested("**Sample answers:**\n- *My phone is newer than my laptop. My bed is bigger than my desk.*\n\n**Check:** *-er than / more … than*, *better / worse*."),
   ]),
 
   section("Let's talk: This or that?", [
@@ -173,8 +179,10 @@ export default lesson("a2-3.1", "Which is better?", () => [
       "Game: This or that? ⚡",
       "Choose fast and say why! Use a comparative in every answer.\n\n- iPhone 🍏 or Android 🤖?\n- YouTube or TikTok? 📺\n- a laptop or a tablet? 💻\n- WhatsApp or Telegram? 💬\n- e-books or paper books? 📚\n- headphones or earbuds? 🎧\n- a smartwatch or a normal watch? ⌚\n\n*I prefer Telegram — it's faster and more useful for groups.*",
     ),
+    suggested("**Sample answers:**\n- *I prefer Android — it's cheaper.* 🤖\n- *TikTok — it's faster and funnier.* 📺\n- *A laptop — it's more useful for study.* 💻\n- *Telegram — it's better for groups.* 💬\n- *Paper books — they're nicer.* 📚\n- *Earbuds — they're smaller.* 🎧\n- *A normal watch — it's more stylish.* ⌚\n\n**Your turn:** answer the same questions — the student asks."),
     tip("Disagree with the student on purpose: *Really? I think TikTok is more boring than YouTube!* — the student must defend their choice with 2 reasons."),
     text("Talk to your teacher.", "- What's your favorite gadget? Is it better than the old one you had?\n- What's more important in a phone: the camera, the battery or the price? 📸🔋💰\n- Was life better without smartphones? Why / why not?"),
+    suggested("**Sample answers:**\n- *My headphones. Yes, they're better — the sound is clearer.*\n- *The battery! / The camera.* 📸🔋\n- *In some ways — people talked more. But life is easier now.*"),
     tip("*If you have time:* “Better or worse?” — compare life 20 years ago and now: phones, music, school, shopping. *Shopping is easier now, but…*"),
   ]),
 
@@ -210,7 +218,7 @@ export default lesson("a2-3.1", "Which is better?", () => [
       video("Watch the grammar video: comparatives and superlatives (watch the part about comparatives).", "oGr7l3q7SMI"),
       choose(
         "Choose.",
-        "1. My bag is [*heavier/more heavy] than yours.\n2. This film is [*more interesting/interestinger] than the book.\n3. Today is [*hotter/hoter] than yesterday.\n4. Your English is [*better/more good] than last year!\n5. The bus is [*slower/more slow] than the metro.\n6. She is [*taller/more tall] than her mom.",
+        "1. My bag is [*heavier/more heavy/heaviest] than yours.\n2. This film is [*more interesting/interestinger/most interesting] than the book.\n3. Today is [*hotter/hoter/hottest] than yesterday.\n4. Your English is [*better/more good/best] than last year!\n5. The bus is [*slower/more slow/slowest] than the metro.\n6. She is [*taller/more tall/tallest] than her mom.",
       ),
       gaps(
         "Complete with the comparative.",

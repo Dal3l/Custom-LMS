@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -33,6 +34,7 @@ export default lesson("a2-5.4", "Practical: Making arrangements", () => [
       "Talk to your teacher.",
       "- How do you usually make plans with friends: a call, a voice message or a chat? Why? 📞💬\n- Who in your group of friends is always late? Who always cancels? 😅\n- What's the most annoying thing when people make plans? (50 messages for one coffee? 😂)\n- Are you better at saying “yes” or “no”? Is it difficult for you to say no?",
     ),
+    suggested("**Sample answers:**\n- *A chat — it's quick. / A call — it's easier.* 📞💬\n- *My friend Dana is always late! Arman always cancels.* 😅\n- *When nobody answers in the group chat!* 😂\n- *I can't say \"no\" — it's a problem.*"),
     tip("Share your own “plan-making” pet hate — e.g. friends who answer *maybe* and then don't come. The student will have strong opinions!"),
   ]),
 
@@ -80,7 +82,7 @@ export default lesson("a2-5.4", "Practical: Making arrangements", () => [
     }),
     choose(
       "Choose.",
-      "1. [*Shall we/Do we shall] go to the cinema?\n2. How about [*going/go] for a walk?\n3. Why don't we [*meet/meeting] at the café?\n4. I'm [*afraid/scared] I can't — I'm working.\n5. Saturday? That [*works/goes] for me!\n6. Can we [*make it/do it] 7 instead of 6?\n7. Sorry, something [*came up/came out]. Can we move it to Sunday?\n8. How about [*Friday/on Friday going]?",
+      "1. [*Shall we/Do we shall/Shall we to] go to the cinema?\n2. How about [*going/go/to go] for a walk?\n3. Why don't we [*meet/meeting/to meet] at the café?\n4. I'm [*afraid/scared/fear] I can't — I'm working.\n5. Saturday? That [*works/goes/working] for me!\n6. Can we [*make it/do it/make] 7 instead of 6?\n7. Sorry, something [*came up/came out/came in]. Can we move it to Sunday?\n8. How about [*Friday/on Friday going/go Friday]?",
     ),
     gaps(
       "Complete the phrases.",
@@ -137,11 +139,14 @@ export default lesson("a2-5.4", "Practical: Making arrangements", () => [
       "Listen again. Complete the phrases.",
       "1. [Shall] we take her out for dinner?\n2. How [about] the Georgian restaurant?\n3. Why [don't/do not] we meet at six?\n4. I'm [afraid] I can't at six.\n5. Can we [make] it seven?\n6. Seven [works] for me.",
     ),
+    text("Talk about the listening.", "- What are they planning? Where and what time?\n- Who's buying what? Does Dana know about the dinner?\n- How do you like to celebrate your friends' birthdays? 🎂"),
+    suggested("**Answers:** *A birthday dinner for Dana at the Georgian restaurant on Abay Avenue, on Thursday at seven. Daniyar buys a chocolate cake, Aigerim gets flowers. No — it's a surprise.*\n\n**Sample opinion:** *We go to a café and give a funny present.*"),
   ]),
 
   section("Video: Making plans", [
     video("Watch an easy conversation: two friends make plans. What do they decide?", "ENPSjB90MR4"),
     text("Talk to your teacher.", "- Which phrases from today do you hear? 👂\n- Is it easy or difficult for them to agree? Why?"),
+    suggested("**Help (check with the video):**\n- *\"Are you free on…?\", \"How about…?\", \"Sorry, I can't.\", \"Let's…\"* 👂\n- *It's difficult at first — they're busy on different days. In the end they agree.*"),
   ]),
 
   section("Let's talk: Plans, plans, plans", [
@@ -149,10 +154,12 @@ export default lesson("a2-5.4", "Practical: Making arrangements", () => [
       "Role-play: Make a plan — then change it! 🎭",
       "**1.** Invite your teacher to something real you want to do this month (a film, a café, a museum, a hike…). Suggest a day and a time.\n\n**2.** Your teacher says no politely and suggests another time. Agree on a plan.\n\n**3.** Your teacher calls: *Something came up…* Change the plan again — politely! 😄\n\nThen change roles. Use *Shall we…? How about…? I'm afraid I can't… Can we make it…? That works for me.*",
     ),
+    suggested("**Your lines:**\n- *(2) That sounds great, but I'm afraid I can't on Friday — I'm working late. How about Saturday afternoon?*\n- *(3) Hi, it's me. I'm really sorry, but something came up — my sister is visiting. Can we make it next week instead?*\n\n**Sample student lines:** *Would you like to see the new film on Friday at 7? — OK, Saturday at 3 works for me. — Oh, no problem! How about next Tuesday?*\n\n**Useful phrases:** *Would you like to…? · Are you free on…? · How about…? · That works for me. · Let's make it…*"),
     text(
       "Game: The best excuse 🙈",
       "Your teacher invites you to 5 things. Say no each time — with a polite (and creative!) excuse.\n\n*I'm afraid I can't — I'm washing my cat. 🐈*\n\nThe most creative excuse wins!",
     ),
+    suggested("**Your invitations:** *Would you like to come to my party on Saturday? · Do you want to go jogging at 6 a.m.? · Let's go to the opera! · Are you free to help me move house? · How about dinner at my place?*\n\n**Sample excuses:** *I'm afraid I can't — I'm washing my hair. · Sorry, I'm busy — I'm teaching my cat English. · I'd love to, but I'm visiting my grandma.* 🙈"),
     tip("*If you have time:* ask about real life — *What's the best excuse you ever heard? Did you ever cancel at the last minute? Why?*"),
   ]),
 
@@ -174,7 +181,7 @@ export default lesson("a2-5.4", "Practical: Making arrangements", () => [
       ),
       choose(
         "Choose.",
-        "1. [*Shall we/Shall] meet at 5?\n2. How about [*Saturday/on Saturday going]?\n3. Why don't we [*go/going] by bus?\n4. I'm [*afraid/sorry for] I can't come.\n5. Can we [*make it/make] 8?\n6. That [*works/is working for] me!",
+        "1. [*Shall we/Shall/Shall we to] meet at 5?\n2. How about [*Saturday/on Saturday going/go Saturday]?\n3. Why don't we [*go/going/to go] by bus?\n4. I'm [*afraid/sorry for/fear] I can't come.\n5. Can we [*make it/make/do it] 8?\n6. That [*works/is working for/working] me!",
       ),
     ],
     "Homework: Vocabulary and phrases",

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -33,6 +34,7 @@ export default lesson("a2-10.3", "Learning hacks", () => [
       "Talk to your teacher.",
       "- How long have you learned English? What's the most difficult part for you? 🇬🇧\n- What has helped you the most so far — and what didn't work at all? 🤔\n- Do you know anyone who speaks 3+ languages? How did they learn?",
     ),
+    suggested("**Sample answers:**\n- *For 3 years. Listening is the most difficult.* 🇬🇧\n- *Series helped. Learning lists of words didn't work.* 🤔\n- *Yes — my teacher speaks four languages. She lived abroad.*"),
     tip("Let the student vote before checking. These are well-known findings about learning: sleep helps memory, and short regular practice beats long, rare sessions. Ask: *Did any answer surprise you?*"),
   ]),
 
@@ -94,6 +96,8 @@ export default lesson("a2-10.3", "Learning hacks", () => [
       "Listen again. Complete Kenji's phrases.",
       "1. I was really [bad] at English at school.\n2. I started to [enjoy] English when I was sixteen.\n3. I listened to songs again and [again].\n4. Little and [often]!\n5. You never feel [ready]!\n6. You've made more [progress] than you think!",
     ),
+    text("Talk about the listening.", "- How did Kenji start learning English? What are his hacks?\n- What didn't work for him?\n- Which hack will you try? Why?"),
+    suggested("**Answers:** *With rock songs — he sang along and looked up words. Little and often (20 minutes a day), speak from the first week. Using only apps — he couldn't have a real conversation.*\n\n**Sample opinion:** *20 minutes a day — it's realistic.*"),
   ]),
 
   section("Reading: 6 hacks that work", [
@@ -137,7 +141,7 @@ export default lesson("a2-10.3", "Learning hacks", () => [
   section("Review: Module 10", [
     choose(
       "Choose.",
-      "1. Kenji speaks five languages [*fluently/fluent].\n2. He was [*bored/boring] in English lessons.\n3. Grammar exercises can be [*boring/bored].\n4. He decided [*to learn/learning] Kazakh.\n5. He enjoys [*singing/to sing] English songs.\n6. People in Almaty listen to him [*patiently/patient].\n7. I'm [*interested/interesting] in learning Korean.\n8. Don't speak too [*fast/fastly] — I can't understand!",
+      "1. Kenji speaks five languages [*fluently/fluent/fluency].\n2. He was [*bored/boring/bore] in English lessons.\n3. Grammar exercises can be [*boring/bored/bore].\n4. He decided [*to learn/learning/learn] Kazakh.\n5. He enjoys [*singing/to sing/sing] English songs.\n6. People in Almaty listen to him [*patiently/patient/patience].\n7. I'm [*interested/interesting/interest] in learning Korean.\n8. Don't speak too [*fast/fastly/speed] — I can't understand!",
     ),
     gaps(
       "Complete with the right form.",
@@ -177,6 +181,7 @@ export default lesson("a2-10.3", "Learning hacks", () => [
       "Talk to your teacher.",
       "- Which of Kenji's hacks do you already use? Which one will you try this week? 🎯\n- What's the most embarrassing mistake you've made in English? 😳😄\n- Do you prefer learning with apps, books, series, songs or people? Why?\n- What do you want to be able to do in English in one year? (watch films without subtitles, travel, work…)\n- When did you last feel proud of your English? 💪",
     ),
+    suggested("**Sample answers:**\n- *I watch series in English. I'll try shadowing.* 🎯\n- *I said \"I'm hungry\" but it sounded like \"I'm angry\"!* 😳😄\n- *Series and people — it's more fun.*\n- *I want to watch films without subtitles.*"),
     tip("*If you have time:* try shadowing together — play 20 seconds of any listening from the course and repeat at the same time. It's funny the first time! 😄"),
   ]),
 
@@ -198,7 +203,7 @@ export default lesson("a2-10.3", "Learning hacks", () => [
       ),
       choose(
         "Choose.",
-        "1. I [*made/did] a lot of mistakes.\n2. She speaks [*fluently/fluent].\n3. The lesson was [*interesting/interested].\n4. I want [*to try/trying] shadowing.\n5. He finished [*studying/to study] at midnight.\n6. Study [*regularly/regular]!",
+        "1. I [*made/did/took] a lot of mistakes.\n2. She speaks [*fluently/fluent/fluency].\n3. The lesson was [*interesting/interested/interest].\n4. I want [*to try/trying/try] shadowing.\n5. He finished [*studying/to study/study] at midnight.\n6. Study [*regularly/regular/regulation]!",
       ),
     ],
     "Homework: Vocabulary and review",

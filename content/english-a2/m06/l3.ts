@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -34,6 +35,7 @@ export default lesson("a2-6.3", "Extreme sports", () => [
       "Talk to your teacher.",
       "- What's the most dangerous thing you've ever done? Would you do it again? 😬\n- Do you like roller coasters? Horror films? Fast cars? Why do people enjoy being scared? 🎢\n- What does your family say when you want to try something risky?",
     ),
+    suggested("**Sample answers:**\n- *I rode a horse very fast. Yes, I would!* 😬\n- *I love roller coasters. People enjoy the adrenaline.* 🎢\n- *My mom says: \"Be careful!\"* 😄"),
   ]),
 
   section("Vocabulary: Risk and courage", [
@@ -104,6 +106,7 @@ export default lesson("a2-6.3", "Extreme sports", () => [
   section("Video: I jumped from space", [
     video("Watch Felix's jump (3.5 minutes). How do you feel when you watch it? 😱", "Hz2F_S3Tl0Y"),
     text("Talk to your teacher.", "- What was the scariest moment in the video?\n- Would you go up in the capsule — just to look, not to jump? 🌍\n- Brave or crazy? Why?"),
+    suggested("**Help (answers depend on the video):**\n- *The scariest moment was when he stepped out of the capsule.*\n- *Yes — the view must be amazing! / No way!* 🌍\n- *Brave — he trained for years. / A bit crazy!*"),
   ]),
 
   section("Listening: Risky or crazy?", [
@@ -127,12 +130,14 @@ export default lesson("a2-6.3", "Extreme sports", () => [
       ["Daniyar thinks good climbers are crazy.", false],
       ["Kate might try a climbing wall one day.", true],
     ]),
+    text("Talk about the listening.", "- What happened to Daniyar on Khan Tengri?\n- Why is Kate scared? What makes her feel better?\n- Are you more like Daniyar or like Kate? Why?"),
+    suggested("**Answers:** *A storm started near the top — they waited in the tent for two days. Her 19-year-old son has started rock climbing. Daniyar says good climbers are careful — they train a lot and check their equipment.*\n\n**Sample opinion:** *Like Kate — I prefer a book and tea!*"),
   ]),
 
   section("Review: Module 6", [
     choose(
       "Choose.",
-      "1. Felix [*jumped/has jumped] in 2012.\n2. I've never [*been/went] skydiving.\n3. [*Have you ever/Did you ever] tried rock climbing?\n4. Daniyar [*has climbed/climbed] many high mountains in his life.\n5. When [*did you break/have you broken] your arm?\n6. She's [*gone/been] to the mountains — she'll be back on Sunday.\n7. We [*saw/'ve seen] the video yesterday.\n8. He has [*never/ever] been on a roller coaster.",
+      "1. Felix [*jumped/has jumped/jumps] in 2012.\n2. I've never [*been/went/go] skydiving.\n3. [*Have you ever/Did you ever/Do you ever] tried rock climbing?\n4. Daniyar [*has climbed/climbed/climb] many high mountains in his life.\n5. When [*did you break/have you broken/you broke] your arm?\n6. She's [*gone/been/went] to the mountains — she'll be back on Sunday.\n7. We [*saw/'ve seen/see] the video yesterday.\n8. He has [*never/ever/yet] been on a roller coaster.",
     ),
     gaps(
       "Present Perfect or Past Simple? Complete.",
@@ -165,10 +170,12 @@ export default lesson("a2-6.3", "Extreme sports", () => [
       "Talk to your teacher.",
       "- Are you more like Daniyar or like Kate? Why? 🏔️☕\n- Have you ever stopped doing something because it was too risky?\n- What's something “dangerous” that you do every day without thinking? (crossing the road, cooking…) 🚗🔪\n- Should parents let teenagers do extreme sports? From what age? 🤔",
     ),
+    suggested("**Sample answers:**\n- *I'm more like Kate — I like safe hobbies.* 🏔️☕\n- *Yes — I stopped snowboarding after I broke my arm.*\n- *Crossing the road while looking at my phone!* 🚗\n- *Yes, from 16, with a good instructor.* 🤔"),
     text(
       "Agree or disagree? Give reasons. 🗳️",
       "- “Extreme sports should be banned — they're too dangerous.”\n- “People who do extreme sports are selfish — they don't think about their families.”\n- “Everyone should try something scary at least once in their life.”\n- “Video games are as exciting as real adventures.”",
     ),
+    suggested("**Sample arguments:**\n- *Extreme sports: \"They shouldn't be banned — people are free to choose.\"*\n- *Selfish: \"I partly agree — they should think about their families.\"*\n- *Something scary: \"I agree — it makes you stronger.\"*\n- *Video games: \"No way — real adventures are more exciting!\"*\n\n**Your side:** take the opposite view and ask *Why?*"),
     tip("*If you have time:* the student interviews you as Felix Baumgartner: *How did you feel? Were you scared? What was the best moment?* Then change roles."),
   ]),
 
@@ -202,7 +209,7 @@ export default lesson("a2-6.3", "Extreme sports", () => [
     [
       choose(
         "Choose.",
-        "1. Have you ever [*been/gone] to Khan Tengri?\n2. I [*started/'ve started] climbing in 2020.\n3. She's [*never/ever] tried surfing.\n4. They [*watched/'ve watched] the jump live in 2012.\n5. [*Has/Did] he ever broken a bone?\n6. We [*'ve been/went] to Almaty three times.",
+        "1. Have you ever [*been/gone/went] to Khan Tengri?\n2. I [*started/'ve started/start] climbing in 2020.\n3. She's [*never/ever/yet] tried surfing.\n4. They [*watched/'ve watched/watch] the jump live in 2012.\n5. [*Has/Did/Have] he ever broken a bone?\n6. We [*'ve been/went/'ve went] to Almaty three times.",
       ),
     ],
     "Homework: Grammar",

@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -33,6 +34,7 @@ export default lesson("a2-11.4", "Practical: At the airport", () => [
       "Talk to your teacher.",
       "- Do you like airports, or are they stressful for you? Why? 😰✈️\n- What's your best or worst airport story? (a delay, a lost bag, a missed flight…) 😅\n- Window or aisle seat? Why? 🪟\n- What do you always take in your hand luggage? 🎒",
     ),
+    suggested("**Sample answers:**\n- *They're stressful — long queues!* 😰✈️\n- *My flight was delayed for 8 hours!* 😅\n- *Window — I like the view.* 🪟\n- *My charger, headphones and water.* 🎒"),
     tip("Tell a short airport story of your own first — everyone has one! Note the student's words for the problems; they'll come back in the role-play."),
   ]),
 
@@ -73,7 +75,7 @@ export default lesson("a2-11.4", "Practical: At the airport", () => [
     }),
     choose(
       "Choose.",
-      "1. Can I [*see/look] your passport, please?\n2. How many bags are you [*checking in/checking]?\n3. Your flight is [*delayed/late delayed] by one hour.\n4. Please [*take off/take out] your belt and shoes.\n5. Flight 911 is now [*boarding/boarded] at gate 12.\n6. My bag didn't [*arrive/arrived].\n7. Is this [*your/yours] bag, sir?\n8. Excuse me, where's [*gate 12/the gate 12]?",
+      "1. Can I [*see/look/watch] your passport, please?\n2. How many bags are you [*checking in/checking/checking on]?\n3. Your flight is [*delayed/late delayed/delaying] by one hour.\n4. Please [*take off/take out/take up] your belt and shoes.\n5. Flight 911 is now [*boarding/boarded/board] at gate 12.\n6. My bag didn't [*arrive/arrived/arrives].\n7. Is this [*your/yours/you] bag, sir?\n8. Excuse me, where's [*gate 12/the gate 12/a gate 12]?",
     ),
   ]),
 
@@ -137,11 +139,14 @@ export default lesson("a2-11.4", "Practical: At the airport", () => [
       "Listen again. Complete the phrases.",
       "1. Where are you [flying] today?\n2. How many bags are you [checking] in?\n3. Window or [aisle]?\n4. Flight KC 909 to Seoul is [delayed] by one hour.\n5. Excuse me, my bag didn't [arrive].\n6. Please [fill] in this form.",
     ),
+    text("Talk about the listening.", "- Where is Kenji flying? What seat does he want and why?\n- What happened to his bag? What will the airline do?\n- What's in your hand luggage, just in case? 🧳"),
+    suggested("**Answers:** *To Tokyo via Seoul; a window seat to see the mountains. The first flight was late, so his bag missed the connection. They'll send it to his home in 1–2 days and pay for what he buys.*\n\n**Sample opinion:** *A toothbrush, a T-shirt and a charger.*"),
   ]),
 
   section("Video: At the airport", [
     video("Watch an airport conversation in easy English. What does the passenger ask? What problems are there?", "juPlEnOKl48"),
     text("Talk to your teacher.", "- Which phrases from today's lesson do you hear? 👂\n- What's the most useful phrase for you from the video?"),
+    suggested("**Help (check with the video):**\n- *\"Can I see your passport?\", \"Window or aisle?\", \"Your flight is delayed.\", \"Boarding starts at…\"* 👂\n- *\"Where is gate 12?\"*"),
   ]),
 
   section("Let's talk: Airport role-play", [
@@ -149,10 +154,12 @@ export default lesson("a2-11.4", "Practical: At the airport", () => [
       "Role-play: at the airport 🎭",
       "**1. Check-in.** The staff member asks for the passport, the number of bags, window or aisle, and gives the gate and time.\n\n**2. A problem — choose one:**\n- ⏳ your flight is delayed and you'll miss your connection;\n- ❌ your flight is canceled — ask about the next one;\n- 🧳 your bag didn't arrive — describe it (color, size, what's on it).\n\n**3. Change roles!** Use *Can I…? Could you…? My flight is… My bag didn't…*",
     ),
+    suggested("**Your lines (check-in staff):** *Good morning! Can I see your passport, please? — How many bags are you checking in? — Would you like a window or an aisle seat? — Here's your boarding pass. Your gate is B12. Boarding starts at 10:40.*\n\n**Problem (you as staff):** *I'm sorry, the flight is delayed by three hours. — Don't worry, I'll book you on the next connection. / Please fill in this form, and we'll send the bag to your hotel.*\n\n**Sample student lines (the passenger):** *Here you are. Just one bag. A window seat, please. — Excuse me, my flight is canceled. When is the next one? — My bag didn't arrive. It's a black suitcase.*"),
     text(
       "Talk to your teacher.",
       "- What's the longest flight you've ever had? How did you spend the time? ✈️⏳\n- What do you do when your flight is delayed? 📱📚😴\n- Have you ever lost your luggage? What happened?\n- Which airport in the world would you like to see? (some have gardens, cinemas and pools!) 🌴",
     ),
+    suggested("**Sample answers:**\n- *Eight hours to Dubai. I watched films and slept.* ✈️⏳\n- *I read or play games on my phone.* 📱📚\n- *Yes — it came after three days.*\n- *Singapore — it has a waterfall inside!* 🌴"),
     tip("*If you have time:* be the airport announcer 📢 — the student reads an announcement in a “radio voice”: *Attention, please. Flight 777 to Paris is now boarding at gate 5.* Then you announce a funny delay! 😄"),
   ]),
 
@@ -174,7 +181,7 @@ export default lesson("a2-11.4", "Practical: At the airport", () => [
       ),
       choose(
         "Choose.",
-        "1. Can I have a window [*seat/place], please?\n2. How many bags are you [*checking in/checking out]?\n3. My flight was canceled, so I [*missed/lost] my connection.\n4. Please go to [*gate 9/the gate 9].\n5. My bag didn't [*arrive/arrived].\n6. We [*board/boarding] in 10 minutes.",
+        "1. Can I have a window [*seat/place/chair], please?\n2. How many bags are you [*checking in/checking out/checking on]?\n3. My flight was canceled, so I [*missed/lost/forgot] my connection.\n4. Please go to [*gate 9/the gate 9/a gate 9].\n5. My bag didn't [*arrive/arrived/arrives].\n6. We [*board/boarding/boards] in 10 minutes.",
       ),
     ],
     "Homework: Vocabulary and phrases",

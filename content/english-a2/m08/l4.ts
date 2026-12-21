@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -30,10 +31,12 @@ export default lesson("a2-8.4", "Revision 7–8", () => [
       "Game: Quick advice ⚡",
       "Your teacher reads a problem — give advice in 5 seconds! Then change roles.\n\n- I've just broken my phone screen. 📱💔\n- I haven't slept for two days. 😵\n- I've lived here for a month, but I haven't made any friends yet. 😔\n- My boss wants me to work every Saturday. 😩\n- I've had a headache since this morning. 🤕\n- I've already spent all my money — and it's the 10th! 💸",
     ),
+    suggested("**Sample advice:**\n- *Broken screen: You should take it to a repair shop.* 📱\n- *No sleep: You should turn off your phone and go to bed early.*\n- *No friends: You should join a club or a sports team.*\n- *Saturdays: You should talk to your boss.*\n- *A headache: You should see a doctor.*\n\n**Then change roles:** the student reads a problem for you."),
     text(
       "Talk to your teacher.",
       "- What's new in your life since our last revision lesson? 🔄\n- What rules have you followed this week — and what rules have you broken? 😇😈",
     ),
+    suggested("**Sample answers:**\n- *I've started going to the gym!* 🔄\n- *I've followed the rule \"no phone at dinner\". I've broken the rule \"go to bed before 11\"!* 😇😈"),
   ]),
 
   section("Vocabulary", [
@@ -68,11 +71,11 @@ export default lesson("a2-8.4", "Revision 7–8", () => [
   section("Grammar", [
     choose(
       "Present Perfect: choose.",
-      "1. I've [*just/yet] finished my homework.\n2. Have you seen the new series [*yet/already]?\n3. She's lived here [*since/for] 2020.\n4. We've known each other [*for/since] ten years.\n5. He hasn't called me [*yet/just].\n6. How long [*have you had/do you have] your car?\n7. They've [*already/yet] booked the hotel.\n8. I haven't seen her [*since/for] Monday.",
+      "1. I've [*just/yet/ever] finished my homework.\n2. Have you seen the new series [*yet/already/still]?\n3. She's lived here [*since/for/during] 2020.\n4. We've known each other [*for/since/during] ten years.\n5. He hasn't called me [*yet/just/already].\n6. How long [*have you had/do you have/you have had] your car?\n7. They've [*already/yet/ever] booked the hotel.\n8. I haven't seen her [*since/for/during] Monday.",
     ),
     choose(
       "Rules and advice: choose.",
-      "1. You [*mustn't/don't have to] use your phone in the exam.\n2. It's Saturday — I [*don't have to/mustn't] work!\n3. You look tired. You [*should/should to] rest.\n4. She [*has to/have to] wear a uniform.\n5. You [*shouldn't/don't should] eat so late.\n6. [*Do/Does] he have to work tomorrow?\n7. Yesterday I [*had to/must] get up at 5.\n8. What [*should I/I should] do?",
+      "1. You [*mustn't/don't have to/doesn't have to] use your phone in the exam.\n2. It's Saturday — I [*don't have to/mustn't/doesn't have to] work!\n3. You look tired. You [*should/should to/shoulds] rest.\n4. She [*has to/have to/having to] wear a uniform.\n5. You [*shouldn't/don't should/not should] eat so late.\n6. [Do/*Does/Is] he have to work tomorrow?\n7. Yesterday I [*had to/must/have to] get up at 5.\n8. What [*should I/I should/do I should] do?",
     ),
     drag(
       "Complete the message.",
@@ -143,6 +146,8 @@ export default lesson("a2-8.4", "Revision 7–8", () => [
       ["If you're sick, you should call the office before nine.", true],
       ["The phone number is on the student card.", true],
     ]),
+    text("Talk about the listening.", "- What happens if you're more than 15 minutes late?\n- What should you do if you feel sick?\n- What's the most important rule? Do you like it?"),
+    suggested("**Answers:** *You can't come into the classroom until the break. Call the school office before nine. You must speak English in the building — even with friends from your country.*\n\n**Sample opinion:** *Yes — it's the best way to practice!*"),
   ]),
 
   section("Writing", [
@@ -162,6 +167,7 @@ export default lesson("a2-8.4", "Revision 7–8", () => [
       "Speaking: talk for 1 minute about each topic 🗣️",
       "1. Your life updates: *What have you done recently? What haven't you done yet?*\n2. Someone important: *How long have you known them? How did you meet?*\n3. Rules and advice: *What rules do you have at work / school? What advice would you give a new student or colleague?*",
     ),
+    suggested("**Sample answers:**\n1. *I've started a new course. I've moved to a new flat. I haven't found a job yet.*\n2. *My best friend is Aidana. I've known her for 8 years. We met at university.*\n3. *At work we have to come at 9. We don't have to wear a suit. A new colleague should ask questions and shouldn't be shy.*\n\n**Check:** the Present Perfect with *for / since, already / yet*; *have to / should*."),
     order("Make questions.", [
       "How long have you lived here?",
       "Have you finished your project yet?",
@@ -178,6 +184,7 @@ export default lesson("a2-8.4", "Revision 7–8", () => [
       "Make a guide for a newcomer — a person who has just moved to your city, joined your school or started at your work:\n\n1. **Welcome!** A few words about the place: *I've lived / worked here for…*\n2. **Rules:** *You have to… You mustn't… You don't have to…* 📋\n3. **Advice:** *You should… You shouldn't…* 💡 (where to eat, how to get around, who to ask…)\n4. **Survival phrases:** 3–5 useful words or phrases in your language for them 🗣️\n\nMake a poster, a slide, a video or a page in your notebook. Start now with your teacher — finish it at home!",
     ),
     text("Plan your project. Talk to your teacher.", "- Who is your newcomer? A tourist, a new student, a new colleague? 🧳\n- What's the most important rule they need to know? 📋\n- What mistake do newcomers usually make here? 😅"),
+    suggested("**Sample answers:**\n- *A new student at my school.* 🧳\n- *You mustn't be late — the doors close at 8.* 📋\n- *They come in the wrong door! / They don't take off their shoes.* 😅"),
   ]),
 
   homework(
@@ -219,7 +226,7 @@ export default lesson("a2-8.4", "Revision 7–8", () => [
       ),
       choose(
         "Choose.",
-        "1. I haven't seen him [*since/for] Christmas.\n2. We've [*already/yet] eaten.\n3. He [*has to/have to] go to the dentist.\n4. You [*shouldn't/should] drink coffee before bed.\n5. Has she called [*yet/already]?\n6. Students [*mustn't/don't have to] cheat.",
+        "1. I haven't seen him [*since/for/during] Christmas.\n2. We've [*already/yet/ever] eaten.\n3. He [*has to/have to/having to] go to the dentist.\n4. You [*shouldn't/should/don't should] drink coffee before bed.\n5. Has she called [*yet/already/still]?\n6. Students [*mustn't/don't have to/doesn't have to] cheat.",
       ),
     ],
     "Homework: Review",

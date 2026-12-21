@@ -14,6 +14,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -36,6 +37,7 @@ export default lesson("a2-5.1", "In 2050", () => [
       "Talk to your teacher.",
       "- Would you get into a car with no driver? Why / why not? 🚗\n- Which of these do you want in your life? Which one scares you? 😬\n- What technology did your grandparents not have when they were young? What do they think about it now?\n- What's one thing you want someone to invent — fast? 💡",
     ),
+    suggested("**Sample answers:**\n- *Yes — it's safer. / No, I don't trust robots.* 🚗\n- *I want smart glasses. Robot doctors scare me.* 😬\n- *They didn't have mobile phones or the internet. Now they love video calls!*\n- *A machine that cleans my room!* 💡"),
     tip("Surprise moment: all four photos are real — self-driving taxis already work in some US cities, drones deliver medicine in Africa. Ask: *So what will be new in 2050?*"),
   ]),
 
@@ -122,7 +124,7 @@ export default lesson("a2-5.1", "In 2050", () => [
     table("will"),
     choose(
       "Choose.",
-      "1. In 2050, people [*will live/live will] longer.\n2. Robots [*will do/will doing] the housework.\n3. I think cash [*will disappear/will to disappear].\n4. Cars [*won't/willn't] need drivers.\n5. [*Will/Do] we live on Mars? — No, we won't.\n6. I don't think AI [*will replace/won't replace] teachers.\n7. She'll [*probably/probable] be a doctor.\n8. Everyone [*will have/will has] a robot at home.",
+      "1. In 2050, people [*will live/live will/will lives] longer.\n2. Robots [*will do/will doing/will does] the housework.\n3. I think cash [*will disappear/will to disappear/will disappears].\n4. Cars [*won't/willn't/don't will] need drivers.\n5. [*Will/Do/Are] we live on Mars? — No, we won't.\n6. I don't think AI [*will replace/won't replace/will replaces] teachers.\n7. She'll [*probably/probable/probability] be a doctor.\n8. Everyone [*will have/will has/will having] a robot at home.",
     ),
     gaps(
       "Make predictions with will or won't.",
@@ -174,11 +176,14 @@ export default lesson("a2-5.1", "In 2050", () => [
       ["Arman wants to live with three dogs.", true],
       ["Dana might live on a boat.", true],
     ]),
+    text("Talk about the listening.", "- What does Arman think about robot helpers? Why?\n- Where will Arman and Dana live in 2050?\n- Who is more optimistic — Dana or Arman? Who do you agree with?"),
+    suggested("**Answers:** *He doesn't think it will happen — robots are too expensive. Arman will probably live in the mountains with three dogs; Dana will definitely live by the sea, maybe on a boat.*\n\n**Sample opinion:** *Dana is more optimistic. I agree with her — technology gets cheaper.*"),
   ]),
 
   section("Video: Life in the city in 2050", [
     video("Watch a 2-minute video: your life in a city in 2050. Write down 3 predictions.", "TiIFzV4d2NE"),
     text("Talk to your teacher.", "- Which prediction from the video do you like? Which one don't you believe? 🤔\n- Will your city look like this in 2050? Why / why not?"),
+    suggested("**Help (answers depend on the video):**\n- *I like the prediction about… I don't believe that…* 🤔\n- *Yes, maybe — Almaty is changing fast. / No, it will change slowly.*"),
   ]),
 
   section("Let's talk: Time capsule 2050", [
@@ -186,10 +191,12 @@ export default lesson("a2-5.1", "In 2050", () => [
       "Your time capsule ⏳",
       "Make 5 predictions about **your life** in 2050 — and say how sure you are:\n\n*I'll definitely… · I'll probably… · I might… · I probably won't… · I definitely won't…*\n\n- Where will you live? 🏡\n- What will your job be? 💼\n- What will you do on a typical day?\n- Who will be in your family? 👨‍👩‍👧\n- What will you think about today's technology? 😄\n\nYour teacher writes them down — read them again in 2050! 📜",
     ),
+    suggested("**Sample answer:** *In 2050 I'll definitely live in a big city. I'll probably work in IT. I might live abroad. I probably won't have a car — I'll use self-driving taxis. I definitely won't work in an office every day!* ⏳\n\n**Ask more:** *Why are you so sure? What will be different from today?*"),
     text(
       "Agree or disagree? Say why. 🤔",
       "- In 2050, people will work only 3 days a week.\n- Kids won't learn to write with a pen.\n- Everyone will speak English — or use a translator in their ear.\n- People will be happier than today.\n- We'll have holidays on the Moon. 🌕",
     ),
+    suggested("**Sample answers:**\n- *I agree — robots will do a lot of work.*\n- *I disagree — kids will still need to write.*\n- *I think people will use translators — it's easier.*\n- *I don't think so — happiness doesn't come from technology.*\n- *Maybe — but it will be very expensive!* 🌕\n\n**Phrases:** *I (don't) think… · I agree / I disagree, because… · Maybe…*"),
     tip("*If you have time:* “Bad predictions” — read famous wrong predictions: *“The horse is here to stay, but the automobile is only a novelty”* (a famous quote, often said to be from a bank president in 1903). The student makes the worst possible prediction for 2050! 😂"),
   ]),
 
@@ -225,7 +232,7 @@ export default lesson("a2-5.1", "In 2050", () => [
       video("Watch the grammar video: predictions with will / won't.", "OXZpUfLN-aw"),
       choose(
         "Choose.",
-        "1. I think it [*will be/will is] sunny tomorrow.\n2. People [*won't/don't will] use keys.\n3. [*Will/Are] you be at home tonight?\n4. She'll [*definitely/definite] pass the exam.\n5. I don't think he [*will come/won't come].\n6. We [*'ll/'re] probably live on the Moon one day.",
+        "1. I think it [*will be/will is/will being] sunny tomorrow.\n2. People [*won't/don't will/willn't] use keys.\n3. [*Will/Are/Do] you be at home tonight?\n4. She'll [*definitely/definite/definition] pass the exam.\n5. I don't think he [*will come/won't come/will comes].\n6. We [*'ll/'re/'s] probably live on the Moon one day.",
       ),
       gaps(
         "Complete with will or won't and the verb.",

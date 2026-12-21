@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -35,6 +36,7 @@ export default lesson("a2-8.2", "Good advice", () => [
       "Talk to your teacher.",
       "- Who do you go to when you need advice? Why that person? 🤔\n- What's the best advice you've ever got? Who gave it to you? 💡\n- Do you like getting advice — or do you prefer to decide alone? 😄\n- Do you have a favorite lifehack? Share it!",
     ),
+    suggested("**Sample answers:**\n- *My older sister — she's very wise.* 🤔\n- *\"Don't worry about what people think\" — my dad.* 💡\n- *I prefer to decide alone!* 😄\n- *Put your phone in a glass to make it louder!*"),
     tip("Let the student guess before checking. The rice myth is popular: Apple's official advice says not to put a wet iPhone in rice. Ask: *What do people in your family do when a phone falls in water?*"),
   ]),
 
@@ -102,6 +104,7 @@ export default lesson("a2-8.2", "Good advice", () => [
       { q: "How long has Ben lived in Almaty?", options: ["*for three months", "for three years", "since last week"] },
     ]),
     text("Talk to your teacher.", "- Which advice is the best, do you think? Which one would you change?\n- Have you ever had a problem like Arman's, Zarina's or Ben's? What did you do?"),
+    suggested("**Sample answers:**\n- *The advice for Ben is the best — clubs are a great way to meet people. For Zarina I'd say: wash the dishes together once and talk.*\n- *Yes, like Arman — I play games at night and can't sleep. I'm trying to stop an hour before bed.*"),
   ]),
 
   section("Grammar: should / shouldn't", [
@@ -113,7 +116,7 @@ export default lesson("a2-8.2", "Good advice", () => [
     table("should"),
     choose(
       "Choose.",
-      "1. You look tired. You [*should/should to] go to bed.\n2. You [*shouldn't/don't should] eat so much sugar.\n3. What [*should I/I should] wear to the interview?\n4. I think you [*should/shouldn't] tell her the truth. It's important.\n5. You [*shouldn't/should] drive when you're tired. It's dangerous!\n6. [*Should I/Do I should] call him?\n7. I don't think you [*should/shouldn't] buy it. It's too expensive.\n8. He [*should/shoulds] see a doctor.",
+      "1. You look tired. You [*should/should to/shoulds] go to bed.\n2. You [*shouldn't/don't should/not should] eat so much sugar.\n3. What [*should I/I should/do I should] wear to the interview?\n4. I think you [*should/shouldn't/should to] tell her the truth. It's important.\n5. You [*shouldn't/should/don't should] drive when you're tired. It's dangerous!\n6. [*Should I/Do I should/Should I to] call him?\n7. I don't think you [*should/shouldn't/should to] buy it. It's too expensive.\n8. He [*should/shoulds/should to] see a doctor.",
     ),
     gaps(
       "Give advice with should or shouldn't.",
@@ -166,6 +169,8 @@ export default lesson("a2-8.2", "Good advice", () => [
       ["The host says Dana should sleep with her phone next to her.", false],
       ["Dana should put her phone in another room when she studies.", true],
     ]),
+    text("Talk about the listening.", "- What's Tom's problem? What advice does the host give?\n- What's Dana's problem? What should she do?\n- Which advice is the best? Would you follow it?"),
+    suggested("**Answers:** *His parents want him to study law, but he wants to be a chef. Talk calmly, cook them a special dinner, find a cooking course. Dana checks her phone all the time: turn off notifications, buy an alarm clock, put the phone in another room.*\n\n**Sample opinion:** *Cooking dinner for parents — it's clever!*"),
   ]),
 
   section("Let's talk: Advice circle", [
@@ -173,10 +178,12 @@ export default lesson("a2-8.2", "Good advice", () => [
       "Advice circle 💬",
       "Think of a real small problem in your life (or invent one!): sleep, money, work, a flatmate, learning English, motivation… Tell your teacher.\n\nYour teacher gives 2 pieces of advice. Do you agree? *That's a good idea! / I don't think that will work, because…*\n\nThen your teacher tells you a problem — your turn to help! 🦸",
     ),
+    suggested("**Sample problem:** *I can't get up in the morning. I go to bed at 2.*\n\n**Your advice:** *You should put your phone in another room. You shouldn't drink coffee in the evening.*\n\n**Your problem for the student:** *I want to learn to cook, but I haven't got time.* → *You should cook on weekends. / You should watch short videos.*"),
     text(
       "Talk to your teacher.",
       "- What advice would you give your 15-year-old self? 🧒\n- What advice do your parents always give you? Do you follow it? 😄\n- What should a person do to learn English faster? Give 3 tips! 🇬🇧\n- Is it better to ask friends or the internet for advice? Why?",
     ),
+    suggested("**Sample answers:**\n- *Don't worry so much — everything will be OK.* 🧒\n- *\"Eat breakfast!\" — No, I don't!* 😄\n- *You should watch series in English, talk to native speakers and learn new words every day.* 🇬🇧\n- *Friends — they know you.*"),
     tip("*If you have time:* “Bad advice” game 😈 — give terrible advice to problems: *I'm broke. — You should buy a Ferrari!* The student corrects it with good advice."),
   ]),
 
@@ -212,7 +219,7 @@ export default lesson("a2-8.2", "Good advice", () => [
       video("Watch: giving advice with should and shouldn't.", "OxO7YB-lNS0"),
       choose(
         "Choose.",
-        "1. You [*should/should to] try this café!\n2. He [*shouldn't/doesn't should] work so much.\n3. What [*should we/we should] do this weekend?\n4. I think you [*should/shouldn't] apologize. You were wrong.\n5. [*Should/Do] I buy the red one or the blue one?\n6. You [*shouldn't/should] text and drive!",
+        "1. You [*should/should to/shoulds] try this café!\n2. He [*shouldn't/doesn't should/not should] work so much.\n3. What [*should we/we should/do we should] do this weekend?\n4. I think you [*should/shouldn't/should to] apologize. You were wrong.\n5. [*Should/Do/Am] I buy the red one or the blue one?\n6. You [*shouldn't/should/don't should] text and drive!",
       ),
     ],
     "Homework: Grammar",
