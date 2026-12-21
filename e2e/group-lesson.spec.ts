@@ -1,7 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
 import { createTempStudent, removeTempStudents } from "./temp-student";
 import { expect as baseExpect, test, type BrowserContextOptions, type Page } from "@playwright/test";
-import { lessonTool } from "./tools";
 
 // A group lesson with two students: highlights of each student reach the
 // teacher, the students bar stays on screen, switching students keeps the
@@ -156,7 +155,8 @@ test.describe("group lesson", () => {
     expect(Math.abs(after - before)).toBeLessThan(40);
 
     // Overview: who did what; a cell opens that student's answer.
-    await (await lessonTool(page, "Обзор")).click();
+    // (next to the students in the top bar, not among the tools)
+    await page.getByRole("button", { name: "Обзор" }).filter({ visible: true }).first().click();
     const sheet = page.getByRole("dialog", { name: "Обзор группы" });
     await expect(sheet.getByRole("button", { name: "Первый Ученик, 1.2: неверно" })).toBeVisible();
     await expect(sheet.getByRole("button", { name: "Второй Ученик, 1.2: нет ответа" })).toBeVisible();

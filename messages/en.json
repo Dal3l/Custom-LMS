@@ -1026,8 +1026,6 @@
     "hideNote": "Hide the note from students",
     "noteShown": "The note is shown to students",
     "noteHidden": "The note is hidden from students",
-    "hintsOn": "Answer hints: on (only you see them)",
-    "hintsOff": "Answer hints: off",
     "previousStudents": "Earlier students",
     "moreStudents": "More students",
     "hideExercise": "Hide from students",
@@ -1189,7 +1187,12 @@
     "pickAllHomework": "The whole homework part ({count})",
     "pickNone": "Clear",
     "noHomeworkPartShort": "You can add a separate \"Homework\" part in the lesson builder.",
-    "tourSend": "Homework is sent from here: choose all lesson exercises at once, or pick some in an exercise's \"…\" menu."
+    "tourSend": "Homework is here: add the lesson's exercises or pick them in an exercise's “…” menu.",
+    "lessonEmptyTitle": "No homework from this lesson yet",
+    "lessonEmptyText": "Choose exercises of the lesson or of its homework part and send them to the students.",
+    "addTasks": "Add exercises",
+    "otherLessons": "Homework from other lessons",
+    "otherLessonsEmpty": "No other homework in this class yet."
   },
   "notifications": {
     "title": "Notifications",

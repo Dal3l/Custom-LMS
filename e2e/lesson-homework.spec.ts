@@ -1,7 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
 import { expect as baseExpect, test, type BrowserContextOptions, type Page } from "@playwright/test";
 import { createTempStudent, removeTempStudents } from "./temp-student";
-import { lessonTool } from "./tools";
 
 // Homework from the lesson itself (the lesson has no Homework part): the
 // teacher sees the first-steps tip pointing at the homework tool, puts an
@@ -64,14 +63,23 @@ test.describe("homework from the lesson", () => {
     await page.goto(lessonUrl);
     await expect(page.getByText("Owls sleep at night")).toBeVisible();
 
-    // The first-steps tip shows where homework is sent from; "Got it" hides it for good.
-    const tip = page.getByRole("status").filter({ hasText: "Отсюда отправляется домашка" });
+    // The first-steps tip shows where homework is given (the Homework tab); "Got it" hides it for good.
+    const tip = page.getByRole("status").filter({ hasText: "Домашка — здесь" });
     await expect(tip).toBeVisible();
     await tip.getByRole("button", { name: "Понятно" }).click();
     await expect(tip).toHaveCount(0);
     await page.reload();
     await expect(page.getByText("Owls sleep at night")).toBeVisible();
     await expect(tip).toHaveCount(0);
+
+    // The Homework tab is there before any homework: empty, with "Add exercises".
+    await page.getByRole("navigation", { name: "Урок и домашка" }).getByRole("link", { name: /Домашка/ }).click();
+    await expect(page.getByText("Домашки к этому уроку пока нет")).toBeVisible();
+    await expect(page.getByText("Домашки с других уроков")).toBeVisible();
+    await page.getByRole("link", { name: "Добавить задания" }).click();
+    await expect(page.getByRole("dialog", { name: "Отправить домашку" })).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(page.getByRole("dialog", { name: "Отправить домашку" })).toHaveCount(0);
 
     // One exercise to homework from its "…" menu: it gets a "To homework" mark.
     const card = page.locator("li[id^=exercise-]", { hasText: "Owls sleep at night" });
@@ -80,8 +88,9 @@ test.describe("homework from the lesson", () => {
     await expect(card.getByText("В домашку")).toBeVisible();
     await expect(page.getByRole("menu")).toHaveCount(0);
 
-    // The homework tool: the picked one, or all lesson exercises at once.
-    await (await lessonTool(page, "Отправить домашку")).click();
+    // No homework tool among the tools any more: a picked exercise brings up "Send homework".
+    await expect(page.getByRole("button", { name: "Отправить домашку", exact: true })).toHaveCount(0);
+    await page.getByRole("button", { name: "Отправить домашку · 1" }).click();
     const sheet = page.getByRole("dialog", { name: "Отправить домашку" });
     await expect(sheet.getByText("Выбрано 1 задание")).toBeVisible();
     await sheet.getByRole("button", { name: "Все задания урока (2)" }).click();

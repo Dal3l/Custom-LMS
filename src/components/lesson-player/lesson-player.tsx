@@ -309,7 +309,7 @@ export function LessonPlayer({
         </div>
       )}
     </div>
-      <aside className="hidden xl:sticky xl:top-20 xl:block">
+      <aside className="hidden xl:sticky xl:top-20 xl:block" data-lesson-sections>
         <nav aria-label={t("sections")} className="flex flex-col gap-1 rounded-2xl border bg-card p-2">
           <p className="px-2 pt-1 pb-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">{t("sections")}</p>
           {sections.map((s, i) => (

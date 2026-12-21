@@ -22,7 +22,12 @@ export function IrregularVerbsTool() {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
+    // The panel takes the place of the lesson's sections list on the right (they would show through around it).
+    document.documentElement.dataset.sidePanel = "open";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      delete document.documentElement.dataset.sidePanel;
+    };
   }, [open]);
 
   return (

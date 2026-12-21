@@ -142,6 +142,7 @@ export type TeacherHomeworkItem = {
   studentName: string;
   classId: string;
   className: string;
+  lessonId: string;
   lessonTitle: string;
   createdAt: string;
   dueAt: string | null;
@@ -158,7 +159,7 @@ export async function listTeacherHomeworks(classId?: string): Promise<TeacherHom
   const { data } = await supabase
     .from("homework_students")
     .select(
-      "student_id, submitted_at, reviewed_at, student:profiles(full_name), homework:homeworks!inner(id, class_id, created_at, due_at, class:classes(name), lesson:lessons(title), homework_exercises(exercise_id), homework_answers(student_id))",
+      "student_id, submitted_at, reviewed_at, student:profiles(full_name), homework:homeworks!inner(id, class_id, lesson_id, created_at, due_at, class:classes(name), lesson:lessons(title), homework_exercises(exercise_id), homework_answers(student_id))",
     )
     .match(classId ? { "homework.class_id": classId } : {});
   const items = (data ?? []).flatMap((row) => {
@@ -172,6 +173,7 @@ export async function listTeacherHomeworks(classId?: string): Promise<TeacherHom
         studentName: row.student?.full_name ?? "",
         classId: h.class_id,
         className: h.class?.name ?? "",
+        lessonId: h.lesson_id,
         lessonTitle: h.lesson?.title ?? "",
         createdAt: h.created_at,
         dueAt: h.due_at,
