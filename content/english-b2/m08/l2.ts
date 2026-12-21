@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -46,6 +47,7 @@ export default lesson("b2-8.2", "As long as you…", () => [
       "Talk to your teacher.",
       "- Why do you think it usually takes ten years or more to develop a new medicine?\n- Would you volunteer to test a new medicine? On what conditions? 🤔\n- What's the most important medical discovery in history, in your opinion?",
     ),
+    suggested("**Sample answers:**\n- *Because it must be tested many times to make sure it's safe.*\n- *Only if it was for a serious illness and the doctors explained all the risks.* 🤔\n- *Antibiotics — penicillin saved millions of lives.*"),
     tip("Listen for *I'd volunteer if… / only if… / as long as…* — today's grammar. The question “on what conditions?” leads naturally into it."),
   ]),
 
@@ -124,7 +126,7 @@ export default lesson("b2-8.2", "As long as you…", () => [
     table("conditional-linkers"),
     choose(
       "Choose.",
-      "1. You'll feel better [*as long as/unless] you rest.\n2. [*Unless/If] you take the antibiotics, the infection won't go away.\n3. Take an umbrella [*in case/if] it rains. ☔\n4. You can borrow my car [*provided/unless] you bring it back by six.\n5. Hurry up, [*otherwise/unless] we'll miss the train.\n6. [*Supposing/Provided] you won a million dollars — what would you do?\n7. I'll come [*as long as/in case] I finish work on time.\n8. Don't call me [*unless/as long as] it's an emergency. 📞",
+      "1. You'll feel better [*as long as/unless/as long] you rest.\n2. [*Unless/If/Unless if] you take the antibiotics, the infection won't go away.\n3. Take an umbrella [*in case/if/in case of] it rains. ☔\n4. You can borrow my car [*provided/unless/provide] you bring it back by six.\n5. Hurry up, [*otherwise/unless/unless that] we'll miss the train.\n6. [*Supposing/Provided/Suppose that if] you won a million dollars — what would you do?\n7. I'll come [*as long as/in case/as long] I finish work on time.\n8. Don't call me [*unless/as long as/unless if] it's an emergency. 📞",
     ),
     gaps(
       "Rewrite the sentences. Use the word in capitals.",
@@ -195,6 +197,8 @@ export default lesson("b2-8.2", "As long as you…", () => [
       "Complete the doctor's sentences.",
       "1. Probably, yes — as [long] as you follow my instructions.\n2. No talking [unless] it's really necessary.\n3. [Provided] your temperature goes down, you should be able to sing.\n4. Not more than the dose on the box. [Otherwise], it can irritate your throat.\n5. Take this card in [case] you need to call at the weekend.\n6. [Supposing] I can't sing on Saturday — could I still play the guitar?",
     ),
+    text("Talk about the listening.", "- What's wrong with Leo? Why won't the doctor give him antibiotics?\n- What's part of the treatment?\n- Do people in your country take antibiotics too often?"),
+    suggested("**Answers:** *A viral infection (a bad cold) and a tired voice from overuse. Antibiotics work against bacteria, not viruses — he'd only get side effects. Sleep is part of the treatment.*\n\n**Sample opinion:** *Yes — some people take them for every cold.*"),
   ]),
 
   section("Role play: On what conditions?", [
@@ -202,6 +206,7 @@ export default lesson("b2-8.2", "As long as you…", () => [
       "🤝 Agree on the conditions",
       "Choose a situation. Each side has wishes and worries. Agree on **at least three conditions** using *as long as, provided that, unless, on condition that, in case, otherwise*.\n\n**A. 🏠 Parent and teenager.** The teenager wants to go to a concert in another city with friends.\n\n**B. 🔑 Landlord and tenant.** The tenant wants to have a cat in the flat.\n\n**C. 💼 Boss and employee.** The employee wants to work from home three days a week.\n\n**D. 🧪 Doctor and volunteer.** The volunteer is thinking about joining a clinical trial.\n\nThen report what you agreed: *We agreed that… provided that…*",
     ),
+    suggested("**Your lines (examples):**\n- *Parent: You can go as long as you call me every evening. — Provided that an adult is with you. — Take some extra money in case something goes wrong.*\n- *Landlord: You can have a cat on condition that you pay a deposit. Otherwise you'll have to pay for damage.*\n\n**Sample student lines (teenager):** *I'll call you every night, I promise. As long as I'm back by Sunday, is it OK? Unless the train is late, I'll be home by six.*\n\n**Report (sample):** *We agreed that I could go provided that I called every evening.*"),
     tip("Make the student push for good conditions — don't accept the first offer. Afterwards, check the forms: present tense after *as long as / provided / unless* about the future, and no double negatives with *unless*."),
   ]),
 
@@ -223,7 +228,7 @@ export default lesson("b2-8.2", "As long as you…", () => [
       video("Watch: TED-Ed — What causes antibiotic resistance? (Kevin Wu)", "znnp-Ivj2ek"),
       choose(
         "Choose.",
-        "1. I'll help you [*as long as/unless] you help me too.\n2. [*Unless/If] you hurry, you'll miss the bus.\n3. Write down my number [*in case/if] you lose your phone.\n4. You can stay [*provided/unless] you're quiet.\n5. Wear a coat, [*otherwise/unless] you'll get cold.\n6. [*Supposing/Unless] the plane were late, how would you get home?",
+        "1. I'll help you [*as long as/unless/as long] you help me too.\n2. [*Unless/If/Unless if] you hurry, you'll miss the bus.\n3. Write down my number [*in case/if/in case of] you lose your phone.\n4. You can stay [*provided/unless/provide] you're quiet.\n5. Wear a coat, [*otherwise/unless/unless that] you'll get cold.\n6. [*Supposing/Unless/Suppose that if] the plane were late, how would you get home?",
       ),
       gaps(
         "Word formation.",

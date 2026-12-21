@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -39,6 +40,7 @@ export default lesson("b2-9.3", "The perfect heist", () => [
       "Talk to your teacher.",
       "- Why would anyone steal a painting that is too famous to sell? 🤔\n- What would you do if you found a stolen masterpiece in your grandmother's attic?\n- Do you know any films or series about heists? Which is your favorite? 🎬",
     ),
+    suggested("**Sample answers:**\n- *Maybe someone wanted it for himself — or to sell it on the black market.* 🤔\n- *I'd call the police — and the museum.*\n- *\"Ocean's Eleven\" — the plan is so clever.* 🎬"),
     tip("The reading confirms the answers. Collect the student's ideas about *why* people steal famous art (ransom, a private collector, a trade with the police…) — they'll need them for their theory at the end."),
   ]),
 
@@ -126,6 +128,7 @@ export default lesson("b2-9.3", "The perfect heist", () => [
       "After the video: talk about it.",
       "- What new details did you learn from the video?\n- How do people at the museum feel about the empty frames?\n- If you could ask the thieves one question, what would it be? 🤔",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The thieves were dressed as police officers, and the guard let them in.*\n- *They keep the empty frames on the walls — waiting for the paintings to come back.*\n- *\"Where are the paintings now?\"* 🤔"),
     tip("Ask for deductions based on the video: *The thieves must have… The guard shouldn't have… The paintings might have been…* — review of modules 5 and 9."),
   ]),
 
@@ -156,8 +159,10 @@ export default lesson("b2-9.3", "The perfect heist", () => [
     ),
     choose(
       "Review: module 9 grammar. Choose.",
-      "1. They [*must have known/must know] that nobody was coming.\n2. They [*can't have been/mustn't have been] art experts — they cut the paintings with a knife.\n3. The guard [*shouldn't have opened/couldn't have opened] the door.\n4. The paintings [*might have been passed/might have passed] from one criminal to another.\n5. The theft [*could have been prevented/could prevent] with better security.\n6. I hope they [*haven't been destroyed/haven't destroyed].",
+      "1. They [*must have known/must know/must knew] that nobody was coming.\n2. They [*can't have been/mustn't have been/can't been] art experts — they cut the paintings with a knife.\n3. The guard [*shouldn't have opened/couldn't have opened/shouldn't opened] the door.\n4. The paintings [*might have been passed/might have passed/might been passed] from one criminal to another.\n5. The theft [*could have been prevented/could prevent/could been prevented] with better security.\n6. I hope they [*haven't been destroyed/haven't destroyed/haven't been destroy].",
     ),
+    text("Talk about the listening.", "- Why are the empty frames so powerful, according to Laura?\n- Why is 81 minutes important? What strange thing did the thieves take?\n- What's your theory about the theft?"),
+    suggested("**Answers:** *It's like a missing person — visitors even leave flowers. Professionals usually want to be in and out in minutes, so they must have known nobody was coming — or didn't know what to look for. A bronze eagle from the top of a flag.*\n\n**Sample opinion:** *Local criminals who wanted to trade the paintings for something.*"),
   ]),
 
   section("Let's talk: Your theory", [
@@ -179,6 +184,7 @@ export default lesson("b2-9.3", "The perfect heist", () => [
       "🕵️ Build your theory",
       "Prepare a 1–2 minute theory about the Gardner theft:\n\n- **Who** do you think the thieves were? (experts? local criminals? someone inside?)\n- **Why** did they take those works?\n- **Where** are the paintings now?\n\nUse: *They must have… They can't have… They might have been… The guard should(n't) have… The paintings could have been…*\n\nYour teacher plays a skeptical detective and asks: *What's your evidence? How do you explain the Manet?* 😉",
     ),
+    suggested("**Sample theory:** *The thieves can't have been art experts — they cut paintings out of their frames. They must have known the museum well, because they went straight to certain rooms. The guard shouldn't have opened the door. The paintings might have been passed from one criminal group to another, and they could be hidden in someone's house in Europe.*\n\n**Your questions:** *Why those works? Why hasn't anyone sold them?*"),
     tip("Push for evidence-based reasoning — every claim needs a clue. This is good practice for 9.4's formal debate. Give feedback on past modals of deduction and modal passives."),
   ]),
 

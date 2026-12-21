@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("b2-7.4", "Practical: Tactful conversations", () => [
       "Talk to your teacher.",
       "- Are people in your culture usually direct or indirect? Give an example. 🌍\n- Is it better to be honest or to be kind — or can you be both?\n- When did someone give you criticism that really helped you?",
     ),
+    suggested("**Sample answers:**\n- *Quite indirect — we say \"maybe\" when we mean \"no\".* 🌍\n- *You can be both — honest about the problem, kind in how you say it.*\n- *My first manager told me my reports were too long. It helped a lot.*"),
     tip("Point out the tools of tact: questions instead of orders (*Would you mind…?*), softeners (*a bit, a little, I think*), talking about actions, not the person, and *I'm afraid…* for bad news. English speakers (especially British) can be very indirect — discuss how that compares with Kazakh and Russian."),
   ]),
 
@@ -128,8 +130,8 @@ export default lesson("b2-7.4", "Practical: Tactful conversations", () => [
   section("Language: Saying it tactfully", [
     table("tactful-language"),
     choose(
-      "Choose the more tactful option.",
-      "1. [*I'm afraid I can't come/I won't come] to the party on Saturday.\n2. [*Would you mind closing/Close] the window?\n3. [*I'm not sure that's the best idea/That's a stupid idea].\n4. [*It might be a good idea to check/You didn't check] the numbers again.\n5. [*I was wondering if you could help/Help] me with this.\n6. [*I see where you're coming from, but/You're wrong, because] I think we need more time.\n7. [*The report was a bit late/You're always late with reports].\n8. [*I'm really sorry, I didn't realize/It's not my fault].",
+      "Choose the most tactful option.",
+      "1. [*I'm afraid I can't come/I won't come/I not coming] to the party on Saturday.\n2. [*Would you mind closing/Close/You will close] the window?\n3. [*I'm not sure that's the best idea/That's a stupid idea/Your idea is the worst].\n4. [*It might be a good idea to check/You didn't check/Your numbers are rubbish, check] the numbers again.\n5. [*I was wondering if you could help/Help/You have to help] me with this.\n6. [*I see where you're coming from, but/You're wrong, because/Nonsense,] I think we need more time.\n7. [*The report was a bit late/You're always late with reports/Your report was a disaster].\n8. [*I'm really sorry, I didn't realize/It's not my fault/Don't blame me].",
     ),
     sort("Blunt or tactful? Sort. 🧩", {
       "🔨 blunt": ["“That's wrong.”", "“Do it again.”", "“You never listen.”", "“I don't like it.”"],
@@ -178,6 +180,8 @@ export default lesson("b2-7.4", "Practical: Tactful conversations", () => [
       "Complete the tactful phrases.",
       "1. I'm [afraid] there's an issue I need to raise.\n2. I see [why] it's a problem.\n3. I'm not [sure] the deadlines were realistic.\n4. I'm a [bit] uncomfortable saying this, but…\n5. That's fair. I take your [point].\n6. How can we make sure we're on the same [page] next time?",
     ),
+    text("Talk about the listening.", "- How does Kenji start the difficult conversation?\n- Why were Aliya's projects late?\n- What did both of them do well? What should change?"),
+    suggested("**Answers:** *He praises her excellent designs first, then raises the issue calmly and explains the effect on the team. She got the brief on Monday for Wednesday, then the client changed colors and added screens — nobody moved the deadline; her message got lost in the Friday chat.*\n\n**Sample opinion:** *Both stayed calm and listened. Deadlines should move when clients change things.*"),
   ]),
 
   section("Role play: Tactful conversations", [
@@ -185,6 +189,7 @@ export default lesson("b2-7.4", "Practical: Tactful conversations", () => [
       "🎭 Role plays",
       "Choose two situations. Then swap roles.\n\n**A. 🔊 The neighbor.** Your neighbor plays loud music every night until 1 a.m. You have exams. Raise the issue politely.\n\n**B. 📊 The presentation.** Your friend asks what you thought of their presentation. Honestly, it was too long and hard to follow. Give constructive feedback.\n\n**C. 😬 The criticism.** Your boss (your teacher) says your last report had several mistakes. You think the deadline was too short. Respond calmly.\n\n**D. 🙏 The apology.** You forgot to send an important file to a colleague, and they got into trouble. Apologize properly and offer a solution.\n\n*Remember:* choose the moment · describe the action · explain the effect · ask and listen · agree on the next step.",
     ),
+    suggested("**Your lines (examples):**\n- *Neighbor: Oh, sorry, I didn't realize it was so loud. I'll turn it down after eleven.*\n- *Boss: I'm afraid there were several mistakes in your last report.*\n- *Colleague: Because of the missing file, I had to explain everything to the client.*\n\n**Sample student lines:** *Sorry to bother you, but I was wondering if you could turn the music down after eleven — I have exams. — The content was really interesting, but it might be better to make it shorter. — I see where you're coming from, but the deadline was very tight. Could we agree on more time next time? — I'm really sorry, I didn't realize. It won't happen again — I'll call the client myself.*"),
     tip("Make it realistic: in A, the neighbor gets a little defensive; in C, start quite bluntly so the student has to stay calm. Afterwards, report back what was said with reporting verbs (*You suggested… I promised… You apologized for…*) — a nice link to 7.1."),
   ]),
 
@@ -205,8 +210,8 @@ export default lesson("b2-7.4", "Practical: Tactful conversations", () => [
     [
       video("Watch: BBC Learning English — English at Work: Giving feedback.", "UKz1Fsw_e8c"),
       choose(
-        "Choose the more tactful option.",
-        "1. [*I was wondering if you could/You must] send it by Friday.\n2. [*There seems to be a small problem/You've made a mess] with the numbers.\n3. [*I take your point, but/Rubbish!] I still think we should wait.\n4. [*It might be better to/You should obviously] start earlier.\n5. [*I'm really sorry — it won't happen again/Whatever, it's not a big deal].\n6. [*Would you mind not/Stop] talking during the film?",
+        "Choose the most tactful option.",
+        "1. [*I was wondering if you could/You must/Just] send it by Friday.\n2. [*There seems to be a small problem/You've made a mess/Your numbers are garbage] with the numbers.\n3. [*I take your point, but/Rubbish!/No way,] I still think we should wait.\n4. [*It might be better to/You should obviously/Start, obviously, to] start earlier.\n5. [*I'm really sorry — it won't happen again/Whatever, it's not a big deal/Calm down, it's nothing].\n6. [*Would you mind not/Stop/Shut up and stop] talking during the film?",
       ),
       drag(
         "Complete the tactful email.",

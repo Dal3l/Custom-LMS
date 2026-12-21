@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b2-4.2", "I was going to…", () => [
       "Talk to your teacher.",
       "- Which story is the most encouraging? Why?\n- Think of a plan you had five years ago. Did it happen — or did your life go in a different direction?\n- Is it good to have a detailed plan for your life, or is it better to stay flexible? 🤸",
     ),
+    suggested("**Sample answers:**\n- *The story of the man who failed many times and then succeeded.*\n- *I was going to study law, but I ended up in IT.*\n- *Stay flexible — but have a direction.* 🤸"),
     tip("Only the Steve Jobs story is invented. Model the grammar in your reaction: *He was going to be… but…* — the student will meet it properly soon."),
   ]),
 
@@ -113,7 +115,7 @@ export default lesson("b2-4.2", "I was going to…", () => [
     table("future-in-past"),
     choose(
       "Choose.",
-      "1. I [*was going to/am going to] call you yesterday, but I forgot. 😬\n2. We were [*about to/about] leave when the phone rang.\n3. She knew she [*would/will] miss him.\n4. The train [*was due to/was due] arrive at six, but it was late.\n5. You [*were supposed to/supposed to] be here at nine!\n6. I was on the point of [*giving/give] up when I found the answer.\n7. They [*were going to/would going to] get married, but they called it off.\n8. I thought it [*would/will] rain, so I took an umbrella. ☂️",
+      "1. I [*was going to/am going to/will] call you yesterday, but I forgot. 😬\n2. We were [*about to/about/about of] leave when the phone rang.\n3. She knew she [*would/will/wills] miss him.\n4. The train [*was due to/was due/is due to] arrive at six, but it was late.\n5. You [*were supposed to/supposed to/are suppose to] be here at nine!\n6. I was on the point of [*giving/give/to give] up when I found the answer.\n7. They [*were going to/would going to/are going to] get married, but they called it off.\n8. I thought it [*would/will/wills] rain, so I took an umbrella. ☂️",
     ),
     gaps(
       "Complete with the future in the past. Use the words in brackets.",
@@ -159,6 +161,8 @@ export default lesson("b2-4.2", "I was going to…", () => [
       "Complete what they said. Listen again if you need.",
       "1. Madina: Weren't you [going] to move there in September?\n2. Dana: I was [about] to sign the contract.\n3. Dana: Two days before I was [supposed] to fly, my mum had an accident.\n4. Dana: I was on the [point] of calling off the whole Barcelona idea.\n5. Dana: I thought the publisher [would] simply give the job to someone else.\n6. Madina: It fell [through] completely.",
     ),
+    text("Talk about the listening.", "- Why didn't Dana move to Barcelona?\n- What did the publisher say? What's surprising now?\n- Has a plan of yours changed for the better?"),
+    suggested("**Answers:** *Her mum broke her hip two days before the flight. They let her work remotely and move whenever she's ready. She's not sure she wants to move anymore — her mum, friends and the mountains are here.*\n\n**Sample opinion:** *Yes — I didn't get into my first university, and I love the one I went to.*"),
   ]),
 
   section("Let's talk: The plan that changed", [
@@ -166,6 +170,7 @@ export default lesson("b2-4.2", "I was going to…", () => [
       "Your story 🔀",
       "Tell your teacher about a plan that changed — a trip, a job, a course, a move, a party. 2 minutes.\n\n- **the plan**: *I was going to… / I was supposed to… / It was due to…*\n- **what happened**: *I was about to… when… / Something came up. / It fell through.*\n- **what you did**: *I decided to… / I had second thoughts…*\n- **now**: *Looking back, I'm glad / I wish… / If it hadn't fallen through, I would never have…*\n\nThen discuss: *Plans are nothing; planning is everything* — do you agree?",
     ),
+    suggested("**Sample story:** *Last summer I was supposed to go to Turkey with friends. The flight was due to leave at 6 a.m., and I was about to leave home when my friend called — her passport had expired! The trip fell through. I had second thoughts about going alone, so I decided to stay and take a short course instead. In the end it was the best summer!*\n\n**Check:** *was going to, was supposed to, was due to, was about to, fell through*."),
     tip("The quote is attributed to Dwight D. Eisenhower (in a 1957 speech he quoted it as something he had heard in the army). Correct typical mistakes: *I was going to called* → *going to call*; *I was about leaving* → *about to leave*."),
   ]),
 
@@ -187,7 +192,7 @@ export default lesson("b2-4.2", "I was going to…", () => [
       video("Watch: BBC Learning English — How to talk about the future in the past.", "6FSnfS7-ohM"),
       choose(
         "Choose.",
-        "1. I [*was going to/will] email you, but my laptop broke.\n2. She was about [*to leave/leaving] when he arrived.\n3. They promised they [*would/will] come.\n4. The bus [*was due to/is due to] leave at 7, but it was late.\n5. We were supposed [*to meet/meeting] at noon.\n6. The match was called [*off/out] because of the storm.\n7. Our plans fell [*through/down].\n8. I had [*second/two] thoughts about the job.",
+        "1. I [*was going to/will/will be] email you, but my laptop broke.\n2. She was about [*to leave/leaving/leave] when he arrived.\n3. They promised they [*would/will/wills] come.\n4. The bus [*was due to/is due to/due] leave at 7, but it was late.\n5. We were supposed [*to meet/meeting/meet] at noon.\n6. The match was called [*off/out/in] because of the storm.\n7. Our plans fell [*through/down/in].\n8. I had [*second/two/twice] thoughts about the job.",
       ),
       gaps(
         "Rewrite with the word in brackets.",

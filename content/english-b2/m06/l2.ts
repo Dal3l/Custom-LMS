@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("b2-6.2", "I'm having it fixed", () => [
       "Talk to your teacher.",
       "- Which of these jobs could you do yourself? 😄\n- When did you last call someone to fix something? What happened?\n- Are you good with your hands, or do you prefer to pay a professional?",
     ),
+    suggested("**Sample answers:**\n- *I could paint a room — but not fix a boiler!* 😄\n- *Last month — I had my washing machine repaired. It took two weeks.*\n- *I prefer to pay a professional — it's faster.*"),
     tip("Listen for the student's natural attempts: *I repaired my car* (did they do it themselves?). That's the bridge to today's grammar: *I had my car repaired*."),
   ]),
 
@@ -119,7 +121,7 @@ export default lesson("b2-6.2", "I'm having it fixed", () => [
     table("have-done"),
     choose(
       "Choose.",
-      "1. I'm [*having my car serviced/servicing my car] tomorrow — the garage opens at 8.\n2. She [*had her hair cut/cut her hair] at a new salon. 💇\n3. We're getting [*the kitchen painted/painted the kitchen] next week.\n4. Have you ever [*had your photo taken/taken your photo] by a professional?\n5. I need to get [*my eyes tested/tested my eyes].\n6. He had [*his wallet stolen/stolen his wallet] on the bus. 😢\n7. Where do you [*have your clothes cleaned/have cleaned your clothes]?\n8. They [*are having a pool built/are building a pool by someone] in the garden.",
+      "1. I'm [*having my car serviced/servicing my car/having serviced my car] tomorrow — the garage opens at 8.\n2. She [*had her hair cut/cut her hair/had cut her hair] at a new salon. 💇\n3. We're getting [*the kitchen painted/painted the kitchen/painting the kitchen] next week.\n4. Have you ever [*had your photo taken/taken your photo/had taken your photo] by a professional?\n5. I need to get [*my eyes tested/tested my eyes/my eyes test].\n6. He had [*his wallet stolen/stolen his wallet/stole his wallet] on the bus. 😢\n7. Where do you [*have your clothes cleaned/have cleaned your clothes/have your clothes clean]?\n8. They [*are having a pool built/are building a pool by someone/are having built a pool] in the garden.",
     ),
     gaps(
       "Complete with have / get + object + 3rd form.",
@@ -190,6 +192,8 @@ export default lesson("b2-6.2", "I'm having it fixed", () => [
       "Complete the sentences from the conversation.",
       "1. On Monday I had my phone [stolen] on the bus.\n2. It's being [repaired] now.\n3. We need to have new photos [taken].\n4. I'll [have] her come to your rehearsal tomorrow.\n5. So I'm having it repaired [by] an old guy near the Green Bazaar.\n6. Our drummer also got [lost] in the airport car park.",
     ),
+    text("Talk about the listening.", "- What went wrong for Leo this week?\n- What does he still need to have done? How does Madina help?\n- What's the worst week you've ever had?"),
+    suggested("**Answers:** *He had his phone stolen on the bus, and the van broke down — it's being repaired, waiting for a part from Germany. He needs to get his hair cut and have new photos taken; Madina will have her photographer friend come to the rehearsal.*\n\n**Sample opinion:** *The week before my wedding — everything went wrong!*"),
   ]),
 
   section("Let's talk: Do it yourself or have it done?", [
@@ -197,6 +201,7 @@ export default lesson("b2-6.2", "I'm having it fixed", () => [
       "🔧 You or a professional?",
       "Talk about these jobs. Do you do them yourself, or do you have them done? Why?\n\n- 💇 cutting your hair\n- 🚗 washing / servicing the car\n- 🎨 painting a room\n- 👗 altering clothes\n- 💻 fixing a computer or phone\n- 🍰 making a birthday cake\n\nThen tell your teacher about **one bad experience** (*I once had my… stolen / damaged / canceled*) and **one time you got lost / stuck**. What happened? 😄",
     ),
+    suggested("**Sample answers:** *I have my hair cut every month. I have the car serviced once a year. I painted my room myself — it was a disaster! I have my clothes altered at a small shop. I fix my phone myself with videos. I bake birthday cakes myself.*\n\n**Sample bad experience:** *I once had my phone repaired and they broke the camera!*\n\n**Check:** *have / get something done*."),
     tip("Push for contrast: *I cut it myself / I have it cut.* Encourage storytelling in the second part — it's great practice for Part 2 of B2 First Speaking. Correct the word order gently: *I had cut my hair* → *I had my hair cut*."),
   ]),
 
@@ -218,7 +223,7 @@ export default lesson("b2-6.2", "I'm having it fixed", () => [
       video("Watch: BBC Learning English — How to use 'have something done'.", "ck-_lvYFBbY"),
       choose(
         "Choose.",
-        "1. I'm going to [*have my nails done/do my nails by someone] for the wedding. 💅\n2. We [*got our roof repaired/repaired our roof by a company] after the storm.\n3. She [*had her passport stolen/stole her passport] in Rome.\n4. I need to [*get my eyes tested/test my eyes by a doctor].\n5. They got [*married/marry] last summer.\n6. We got [*stuck/stick] in traffic for two hours.",
+        "1. I'm going to [*have my nails done/do my nails by someone/have done my nails] for the wedding. 💅\n2. We [*got our roof repaired/repaired our roof by a company/got repaired our roof] after the storm.\n3. She [*had her passport stolen/stole her passport/had stolen her passport] in Rome.\n4. I need to [*get my eyes tested/test my eyes by a doctor/get tested my eyes].\n5. They got [*married/marry/marrying] last summer.\n6. We got [*stuck/stick/sticking] in traffic for two hours.",
       ),
       gaps(
         "Complete with have / get + object + 3rd form.",

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("b2-3.1", "It came to me in a dream", () => [
       "Talk to your teacher.",
       "- Which story surprised you most? Which one is hard to believe?\n- Have you ever woken up with an idea, a melody or a solution to a problem?\n- Where and when do you have your best ideas — in the shower, on a walk, late at night? 🚿🚶🌙",
     ),
+    suggested("**Sample answers:**\n- *Paul McCartney dreaming \"Yesterday\" — it's hard to believe!*\n- *Yes — I once woke up knowing how to fix a bug in my code.*\n- *On walks — when I'm not trying to think.* 🚶"),
     tip("Don't confirm the details yet — the reading tells the stories. Note how the student says *He dreamed / He's said to have dreamed* — that's today's grammar."),
   ]),
 
@@ -120,7 +122,7 @@ export default lesson("b2-3.1", "It came to me in a dream", () => [
     table("perfect-passive-forms"),
     choose(
       "Choose the best form.",
-      "1. He seems [*to have forgotten/to forget] my birthday — he hasn't called. 😢\n2. I hate [*being interrupted/interrupting] when I'm working.\n3. She's said [*to have written/to write] the whole novel in a month.\n4. [*Having finished/Finishing] the song, they went straight to the studio.\n5. Everyone wants [*to be chosen/to choose] for the team.\n6. He denied [*having copied/to have copied] the melody.\n7. I'd like [*to have seen/to see] the Beatles live — but I was born too late!\n8. Children love [*being read/reading] to at bedtime. 📚",
+      "1. He seems [*to have forgotten/to forget/to having forgotten] my birthday — he hasn't called. 😢\n2. I hate [*being interrupted/interrupting/to be interrupt] when I'm working.\n3. She's said [*to have written/to write/to having written] the whole novel in a month.\n4. [*Having finished/Finishing/Have finished] the song, they went straight to the studio.\n5. Everyone wants [*to be chosen/to choose/being choose] for the team.\n6. He denied [*having copied/to have copied/to copy] the melody.\n7. I'd like [*to have seen/to see/having seen] the Beatles live — but I was born too late!\n8. Children love [*being read/reading/to being read] to at bedtime. 📚",
     ),
     gaps(
       "Rewrite with the word in brackets. Use a perfect or passive form.",
@@ -131,8 +133,8 @@ export default lesson("b2-3.1", "It came to me in a dream", () => [
   section("Grammar: I heard him play / playing", [
     table("perception-verbs"),
     choose(
-      "Choose: the whole action (infinitive) or part of it (-ing)?",
-      "1. I heard someone [*playing/play] the piano as I walked past — it was beautiful. (I heard part of it)\n2. We watched the band [*play/playing] their whole set from the first row. 🎸 (the whole thing)\n3. I saw him [*drop/dropping] the glass — it smashed on the floor. (a short complete action)\n4. Can you smell something [*burning/burn]? 🔥\n5. I felt the ground [*shake/shaking] for a second.\n6. She noticed a man [*standing/stand] outside the window for a long time.",
+      "Choose the right form. Tip: the whole action — infinitive, part of it — -ing.",
+      "1. I heard someone [*playing/play/played] the piano as I walked past — it was beautiful. (I heard part of it)\n2. We watched the band [*play/playing/played] their whole set from the first row. 🎸 (the whole thing)\n3. I saw him [*drop/dropping/dropped] the glass — it smashed on the floor. (a short complete action)\n4. Can you smell something [*burning/burn/burned]? 🔥\n5. I felt the ground [*shake/shaking/shook] for a second.\n6. She noticed a man [*standing/stand/stood] outside the window for a long time.",
     ),
     drag(
       "Complete Leo's message.",
@@ -174,6 +176,8 @@ export default lesson("b2-3.1", "It came to me in a dream", () => [
       "Complete what they said. Listen again if you need.",
       "1. Leo: He's said to have [woken] up in the middle of the night.\n2. Leo: I was so afraid of [forgetting] it.\n3. Leo: I hate [being] told that musicians just wait for inspiration.\n4. Madina: I saw her [shaping] it into a spiral.\n5. Leo: I came [up] with a riff that I'd never have written otherwise.\n6. Zarina: Is there an idea you regret not having [written] down?",
     ),
+    text("Talk about the listening.", "- How did \"Satisfaction\" begin, according to the story?\n- Where do Leo's and Madina's ideas come from?\n- Where do your best ideas come from?"),
+    suggested("**Answers:** *Keith Richards is said to have woken up, recorded the riff and gone back to sleep — then forty minutes of snoring! Leo: mostly from playing every day (one line from a 4 a.m. recording became their best song). Madina: not at her desk, but when she's doing something else.*\n\n**Sample opinion:** *In the shower or on long walks.*"),
   ]),
 
   section("Let's talk: My creative process", [
@@ -181,6 +185,7 @@ export default lesson("b2-3.1", "It came to me in a dream", () => [
       "How do you get ideas? 💡",
       "Talk to your teacher for 2–3 minutes. Then ask the same questions back.\n\n- Where and when do you have your best ideas? Give an example.\n- What do you do when you're stuck? *I hate being… / I love being…*\n- Tell me about an idea you regret not having followed.\n- Someone you know who is said to be very creative — what makes them special?\n\nFinally: **is creativity a talent, or a habit?** 🤔 (Keep your answer — it's the topic of our first debate in lesson 3.3!)",
     ),
+    suggested("**Sample answers:**\n- *My best ideas come in the shower or on long walks.*\n- *When I'm stuck, I hate being interrupted — I go for a run.*\n- *I regret not having started a blog about food years ago — now everyone has one.*\n- *My cousin is said to be very creative — she makes her own clothes and never follows trends.*\n\n**Check:** perfect and passive infinitives / gerunds: *being interrupted, not having started, is said to be*."),
     tip("Note the student's answer to the last question — use it to choose sides fairly in the debate in 3.3. Correct forms like *I hate to be told* → *I hate being told*."),
   ]),
 
@@ -202,7 +207,7 @@ export default lesson("b2-3.1", "It came to me in a dream", () => [
       video("Watch: Perfect infinitive and perfect gerund (MrSkypelessons).", "UOWpiSJgLTk"),
       choose(
         "Choose.",
-        "1. She claims [*to have met/to meet] Keith Richards in 1999.\n2. I can't stand [*being kept/keeping] waiting.\n3. [*Having seen/Seeing] the film twice, I knew the ending.\n4. He hopes [*to be invited/to invite] to the festival.\n5. I saw the cat [*jump/jumped] onto the table.\n6. They admitted [*having lost/to have lost] the tickets.\n7. He seems [*to have been/to be] ill last week.\n8. I love [*being surprised/surprising] on my birthday. 🎁",
+        "1. She claims [*to have met/to meet/having met] Keith Richards in 1999.\n2. I can't stand [*being kept/keeping/to be keep] waiting.\n3. [*Having seen/Seeing/Have seen] the film twice, I knew the ending.\n4. He hopes [*to be invited/to invite/being invite] to the festival.\n5. I saw the cat [*jump/jumped/jumps] onto the table.\n6. They admitted [*having lost/to have lost/to lose] the tickets.\n7. He seems [*to have been/to be/having been] ill last week.\n8. I love [*being surprised/surprising/to be surprise] on my birthday. 🎁",
       ),
       gaps(
         "Complete with a perfect or passive form of the verb in brackets.",

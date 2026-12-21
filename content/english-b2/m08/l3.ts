@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("b2-8.3", "The placebo effect", () => [
       "Talk to your teacher.",
       "- Have you ever felt better after taking a medicine — and then found out it couldn't have worked? 🤔\n- What remedies does your family use for a cold? Do they work?\n- Do you trust traditional or herbal remedies? Why (not)?",
     ),
+    suggested("**Sample answers:**\n- *Yes — vitamin C for a cold; later I read it doesn't really work.* 🤔\n- *Hot tea with honey and raspberry jam — it makes me feel better at least.*\n- *Some of them — but for serious illnesses I trust doctors.*"),
     tip("Don't explain the answers yet — the reading does. Collect the student's family remedies (honey, hot tea, mustard plasters…) — useful for the debate."),
   ]),
 
@@ -119,6 +121,7 @@ export default lesson("b2-8.3", "The placebo effect", () => [
       "After the video: talk about it.",
       "- What new information did the video add to the reading?\n- If placebos can help, should doctors ever give them to patients? Is it honest? 🤔\n- Which side of the debate does the video help more?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Placebos can work even when people know they're placebos; bigger or more expensive pills work better.*\n- *Maybe for minor problems — but it's not completely honest.* 🤔\n- *Probably the Opposition — it explains why people feel better after alternative medicine.*"),
     tip("Ask the student to note one fact from the video as evidence for the debate. Practice the review grammar: *If doctors were allowed to give placebos, … / Unless patients know, …*"),
   ]),
 
@@ -144,8 +147,10 @@ export default lesson("b2-8.3", "The placebo effect", () => [
     ]),
     choose(
       "Review: module 8 grammar. Choose.",
-      "1. If she [*hadn't mentioned/didn't mention] it, I wouldn't have known.\n2. If he'd come a week earlier, he [*wouldn't have needed/wouldn't need] an operation.\n3. I wish I [*had/would have] more time with each patient.\n4. It's mostly harmless, [*as long as/unless] people keep their common sense.\n5. [*Supposing/Unless] I broke my leg — I wouldn't put chamomile on it!\n6. Tell your doctor everything, [*otherwise/in case] the medicines may not work properly.",
+      "1. If she [*hadn't mentioned/didn't mention/wouldn't mention] it, I wouldn't have known.\n2. If he'd come a week earlier, he [*wouldn't have needed/wouldn't need/won't need] an operation.\n3. I wish I [*had/would have/will have] more time with each patient.\n4. It's mostly harmless, [*as long as/unless/as long] people keep their common sense.\n5. [*Supposing/Unless/Suppose that if] I broke my leg — I wouldn't put chamomile on it!\n6. Tell your doctor everything, [*otherwise/in case/unless that] the medicines may not work properly.",
     ),
+    text("Talk about the listening.", "- What does Saule use instead of tablets?\n- What are the doctor's two problems with alternative medicine?\n- Do you agree with Dr. Omarov's rule?"),
+    suggested("**Answers:** *Honey, ginger and hot drinks; acupuncture for her knee. \"Natural\" doesn't always mean safe — some herbs interact with medicines (a supplement stopped a patient's heart medicine working); and some people use alternative treatments instead of real treatment.*\n\n**Sample opinion:** *Yes — tell your doctor everything you take.*"),
   ]),
 
   section("Debate: getting ready", [
@@ -177,6 +182,7 @@ export default lesson("b2-8.3", "The placebo effect", () => [
       "⚖️ This house believes that alternative medicine does more harm than good",
       "**1. Motion and sides** (1 min): toss a coin — Proposition (for) or Opposition (against).\n\n**2. Preparation** (5–7 min): find **2–3 arguments** with PEEL. Use evidence from the reading, the video and the radio discussion. Think: what will the other side say?\n\n**3. Opening speeches** (2 min each).\n\n**4. Rebuttal prep** (1 min) → **Rebuttals** (1.5 min each): *My opponent claims that…, but… That may be true; however…*\n\n**5. Questions** (2–3 min, answers up to 20 seconds).\n\n**6. Closing speeches** (1 min each, no new arguments).\n\n**7. Verdict** (3 min): scores 1–5 for arguments · evidence · rebuttal · language · delivery.\n\n💡 Use module 8 grammar: *If people hadn't trusted…, they wouldn't… · As long as patients tell their doctor… · Unless there is evidence…*",
     ),
+    suggested("**Proposition (\"does more harm than good\") — sample:** *Point: people may stop real treatment. Example: patients who use only herbs for serious illnesses. Link: so it can be dangerous.*\n\n**Opposition — sample:** *Point: many remedies are harmless and help people relax. Evidence: the placebo effect is real. Link: as long as people also see a doctor, it does more good than harm.*\n\n**Your role:** take the other side; challenge the evidence."),
     tip("Feedback order: 1) the strongest argument, 2) the best use of evidence, 3) one rebuttal that worked, 4) two language points. Compare with 5.3: is the student more confident with timing and rebuttals? Next: the full formal debate in 9.4."),
   ]),
 

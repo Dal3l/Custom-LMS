@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -173,12 +174,14 @@ export default lesson("b2-8.4", "Revision 7–8", () => [
       "Complete the sentences from the interview.",
       "1. Missing a single day didn't [ruin] the process.\n2. What matters is getting back on [track] the next day.\n3. “I'll get fit” isn't a plan; it's a [wish].\n4. The situation becomes the [trigger].\n5. They design their lives so that they don't need [willpower].\n6. If I'd started ten years ago, I'd probably [be] a much nicer person in the mornings.",
     ),
+    text("Talk about the listening.", "- How long does it really take to form a habit?\n- Why is missing one day not a disaster?\n- What's an if–then plan? Make one for yourself."),
+    suggested("**Answers:** *On average 66 days, but from 18 days to more than eight months. Missing one day didn't ruin the process — what matters is getting back on track. \"If it's 7 a.m. on Monday, then I'll walk for twenty minutes.\"*\n\n**Sample plan:** *If I finish dinner, then I'll read ten pages in English.*"),
   ]),
 
   section("Grammar check", [
     choose(
       "Choose the right answer.",
-      "1. She denied [*breaking/to break] the vase.\n2. He promised [*to call/calling] me every day.\n3. My doctor says I [*need/needed] more sleep. (still true)\n4. They asked me where I [*lived/did I live].\n5. If I had studied harder, I [*would be/would have been] a doctor now.\n6. I wish my neighbor [*would stop/stopped] drilling at 7 a.m.!\n7. You won't recover [*unless/as long as] you rest.\n8. Take some water [*in case/if] you get thirsty on the way.",
+      "1. She denied [*breaking/to break/break] the vase.\n2. He promised [*to call/calling/call] me every day.\n3. My doctor says I [*need/needed/needing] more sleep. (still true)\n4. They asked me where I [*lived/did I live/do I live].\n5. If I had studied harder, I [*would be/would have been/will be] a doctor now.\n6. I wish my neighbor [*would stop/stopped/will stop] drilling at 7 a.m.!\n7. You won't recover [*unless/as long as/as long] you rest.\n8. Take some water [*in case/if/in case of] you get thirsty on the way.",
     ),
     drag(
       "Complete the story.",
@@ -209,6 +212,7 @@ export default lesson("b2-8.4", "Revision 7–8", () => [
       "Talk for one minute 🗣️",
       "In B2 First Speaking Part 2, you compare two photos for about a minute and answer a question. Imagine these two photos:\n\n**Photo A:** 🏃‍♀️ A group of people running together in a park early in the morning.\n\n**Photo B:** 🧘 A woman sitting alone at home, doing yoga with an online video.\n\n**Question:** *Why might these people have chosen to exercise in these ways? Which is better for staying motivated?*\n\nUseful: *In the first picture… whereas in the second… Both pictures show… I'd say that… The people in A might… because…*",
     ),
+    suggested("**Sample answer:** *Both photos show people exercising, but in very different ways. In the first photo, a group is running together in a park — they seem to be motivating each other and enjoying the fresh air. In the second, a woman is doing yoga alone at home with a video — it looks more relaxed and flexible. I think the people in the park might have chosen to exercise this way to meet others, whereas the woman probably doesn't have much free time.*\n\n**Tip:** compare (*whereas, both, while*), speculate (*might, seem to*), answer the question."),
     tip("Time it: one minute exactly. Don't describe everything — compare and speculate (*They might be…, It looks as if…*). Then ask the follow-up question: *Which would you prefer, and why?* (about 30 seconds)."),
   ]),
 
@@ -247,7 +251,7 @@ export default lesson("b2-8.4", "Revision 7–8", () => [
     [
       choose(
         "Choose.",
-        "1. He admitted [*cheating/to cheat] in the game.\n2. She reminded me [*to buy/buying] milk.\n3. If we [*hadn't missed/didn't miss] the train, we'd be at home now.\n4. I wish I [*had learned/learned] to swim as a child.\n5. You can borrow it [*provided/unless] you're careful.\n6. Write it down [*in case/if] you forget.",
+        "1. He admitted [*cheating/to cheat/cheat] in the game.\n2. She reminded me [*to buy/buying/buy] milk.\n3. If we [*hadn't missed/didn't miss/wouldn't miss] the train, we'd be at home now.\n4. I wish I [*had learned/learned/will learn] to swim as a child.\n5. You can borrow it [*provided/unless/provide] you're careful.\n6. Write it down [*in case/if/in case of] you forget.",
       ),
       gaps(
         "Word formation.",

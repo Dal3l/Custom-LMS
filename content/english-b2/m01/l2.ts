@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -44,6 +45,7 @@ export default lesson("b2-1.2", "I do care!", () => [
       "Talk to your teacher.",
       "- Which habit annoys you most? Who does it — be careful with names! 😄\n- Be honest: which of these habits do *you* sometimes have?\n- What makes someone a really good person to talk to?",
     ),
+    suggested("**Sample answers:**\n- *People who look at their phones while you're talking!* 😄\n- *I sometimes interrupt — I get excited.*\n- *Someone who listens, asks follow-up questions and remembers what you said.*"),
     tip("The order task has no single correct answer — the checking shows one possible order. Use it to start the discussion: *Why did you put it first?*"),
   ]),
 
@@ -56,7 +58,7 @@ export default lesson("b2-1.2", "I do care!", () => [
     table("auxiliaries"),
     choose(
       "Choose the best reply.",
-      "1. A: You never listen to me! B: I [*do/am] listen! I just didn't hear you.\n2. A: I've never been to a rock concert. B: [*Haven't you?/Don't you?] We must go together! 🎸\n3. A: I'm exhausted. B: So [*am/do] I. Let's go home.\n4. A: I can't swim. B: Neither [*can/do] I.\n5. A: Madina didn't come to the party. B: [*Didn't she?/Wasn't she?] Why not?\n6. A: You don't like cats, do you? B: I [*do, actually/don't, actually]! I've got two.\n7. A: Kenji has got a new job. B: [*Has he?/Is he?] Where?\n8. A: I didn't enjoy the film. B: Neither [*did/didn't] I.",
+      "1. A: You never listen to me! B: I [*do/am/does] listen! I just didn't hear you.\n2. A: I've never been to a rock concert. B: [*Haven't you?/Don't you?/Aren't you?] We must go together! 🎸\n3. A: I'm exhausted. B: So [*am/do/have] I. Let's go home.\n4. A: I can't swim. B: Neither [*can/do/am] I.\n5. A: Madina didn't come to the party. B: [*Didn't she?/Wasn't she?/Doesn't she?] Why not?\n6. A: You don't like cats, do you? B: I [*do, actually/don't, actually/am, actually]! I've got two.\n7. A: Kenji has got a new job. B: [*Has he?/Is he?/Does he?] Where?\n8. A: I didn't enjoy the film. B: Neither [*did/didn't/was] I.",
     ),
     drag(
       "Complete with auxiliaries.",
@@ -167,6 +169,8 @@ export default lesson("b2-1.2", "I do care!", () => [
       "Complete what they said. Listen again if you need.",
       "1. Madina: [Do] you? Then it'll be easy!\n2. Saule: I [do] love our family celebrations.\n3. Saule: [Did] I? Oh, yes.\n4. Saule: He was a real people [person].\n5. Madina: It's quite accurate, [isn't] it?\n6. Saule: So [am] I, apparently.",
     ),
+    text("Talk about the listening.", "- How does Saule answer the questions? What does the quiz show about her?\n- How was her husband different?\n- Are you an introvert, an extrovert or an ambivert? Give examples."),
+    suggested("**Answers:** *She loves family celebrations but needs rest after them; she sat in the corner first at the wedding, then talked to the musicians; she's a good listener; she thinks about problems alone first — so she's probably an ambivert. Her husband had to talk about everything straight away.*\n\n**Sample opinion:** *An ambivert — I love parties, but I need quiet evenings too.*"),
   ]),
 
   section("Let's talk: React!", [
@@ -174,6 +178,7 @@ export default lesson("b2-1.2", "I do care!", () => [
       "The reaction game 🎭",
       "Your teacher makes surprising statements about themselves (true or invented). React quickly and naturally — then ask a follow-up question:\n\n- *I've met a famous rock star.* → **Have you? Who?**\n- *I don't drink coffee.* → **Don't you? Neither do I! / I do — three cups a day!**\n- *I can't stand musicals.* → **Can't you? I love them!**\n\nThen swap: you make five statements. Finally, discuss:\n- Are you an introvert, an extrovert or an ambivert? Give examples.\n- Which idiom from today describes you — and someone in your family?",
     ),
+    suggested("**Your statements (examples):** *I've met a famous rock star. I don't drink coffee. I can't stand musicals. I was on TV once. I've never been to the sea. I'll be in Paris next week.*\n\n**Sample reactions:** *Have you? Who? — Don't you? Neither do I! — Can't you? I love them! — Were you? What for? — Haven't you? Really? — Will you? Lucky you!*\n\n**Check:** short questions with the right auxiliary and a follow-up question."),
     tip("Keep the pace fast. Correct auxiliaries (*Do you? → Have you?*) and intonation. In a group: students play in pairs, then report the most surprising fact they heard."),
   ]),
 
@@ -197,9 +202,10 @@ export default lesson("b2-1.2", "I do care!", () => [
         "After the video: think and answer in the next lesson.",
         "- What does Susan Cain say about schools and group work?\n- Do you agree that the world is designed for extroverts? Give an example from your life.",
       ),
+      suggested("**Help (answers depend on the video):**\n- *She says schools are designed for group work and talking, which is hard for introverts.*\n- *Yes — open-plan offices and constant meetings are designed for extroverts. / Not really — online work gives introverts more space.*"),
       choose(
         "Choose.",
-        "1. A: I don't like horror films. B: Neither [*do/am] I.\n2. A: Kenji was late again. B: [*Was he?/Did he?] That's not like him.\n3. A: You can't cook! B: I [*can/do] cook — I just don't want to!\n4. A: I'll be there at six. B: So [*will/am] I.\n5. It's a lovely day, [*isn't it/is it]?\n6. You haven't seen my keys, [*have you/haven't you]?\n7. A: I've been to Japan twice. B: [*Have you?/Did you?] Lucky you!\n8. A: She doesn't eat meat. B: [*Doesn't she?/Isn't she?] I didn't know.",
+        "1. A: I don't like horror films. B: Neither [*do/am/have] I.\n2. A: Kenji was late again. B: [*Was he?/Did he?/Has he?] That's not like him.\n3. A: You can't cook! B: I [*can/do/am] cook — I just don't want to!\n4. A: I'll be there at six. B: So [*will/am/do] I.\n5. It's a lovely day, [*isn't it/is it/doesn't it]?\n6. You haven't seen my keys, [*have you/haven't you/do you]?\n7. A: I've been to Japan twice. B: [*Have you?/Did you?/Are you?] Lucky you!\n8. A: She doesn't eat meat. B: [*Doesn't she?/Isn't she?/Hasn't she?] I didn't know.",
       ),
     ],
     "Homework: Video and grammar",

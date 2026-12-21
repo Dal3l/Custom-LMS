@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b2-1.4", "Practical: Making a good impression", () => [
       "Talk to your teacher.",
       "- Have you ever had an interview — for a job, a university, a visa? How did it go?\n- Which of these questions would be the hardest for you? Why?\n- Is it OK to “sell yourself” in an interview, or does it feel like lying?",
     ),
+    suggested("**Sample answers:**\n- *Yes, a visa interview. It was short but stressful.*\n- *\"What's your biggest weakness?\" — it's hard to be honest without sounding bad.*\n- *It's OK — it's not lying if you give real examples.*"),
     tip("If the student hasn't had a job interview, use any interview: school, university, a scholarship, a sports team. The same language works everywhere."),
   ]),
 
@@ -133,8 +135,8 @@ export default lesson("b2-1.4", "Practical: Making a good impression", () => [
       ],
     }),
     choose(
-      "Choose the better phrase for an interview.",
-      "1. [*I'd say/I'm sure] my biggest strength is problem-solving.\n2. That's a good question. [*Let me think for a second./I don't know.]\n3. [*I was wondering/I want to know] what a typical day looks like.\n4. I [*tend to/always] work best in a team.\n5. [*To some extent/Totally], yes — but I'm still learning.\n6. Could you [*tell me a bit more about/explain me] the team?\n7. I left my last job [*because I wanted a new challenge/because my boss was terrible].\n8. [*Sorry, could you repeat the question?/What?]",
+      "Choose the best phrase for an interview.",
+      "1. [*I'd say/I'm sure/I'd saying] my biggest strength is problem-solving.\n2. That's a good question. [*Let me think for a second./I don't know./Next question.]\n3. [*I was wondering/I want to know/Tell me] what a typical day looks like.\n4. I [*tend to/always/tend] work best in a team.\n5. [*To some extent/Totally/On some extent], yes — but I'm still learning.\n6. Could you [*tell me a bit more about/explain me/say me about] the team?\n7. I left my last job [*because I wanted a new challenge/because my boss was terrible/because I'm lazy and bored].\n8. [*Sorry, could you repeat the question?/What?/Say again louder!]",
     ),
     order("Make polite questions for the end of an interview.", [
       "Could you tell me what a typical day looks like?",
@@ -171,6 +173,8 @@ export default lesson("b2-1.4", "Practical: Making a good impression", () => [
       "Complete Aliya's phrases.",
       "1. I have to [admit] I went to the wrong floor first.\n2. It looked beautiful, I'd [say].\n3. That's a good question — let me [think] for a second.\n4. I [tend] to spend too long on the first version.\n5. I'm fairly [confident] I'd enjoy it.\n6. I was [wondering] what a typical day looks like.",
     ),
+    text("Talk about the listening.", "- How does Aliya describe herself?\n- What example of user feedback does she give? What did she learn?\n- Which of Aliya's answers was the strongest? Why?"),
+    suggested("**Answers:** *A designer at a small agency (websites for local businesses), studied graphic design, did a UX course — wants to focus on product design. Patients couldn't find the booking button (too small and light), so they made it bigger and changed the color — bookings went up. A design is finished when people can use it.*\n\n**Sample opinion:** *The example — she showed, not just told.*"),
   ]),
 
   section("Role play: The interview", [
@@ -178,6 +182,7 @@ export default lesson("b2-1.4", "Practical: Making a good impression", () => [
       "Your interview 🎤",
       "Choose a real or dream job (or a university place, a scholarship, a volunteer role).\n\n**Prepare (5 minutes):**\n- *Tell me about yourself* — 2 minutes: present → past → future\n- one strength with an **example** (*show, don't tell*)\n- one real weakness and what you're doing about it\n- three questions for the interviewer\n\n**Interview (8–10 minutes):** your teacher is the interviewer and asks at least one unexpected question! Then swap roles.\n\n**Feedback:** use the checklist below. ✅",
     ),
+    suggested("**Your questions (the interviewer):** *Tell me about yourself. What would you say is your greatest strength? Can you give me an example? What's your biggest weakness? Why did you leave your last job? Where do you see yourself in five years? Do you have any questions for us?*\n\n**Sample student answers:** *I'd say my biggest strength is problem-solving — for example, last year I reorganized our team's schedule and we finished the project two weeks early. I tend to take on too much, so I've started using a planner. I was wondering what a typical day looks like here.*\n\n**Feedback:** *show, don't tell*, structure (present → past → future), polite phrases."),
     drag(
       "Interview checklist: complete.",
       "1. I [listened] to the actual question.\n2. My answer to “Tell me about yourself” was about two [minutes].\n3. I gave an [example] for my strength.\n4. My weakness was real, and I said what I'm [doing] about it.\n5. When I needed time, I said: “Let me [think] for a second.”\n6. I asked at least two [questions] at the end.",
@@ -203,7 +208,7 @@ export default lesson("b2-1.4", "Practical: Making a good impression", () => [
     [
       choose(
         "Choose.",
-        "1. [*I'd say/I say] I'm quite good at organizing events.\n2. Could you tell me how many people [*work/do work] in the team?\n3. I [*tend/am tending] to get nervous before presentations.\n4. [*To some extent/In some extent], I agree.\n5. People often [*tell/say] me I'm a good listener.\n6. I was wondering [*whether/that] I could ask a question.",
+        "1. [*I'd say/I say/I saying] I'm quite good at organizing events.\n2. Could you tell me how many people [*work/do work/are working do] in the team?\n3. I [*tend/am tending/tends] to get nervous before presentations.\n4. [*To some extent/In some extent/At some extent], I agree.\n5. People often [*tell/say/speak] me I'm a good listener.\n6. I was wondering [*whether/that/what] I could ask a question.",
       ),
       match("Match the beginnings and endings.", [
         ["I'm fairly confident", "I could learn it quickly."],

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b2-12.2", "Writing that works", () => [
       "Talk to your teacher.",
       "- Which kind of text do you find easiest to write? Which is hardest? Why?\n- Do you plan before you write, or just start? 😅\n- Which text from this course are you most proud of?",
     ),
+    suggested("**Sample answers:**\n- *Emails are easiest; essays are hardest — they need a clear structure.*\n- *I usually just start — and then I regret it!* 😅\n- *My review of a film — I liked the language I used.*"),
     tip("Look back at the student's course projects (articles, essays, a review, a report, a formal email). Today's checklist will help them improve one of them for homework."),
   ]),
 
@@ -129,8 +131,8 @@ export default lesson("b2-12.2", "Writing that works", () => [
       "lines",
     ),
     choose(
-      "Make it better. Choose the more B2 option.",
-      "1. [*Furthermore,/Also] it gives students experience.\n2. [*Although many people disagree,/Many people disagree but] I think it's useful.\n3. It was [*a fascinating/a very interesting] experience.\n4. [*Not only is it cheap, but it is also fast./It is cheap and it is fast.]\n5. [*What I find most important is/The important thing for me it is] safety.\n6. [*Having lived abroad,/I lived abroad and] I understand the challenges.",
+      "Make it better. Choose the best B2 option.",
+      "1. [*Furthermore,/Also/Plus also,] it gives students experience.\n2. [*Although many people disagree,/Many people disagree but/Despite many people disagree,] I think it's useful.\n3. It was [*a fascinating/a very interesting/a very fascinating] experience.\n4. [*Not only is it cheap, but it is also fast./It is cheap and it is fast./Not only it is cheap, but also fast it is.]\n5. [*What I find most important is/The important thing for me it is/That I find most important it is] safety.\n6. [*Having lived abroad,/I lived abroad and/Having live abroad,] I understand the challenges.",
     ),
     drag(
       "Improve the paragraph. Complete it with B2 language.",
@@ -164,6 +166,8 @@ export default lesson("b2-12.2", "Writing that works", () => [
       "Complete Laura's advice.",
       "1. Did you answer the question and include everything the [task] asked for?\n2. Is the [register] right?\n3. Organisation: paragraphs, [linkers], a logical structure.\n4. If you don't add your own idea, you lose marks for [Content].\n5. They want to see a [range] of language used naturally.\n6. Always leave five minutes at the end to [proofread].",
     ),
+    text("Talk about the listening.", "- How long is the writing paper? What are the two tasks?\n- What are the four criteria?\n- What's the most common mistake? Which criterion is hardest for you?"),
+    suggested("**Answers:** *1 hour 20 minutes; an essay (with your own third idea) and one of: an article, an email/letter, a report or a review — 140–190 words each. Content, Communicative Achievement, Organisation, Language. Not answering the question.*\n\n**Sample opinion:** *Language — I make tense mistakes.*"),
   ]),
 
   section("Workshop: Make it better", [
@@ -185,6 +189,7 @@ export default lesson("b2-12.2", "Writing that works", () => [
       "✍️ Improve a text",
       "Take one of your course texts (for example, your essay from 8.3 or 10.3, or your review from 6.4). With your teacher:\n\n1. Check it against the four criteria: Content, Communicative Achievement, Organisation, Language.\n2. Find **two** places where a linker would help.\n3. Find **one** sentence you can make more B2 (a cleft sentence, an inversion, a participle clause).\n4. Find **one** vague sentence and add a specific example.\n5. Rewrite the conclusion so that it clearly answers the question.",
     ),
+    suggested("**Example improvements:**\n- *Linker: \"Also, it's cheap.\" → \"Furthermore, it is affordable.\"*\n- *More B2: \"I like the city because it's green.\" → \"What I love most about the city is its green spaces.\"*\n- *Inversion: \"It's cheap and fast.\" → \"Not only is it cheap, but it is also fast.\"*\n\n**Your role:** check content, communicative achievement, organisation and language."),
     tip("Use the Board or a shared document to edit together. Focus on 2–3 changes, not a total rewrite — the aim is for the student to see the difference. Give a mark out of 5 for each criterion before and after."),
   ]),
 

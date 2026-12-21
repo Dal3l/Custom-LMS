@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -46,6 +47,7 @@ export default lesson("b2-5.2", "You're supposed to…", () => [
       "Talk to your teacher.",
       "- What's the best perk you've ever had (at work, school or university)?\n- What's the strangest rule you've ever had to follow?\n- Would you prefer a higher salary or a four-day week? Why? 🤔",
     ),
+    suggested("**Sample answers:**\n- *Free lunches at my first job!*\n- *We weren't allowed to drink coffee at our desks.*\n- *A four-day week — time is more valuable than money.* 🤔"),
     tip("Accept other answers in the sort if the student explains (a uniform might be a perk if it's free and stylish!). Note the student's mistakes with *must / have to* — today's grammar builds on them."),
   ]),
 
@@ -130,7 +132,7 @@ export default lesson("b2-5.2", "You're supposed to…", () => [
     table("obligation"),
     choose(
       "Choose.",
-      "1. We're [*supposed to/allowed] start at nine, but the boss never comes before ten. 😄\n2. Are we [*allowed to/supposed] use our phones in the exam?\n3. By law, employers are [*obliged to/allowed to] give workers a break.\n4. The bus didn't come, so we had no choice but [*to walk/walking].\n5. You [*weren't supposed to/weren't allowed] tell anyone! It was a secret!\n6. Visitors are [*required to/supposed] show their passports.\n7. In my first job, I [*wasn't allowed to/wasn't let to] leave before six.\n8. You're [*not supposed to/not obliged] eat at your desk, but everyone does.",
+      "1. We're [*supposed to/allowed/suppose to] start at nine, but the boss never comes before ten. 😄\n2. Are we [*allowed to/supposed/allow to] use our phones in the exam?\n3. By law, employers are [*obliged to/allowed to/oblige] give workers a break.\n4. The bus didn't come, so we had no choice but [*to walk/walking/walk].\n5. You [*weren't supposed to/weren't allowed/weren't suppose to] tell anyone! It was a secret!\n6. Visitors are [*required to/supposed/require] show their passports.\n7. In my first job, I [*wasn't allowed to/wasn't let to/wasn't allow] leave before six.\n8. You're [*not supposed to/not obliged/not suppose to] eat at your desk, but everyone does.",
     ),
     gaps(
       "Complete with the right form: be supposed to, be allowed to, be obliged to, have no choice but to.",
@@ -141,7 +143,7 @@ export default lesson("b2-5.2", "You're supposed to…", () => [
   section("Grammar: make, let and be made to", [
     choose(
       "Choose.",
-      "1. My first boss made me [*redo/to redo] the report three times.\n2. Our manager lets us [*work/to work] from home on Fridays.\n3. I was made [*to wait/wait] for two hours at the office.\n4. They don't let [*us leave/us to leave] early.\n5. The teacher made the whole class [*stay/to stay] after school.\n6. We were [*allowed to/let to] choose our day off.",
+      "1. My first boss made me [*redo/to redo/redoing] the report three times.\n2. Our manager lets us [*work/to work/working] from home on Fridays.\n3. I was made [*to wait/wait/waiting] for two hours at the office.\n4. They don't let [*us leave/us to leave/us leaving] early.\n5. The teacher made the whole class [*stay/to stay/staying] after school.\n6. We were [*allowed to/let to/allow to] choose our day off.",
     ),
     gaps(
       "Rewrite the sentences. Use the word in capitals.",
@@ -187,6 +189,8 @@ export default lesson("b2-5.2", "You're supposed to…", () => [
       "Complete the sentences from the podcast.",
       "1. We're [allowed] to work from home three days a week.\n2. The calendar simply doesn't [let] you.\n3. Teachers are [supposed] to arrive by a quarter to eight.\n4. The director [made] me rewrite all my reports.\n5. We had no choice [but] to open two hours late.\n6. Everyone is [required] to wear a hairnet.",
     ),
+    text("Talk about the listening.", "- What's special about the rules at Kenji's company?\n- What rules is Laura supposed to follow? Which one does she break?\n- Whose workplace would you prefer? Which rule would you introduce at your work or school?"),
+    suggested("**Answers:** *Flexible hours (8–11), no dress code, three days a week from home — and no meetings after 2 p.m. Laura must arrive by 7:45, stay until the last lesson, not use her phone in front of students, and send monthly reports — which really go every six weeks.*\n\n**Sample opinion:** *Kenji's — I'd love \"no meetings after two\"!*"),
   ]),
 
   section("Let's talk: Your dream company", [
@@ -194,6 +198,7 @@ export default lesson("b2-5.2", "You're supposed to…", () => [
       "Design a company 🏢",
       "You're starting a company together (a café, an app, a language school — you choose). Agree on **6 rules**:\n\n- 2 rules about **time** (hours, days, holidays)\n- 2 rules about **behavior** (phones, meetings, dress code)\n- 2 **perks** for employees\n\nUse: *Employees are (not) allowed to… · Everyone is supposed to… · We'll let people… · Nobody will be made to… · Managers are obliged to…*\n\nThen compare with Kenji's, Laura's and Asel's workplaces: whose rules are closest to yours?",
     ),
+    suggested("**Sample rules (a café):** *Employees are allowed to choose their shifts. Everyone is supposed to finish by 10 p.m. Nobody is allowed to use their phone at the counter. Staff don't have to wear a uniform, just an apron. Perks: free coffee and a paid day off on your birthday.*\n\n**Your role:** disagree with one rule and negotiate: *What if we let them…?*"),
     tip("Disagree with at least one of the student's rules to make them defend it (*But what if a customer calls on Friday?*). Typical mistakes: *allow to somebody*, *make somebody to do*, *we are let*."),
   ]),
 
@@ -214,7 +219,7 @@ export default lesson("b2-5.2", "You're supposed to…", () => [
     [
       choose(
         "Choose.",
-        "1. Passengers are [*required/let] to wear seat belts.\n2. My parents never let me [*stay/to stay] up late.\n3. We [*weren't allowed/weren't let] to talk during the test.\n4. The road was closed, so we had no choice but [*to turn/turning] back.\n5. You're [*supposed to/allowed] reply within 24 hours, but nobody does.\n6. He was made [*to apologize/apologize] to the customer.",
+        "1. Passengers are [*required/let/require] to wear seat belts.\n2. My parents never let me [*stay/to stay/staying] up late.\n3. We [*weren't allowed/weren't let/didn't allow] to talk during the test.\n4. The road was closed, so we had no choice but [*to turn/turning/turn] back.\n5. You're [*supposed to/allowed/suppose] reply within 24 hours, but nobody does.\n6. He was made [*to apologize/apologize/apologizing] to the customer.",
       ),
       gaps(
         "Complete with one word.",

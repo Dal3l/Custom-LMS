@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -47,6 +48,7 @@ export default lesson("b2-7.2", "He's said to be…", () => [
       "Talk to your teacher.",
       "- Is all gossip bad? Can it ever be useful?\n- Have you ever heard a rumor about yourself? How did you feel?\n- Do you trust online reviews when you choose a restaurant or a hotel? ⭐",
     ),
+    suggested("**Sample answers:**\n- *Not all — it can warn people about a bad boss or a dangerous place.*\n- *Yes — someone said I was leaving the company. I felt annoyed.*\n- *Partly — I read the bad reviews first.* ⭐"),
     tip("Some items are debatable (the landlord warning is “gossip” but it protects people — exactly the point of the reading). Let the student argue."),
   ]),
 
@@ -122,7 +124,7 @@ export default lesson("b2-7.2", "He's said to be…", () => [
     table("reported-tenses"),
     choose(
       "Choose. Sometimes both are correct — choose the one that fits the note in brackets.",
-      "1. She says she [*is/was] tired. (she's tired now)\n2. He told me he [*was going/is going] to Paris last summer. (finished)\n3. Our teacher told us the Earth [*goes/went] around the Sun. (a general truth)\n4. Madina just said she [*'ll be/would be] here in five minutes. (it's still true)\n5. My grandfather told me he [*had grown up/grows up] in a village. (the past)\n6. The doctor says I [*need/needed] more sleep. (says = present)\n7. Asel asked me where I [*lived/do I live].\n8. He asked me [*not to tell/don't tell] anyone.",
+      "1. She says she [*is/was/being] tired. (she's tired now)\n2. He told me he [*was going/is going/goes] to Paris last summer. (finished)\n3. Our teacher told us the Earth [*goes/went/going] around the Sun. (a general truth)\n4. Madina just said she [*'ll be/would be/being] here in five minutes. (it's still true)\n5. My grandfather told me he [*had grown up/grows up/grow up] in a village. (the past)\n6. The doctor says I [*need/needed/needing] more sleep. (says = present)\n7. Asel asked me where I [*lived/do I live/did I live].\n8. He asked me [*not to tell/don't tell/no telling] anyone.",
     ),
     gaps(
       "Report the sentences. Change the tense only if you need to.",
@@ -160,6 +162,7 @@ export default lesson("b2-7.2", "He's said to be…", () => [
       "After the video: talk about it.",
       "- Why do two people often understand the same message differently?\n- How can a rumor change as it passes from person to person? Have you ever played “broken telephone”? 📞\n- What can we do to avoid misunderstandings in messages and chats?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *We add our own feelings and expectations to the words.*\n- *Each person changes a small detail, so the story gets bigger and more dramatic.* 📞\n- *Read messages twice, ask if you're not sure, call instead of texting for important things.*"),
     tip("Connect to 7.1: many arguments start with a misunderstanding. Ask the student to report one idea from the video: *She says that we… / The video explains that…* (no backshift: still true)."),
   ]),
 
@@ -188,6 +191,8 @@ export default lesson("b2-7.2", "He's said to be…", () => [
       "Report what they said.",
       "1. Asel: “I make the dough by hand.” → Asel says she [makes] the dough by hand.\n2. A customer asked: “Is it true?” → A customer asked [if/whether] it was true.\n3. The new baker is said [to] have done something similar before.\n4. Madina advised Asel [to] answer politely.\n5. Madina told her [not] to accuse anyone without proof.\n6. Asel promised [not] to shout at the other baker.",
     ),
+    text("Talk about the listening.", "- What did the review say? What happened after it was posted?\n- Why do they think it's fake? Who might have written it?\n- What should Asel do?"),
+    suggested("**Answers:** *That the bakery is the worst, the staff are rude and they use frozen factory dough. It became a rumor — customers started asking. The account is new and the review mentions Monday, when they're closed; maybe the competitive new bakery owner across the street.*\n\n**Sample opinion:** *Reply politely, report it, and invite customers to see the bread being made.*"),
   ]),
 
   section("Let's talk: Can you trust it?", [
@@ -195,6 +200,7 @@ export default lesson("b2-7.2", "He's said to be…", () => [
       "🧂 Trust it or not?",
       "Discuss with your teacher:\n\n- A restaurant has 4.9 stars and 2,000 reviews, but your friend says the food is terrible. Who do you believe?\n- A colleague tells you a rumor about your boss. What do you do?\n- Is it ever OK to write a fake review — for example, to help a friend's small business?\n- Is a white lie ever better than the truth?\n\nReport what your teacher says during the discussion: *You said that… You think that…* 😉",
     ),
+    suggested("**Sample answers:**\n- *My friend — reviews can be fake or bought.*\n- *I'd ignore it — or ask the colleague where they heard it.*\n- *No — it's dishonest and unfair to customers.*\n- *Sometimes — \"I love the present!\" is kinder than the truth.*"),
     tip("Model the reporting: *So you're saying that… Earlier you said you'd never…* Encourage both no-backshift (*You said you trust…*) and backshift (*You said you trusted…*) and discuss the difference."),
   ]),
 
@@ -214,8 +220,8 @@ export default lesson("b2-7.2", "He's said to be…", () => [
   homework(
     [
       choose(
-        "Choose the better option.",
-        "1. My doctor says I [*should/should have] drink more water.\n2. He told us last week that he [*had found/has found] a new job.\n3. She asked me [*what time it was/what time was it].\n4. Galileo said the Earth [*moves/moved] — and he was right!\n5. They asked us [*not to make/don't make] noise.\n6. The singer is rumored [*to be/being] in town.",
+        "Choose the best option.",
+        "1. My doctor says I [*should/should have/should to] drink more water.\n2. He told us last week that he [*had found/has found/finding] a new job.\n3. She asked me [*what time it was/what time was it/what time was].\n4. Galileo said the Earth [*moves/moved/moving] — and he was right!\n5. They asked us [*not to make/don't make/no making] noise.\n6. The singer is rumored [*to be/being/be] in town.",
       ),
       gaps(
         "Complete with one word.",

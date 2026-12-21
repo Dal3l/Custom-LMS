@@ -12,6 +12,8 @@ import {
   record,
   section,
   sort,
+  suggested,
+  text,
   tip,
   trueFalse,
   write,
@@ -76,6 +78,8 @@ export default lesson("b2-10.4", "Revision 9–10", () => [
       { q: "3. What is the purpose of the announcement?", options: ["*to remind people about a vote and how to register to speak", "to open a new car park", "to cancel a meeting"] },
       { q: "4. What does the boy regret?", options: ["*not checking the weather", "going camping", "meeting the family"] },
     ]),
+    text("Talk about the listening.", "- Which extract was the most difficult? Why?\n- What are the answers?"),
+    suggested("**Answers:** *1 — they only took the coffee machine (maybe it was worth more than the money). 2 — he loves the suburbs after six months. 3 — register by Monday to speak at the meeting. 4 — they should have checked the weather; a family let them shelter in their tent.*"),
   ]),
 
   section("Listening Part 2: Sentence completion", [
@@ -88,6 +92,8 @@ export default lesson("b2-10.4", "Revision 9–10", () => [
       "Listen and complete the sentences. Write 1–3 words.",
       "1. Bakhyt has been a guide for [twelve years/12 years].\n2. The tour is about [four kilometers/4 kilometers/four kilometres] long.\n3. The cathedral was built almost entirely of [wood].\n4. At the Green Bazaar, the group will have [thirty minutes/30 minutes].\n5. The old wooden houses are now cafés and small [galleries].\n6. If you get lost, call the number on your [ticket].",
     ),
+    text("Talk about the listening.", "- How long is the tour? Where does it start and finish?\n- What can you do at the Green Bazaar? What happened to the old wooden houses?\n- Have you done a walking tour? What would you show a tourist in your town?"),
+    suggested("**Answers:** *About two hours, around 4 km; it starts at the wooden cathedral and finishes at about twelve next to the metro station. Thirty minutes to try dried fruit, cheese and bread. Residents campaigned to save them; now they're cafés and small galleries.*\n\n**Sample opinion:** *I'd show the mountains and the old market.*"),
   ]),
 
   section("Listening Part 3: Five speakers", [
@@ -103,6 +109,8 @@ export default lesson("b2-10.4", "Revision 9–10", () => [
       { q: "Speaker 4", options: ["*Choosing a walkable neighborhood was worth the cost.", "Cars are necessary in a big city.", "They regret paying more rent."] },
       { q: "Speaker 5", options: ["*They regret not planning their money better.", "Rent was cheaper than expected.", "They went out every night."] },
     ]),
+    text("Talk about the listening.", "- What helped each speaker in their new city?\n- What surprised Speaker 3?\n- Which advice is the most useful for you?"),
+    suggested("**Answers:** *1 — a running club; 2 — evening language classes; 4 — choosing a walkable neighborhood. Speaker 3 found coming home after five years the hardest — people expected her to be the same. Speaker 5 should have saved more money.*\n\n**Sample opinion:** *Prepare your budget first — and find a hobby with people.*"),
   ]),
 
   section("Listening Part 4: An interview", [
@@ -125,12 +133,14 @@ export default lesson("b2-10.4", "Revision 9–10", () => [
       ["Sometimes evidence that looked certain turned out to be wrong.", true],
       ["She says a loud voice is the most important skill.", false],
     ]),
+    text("Talk about the listening.", "- Why did Ms. Park become a lawyer? Is the job like TV?\n- What's the hardest part of her job?\n- What's her advice for young people? Would you like this job?"),
+    suggested("**Answers:** *Because of TV courtroom dramas; in reality it's mostly reading documents. Defending people the public has already decided are guilty — guilt must be proved in court, not on social media. Read a lot, write clearly, practice debating, listen calmly.*\n\n**Sample opinion:** *No — I'd find it too stressful.*"),
   ]),
 
   section("Grammar check", [
     choose(
       "Choose the right answer.",
-      "1. The door was open. Someone [*must have forgotten/can't have forgotten] to lock it.\n2. She [*can't have written/must have written] this — she doesn't speak English.\n3. Phones [*must be switched/must switch] off in court.\n4. The fire [*could have been prevented/could prevent] with an alarm.\n5. This is the café [*in which/in that] we met.\n6. I have three sisters, all of [*whom/them] are teachers.\n7. [*Having finished/Finished] her work, she went home.\n8. The man [*standing/stood] by the window is my boss.",
+      "1. The door was open. Someone [*must have forgotten/can't have forgotten/must forgot] to lock it.\n2. She [*can't have written/must have written/can't wrote] this — she doesn't speak English.\n3. Phones [*must be switched/must switch/must be switch] off in court.\n4. The fire [*could have been prevented/could prevent/could been prevented] with an alarm.\n5. This is the café [*in which/in that/in what] we met.\n6. I have three sisters, all of [*whom/them/who] are teachers.\n7. [*Having finished/Finished/Have finished] her work, she went home.\n8. The man [*standing/stood/stands] by the window is my boss.",
     ),
     drag(
       "Complete the story.",
@@ -190,7 +200,7 @@ export default lesson("b2-10.4", "Revision 9–10", () => [
     [
       choose(
         "Choose.",
-        "1. He [*might have missed/must miss] the bus — I'm not sure.\n2. The case [*will be heard/will hear] next month.\n3. The man [*to whom/to who] I spoke was very helpful.\n4. We visited two cities, [*both of which/both of them] were beautiful.\n5. [*Not knowing/Not knew] what to say, she smiled.\n6. [*Opened/Opening] in 1924, the theater is the oldest in the city.",
+        "1. He [*might have missed/must miss/might missed] the bus — I'm not sure.\n2. The case [*will be heard/will hear/will be hear] next month.\n3. The man [*to whom/to who/to which] I spoke was very helpful.\n4. We visited two cities, [*both of which/both of them/both of who] were beautiful.\n5. [*Not knowing/Not knew/Not know] what to say, she smiled.\n6. [*Opened/Opening/Open] in 1924, the theater is the oldest in the city.",
       ),
       gaps(
         "Word formation.",

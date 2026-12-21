@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b2-5.3", "Rich and happy?", () => [
       "Talk to your teacher.",
       "- How much money is “enough”, in your opinion? Enough for what?\n- If you won a lot of money tomorrow, what's the first thing you'd do?\n- Can you think of something money can't buy? 💭",
     ),
+    suggested("**Sample answers:**\n- *Enough to live without worrying about bills and to travel once a year.*\n- *I'd pay off my parents' mortgage.*\n- *Health, real friends, time.* 💭"),
     tip("Don't give the answers yet — the reading checks them. Collect the student's opinions: they're the first ideas for today's debate."),
   ]),
 
@@ -120,6 +122,7 @@ export default lesson("b2-5.3", "Rich and happy?", () => [
       "After the video: talk about it.",
       "- What experiments does Norton describe? Which result surprised you?\n- Does it matter whether you spend money on a friend or on a stranger?\n- Which side of today's debate will this talk help? How? ⚖️",
     ),
+    suggested("**Help (answers depend on the video):**\n- *People who spent money on others felt happier than people who spent it on themselves — even small amounts.*\n- *Not much — the important thing is giving, not who it's for. / Spending on friends builds relationships.*\n- *The Proposition side — money can buy happiness if you spend it on others.* ⚖️"),
     tip("Norton is one of the authors of the $5 / $20 study from the reading. Ask the student to note ONE example from the talk to use as evidence (the E in PEEL) in the debate."),
   ]),
 
@@ -146,8 +149,10 @@ export default lesson("b2-5.3", "Rich and happy?", () => [
     ]),
     choose(
       "Review: module 5 grammar. Choose.",
-      "1. Asel [*should have left/should leave] the bank earlier.\n2. At the bank, she was [*supposed to/allowed] be at her desk at eight.\n3. Without savings, she would have had no choice but [*to stay/staying].\n4. In hindsight, she [*needn't have worried/didn't need worry] so much about leaving.\n5. Her boss often made her [*work/to work] until nine.\n6. She [*could have opened/could open] the bakery five years sooner.",
+      "1. Asel [*should have left/should leave/should had left] the bank earlier.\n2. At the bank, she was [*supposed to/allowed/suppose] be at her desk at eight.\n3. Without savings, she would have had no choice but [*to stay/staying/stay].\n4. In hindsight, she [*needn't have worried/didn't need worry/needn't worried] so much about leaving.\n5. Her boss often made her [*work/to work/working] until nine.\n6. She [*could have opened/could open/could opened] the bakery five years sooner.",
     ),
+    text("Talk about the listening.", "- What does the economist say about money and happiness?\n- Why did Asel leave the bank? What does she regret?\n- Would you take a big pay cut to be happier?"),
+    suggested("**Answers:** *Money matters a lot when you can't make ends meet; above that, each extra dollar makes less difference. Asel was miserable — long hours, she hardly saw her family. She should have left earlier — she could have opened the bakery five years sooner.*\n\n**Sample opinion:** *Yes, if I could still pay my bills.*"),
   ]),
 
   section("Debate: getting ready", [
@@ -179,6 +184,7 @@ export default lesson("b2-5.3", "Rich and happy?", () => [
       "⚖️ This house believes that money can buy happiness",
       "**1. Motion and sides** (1 min): toss a coin — Proposition (for) or Opposition (against).\n\n**2. Preparation** (5–7 min): find **2–3 arguments** with PEEL. Use evidence from the reading, the video and the radio discussion. Guess what the other side will say.\n\n**3. Opening speeches** (2 min each): *Tonight I'll argue that… My first argument is…*\n\n**4. Rebuttal prep** (1 min) → **Rebuttals** (1.5 min each): *My opponent claims that…, but… That may be true; however…*\n\n**5. Questions** (2–3 min, answers up to 20 seconds).\n\n**6. Closing speeches** (1 min each, no new arguments): *To sum up… I urge you to support / oppose the motion.*\n\n**7. Verdict** (3 min): scores 1–5 for arguments · evidence · rebuttal · language · delivery.\n\n💡 Try to use some module 5 grammar: *If you're supposed to work 60 hours a week… People needn't have… Asel could have…*",
     ),
+    suggested("**Proposition (for) — sample:** *Tonight I'll argue that money can buy happiness. Point: research shows spending on others makes us happier. Evidence: Norton's experiments. Explain: money gives us the freedom to help people and have experiences. Link: so money, used well, buys happiness.*\n\n**Opposition (against) — sample:** *Point: above a certain income, happiness doesn't grow. Example: many rich people are lonely or stressed. Link: happiness comes from relationships, not money.*\n\n**Your role:** take the other side, then give feedback."),
     tip("Feedback order: 1) the strongest argument, 2) the best use of evidence, 3) one rebuttal that worked, 4) two language points. Compare with the 3.3 debate: is the student speaking longer and using more evidence? Note it for the next debate (8.3)."),
   ]),
 

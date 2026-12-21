@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -45,6 +46,7 @@ export default lesson("b2-11.4", "Practical: A persuasive pitch", () => [
       "Talk to your teacher.",
       "- Have you ever had to “sell” an idea — to a boss, a teacher, your parents? What happened? 😄\n- What's more frightening: giving the pitch or answering the questions?\n- Have you watched any startup or business shows? What do the best pitches have in common?",
     ),
+    suggested("**Sample answers:**\n- *Yes — I persuaded my parents to let me study abroad. A clear plan helped!* 😄\n- *Answering the questions — you can't prepare everything.*\n- *A clear problem, a simple solution, and confidence.*"),
     tip("Use the order as a checklist for the whole lesson. Point out that the ask comes BEFORE the questions — many people forget to say what they actually want."),
   ]),
 
@@ -131,7 +133,7 @@ export default lesson("b2-11.4", "Practical: A persuasive pitch", () => [
     table("pitch-language"),
     choose(
       "Choose the best phrase.",
-      "1. (Hook) [*Imagine waiting forty minutes for a bus in the snow./Hello, today I will talk about buses.]\n2. (Signposting) [*So, how does it work? Let me show you./And then and then and then…]\n3. (The ask) [*We're asking for $10,000 to run a three-month trial./So… yeah, that's it.]\n4. (Rephrasing) [*If I understand you correctly, you're asking about costs./What?]\n5. (Not knowing) [*I don't have that figure with me, but I'll send it today./It's probably about a million.]\n6. (Hostile question) [*Thank you, that's a fair concern. The short answer is…/That's a stupid question.]",
+      "1. (Hook) [*Imagine waiting forty minutes for a bus in the snow./Hello, today I will talk about buses./Um, hi, so, er… buses.]\n2. (Signposting) [*So, how does it work? Let me show you./And then and then and then…/Now slide fourteen. Next slide. Next.]\n3. (The ask) [*We're asking for $10,000 to run a three-month trial./So… yeah, that's it./Give us money, please.]\n4. (Rephrasing) [*If I understand you correctly, you're asking about costs./What?/Didn't you listen?]\n5. (Not knowing) [*I don't have that figure with me, but I'll send it today./It's probably about a million./I don't know. Next question.]\n6. (Hostile question) [*Thank you, that's a fair concern. The short answer is…/That's a stupid question./You clearly didn't understand anything.]",
     ),
     sort("Good or bad way to answer a question? Sort. 🧩", {
       "👍 good": [
@@ -179,6 +181,8 @@ export default lesson("b2-11.4", "Practical: A persuasive pitch", () => [
       "Complete Asel's phrases.",
       "1. [What] I'm proposing is simple.\n2. Not only [did] customers order more often, but almost every one asked us to continue.\n3. So what we're asking [for] today is fifteen thousand dollars.\n4. That's a fair [concern].\n5. If I [understand] correctly, you're asking whether bikes can work in our winters.\n6. I don't have the final [figures] for a full year yet.",
     ),
+    text("Talk about the listening.", "- How does Asel start her pitch? Why is it effective?\n- What did the six-week test show? What is she asking for?\n- Would you give her the money? Why?"),
+    suggested("**Answers:** *With a story: an 82-year-old woman with a broken arm who needed bread. A real story makes the problem human. 65 homes, customers ordered more and wanted it to continue, 12 minutes per delivery. $15,000 for four electric cargo bikes, insulated boxes and training six riders.*\n\n**Sample opinion:** *Yes — it's tested and creates jobs.*"),
   ]),
 
   section("Your pitch", [
@@ -186,6 +190,7 @@ export default lesson("b2-11.4", "Practical: A persuasive pitch", () => [
       "🚀 A three-minute pitch",
       "Prepare a **three-minute pitch** (10 minutes to prepare) for a local fund, a school or a company. Choose an idea:\n\n- 📱 an app that solves a real problem in your city\n- 🌳 a community project (a garden, a library, a sports club)\n- ☕ a small business (a café, a service, a product)\n- 💡 your own idea!\n\n**Structure:** hook → problem (one real person) → solution → evidence → the ask (exact amount and what for) → thanks.\n\nThen **2 minutes of questions**: your teacher plays a panel with one friendly, one difficult and one hostile question. Use: *That's a great question… If I understand correctly… I don't have that figure, but…*",
     ),
+    suggested("**Sample pitch (an app):** *Imagine waiting forty minutes for a bus in the snow. That's daily life for thousands of people in our city. Our app shows exactly where each bus is and lets you share a taxi with people going the same way. So, how does it work? … We're asking for $10,000 to run a three-month trial.*\n\n**Your questions (the investor):** *How will you make money? Who are your competitors? What if the city doesn't share the data?*"),
     tip("Time the pitch strictly. Ask at least one question the student can't answer — practicing *I don't know, but I'll find out* is the main goal. Feedback: 1) the hook, 2) the ask (clear? specific?), 3) how they handled the hardest question, 4) two language points."),
   ]),
 

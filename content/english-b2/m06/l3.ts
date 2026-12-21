@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -39,6 +40,7 @@ export default lesson("b2-6.3", "Selling dreams", () => [
       "Talk to your teacher.",
       "- Which slogan do you think is the best? Why does it work?\n- Is there an advert you still remember from your childhood? What was it for?\n- Have you ever bought something because of an advert? 🛒",
     ),
+    suggested("**Sample answers:**\n- *\"Just do it\" — it's short and makes you feel strong.*\n- *A chocolate advert with a funny bear.*\n- *Yes — trainers, because of a footballer.* 🛒"),
     tip("Most students know 4–5 of these. Ask *why* the slogans work: short, positive, about the customer (*you*) rather than the product. These ideas come back in the reading and in the final task."),
   ]),
 
@@ -119,6 +121,7 @@ export default lesson("b2-6.3", "Selling dreams", () => [
       "After the video: talk about it.",
       "- What “codes” does the video talk about? Give an example.\n- Think of an advert you've seen recently. What colors, music, people and words did it use? Why?\n- Is it possible to watch an advert and not be influenced at all? 🤔",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Codes like colors, music and body language that send hidden messages.*\n- *A perfume advert: dark colors, slow music, beautiful people — it sells a dream.*\n- *I don't think so — they work even when we don't notice.* 🤔"),
     tip("Link to the reading: images and symbols carry meaning (a diamond = forever, a cigarette = freedom). Ask the student to describe one advert using passives: *A young couple is shown… The product is placed next to…*"),
   ]),
 
@@ -178,8 +181,10 @@ export default lesson("b2-6.3", "Selling dreams", () => [
     ]),
     choose(
       "Review: module 6 grammar. Choose.",
-      "1. We had photos [*taken/take] of real customers.\n2. Asel's bread [*is baked/bakes] by hand every morning.\n3. “It [*is believed/believes] that doctors would recommend it.”\n4. Most adverts [*are now shown/now show] on phones.\n5. You don't realize she [*has been paid/has paid] to post it.\n6. Paid posts must [*be clearly marked/clearly mark] as adverts.",
+      "1. We had photos [*taken/take/taking] of real customers.\n2. Asel's bread [*is baked/bakes/is bake] by hand every morning.\n3. “It [*is believed/believes/is believing] that doctors would recommend it.”\n4. Most adverts [*are now shown/now show/are now show] on phones.\n5. You don't realize she [*has been paid/has paid/has been pay] to post it.\n6. Paid posts must [*be clearly marked/clearly mark/be clearly mark] as adverts.",
     ),
+    text("Talk about the listening.", "- What makes a good advert, according to Madina?\n- How did the bakery campaign work?\n- Is using nostalgia manipulation? Where is the line for you?"),
+    suggested("**Answers:** *It's about the customer, not the product — what they dream about. Customers said the bakery smelled like their grandmother's kitchen, so they had photos taken of real customers with their grandmothers; slogan \"Baked like it's Sunday at Grandma's\"; sales went up about 30%.*\n\n**Sample opinion:** *It's fine if it's honest — the line is lying.*"),
   ]),
 
   section("Let's talk: Pitch your advert", [
@@ -187,6 +192,7 @@ export default lesson("b2-6.3", "Selling dreams", () => [
       "📣 Your campaign",
       "Choose a product: a new language-learning app, a café in your town, an eco-friendly water bottle, or something of your own.\n\n**Plan your advert (5 minutes):**\n- 🎯 Who is the target audience? What do they dream about?\n- 💗 What feeling will you sell?\n- 🏷️ What's your slogan? (short, catchy, about the customer)\n- 🎬 What will people see and hear?\n- ✋ Which tricks will you use — and which won't you use?\n\n**Pitch it** to your teacher in 1–2 minutes, as if your teacher were the client. The client asks difficult questions: *Isn't that misleading? Why would teenagers care?*",
     ),
+    suggested("**Sample pitch (eco bottle):** *Our target audience is young people who care about the planet. We're selling the feeling of being part of the change. Slogan: \"Refill the world.\" The advert shows a girl hiking with her friends; at the end, they all refill their bottles at a mountain spring.*\n\n**Your questions:** *Why this audience? Will it work on older people? Where will the advert be shown?*"),
     tip("Play a demanding client. Afterwards, discuss honesty, like Madina: is the advert persuading or manipulating? Praise a catchy slogan and good use of passives (*The bottle is made from…, It's designed for…*)."),
   ]),
 

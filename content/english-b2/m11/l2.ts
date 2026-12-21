@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b2-11.2", "Never have I seen…", () => [
       "Talk to your teacher.",
       "- When did someone persuade you to do something you didn't want to do? How?\n- Are you easy or hard to persuade? 😄\n- Who is the most persuasive person you know? What's their secret?",
     ),
+    suggested("**Sample answers:**\n- *My friend persuaded me to go skydiving — she said everyone was doing it!*\n- *Quite hard — I need facts.* 😄\n- *My mom — she makes you feel it was your idea.*"),
     tip("The answers come from famous studies in the reading. Collect the student's examples — they'll recognize the principles later."),
   ]),
 
@@ -121,7 +123,7 @@ export default lesson("b2-11.2", "Never have I seen…", () => [
     table("inversion"),
     choose(
       "Choose.",
-      "1. Never [*have I seen/I have seen] such a beautiful sunset. 🌅\n2. Rarely [*do we/we do] get a chance like this.\n3. Not only [*did she win/she won] the race, but she also broke the record.\n4. No sooner [*had we arrived/we had arrived] than it started to rain.\n5. Little [*did they know/they knew] what was about to happen.\n6. Under no circumstances [*should you/you should] open this door.\n7. Hardly [*had I sat/I had sat] down when the phone rang.\n8. Only then [*did I realize/I realized] my mistake.",
+      "1. Never [*have I seen/I have seen/I seen] such a beautiful sunset. 🌅\n2. Rarely [*do we/we do/we] get a chance like this.\n3. Not only [*did she win/she won/she did win] the race, but she also broke the record.\n4. No sooner [*had we arrived/we had arrived/we arrived had] than it started to rain.\n5. Little [*did they know/they knew/they did know] what was about to happen.\n6. Under no circumstances [*should you/you should/you should not] open this door.\n7. Hardly [*had I sat/I had sat/I sat had] down when the phone rang.\n8. Only then [*did I realize/I realized/I did realize] my mistake.",
     ),
     gaps(
       "Rewrite the sentences with inversion. Use the words in brackets.",
@@ -165,6 +167,7 @@ export default lesson("b2-11.2", "Never have I seen…", () => [
       "After the video: talk about it.",
       "- What happened when the famous violinist played in the metro? Why?\n- What are ethos, pathos and logos? (Remember 9.4?)\n- Which of Cialdini's six principles can you see in the video? 🤔",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Almost nobody stopped to listen — people were busy and didn't expect great music in the metro.*\n- *Ethos — trust in the speaker; pathos — emotions; logos — logic and facts.*\n- *Social proof, authority, scarcity…* 🤔"),
     tip("Link 9.4 (ethos, pathos, logos) with today's principles: *authority* is close to ethos, *liking* is part of it too. Ask the student to summarize the video with one inversion: *Rarely did people stop…*"),
   ]),
 
@@ -202,6 +205,8 @@ export default lesson("b2-11.2", "Never have I seen…", () => [
         "Thank you all for your time.",
       ],
     }),
+    text("Talk about the listening.", "- What's Ruslan's proposal? Why does he think it's needed?\n- How does he answer the question about the budget?\n- Would you vote for his proposal? Why?"),
+    suggested("**Answers:** *A small mountain safety center at the start of the main trail with free courses for teenagers. Most people they rescue are young and unprepared and don't tell anyone their route. Rescues cost money (helicopters, fuel, hours) — prevention is far cheaper, and similar centers work abroad.*\n\n**Sample opinion:** *Yes — it would save money and lives.*"),
   ]),
 
   section("Let's talk: Persuade me!", [
@@ -209,6 +214,7 @@ export default lesson("b2-11.2", "Never have I seen…", () => [
       "🎤 Persuade your teacher",
       "Choose a mission and persuade your teacher in 2 minutes. Your teacher plays a skeptic.\n\n- 📚 to cancel homework for a week\n- 🍕 to have the next lesson in a café\n- ✈️ to organize a class trip abroad\n- 🎸 your own idea!\n\nUse at least **two** principles (a reason with *because*, social proof, scarcity, reciprocity…) and **two** inversions (*Never have I…, Not only… but also…*). Finish with a clear call to action.\n\nThen swap: your teacher tries to persuade you. Spot the principles! 🕵️",
     ),
+    suggested("**Sample pitch (no homework):** *We've been working really hard — everyone in our class has finished every task this month. Research shows rest improves memory, because the brain needs time to process. And this offer is only for one week! In return, we'll do a bigger project next week.*\n\n**Your skeptic lines:** *But how do I know you'll study? What about the exam? Everyone? Really?*"),
     tip("Be a tough skeptic first, then let yourself be “won over” if the student uses good arguments. Afterwards, name the principles the student used — and the ones you used on them."),
   ]),
 
@@ -229,7 +235,7 @@ export default lesson("b2-11.2", "Never have I seen…", () => [
     [
       choose(
         "Choose.",
-        "1. Rarely [*does she complain/she complains] about anything.\n2. Not only [*did they lose/they lost] the match, but they also lost their best player.\n3. Hardly [*had I arrived/I had arrived] when the meeting started.\n4. Never before [*had the city seen/the city had seen] such a storm.\n5. Little [*did he realize/he realized] that everyone was watching.\n6. Under no circumstances [*should students/students should] use phones in the exam.",
+        "1. Rarely [*does she complain/she complains/she does complain] about anything.\n2. Not only [*did they lose/they lost/they did lose] the match, but they also lost their best player.\n3. Hardly [*had I arrived/I had arrived/I arrived had] when the meeting started.\n4. Never before [*had the city seen/the city had seen/the city seen] such a storm.\n5. Little [*did he realize/he realized/he did realize] that everyone was watching.\n6. Under no circumstances [*should students/students should/students should not] use phones in the exam.",
       ),
       gaps(
         "Complete with one word.",

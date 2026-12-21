@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -46,6 +47,7 @@ export default lesson("b2-10.3", "Happy cities", () => [
       "Talk to your teacher.",
       "- Which city in the world would you most like to live in? Why? 🌍\n- How do you get around your city? How long does it take?\n- What one thing would make your city happier?",
     ),
+    suggested("**Sample answers:**\n- *Copenhagen — bikes everywhere and clean air.* 🌍\n- *By bus — about 40 minutes, sometimes an hour.*\n- *More parks and fewer cars in the center.*"),
     tip("Collect the student's ideas for the debate — especially about traffic, parking and public transport in your own city."),
   ]),
 
@@ -125,6 +127,7 @@ export default lesson("b2-10.3", "Happy cities", () => [
       "After the video: talk about it.",
       "- What did New York do in Times Square? What happened next?\n- Which idea from the video could work in your city? Which couldn't? 🤔\n- Which side of the debate does the video help more?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *They closed part of Times Square to cars and added chairs — traffic didn't get worse, and fewer people were injured.*\n- *Bike lanes could work; pedestrian squares in winter — maybe not.* 🤔\n- *The Proposition — closing streets to cars can improve a city.*"),
     tip("Sadik-Khan was New York's transportation commissioner. Ask the student to note one fact as evidence for the debate, and to describe changes with participle clauses: *Closed to cars in 2009, Times Square…*"),
   ]),
 
@@ -151,8 +154,10 @@ export default lesson("b2-10.3", "Happy cities", () => [
     ]),
     choose(
       "Review: module 10 grammar. Choose.",
-      "1. Streets [*on which/which on] people can walk make a city better.\n2. Asel, [*whose/who's] bakery is in the center, was worried.\n3. Flour is delivered three times a week, [*which/what] is heavy work.\n4. [*Having worked/Worked] on that street for years, she knows the problem.\n5. The two parking areas, [*built/building] just outside the zone, will be free.\n6. Shop owners, [*most of whom/most of them] were worried, will be part of the review.",
+      "1. Streets [*on which/which on/on what] people can walk make a city better.\n2. Asel, [*whose/who's/who] bakery is in the center, was worried.\n3. Flour is delivered three times a week, [*which/what/that] is heavy work.\n4. [*Having worked/Worked/Have worked] on that street for years, she knows the problem.\n5. The two parking areas, [*built/building/build] just outside the zone, will be free.\n6. Shop owners, [*most of whom/most of them/most of who] were worried, will be part of the review.",
     ),
+    text("Talk about the listening.", "- What are Timur's three reasons for closing the center to cars?\n- What are Asel's worries? How does the plan answer them?\n- Would you support this plan in your city?"),
+    suggested("**Answers:** *Air pollution, safety (dangerous crossings) and quality of life. Customers who drive in and heavy flour deliveries. Vans allowed before 11 a.m., access for residents and people with disabilities, two new parking areas with a free electric bus every ten minutes.*\n\n**Sample opinion:** *Yes — if public transport is good.*"),
   ]),
 
   section("Debate: getting ready", [
@@ -184,6 +189,7 @@ export default lesson("b2-10.3", "Happy cities", () => [
       "⚖️ This house would close the city center to cars",
       "**1. Motion and sides** (1 min) — coin toss. Choose a real city: yours!\n\n**2. Preparation** (5–7 min) — 2–3 arguments with PEEL. Use evidence from the reading, the video and the radio discussion. Steelman the other side.\n\n**3. Opening speeches** (2 min each).\n\n**4. Rebuttal prep** (1 min) → **Rebuttals** (1.5 min each).\n\n**5. Questions** (2–3 min, answers up to 20 seconds).\n\n**6. Closing speeches** (1 min each, no new arguments).\n\n**7. Verdict** (3 min) — the scoring sheet from 9.4.\n\n💡 Use module 10 grammar: *a center in which… shop owners, most of whom… Having seen the results in Oslo, …*",
     ),
+    suggested("**Proposition (close the center) — sample:** *Point: cleaner air and safer streets. Evidence: Times Square — fewer accidents. Explain: people walk and shop more. Link: so the center becomes a better place to live.*\n\n**Opposition — sample:** *Point: shops and deliveries depend on cars. Example: older people and parents with small children. Steelman: \"I agree that pollution is a problem, but…\"*\n\n**Your role:** take the other side; then give feedback."),
     tip("Feedback order: 1) the main clash, 2) the strongest argument on each side, 3) the best rebuttal, 4) two language points. Next debate: the final one in 12.4."),
   ]),
 

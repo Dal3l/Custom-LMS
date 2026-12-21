@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -40,6 +41,7 @@ export default lesson("b2-11.3", "Speeches that changed history", () => [
       "Talk to your teacher.",
       "- Which of these lines do you find the most powerful? Why?\n- Do you know a famous speech in Kazakh or Russian? What makes it special?\n- Have you ever given a speech? How did you feel? 😬",
     ),
+    suggested("**Sample answers:**\n- *\"I have a dream\" — it's simple and repeated, so it stays in your head.*\n- *Abai's words — every child knows them.*\n- *Yes, at a wedding. My hands were shaking!* 😬"),
     tip("King and Malala were the focus of B1 9.3 — today we look at four other speeches. Ask: *What do these lines have in common?* (short, rhythmic, often repeated or in threes)."),
   ]),
 
@@ -124,7 +126,7 @@ export default lesson("b2-11.3", "Speeches that changed history", () => [
     ),
     choose(
       "Review: module 11 grammar. Choose.",
-      "1. [*What made/That made] the speech special was its length.\n2. It was Churchill [*who/which] said “We shall fight on the beaches”.\n3. Rarely [*has repetition been/repetition has been] used so powerfully.\n4. Not only [*did the speech/the speech did] explain his values, but it also reached the world.\n5. [*All he needed/All what he needed] was two minutes.\n6. Never before [*had a courtroom become/a courtroom had become] such a stage.",
+      "1. [*What made/That made/Which made] the speech special was its length.\n2. It was Churchill [*who/which/whom] said “We shall fight on the beaches”.\n3. Rarely [*has repetition been/repetition has been/repetition been] used so powerfully.\n4. Not only [*did the speech/the speech did/the speech did it] explain his values, but it also reached the world.\n5. [*All he needed/All what he needed/All that what he needed] was two minutes.\n6. Never before [*had a courtroom become/a courtroom had become/a courtroom became] such a stage.",
     ),
   ]),
 
@@ -134,6 +136,7 @@ export default lesson("b2-11.3", "Speeches that changed history", () => [
       "After the video: talk about it.",
       "- What are the three “appeals” in the video? (You met them in 9.4!)\n- Which speech from the reading is the best example of pathos? Of logos? Of ethos?\n- Where do you see rhetoric in everyday life — adverts, politics, social media? 🤔",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Ethos, pathos and logos.*\n- *Pathos — Martin Luther King; logos — a speech with facts and numbers; ethos — a speaker people trust.*\n- *Adverts use pathos all the time; politicians use the rule of three.* 🤔"),
     tip("Connect 9.4 (debate), 11.2 (persuasion) and today: ethos, pathos, logos are the base; repetition, the rule of three and stories are the tools."),
   ]),
 
@@ -162,6 +165,8 @@ export default lesson("b2-11.3", "Speeches that changed history", () => [
       "Complete the sentences from the podcast.",
       "1. [What] I love about it is that it's only about two minutes long.\n2. [Rarely] does a politician resist the temptation to talk about himself.\n3. It was the ending [that] changed my life.\n4. Not only [does] he explain his own position, but he also takes his opponents' arguments seriously.\n5. Never have I [seen] a slide that made me cry.\n6. [All] you need is two seconds of silence.",
     ),
+    text("Talk about the listening.", "- Why does Laura love the Gettysburg Address?\n- What's surprising about the words Lincoln uses?\n- Which speech would you choose for the whole world?"),
+    suggested("**Answers:** *It's only about two minutes, it has rhythm and the rule of three (\"of the people, by the people, for the people\"), and it talks about the future, not the enemy. He never uses \"I\" or \"me\" — only \"we\" and \"us\". Daniyar chooses Mandela's 1964 trial statement.*\n\n**Sample opinion:** *\"I have a dream\" — everyone should hear it.*"),
   ]),
 
   section("Let's speak: Your one-minute speech", [
@@ -183,6 +188,7 @@ export default lesson("b2-11.3", "Speeches that changed history", () => [
       "🎤 Your speech",
       "Prepare and deliver a **one-minute speech** (5 minutes to prepare). Choose a topic:\n\n- 🎓 a speech to students on their first day\n- 🏔️ a toast at a friend's farewell party\n- 🌍 “One thing I would change about the world”\n\nUse at least **three tools**: a story, a rhetorical question, repetition, the rule of three, contrast, a pause, a memorable ending. Try one cleft sentence (*What I want you to remember is…*) and one inversion (*Never have I…*).\n\nYour teacher counts the tools you used — and the pauses! ⏸️",
     ),
+    suggested("**Sample speech (first day):** *Do you remember your first day at school? You were scared, weren't you? So was I. Today you're starting something new — new people, new ideas, new challenges. Some days will be hard. Some days will be amazing. But every day, you'll learn. Don't be afraid to make mistakes — be afraid of not trying. Welcome!*\n\n**Feedback:** count the tools — a story, a rhetorical question, repetition, the rule of three, contrast."),
     tip("Record the speech if possible. Feedback: 1) the most memorable line, 2) one tool that worked, 3) pace and pauses, 4) one language point. Let the student deliver it a second time with your feedback — the improvement is usually dramatic."),
   ]),
 

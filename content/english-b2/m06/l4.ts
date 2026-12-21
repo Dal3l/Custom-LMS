@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -125,12 +126,14 @@ export default lesson("b2-6.4", "Revision 5–6", () => [
       "Complete the sentences from the recording.",
       "1. A polite email can [achieve] far more than shouting at reception.\n2. I must have spent ten hours on [hold].\n3. They should have dealt [with] it the first time.\n4. The waiter apologized, and I made a big [fuss].\n5. Knowing my [rights] made all the difference.\n6. Complaining together was so much more [powerful] than complaining alone.",
     ),
+    text("Talk about the listening.", "- What did Speaker 1 complain about? What worked?\n- What did Speaker 2 do in the end? Why wasn't she happy about it?\n- Which complaint was the most effective? Have you complained like this?"),
+    suggested("**Answers:** *A \"sea view\" room facing a car park; a calm email with photos got a better room and free dinner. Speaker 2 posted the story online after six months of wrong bills — she got her money back, but she shouldn't have needed to go public.*\n\n**Sample opinion:** *The polite email — calm complaints work best.*"),
   ]),
 
   section("Grammar check", [
     choose(
       "Choose the right answer.",
-      "1. We [*needn't have taken/didn't need to take] umbrellas — it didn't rain, and we carried them all day.\n2. You [*could have/should] told me you were vegetarian!\n3. In my school, we [*weren't allowed/weren't let] to wear jeans.\n4. My parents made me [*practice/to practice] the piano every day.\n5. The new stadium [*is being built/is building] near the airport.\n6. The singer is said [*to have canceled/to cancel] the concert last night.\n7. I'm going to [*have my eyes tested/test my eyes] tomorrow.\n8. We got [*lost/losing] on the way to the festival.",
+      "1. We [*needn't have taken/didn't need to take/needn't took] umbrellas — it didn't rain, and we carried them all day.\n2. You [*could have/should/could had] told me you were vegetarian!\n3. In my school, we [*weren't allowed/weren't let/didn't allow] to wear jeans.\n4. My parents made me [*practice/to practice/practicing] the piano every day.\n5. The new stadium [*is being built/is building/is been built] near the airport.\n6. The singer is said [*to have canceled/to cancel/having canceled] the concert last night.\n7. I'm going to [*have my eyes tested/test my eyes/have tested my eyes] tomorrow.\n8. We got [*lost/losing/lose] on the way to the festival.",
     ),
     drag(
       "Complete the story.",
@@ -170,6 +173,7 @@ export default lesson("b2-6.4", "Revision 5–6", () => [
       "Discuss with your teacher 🗣️",
       "In B2 First Speaking Part 4, the examiner asks more general questions connected with Part 3. Give your opinion, reasons and examples — and react to what your partner says.\n\n- Do you think adverts should be banned from children's TV and apps? Why (not)?\n- How can young people check whether a news story is true?\n- Is it better to repair things or to buy new ones?\n- Should companies be obliged to offer a four-day week?\n- Does money make people happier, in your experience?",
     ),
+    suggested("**Sample answers:**\n- *I think they should be banned — children can't tell adverts from content.*\n- *Check the source, look for the same story on reliable sites, check the date.*\n- *(Part 4 sample) It's better to get news from several sources, not just social media.*\n\n**Tip:** give an opinion + a reason + an example, and react to your partner: *I agree with you… / That's a good point, but…*"),
     tip("About 4 minutes. Give feedback on: giving reasons (*because… for example… on the other hand…*), reacting (*That's a good point, but…*) and grammar from modules 5–6."),
   ]),
 
@@ -208,7 +212,7 @@ export default lesson("b2-6.4", "Revision 5–6", () => [
     [
       choose(
         "Choose.",
-        "1. I [*shouldn't have eaten/needn't eat] so much cake — I feel sick. 🍰\n2. The match [*was called off/called off] because of the rain.\n3. We were made [*to wait/wait] outside for an hour.\n4. The museum [*is being renovated/is renovating] this year.\n5. He's having [*his flat painted/painted his flat].\n6. The film is said [*to be/being] based on a true story.",
+        "1. I [*shouldn't have eaten/needn't eat/shouldn't ate] so much cake — I feel sick. 🍰\n2. The match [*was called off/called off/was call off] because of the rain.\n3. We were made [*to wait/wait/waiting] outside for an hour.\n4. The museum [*is being renovated/is renovating/is been renovated] this year.\n5. He's having [*his flat painted/painted his flat/painting his flat].\n6. The film is said [*to be/being/be] based on a true story.",
       ),
       gaps(
         "Word formation.",

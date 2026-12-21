@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b2-1.1", "So, tell me about yourself", () => [
       "Talk to your teacher.",
       "- Think of someone you didn't like at first but who later became a friend. What changed your mind?\n- What do *you* notice first about a new person — their face, voice, clothes, or something else?\n- Do you think you make a good first impression? Why or why not?",
     ),
+    suggested("**Sample answers:**\n- *A colleague who seemed cold and arrogant. Then we worked late on a project and I saw how funny she was.*\n- *Their voice — and whether they smile with their eyes.*\n- *Not always — people say I look serious until I start talking.*"),
     tip("Discuss each statement briefly — the reading explains all five. Statement 2 is a famous myth: the original studies were only about feelings and attitudes."),
   ]),
 
@@ -118,6 +120,7 @@ export default lesson("b2-1.1", "So, tell me about yourself", () => [
       "After the video: talk about it.",
       "- What information do we use when we form a first impression of a face?\n- Why can these quick judgments be dangerous — at work, in court, in politics?\n- What does the video say about changing a first impression? Do you agree?\n- Have you ever been wrong about someone? Tell the story.",
     ),
+    suggested("**Help (answers depend on the video):**\n- *We use the shape of the face, the expression, how trustworthy or confident someone looks — in a fraction of a second.*\n- *They can be wrong and unfair — a judge or an employer might trust the wrong person.*\n- *First impressions can change, but it takes time and new information.*\n- *I was wrong about my neighbor — I thought he was rude, but he's just shy.*"),
     tip("Let the student retell the main idea in 3–4 sentences first, then discuss. Encourage linking with the reading: *Like the Princeton study, the video says…*"),
   ]),
 
@@ -129,8 +132,8 @@ export default lesson("b2-1.1", "So, tell me about yourself", () => [
     ]),
     table("question-forms"),
     choose(
-      "Subject or object question? Choose.",
-      "1. Who [*called/did call] you last night? (Someone called you.)\n2. Who [*did you call/you called] last night? (You called someone.)\n3. What [*happened/did happen] at the party?\n4. Which team [*won/did win] the match?\n5. What [*did she say/she said] to you?\n6. How many people [*came/did come] to your birthday?\n7. Who [*does this phone belong/belongs this phone] to?\n8. Who [*wrote/did write] this song? 🎸",
+      "Choose the right question.",
+      "1. Who [*called/did call/did called] you last night? (Someone called you.)\n2. Who [*did you call/you called/did you called] last night? (You called someone.)\n3. What [*happened/did happen/did happened] at the party?\n4. Which team [*won/did win/did won] the match?\n5. What [*did she say/she said/did she said] to you?\n6. How many people [*came/did come/did came] to your birthday?\n7. Who [*does this phone belong/belongs this phone/does belong this phone] to?\n8. Who [*wrote/did write/did wrote] this song? 🎸",
     ),
     order("Make questions with the preposition at the end.", [
       "What are you interested in?",
@@ -149,7 +152,7 @@ export default lesson("b2-1.1", "So, tell me about yourself", () => [
     table("indirect-questions"),
     choose(
       "Choose the correct indirect question.",
-      "1. Do you know where [*the station is/is the station]?\n2. Could you tell me what time [*the museum opens/does the museum open]?\n3. I was wondering if you [*could help/could you help] me.\n4. Do you have any idea why [*she left/did she leave] so early?\n5. Can you tell me [*if/that] this seat is free?\n6. I'd like to know how much [*it costs/does it cost].\n7. Do you remember where [*I put/did I put] my keys?\n8. Would you mind telling me [*how old you are/how old are you]? 😄",
+      "1. Do you know where [*the station is/is the station/does the station is]?\n2. Could you tell me what time [*the museum opens/does the museum open/the museum does open]?\n3. I was wondering if you [*could help/could you help/can you help] me.\n4. Do you have any idea why [*she left/did she leave/why did she left] so early?\n5. Can you tell me [*if/that/what] this seat is free?\n6. I'd like to know how much [*it costs/does it cost/does it costs].\n7. Do you remember where [*I put/did I put/did I put them] my keys?\n8. Would you mind telling me [*how old you are/how old are you/how are you old]? 😄",
     ),
     drag(
       "Make the questions more polite. Complete.",
@@ -185,6 +188,8 @@ export default lesson("b2-1.1", "So, tell me about yourself", () => [
       "Complete the questions from the conversation.",
       "1. Ji-woo: Who [told] you about our university?\n2. Ji-woo: [Didn't] you want to talk about chemistry?\n3. Daniyar: What [made] you choose Korea?\n4. Ji-woo: Do you know where that [is]?\n5. Ji-woo: Who did you come here [with], Lucas?\n6. Ji-woo: I was [wondering] if you could both help me next week.",
     ),
+    text("Talk about the listening.", "- Why did Daniyar choose Korea? Why is he speaking English?\n- What made Lucas choose Korea?\n- What would you find hardest at a welcome evening abroad?"),
+    suggested("**Answers:** *He's been watching Korean series since thirteen, learned Korean and applied for a scholarship himself. He's too nervous to speak Korean — his mind goes blank. Lucas's grandfather worked in Korea in the eighties and always talked about the food.*\n\n**Sample opinion:** *Starting a conversation with strangers.*"),
   ]),
 
   section("Let's talk: Five minutes with a stranger", [
@@ -192,6 +197,7 @@ export default lesson("b2-1.1", "So, tell me about yourself", () => [
       "Interview a “stranger” 🎤",
       "Imagine you've just met at a welcome evening. Prepare **8 questions** — use at least one of each kind:\n\n- a subject question: *Who / What made you…?*\n- an object question: *What did you…?*\n- a question with a preposition at the end: *What are you into?*\n- a negative question: *Haven't we met before?*\n- an indirect question: *I was wondering if… / Do you mind me asking…?*\n\nInterview your teacher for 5 minutes — then swap. At the end, describe your partner with **three compound adjectives** and explain why. 😊",
     ),
+    suggested("**Sample questions:** *What made you come here tonight? What did you study? What are you into these days? Who do you usually hang out with? Haven't we met before — at Dana's party? Do you mind me asking what you do? Could you tell me where you grew up? Who inspired you most?*\n\n**Your answers (the \"stranger\"):** answer naturally and ask back — *And you? What about you?*\n\n**Check:** subject vs object questions, preposition at the end, indirect questions."),
     tip("In a group: students interview each other in pairs, then introduce their partner to the group. Note good questions and typical mistakes (*Who did call you?*, *Do you know where is…?*)."),
   ]),
 
@@ -213,7 +219,7 @@ export default lesson("b2-1.1", "So, tell me about yourself", () => [
       video("Watch: BBC Learning English — indirect questions.", "CzoxIVPtPgI"),
       choose(
         "Choose.",
-        "1. Who [*invented/did invent] the telephone?\n2. What [*did you buy/you bought] at the market?\n3. Could you tell me where [*the toilets are/are the toilets]?\n4. [*Haven't you/Have not you] seen this film? It's a classic!\n5. Who are you waiting [*for/—]?\n6. I wonder [*if/that] she'll come.\n7. What [*happened/did happen] to your car?\n8. Do you know how long [*the film is/is the film]?",
+        "1. Who [*invented/did invent/did invented] the telephone?\n2. What [*did you buy/you bought/did you bought] at the market?\n3. Could you tell me where [*the toilets are/are the toilets/the toilets are where]?\n4. [*Haven't you/Have not you/Haven't you not] seen this film? It's a classic!\n5. Who are you waiting [*for/—/at]?\n6. I wonder [*if/that/what] she'll come.\n7. What [*happened/did happen/did happened] to your car?\n8. Do you know how long [*the film is/is the film/does the film is]?",
       ),
       gaps(
         "Write the indirect questions.",
