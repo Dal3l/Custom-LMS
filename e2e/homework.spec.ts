@@ -192,7 +192,7 @@ test.describe("homework", () => {
     await page.keyboard.press("Escape");
 
     // Review right in the lesson: "Students' answers" under the homework sections
-    // → the lesson's Homework tab — tries, first try, comment.
+    // → the lesson's Homework tab — tries, comment.
     await page.getByRole("link", { name: /Ответы учеников/ }).filter({ visible: true }).first().click();
     await expect(page).toHaveURL(/tab=homework/);
     const teacherTabs = page.getByRole("navigation", { name: "Урок и домашка" });
@@ -200,9 +200,8 @@ test.describe("homework", () => {
     await expect(teacherTabs.getByLabel("1 работа ждёт проверки")).toBeVisible();
     await expect(page.getByText("Ждёт проверки", { exact: true })).toBeVisible();
     await expect(page.getByText("2 попытки")).toBeVisible();
-    await expect(page.getByText("с первого раза с ошибками")).toBeVisible();
-    await page.getByText("Первая попытка").click();
-    await expect(page.getByText("Penguins swim very well")).toBeVisible();
+    // No "first try" block any more: the wrong tries are marked in the exercise itself.
+    await expect(page.getByText("Первая попытка")).toHaveCount(0);
     const comments = page.getByRole("textbox", { name: "Комментарий учителя" });
     await expect(comments).toHaveCount(2);
     await comments.last().fill("Nice! Add one more sentence.");

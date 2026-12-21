@@ -1,12 +1,9 @@
 "use client";
 
-import { Check, Loader2, MessageSquare, X } from "lucide-react";
+import { Check, Loader2, MessageSquare } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { Textarea } from "@/components/ui/textarea";
-import type { CheckResult } from "@/features/exercises/checking";
-import { exerciseMeta } from "@/features/exercises/catalog";
-import { EXERCISE_UI } from "@/features/exercises/client";
 import { saveHomeworkComment } from "@/features/homework/actions";
 import type { StudentExercise } from "@/features/lessons/queries";
 
@@ -23,55 +20,26 @@ export function TeacherComment({ body }: { body: string }) {
 
 /**
  * The teacher's side under each exercise of a student's homework: how many
- * tries, the first try (if different from the last), and a comment box saved
- * by itself.
+ * tries (the wrong ones are marked in the exercise itself) and a comment box
+ * saved by itself.
  */
 export function ReviewNote({
   homeworkId,
   studentId,
   exercise,
   attempts,
-  firstAnswer,
-  firstResult,
-  lastAnswer,
   comment,
 }: {
   homeworkId: string;
   studentId: string;
   exercise: StudentExercise;
   attempts: number;
-  firstAnswer: unknown;
-  firstResult: unknown;
-  lastAnswer: unknown;
   comment: string;
 }) {
   const t = useTranslations("homework.review");
-  const meta = exerciseMeta(exercise.type);
-  const ui = meta ? EXERCISE_UI[meta.id] : undefined;
-  const result = firstResult as CheckResult | null;
-  const firstDiffers = firstAnswer != null && JSON.stringify(firstAnswer) !== JSON.stringify(lastAnswer);
-
   return (
     <div className="flex flex-col gap-3 border-t pt-3">
-      {attempts > 0 && (
-        <p className="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
-          {t("attempts", { count: attempts })}
-          {result && (
-            <span className={result.correct ? "flex items-center gap-1 text-emerald-700" : "flex items-center gap-1 text-red-700"}>
-              {result.correct ? <Check className="size-4" aria-hidden="true" /> : <X className="size-4" aria-hidden="true" />}
-              {result.correct ? t("firstRight") : t("firstWrong")}
-            </span>
-          )}
-        </p>
-      )}
-      {firstDiffers && ui && (
-        <details className="rounded-xl border bg-muted/30 p-3">
-          <summary className="cursor-pointer text-sm font-medium">{t("firstTry")}</summary>
-          <div className="pointer-events-none mt-3">
-            <ui.Viewer content={exercise.content} answer={firstAnswer} result={result} />
-          </div>
-        </details>
-      )}
+      {attempts > 0 && <p className="text-sm text-muted-foreground">{t("attempts", { count: attempts })}</p>}
       <CommentBox homeworkId={homeworkId} studentId={studentId} exerciseId={exercise.id} initial={comment} />
     </div>
   );
