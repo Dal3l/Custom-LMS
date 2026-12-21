@@ -140,7 +140,18 @@ async function main() {
         // The old ids where the structure is the same (the answers are keyed by them).
         const matched = keepIds(old.content, b.content, b.key);
         if (matched === null) console.log(`    ! ${n} "${b.title}": new structure, earlier answers may not fit`);
-        const kept = matched ?? { content: b.content, key: b.key };
+        // Safety net: with the old ids the right answer must still be right
+        // (some ids are computed from others, e.g. sort cards); otherwise the new ids stay.
+        const stillWorks = (c: { content: unknown; key: unknown }) => {
+          if (!def.grading || c.key == null) return true;
+          try {
+            const solution = def.grading.solution(c.content, c.key);
+            return def.grading.check(c.content, c.key, solution).correct === true;
+          } catch {
+            return false;
+          }
+        };
+        const kept = matched && stillWorks(matched) ? matched : { content: b.content, key: b.key };
         const content = def.publicContent && kept.key ? def.publicContent(kept.content, kept.key) : kept.content;
         const same =
           JSON.stringify(content) === JSON.stringify(old.content) &&
