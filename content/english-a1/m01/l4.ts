@@ -5,11 +5,12 @@ import {
   lesson,
   match,
   order,
+  picture,
   quiz,
   record,
-  picture,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -36,6 +37,7 @@ export default lesson("a1-1.4", "Practical: Sign me up", () => [
       "Talk to your teacher.",
       "- What clubs or classes are in your city? Which one is interesting for you? 🎨⚽🎸\n- Is your name easy or difficult for English speakers? Is there a short name for you? 🙂\n- Sign up online or at the reception — what's better for you? Why?",
     ),
+    suggested("**Sample answers:**\n- *There are art clubs, football clubs and music schools. Football is interesting for me.* ⚽\n- *My name is easy. / My name is difficult — Zhansaya. My short name is Zhana.* 🙂\n- *Online is better. It's fast. / At the reception — I can ask questions.*"),
   ]),
 
   section("The alphabet", [
@@ -124,7 +126,9 @@ export default lesson("a1-1.4", "Practical: Sign me up", () => [
       "Role-play: sign up at a gym or for a language app.",
       "**Student A:** You're the receptionist. Ask: *first name? How do you spell it? last name? age? phone number? email?* Write the answers.\n\n**Student B:** You're a new member. Answer the questions. You can make up a name and a number!\n\nThen change roles.",
     ),
+    suggested("**Your lines (the receptionist):** *Hello! What's your first name? How do you spell it? What's your last name? How old are you? What's your phone number? What's your email?* *Thank you! Welcome to the gym!*\n\n**Sample student answers:** *My first name is Aliya. A-L-I-Y-A. My last name is Bekova. I'm nineteen. My phone number is 8 701 555 23 14. My email is aliya.b@gmail.com.*\n\n**Then change roles:** you are the new member."),
     text("Spelling race! 🏁", "Spell these words fast: **YouTube, Instagram, TikTok, WhatsApp, Netflix, Google**. Then your teacher spells words — you write them."),
+    suggested("**Spelling:**\n- YouTube — Y-O-U-T-U-B-E\n- Instagram — I-N-S-T-A-G-R-A-M\n- TikTok — T-I-K-T-O-K\n- WhatsApp — W-H-A-T-S-A-P-P (double P)\n- Netflix — N-E-T-F-L-I-X\n- Google — G-O-O-G-L-E (double O)\n\n**Your words for the student:** *Spotify, Telegram, Zoom, Apple, Amazon.*"),
     tip("Real phone numbers and emails are not necessary — made-up ones are fine. *If you have time:* the student spells the names of family members or friends."),
   ]),
 

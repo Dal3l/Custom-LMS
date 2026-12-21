@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -30,6 +31,7 @@ export default lesson("a1-9.1", "My city", () => [
       "Talk to your teacher.",
       "- What's your favorite place in your city? Why? 🏙️\n- What place isn't near your home, but you want it there? (a park, a gym, a café…)\n- A friend from another country visits you. Where do you go together? 🗺️",
     ),
+    suggested("**Sample answers:**\n- *The park near my home. It's green and quiet.* 🏙️\n- *A gym. / A cinema.*\n- *We go to the old center, a museum and a good café.* 🗺️"),
   ]),
 
   section("Vocabulary: Places in the city", [
@@ -76,7 +78,7 @@ export default lesson("a1-9.1", "My city", () => [
     ]),
     choose(
       "Choose.",
-      "1. [*Go/Goes] straight on.\n2. [*Turn/You turn] left at the bank.\n3. [*Don't/Not] turn right!\n4. The museum is [*on/in] your left.",
+      "1. [*Go/Goes/Going] straight on.\n2. [*Turn/You turn/Turns] left at the bank.\n3. [*Don't/Not/No] turn right!\n4. The museum is [*on/in/at] your left.",
     ),
     gaps("Complete the directions to the bank.", "[Go] straight along Main Street. [Cross] Green Street. The bank is on your [left], next to the museum, on the [corner] of Main Street and River Road."),
   ]),
@@ -96,6 +98,8 @@ export default lesson("a1-9.1", "My city", () => [
       ["The hospital is next to the school.", false],
       ["The cinema is next to the metro.", true],
     ]),
+    text("Talk about the listening.", "- Where's the café? Where's the cinema?\n- Why does Dana say \"Don't take a taxi\"?\n- Do tourists ask you for directions? Can you help them in English?"),
+    suggested("**Answers:**\n- *The café is on the right, next to the supermarket. The cinema is on the right after River Road.*\n- *It's only five minutes on foot.*\n- *Yes, sometimes. I can say \"Go straight, turn left\"! / No, never.*"),
   ]),
 
   section("Let's talk: Show me the way", [
@@ -103,10 +107,12 @@ export default lesson("a1-9.1", "My city", () => [
       "Game: Where am I? 🗺️",
       "Look at the map. Give your teacher directions from “YOU ARE HERE” — don't say the place! Your teacher follows and guesses.\n\n*Go straight. Cross Green Street. It's on your left…* — *Is it the museum?*\n\nThen change roles!",
     ),
+    suggested("**Your directions (example):** *Go straight. Turn right at the bank. Go past the café. It's on your left, opposite the park.* — the student guesses.\n\n**Sample student directions:** *Go straight. Cross Green Street. Turn left. It's next to the supermarket.* — *Is it the pharmacy?*"),
     text(
       "Your city 🏙️",
       "- How do you get from your home to your school, work or favorite café? Explain the way.\n- What's near your home? *There's a park and a supermarket near my home.*\n- What's a good place for tourists in your city? How do they get there?",
     ),
+    suggested("**Sample answers:**\n- *I go out of my building and turn left. I go straight for 5 minutes. My school is on the right, next to a park.*\n- *There's a park, a supermarket and a pharmacy near my home.*\n- *Baiterek. Take bus 21 and get off at Baiterek.*"),
     tip("*If you have time:* open a real map app (on the board or a phone) and give directions in the student's real city."),
   ]),
 

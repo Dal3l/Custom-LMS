@@ -12,6 +12,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -30,6 +31,7 @@ export default lesson("a1-5.4", "Practical: At a coffee shop", () => [
       "Talk to your teacher.",
       "- Do you go to coffee shops? Why — for coffee, for friends, for work? ☕\n- What's your favorite drink there? 🥤\n- Is a coffee shop a good place to study or work? Why / why not?\n- Coffee or tea — what are you? 😄",
     ),
+    suggested("**Sample answers:**\n- *Yes, I do. I meet friends there.* ☕\n- *An iced latte. / Hot chocolate.* 🥤\n- *Yes, it is. It's quiet. / No, it's very noisy.*\n- *I'm a tea person!* 😄"),
   ]),
 
   section("Vocabulary: The menu", [
@@ -79,6 +81,7 @@ export default lesson("a1-5.4", "Practical: At a coffee shop", () => [
   section("Video: Ordering coffee", [
     video("Watch the video. What does the customer order?", "hAnMiHb9Yhs"),
     text("Talk to your teacher.", "- What drink does the customer order? What size?\n- For here or to go?\n- What phrases from the table do you hear? 👂"),
+    suggested("**Answers (check with the video):**\n- *A latte. A medium.*\n- *To go.*\n- *\"Can I have…?\", \"What size?\", \"Anything else?\", \"For here or to go?\"* 👂"),
   ]),
 
   section("Dialogue: At Bean There", [
@@ -122,10 +125,12 @@ export default lesson("a1-5.4", "Practical: At a coffee shop", () => [
       "Role-play: at a coffee shop 🎭",
       "**Student A — the barista:** greet the guest, ask *What size? Anything else? For here or to go?*, say the price from the menu.\n\n**Student B — the guest:** order a drink and food, pay.\n\nThen change roles! Try a difficult guest: *Can I have a large hot chocolate with no sugar and oat milk?* 😄",
     ),
+    suggested("**Your lines (the barista):** *Hi! What can I get for you? — What size: small, medium or large? — Anything else? — For here or to go? — That's 1,800 tenge, please. — Here you are. Have a nice day!*\n\n**Sample student lines (the guest):** *Hi! Can I have a medium latte, please? And a chocolate muffin. To go, please. Here you are. Thank you!*\n\n**Then change roles:** you are a difficult guest — *Can I have a large hot chocolate with no sugar and oat milk, please?* 😄"),
     text(
       "Talk to your teacher.",
       "- Coffee or tea? ☕🍵\n- What's your usual order in a café?\n- How much is a latte in your city? Is it expensive? 💸\n- Do you write your name on the cup? Is your name easy for baristas? 😅",
     ),
+    suggested("**Sample answers:**\n- *Tea. / Coffee — every morning!* ☕\n- *A cappuccino and a croissant.*\n- *About 1,500 tenge. Yes, it's expensive.* 💸\n- *Yes, I do. My name is difficult — they write \"Aizhan\" as \"Ijan\"!* 😅"),
   ]),
 
   section("Wrap-up", [
@@ -140,7 +145,7 @@ export default lesson("a1-5.4", "Practical: At a coffee shop", () => [
   homework(
     [
       gaps("Write the word.", "1. 🥐 a [croissant]\n2. 🧁 a [muffin]\n3. 🧾 🇺🇸 the [check]\n4. S M L — small, [medium], large"),
-      choose("Choose.", "1. [*Can/Do] I have a latte, please?\n2. I'd [*like/want] a muffin, please.\n3. For here or [*to go/to take]?"),
+      choose("Choose.", "1. [*Can/Do/Am] I have a latte, please?\n2. I'd [*like/want/liking] a muffin, please.\n3. For here or [*to go/to take/to went]?"),
     ],
     "Homework: Vocabulary",
   ),

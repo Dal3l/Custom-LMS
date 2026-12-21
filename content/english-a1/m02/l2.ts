@@ -8,11 +8,12 @@ import {
   listening,
   match,
   order,
+  picture,
   quiz,
   record,
-  picture,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -37,6 +38,7 @@ export default lesson("a1-2.2", "These are my favorites", () => [
     ]),
     tip("Let the student guess — the colors come next in the vocabulary."),
     text("Talk to your teacher.", "- What's your favorite thing? Why is it special for you? 👟🎧\n- What's an old thing you love? Why? 🧸\n- Do you watch unboxing videos? Are they fun or boring? 📦"),
+    suggested("**Sample answers:**\n- *My headphones. They're a present from my mom.* 🎧\n- *An old teddy bear. It's from my grandma.* 🧸\n- *Yes, I do. They're fun! / No. They're boring.*"),
   ]),
 
   section("Vocabulary: Colors and describing words", [
@@ -97,6 +99,7 @@ export default lesson("a1-2.2", "These are my favorites", () => [
       ["The hoodie is for summer.", false],
     ]),
     text("Talk to your teacher.", "- What do you think: are Mia's things cool? 😎\n- What's in your perfect unboxing box? 🎁\n- What color is your favorite hoodie or T-shirt?"),
+    suggested("**Sample answers:**\n- *Yes, they are! The sneakers are cool. / The hoodie isn't cool.* 😎\n- *New headphones, a hoodie and candy!* 🎁\n- *My favorite hoodie is black. / It's grey.*\n\n**Ask more:** *What color are Mia's sneakers?*"),
   ]),
 
   section("Grammar: these / those, plural nouns", [
@@ -104,7 +107,7 @@ export default lesson("a1-2.2", "These are my favorites", () => [
     table("these-those"),
     choose(
       "Choose.",
-      "1. 👇 [*These/Those] are my keys.\n2. 👉 [These/*Those] sneakers are cool!\n3. 👇 What are [*these/those]? — They're earbuds.\n4. 👉 [That/*Those] are my headphones, on the bed.\n5. 👇 [*This/These] is my new hoodie.",
+      "1. 👇 [*These/Those/This] are my keys.\n2. 👉 [These/*Those/that] sneakers are cool!\n3. 👇 What are [*these/those/this]? — They're earbuds.\n4. 👉 [That/*Those/This] are my headphones, on the bed.\n5. 👇 [*This/These/Those] is my new hoodie.",
     ),
     gaps("Make it plural: this → these, that → those.", "1. this phone → [these] phones\n2. that bag → [those] bags\n3. this key → [these] keys\n4. that hoodie → [those] hoodies"),
     table("plurals"),
@@ -121,7 +124,7 @@ export default lesson("a1-2.2", "These are my favorites", () => [
     table("a-the"),
     choose(
       "a / an or the? Choose.",
-      "1. I have [*a/the] new phone. [a/*The] phone is black.\n2. This is [*an/the] umbrella. [an/*The] umbrella is red.\n3. Look at [a/*the] sun! ☀️\n4. I'm from [a/*the] USA.",
+      "1. I have [*a/the/an] new phone. [a/*The/An] phone is black.\n2. This is [*an/the/a] umbrella. [an/*The/A] umbrella is red.\n3. Look at [a/*the/an] sun! ☀️\n4. I'm from [a/*the/an] USA.",
     ),
     drag(
       "Complete Mia's post.",
@@ -135,10 +138,12 @@ export default lesson("a1-2.2", "These are my favorites", () => [
       "Show and tell 📸",
       "Show 3 favorite things (or photos of them). Say:\n\n*This is my… It's new / old. It's black / blue…*\n\n*These are my… They're…*\n\nYour teacher asks: *What color is it? Is it new?*",
     ),
+    suggested("**Sample answer:** *This is my phone. It's new. It's black. These are my sneakers. They're white and old. This is my watch. It's a present.*\n\n**Your questions:** *What color is it? Is it new? Is it expensive? Is it a present?*"),
     text(
       "Talk to your teacher.",
       "- What's your favorite thing from a shop or an app this year? 🛍️\n- Big phone or small phone? Why?\n- New things or old things — what do you like more?\n- What color is popular with your friends?",
     ),
+    suggested("**Sample answers:**\n- *My new earbuds from an online shop.* 🛍️\n- *A big phone. Games and videos are better! / A small phone — it's easy in my pocket.*\n- *New things. / Old things — they're special.*\n- *Black and white are popular.*"),
     tip("*If you have time:* a guessing game — the student describes a thing in the room (*It's small. It's black. It's on the table.*), you guess. Then change roles."),
   ]),
 
@@ -169,7 +174,7 @@ export default lesson("a1-2.2", "These are my favorites", () => [
     [
       choose(
         "this, that, these or those?",
-        "1. 👇 [*These/Those] are my new sneakers.\n2. 👉 Look at [these/*those] cars!\n3. 👇 [*This/These] is my hoodie.\n4. 👉 [*That/Those] is my school.",
+        "1. 👇 [*These/Those/This] are my new sneakers.\n2. 👉 Look at [these/*those/this] cars!\n3. 👇 [*This/These/Those] is my hoodie.\n4. 👉 [*That/Those/These] is my school.",
       ),
       order("Put the words in order.", ["These are my favorite sneakers.", "Those people are my friends.", "The phone case is purple."]),
     ],

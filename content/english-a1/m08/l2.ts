@@ -12,6 +12,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -30,6 +31,7 @@ export default lesson("a1-8.2", "Fans", () => [
       "Talk about the photos.",
       "- Do you like big events like these? Why / why not? 🤩\n- What's your dream concert? 🎫\n- Are you a fan of a band, a team or a series? Why do you like it? ❤️\n- What do fans do for their stars? Is it OK, or is it too much? 🤔",
     ),
+    suggested("**Sample answers:**\n- *Yes, I do. The music is great. / No. There are a lot of people.* 🤩\n- *A BTS concert in Seoul! / Dimash in Astana.* 🎫\n- *Yes, I'm a fan of Real Madrid. They play great.* ❤️\n- *They buy merch and wait for hours. It's OK. / It's too much!* 🤔"),
   ]),
 
   section("Vocabulary: Fans", [
@@ -84,13 +86,14 @@ export default lesson("a1-8.2", "Fans", () => [
       { q: "“she sings their songs with me” — “me” =", options: ["*Aruzhan", "her sister", "Jin-ho"] },
     ]),
     text("Talk to your teacher.", "- Is Aruzhan a big fan? Why do you think so?\n- Are you a fan of a band or a singer? Tell about them! 🎤\n- Is it OK to be “obsessed” with a band? 🤔"),
+    suggested("**Sample answers:**\n- *Yes, she is. She has merch and she goes to concerts.*\n- *Yes. I love Ed Sheeran. He's from the UK. His songs are beautiful.* 🎤\n- *Yes, it's OK. / No, it isn't. It's too much.* 🤔"),
   ]),
 
   section("Grammar: me, him, her, them", [
     table("object-pronouns"),
     choose(
       "Choose.",
-      "1. I love Taylor Swift. I listen to [*her/she] every day.\n2. BTS? I love [*them/they]!\n3. My brother likes Messi. He follows [*him/he] on Instagram.\n4. Can you help [*me/I]?\n5. This song is cool. I love [*it/them].",
+      "1. I love Taylor Swift. I listen to [*her/she/hers] every day.\n2. BTS? I love [*them/they/their]!\n3. My brother likes Messi. He follows [*him/he/his] on Instagram.\n4. Can you help [*me/I/my]?\n5. This song is cool. I love [*it/them/its].",
     ),
     drag(
       "Complete.",
@@ -103,6 +106,7 @@ export default lesson("a1-8.2", "Fans", () => [
   section("Video: What is a fandom?", [
     video("Watch the video about fandoms. What do fans do?", "pztu-ZzVq0o"),
     text("Talk to your teacher.", "- What fandoms are in the video?\n- What do fans do together? (make videos, go to events, write fan stories…)\n- Do you know a big fandom in your country?"),
+    suggested("**Answers (check with the video):**\n- *Harry Potter fans, BTS fans (ARMY), Marvel fans.*\n- *They make videos, go to events and write fan stories.*\n- *Yes, Dimash's fans — \"Dears\".*"),
   ]),
 
   section("Let's talk: My favorite artist", [
@@ -110,7 +114,9 @@ export default lesson("a1-8.2", "Fans", () => [
       "Tell about your favorite artist 🎤",
       "Choose a singer, a band, a team or a series. Tell your teacher:\n\n- *Who are they? Where are they from?*\n- *Why do you love them?*\n- *How often do you listen to / watch them?*\n- *Do you follow them? Do you have merch?*\n- *Do your friends like them too?*",
     ),
+    suggested("**Sample answer:** *My favorite band is Imagine Dragons. They're from the USA. I love them because their songs are energetic. I listen to them every day. Yes, I follow them on Instagram. I have a T-shirt. My friends like them too.*\n\n**Ask more:** *What's your favorite song? Do you want to go to a concert?*"),
     text("Talk to your teacher.", "- Concert or online video — what's better? 🎫📱\n- What can you do for your favorite artist? (buy an album, go to a concert…)\n- Who do you want to meet? 🤝"),
+    suggested("**Sample answers:**\n- *A concert — it's live! / An online video — it's free.* 🎫📱\n- *I can buy an album, go to a concert and share their videos.*\n- *I want to meet Ronaldo!* 🤝"),
     order("Make sentences.", ["I follow her on Instagram.", "My sister loves them.", "Can you come with us?"]),
   ]),
 
@@ -126,7 +132,7 @@ export default lesson("a1-8.2", "Fans", () => [
   homework(
     [
       gaps("Complete with me, him, her, it, us or them.", "1. My cat is cute. I love [her/him/it].\n2. Where are my keys? I can't find [them].\n3. Leo is nice. I like [him].\n4. Call [me] tonight! 📞"),
-      choose("Choose.", "1. [*She/Her] likes [*him/he].\n2. [*They/Them] follow [*us/we] on TikTok."),
+      choose("Choose.", "1. [*She/Her/Hers] likes [*him/he/his].\n2. [*They/Them/Their] follow [*us/we/our] on TikTok."),
     ],
     "Homework: Grammar",
   ),

@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,6 +30,7 @@ export default lesson("a1-12.2", "Throwback", () => [
       "Talk about the photos.",
       "- What are these things? Do you know? 🤔 (a Polaroid camera, a VHS tape)\n- Are there old family photos in your home? 📸\n- Who's in your favorite old photo?\n- What was your favorite toy when you were small? 🧸",
     ),
+    suggested("**Sample answers:**\n- *It's an old camera. It's a video tape.* 🤔\n- *Yes, there are. My grandma has a big album.* 📸\n- *My mom and me. I'm two.*\n- *My teddy bear. / My toy car.* 🧸"),
   ]),
 
   section("Vocabulary: Childhood", [
@@ -62,7 +64,7 @@ export default lesson("a1-12.2", "Throwback", () => [
     gaps("Write the past.", "1. watch → [watched]\n2. live → [lived]\n3. study → [studied]\n4. go → [went]\n5. have → [had]\n6. want → [wanted]"),
     choose(
       "Choose.",
-      "1. When I was small, I [*played/play] with toy cars.\n2. Yesterday she [*watched/watches] a film.\n3. Last summer we [*went/goed] to the sea.\n4. I [*had/haved] a cat when I was five.",
+      "1. When I was small, I [*played/play/plays] with toy cars.\n2. Yesterday she [*watched/watches/watch] a film.\n3. Last summer we [*went/goed/go] to the sea.\n4. I [*had/haved/have] a cat when I was five.",
     ),
     box(
       "🗣️ Pronunciation tip: -ed",
@@ -99,6 +101,7 @@ export default lesson("a1-12.2", "Throwback", () => [
       ["Mia and her brother went to a Peppa Pig park.", true],
     ]),
     text("Talk to your teacher.", "- Which post do you like? Why? 💜\n- What did you want to be when you were small? 👩‍🚀👨‍🍳\n- What cartoons did you watch? 📺"),
+    suggested("**Sample answers:**\n- *Leo's post. It's funny.* 💜\n- *I wanted to be an astronaut. / a doctor.* 👩‍🚀\n- *I watched Masha and the Bear and SpongeBob.* 📺"),
   ]),
 
   section("Listening: Grandma's childhood", [
@@ -112,6 +115,8 @@ export default lesson("a1-12.2", "Throwback", () => [
       { q: "What did she love?", options: ["*books", "TV", "computers"] },
       { q: "Her cat was called…", options: ["*Murka", "Barsik", "Tiger"] },
     ]),
+    text("Talk about the listening.", "- Where did Grandma live? Was there a TV?\n- How did she call her friends? What did she love?\n- Is Grandma's childhood better or worse than childhood today? Why?"),
+    suggested("**Answers:**\n- *In a small town near the mountains. No, there wasn't.*\n- *She called her friend's name from the street! She loved books and her cat Murka.*\n- *Better — children played outside a lot. / Worse — there weren't any phones or the internet.*"),
   ]),
 
   section("Let's talk: My childhood", [
@@ -119,7 +124,9 @@ export default lesson("a1-12.2", "Throwback", () => [
       "Your throwback 📸",
       "Show (or describe) an old photo of you. Tell your teacher 3–4 sentences:\n\n*In this photo I'm 5. I lived in… I played… I loved… I had…*\n\nYour teacher tells about their childhood too! 😊",
     ),
+    suggested("**Sample answer:** *In this photo I'm five. I lived in a village with my grandma. I played with my dog. I loved cartoons. I had a red bike.*\n\n**Your turn (example):** *When I was small, I lived in Karaganda. I had a cat. I loved books.* 😊"),
     text("Talk to your teacher.", "- What was your favorite toy or game? 🧸🎮\n- Who was your best friend when you were small?\n- Is childhood today different from your parents' childhood? How?"),
+    suggested("**Sample answers:**\n- *My bike. / Lego.* 🧸🎮\n- *My cousin Arman.*\n- *Yes. My parents played outside. Children now play on phones.*"),
   ]),
 
   section("Wrap-up", [
@@ -134,7 +141,7 @@ export default lesson("a1-12.2", "Throwback", () => [
   homework(
     [
       gaps("Write the past.", "1. play → [played]\n2. love → [loved]\n3. go → [went]\n4. have → [had]\n5. see → [saw]"),
-      choose("Choose.", "1. I [*lived/live] in Almaty when I was small.\n2. We [*had/has] a big dog.\n3. She [*watched/watchd] a film yesterday."),
+      choose("Choose.", "1. I [*lived/live/lives] in Almaty when I was small.\n2. We [*had/has/have] a big dog.\n3. She [*watched/watchd/watch] a film yesterday."),
     ],
     "Homework: Grammar",
   ),

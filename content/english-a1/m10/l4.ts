@@ -14,6 +14,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -56,15 +57,15 @@ export default lesson("a1-10.4", "Revision 9–10", () => [
     picture("The town map", ["maps/town.png"]),
     choose(
       "Look at the map. Choose.",
-      "1. The café is [*next to/opposite] the supermarket.\n2. The bank is [*opposite/between] the café.\n3. [*Go/Goes] straight and cross Green Street. The museum is on your [*left/right].",
+      "1. The café is [*next to/opposite/between] the supermarket.\n2. The bank is [*opposite/between/next] the café.\n3. [*Go/Goes/Going] straight and cross Green Street. The museum is on your [*left/right/up].",
     ),
     choose(
       "Present Continuous: choose.",
-      "1. Look! It [*'s snowing/snows]!\n2. They [*'re playing/is playing] football.\n3. [*Is/Are] she wearing a hat?\n4. I [*'m not/don't] sleeping — I'm reading!",
+      "1. Look! It [*'s snowing/snows/snowing]!\n2. They [*'re playing/is playing/playing] football.\n3. [*Is/Are/Does] she wearing a hat?\n4. I [*'m not/don't/doesn't] sleeping — I'm reading!",
     ),
     choose(
-      "usually or now? Choose.",
-      "1. I usually [*go/'m going] to school by bus.\n2. Today I [walk/*'m walking] because it's sunny.\n3. She [*wears/is wearing] glasses every day.",
+      "Usually or now? Choose the right form.",
+      "1. I usually [*go/'m going/goes] to school by bus.\n2. Today I [walk/*'m walking/walks] because it's sunny.\n3. She [*wears/is wearing/wearing] glasses every day.",
     ),
     drag(
       "Complete.",
@@ -112,6 +113,8 @@ export default lesson("a1-10.4", "Revision 9–10", () => [
       { q: "The cinema is…", options: ["*opposite the bank", "next to the bank", "near the park"] },
       { q: "Dana is wearing…", options: ["*a red jacket and a white hat", "a black coat", "a blue hoodie"] },
     ]),
+    text("Talk about the listening.", "- Where's Leo? What's the problem?\n- Where's the cinema? What's Dana wearing?\n- Are you often late? What do you do when you're late?"),
+    suggested("**Answers:**\n- *He's on the metro. The trains aren't moving.*\n- *Opposite the bank. She's wearing a red jacket and a white hat.*\n- *Sometimes. I write to my friends: \"Sorry, I'm late!\"*"),
   ]),
 
   section("Speaking and writing", [
@@ -119,6 +122,7 @@ export default lesson("a1-10.4", "Revision 9–10", () => [
       "Speaking: tell your teacher 🗣️",
       "Talk for 1–2 minutes:\n\n- your city: places, transport, how to get from your home to your favorite place\n- right now: *What are you wearing? What's the weather like? How are you feeling?*\n- usually vs today: *I usually… but today I'm…*\n\nYour teacher asks 3 questions!",
     ),
+    suggested("**Sample answer:** *My city is Almaty. There's a big park and a metro. From my home to my favorite café: I take bus 32 and walk for five minutes. Right now I'm wearing a sweater. It's cold and sunny. I'm feeling good. I usually go to school by bus, but today I'm walking.*\n\n**Your 3 questions:** *What's near your home? What are you doing after the lesson? How do you get to school?*"),
     match("Match the questions and the answers.", [
       ["How do I get to the museum?", "Go straight and turn left."],
       ["What are you doing?", "I'm waiting for the bus."],
@@ -134,6 +138,7 @@ export default lesson("a1-10.4", "Revision 9–10", () => [
       "Make 4–6 “stories” about a day in your city — photos with captions, or a short video:\n\n1. **Where are you?** *I'm at… / I'm on the metro…*\n2. **What's happening?** *People are… My friend is…*\n3. **Weather and clothes:** *It's sunny. I'm wearing…*\n4. **How to get there:** *Take bus 5… It's next to…*\n5. **How are you feeling?** *I'm excited / relaxed…*\n\nUse Present Continuous! 📱",
     ),
     text("Plan your project. Talk to your teacher.", "- Which places in your city do you want to show? 🏙️\n- Photos or video? 📸🎥\n- What's the best time of day for your stories?"),
+    suggested("**Sample answers:**\n- *The park, the old square and my favorite café.* 🏙️\n- *Photos. / Short videos.* 📸🎥\n- *The evening — the lights are beautiful.*"),
   ]),
 
   homework(
@@ -154,7 +159,7 @@ export default lesson("a1-10.4", "Revision 9–10", () => [
         ["Are you wearing sneakers?", true],
         ["I'm usually wearing jeans.", false],
       ]),
-      choose("Choose.", "1. [*Don't/Not] cross here!\n2. How do I get [*to/at] the station?"),
+      choose("Choose.", "1. [*Don't/Not/No] cross here!\n2. How do I get [*to/at/in] the station?"),
     ],
     "Homework: Review",
   ),

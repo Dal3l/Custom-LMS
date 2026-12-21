@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -31,6 +32,7 @@ export default lesson("a1-7.3", "There's an app for that", () => [
       ["I want to send money to a friend. 💸", "a bank app"],
     ]),
     text("Talk to your teacher.", "- What apps are on your phone's first screen? 📱\n- What app can't you live without? 😅"),
+    suggested("**Sample answers:**\n- *WhatsApp, Instagram, Kaspi and Spotify.* 📱\n- *WhatsApp! / Maps — I can't find places without it!* 😅"),
   ]),
 
   section("Vocabulary: App actions", [
@@ -77,17 +79,19 @@ export default lesson("a1-7.3", "There's an app for that", () => [
       ["You can use TrainNow without the internet.", false],
     ]),
     text("Talk to your teacher.", "- Which app do you want to download? Why?\n- Which app is useless for you? 👎\n- Do you read reviews before you download an app?"),
+    suggested("**Sample answers:**\n- *The study app. It's free and useful.*\n- *The weather app. I look out of the window!* 👎\n- *Yes, I do. / No, I never read them.*"),
   ]),
 
   section("Video: Study apps", [
     video("Watch the first 3 minutes. What study apps do you see? What can they do?", "GoAOIFSyznE"),
     text("Talk to your teacher.", "- What apps are in the video? Do you know them?\n- Which one can help you with English? 📚\n- Are study apps useful or a waste of time? 🤔"),
+    suggested("**Answers (check with the video):**\n- *Duolingo, Quizlet and Notion. Yes, I know Duolingo.*\n- *Duolingo can help with English.* 📚\n- *Useful — 10 minutes a day is good. / A waste of time — I play games in them!* 🤔"),
   ]),
 
   section("Review: can and app words", [
     choose(
       "Choose.",
-      "1. With this app, you [*can/cans] learn Spanish.\n2. I [*can't/don't can] log in. 😟\n3. [*Can/Does] the app work without the internet?\n4. You can [*download/downloads] it for free.",
+      "1. With this app, you [*can/cans/can to] learn Spanish.\n2. I [*can't/don't can/not can] log in. 😟\n3. [*Can/Does/Is] the app work without the internet?\n4. You can [*download/downloads/to download] it for free.",
     ),
     drag(
       "Complete the review.",
@@ -101,10 +105,12 @@ export default lesson("a1-7.3", "There's an app for that", () => [
       "Recommend an app 📲",
       "Tell your teacher about an app you like:\n\n- *The app is called…*\n- *You can… with it.*\n- *It's free / paid.*\n- *It's useful because…*\n- *The problem is…*\n- *I give it ⭐⭐⭐⭐.*",
     ),
+    suggested("**Sample answer:** *The app is called Duolingo. You can learn languages with it. It's free. It's useful because the lessons are short. The problem is the ads. I give it ⭐⭐⭐⭐.*\n\n**Ask more:** *How often do you use it? Can you learn Japanese with it?*"),
     text(
       "Invent an app 💡",
       "Invent a new app! What's its name? What can it do? What can't it do? Who needs it?\n\n*My app is called HomeworkBot. It can… It can't…* 😄",
     ),
+    suggested("**Sample answer:** *My app is called WakeMeUp. It can wake you up with your favorite song and it can make coffee! It can't go to school for you. Students need it!* 😄\n\n**Ask more:** *Is it free? Who needs it?*"),
   ]),
 
   section("Wrap-up", [

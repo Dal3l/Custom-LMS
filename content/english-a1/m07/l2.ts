@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -34,6 +35,7 @@ export default lesson("a1-7.2", "Can AI do it?", () => [
     ]),
     tip("Some answers are open for discussion — *Can AI really be creative?* Let the student argue."),
     text("Talk to your teacher.", "- Do you use AI apps? Which ones? 📱\n- What do you ask AI to do?"),
+    suggested("**Sample answers:**\n- *Yes, I do. I use ChatGPT and Google Translate.* 📱\n- *I ask it to explain homework, to translate texts and to write messages.*"),
   ]),
 
   section("Vocabulary: AI and technology", [
@@ -89,6 +91,7 @@ export default lesson("a1-7.2", "Can AI do it?", () => [
       ["AI never makes mistakes.", false],
     ]),
     text("Talk to your teacher.", "- Can AI do your homework? Is it a good idea? 🤔\n- What job can AI do in the future? What job can't it do?\n- Is AI good or bad for people? 👍👎"),
+    suggested("**Sample answers:**\n- *Yes, it can. But it isn't a good idea — you don't learn.* 🤔\n- *AI can be a driver or a translator. It can't be a doctor. / It can't be a teacher.*\n- *Good — it helps. Bad — people don't think.* 👍👎"),
   ]),
 
   section("Grammar: Can I…? Can you…?", [
@@ -101,7 +104,7 @@ export default lesson("a1-7.2", "Can AI do it?", () => [
     ]),
     choose(
       "Ability, help or permission? Choose the right question.",
-      "1. You want to use your friend's phone: [*Can I use/Can you use] your phone?\n2. You need help: [*Can you help/Can I help] me, please?\n3. You want to open the window yourself: [*Can I open/Do I can open] the window?",
+      "1. You want to use your friend's phone: [*Can I use/Can you use/Do I can use] your phone?\n2. You need help: [*Can you help/Can I help/Do you can help] me, please?\n3. You want to open the window yourself: [*Can I open/Do I can open/Can open I] the window?",
     ),
     drag(
       "Complete the chat with an AI assistant.",
@@ -120,11 +123,14 @@ export default lesson("a1-7.2", "Can AI do it?", () => [
       { q: "Can the assistant do Leo's homework?", options: ["*No, it can't.", "Yes, it can."] },
       { q: "The assistant can…", options: ["*explain the rules", "go to school", "eat pizza"] },
     ]),
+    text("Talk about the listening.", "- What can the assistant do? What can't it do?\n- Do you like the joke? 😄\n- What do you ask your phone assistant?"),
+    suggested("**Answers:**\n- *It can set an alarm, play music and tell a joke. It can't do Leo's homework.*\n- *Yes, it's funny! / No, it's a bad joke.*\n- *I ask about the weather and set alarms. / I don't use it.*"),
   ]),
 
   section("Video: What is AI?", [
     video("Watch the video. What can AI do?", "JcXKbUIebrU"),
     text("Talk to your teacher.", "- What examples of AI are in the video?\n- What AI do you use every day? (a phone assistant, a translator, a map…) 🗺️"),
+    suggested("**Answers (check with the video):**\n- *Phone assistants, translators, maps and robots.*\n- *I use Google Maps and a translator every day.* 🗺️"),
   ]),
 
   section("Let's talk: AI and me", [
@@ -132,7 +138,9 @@ export default lesson("a1-7.2", "Can AI do it?", () => [
       "Debate: AI can or can't? ⚖️",
       "Say *AI can… / AI can't…* and why:\n\n- AI can be a good teacher. 👩‍🏫\n- AI can be your friend. 🤝\n- AI can drive a car better than people. 🚗\n- AI can write a song better than a singer. 🎤\n\n*I think AI can… because… / I don't think AI can…*",
     ),
+    suggested("**Sample answers:**\n- *I think AI can be a good teacher because it's always there. / I don't think AI can be a good teacher — it can't understand people.* 👩‍🏫\n- *I don't think AI can be your friend. It's a program.* 🤝\n- *I think AI can drive better — it doesn't look at the phone!* 🚗\n- *I don't think AI can write a better song. Songs need feelings.* 🎤"),
     text("Role-play: you and an AI assistant 🤖", "Your teacher is an AI assistant. Ask for help: *Can you…, please?* The “AI” sometimes says *Sorry, I can't!* 😄"),
+    suggested("**Your lines (the AI):** *Hello! I'm your AI assistant. How can I help? — Yes, I can! Here's your recipe. — Sorry, I can't cook dinner for you! — Sorry, I can't do your homework. I can explain it!* 😄\n\n**Sample student requests:** *Can you translate this text, please? Can you find a good café? Can you write a message to my teacher? Can you clean my room?*"),
   ]),
 
   section("Wrap-up", [
@@ -147,7 +155,7 @@ export default lesson("a1-7.2", "Can AI do it?", () => [
   homework(
     [
       gaps("Complete.", "1. A program you write to and it answers: a [chatbot]\n2. AI = artificial [intelligence]\n3. From English to Kazakh: [translate]\n4. AI can make [mistakes], so check the answers!"),
-      choose("Choose.", "1. [*Can I/Do I can] open the window?\n2. [*Can you/Can I] help me, please?\n3. Can AI cook? — No, it [*can't/doesn't]."),
+      choose("Choose.", "1. [*Can I/Do I can/Am I] open the window?\n2. [*Can you/Can I/Do you can] help me, please?\n3. Can AI cook? — No, it [*can't/doesn't/isn't]."),
     ],
     "Homework: Vocabulary and grammar",
   ),

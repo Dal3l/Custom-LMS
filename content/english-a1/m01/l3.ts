@@ -6,11 +6,12 @@ import {
   lesson,
   listening,
   match,
+  picture,
   quiz,
   record,
-  picture,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -37,6 +38,7 @@ export default lesson("a1-1.3", "My profile", () => [
       "Talk to your teacher.",
       "- Do you have a profile? Where — in a game 🎮, in a school app 🏫 or on social media 📱?\n- What is a cool username? Make one up! 😎",
     ),
+    suggested("**Sample answers:**\n- *Yes, I do. I have a profile in a game and on Instagram.* 📱\n- *A cool username: dark_wolf_07, aigerim.art, leo_gamer.* 😎\n\n**Ask more:** *What's your username? Is it your real name?*"),
   ]),
 
   section("Vocabulary: Jobs", [
@@ -65,7 +67,7 @@ export default lesson("a1-1.3", "My profile", () => [
       ["a blogger", "YouTube and TikTok 📱"],
     ]),
     table("a-an"),
-    choose("Choose a or an.", "1. I'm [*a/an] student.\n2. She's [a/*an] engineer.\n3. He's [*a/an] developer.\n4. Mia is [a/*an] artist.\n5. Leo is [*a/an] blogger."),
+    choose("Choose the right word.", "1. I'm [*a/an/any] student.\n2. She's [a/*an/a lot] engineer.\n3. He's [*a/an/some] developer.\n4. Mia is [a/*an/some] artist.\n5. Leo is [*a/an/any] blogger."),
     sort("a or an? Sort.", {
       a: ["doctor", "nurse", "designer", "driver"],
       an: ["engineer", "artist", "actor", "app developer"],
@@ -124,6 +126,7 @@ export default lesson("a1-1.3", "My profile", () => [
       ["Chen's email is chen@workhub.com.", false],
     ]),
     text("Talk to your teacher.", "- Which profile is cool? Why?\n- What is in a good bio?\n- Is your real name in your profile? Why / why not?\n- Is a profile picture important?"),
+    suggested("**Sample answers:**\n- *Mia's profile is cool. Her photo is nice.*\n- *A good bio has your name, your city and your job or hobby.*\n- *No, it isn't. It's not safe. / Yes, it is. It's OK for school.*\n- *Yes, it is. People see it first!*"),
   ]),
 
   section("Video: Talking about jobs", [
@@ -131,12 +134,14 @@ export default lesson("a1-1.3", "My profile", () => [
     video("Watch the video. What jobs do the people have?", "qHWtJtRSYjc"),
     write("Write 3 jobs from the video.", null),
     text("Talk to your teacher.", "- Which job is interesting?\n- Which job is difficult?\n- What's your job? Or what is your dream job? ✨"),
+    suggested("**Sample answers:**\n- *A designer is an interesting job.*\n- *A doctor is a difficult job. / An engineer is difficult.*\n- *I'm a student. My dream job is a game developer!* ✨\n\n**Ask more:** *Is a teacher's job easy? Is a blogger a real job?*"),
   ]),
 
   section("Speaking: Emails", [
     table("email"),
     gaps("Read and write the email addresses.", "1. leo at mail dot com → [leo@mail.com]\n2. mia underscore art at nova dot com → [mia_art@nova.com]\n3. aigerim dot b at school dot kz → [aigerim.b@school.kz]"),
     text("Dictation! 🎤", "Your teacher says 3 email addresses. Write them.\n\nThen say your email address (or a made-up one) — your teacher writes it."),
+    suggested("**Say 3 addresses (slowly):**\n- *aigerim dot b at gmail dot com* → aigerim.b@gmail.com\n- *leo underscore 22 at mail dot ru* → leo_22@mail.ru\n- *info at linguaroom dot app* → info@linguaroom.app\n\n**Useful words:** *at = @, dot = ., underscore = _, dash = -*\n\n**Sample student answer:** *My email is daniyar dot k at gmail dot com.*"),
     tip("Dictate made-up emails: *tom dot hill at mail dot com, sara underscore 15 at school dot kz…*"),
   ]),
 
@@ -145,7 +150,9 @@ export default lesson("a1-1.3", "My profile", () => [
       "Make your profile and tell your teacher about it.",
       "**Name:** …\n\n**Username:** …\n\n**Age:** …\n\n**City:** …\n\n**I'm a…** (student / designer / …)\n\n**Bio:** …\n\n*Hi! I'm… My username is… I'm a… I'm from…*",
     ),
+    suggested("**Sample answer:** *Hi! I'm Aigerim. My username is aigerim.art. I'm sixteen. I'm from Astana. I'm a student. My bio: \"I love art and music 🎨\".*\n\n**Ask more:** *How do you spell your username? Is your city big?*"),
     text("Now tell your teacher about a friend or a famous person.", "*This is… He's / She's… He's / She's from… He's / She's a…*"),
+    suggested("**Sample answers:**\n- *This is Aliya. She's my friend. She's seventeen. She's from Almaty. She's a student.*\n- *This is Messi. He's from Argentina. He's a football player.*\n\n**Ask more:** *How old is he? Is she your best friend?*"),
     tip("The student can make up a profile. *If you have time:* the student asks about the teacher's profile: *What's your username? Where are you from?*"),
   ]),
 
@@ -162,7 +169,7 @@ export default lesson("a1-1.3", "My profile", () => [
   homework(
     [
       gaps("Write the numbers in words.", "1. 30 → [thirty]\n2. 14 → [fourteen]\n3. 45 → [forty-five]\n4. 100 → [one hundred/a hundred]\n5. 18 → [eighteen]"),
-      choose("Choose a or an.", "1. He's [*a/an] nurse.\n2. I'm [a/*an] artist.\n3. She's [*a/an] blogger.\n4. Daniyar is [a/*an] engineer."),
+      choose("Choose the right word.", "1. He's [*a/an/any] nurse.\n2. I'm [a/*an/some] artist.\n3. She's [*a/an/some] blogger.\n4. Daniyar is [a/*an/a lot] engineer."),
     ],
     "Homework: Vocabulary",
   ),

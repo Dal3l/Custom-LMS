@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -33,6 +34,7 @@ export default lesson("a1-5.2", "Study and work online", () => [
       { q: "👩‍🏫 I teach English on Zoom. My students are in 5 countries.", options: ["*an online teacher", "a student", "a pilot"] },
     ]),
     text("Talk to your teacher.", "- Do you know people who work at home? What do they do? 🏠\n- Online lessons or lessons in a classroom — what do you like? 💻🏫"),
+    suggested("**Sample answers:**\n- *Yes. My mom works at home. She's a designer.* 🏠\n- *Online lessons — I can stay at home. / Lessons in a classroom — I see my friends.*"),
   ]),
 
   section("Vocabulary: Work and study", [
@@ -82,13 +84,15 @@ export default lesson("a1-5.2", "Study and work online", () => [
       ["Tom has a job.", false],
       ["Tom and his classmates meet on Saturday.", true],
     ]),
+    text("Talk about the listening.", "- Where are Asel's clients? Why does she start at 11?\n- Where does Tom study? Does he see his classmates?\n- Asel's life or Tom's life — which do you like? Why?"),
+    suggested("**Answers:**\n- *In the USA and in Germany. They're in a different time zone.*\n- *At home or in a café. Not often.*\n- *Asel's — she goes to the gym in the morning! / Tom's — he studies in cafés.*"),
   ]),
 
   section("Grammar: don't, Do you…?", [
     table("ps-questions"),
     choose(
       "Choose.",
-      "1. I [*don't/doesn't] work on Sunday.\n2. [*Do/Are] you study online?\n3. Do you have meetings? — Yes, I [*do/am].\n4. Do they work from home? — No, they [*don't/aren't].",
+      "1. I [*don't/doesn't/not] work on Sunday.\n2. [*Do/Are/Does] you study online?\n3. Do you have meetings? — Yes, I [*do/am/does].\n4. Do they work from home? — No, they [*don't/aren't/doesn't].",
     ),
     gaps("Make it negative ❌.", "1. I work in an office. → I [don't/do not] work in an office.\n2. We have a meeting. → We [don't/do not] have a meeting.\n3. They study online. → They [don't/do not] study online."),
     drag(
@@ -104,10 +108,12 @@ export default lesson("a1-5.2", "Study and work online", () => [
       "Interview your teacher 🎤",
       "Ask your teacher about their work. Use these questions:\n\n- *What do you do?*\n- *Where do you work?*\n- *When do you start and finish?*\n- *Do you work from home?*\n- *Do you have meetings?*\n- *Do you like your job?*\n\nThen your teacher asks you about your study or work!",
     ),
+    suggested("**Your answers (example):** *I'm a teacher. I work online and in a language school. I start at 9 and finish at 6. Yes, I work from home on Monday and Friday. Yes, I have meetings on Tuesday. Yes, I love my job!*\n\n**Then ask the student:** *What do you do? Where do you study? When do you start? Do you study online? Do you like it?*\n\n**Sample student answers:** *I'm a student. I study at school number 15. I start at 8 and finish at 2. I don't study online.*"),
     text(
       "Talk to your teacher.",
       "- Work from home: good or bad? Why? 👍👎\n- Do you study better at home or at school?\n- What's your dream job? Is it online? 🌍",
     ),
+    suggested("**Sample answers:**\n- *Good — no traffic! / Bad — I don't see people.* 👍👎\n- *At school. At home I play games!* 😅\n- *A programmer. Yes, it's online.* 🌍"),
   ]),
 
   section("Wrap-up", [
@@ -133,7 +139,7 @@ export default lesson("a1-5.2", "Study and work online", () => [
   ),
   homework(
     [
-      choose("Choose.", "1. [*Do/Are] you have a laptop?\n2. We [*don't/not] have lessons on Sunday.\n3. [*Where/What] do you work? — In an office.\n4. Do you study online? — No, I [*don't/do]."),
+      choose("Choose.", "1. [*Do/Are/Does] you have a laptop?\n2. We [*don't/not/doesn't] have lessons on Sunday.\n3. [*Where/What/Who] do you work? — In an office.\n4. Do you study online? — No, I [*don't/do/not]."),
       trueFalse("Correct or not?", [
         ["I don't like video calls.", true],
         ["Do you works at home?", false],

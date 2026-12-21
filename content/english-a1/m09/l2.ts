@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -32,6 +33,7 @@ export default lesson("a1-9.2", "Getting around", () => [
       { q: "🚄 Very fast “bullet trains” — Shinkansen", options: ["*Japan", "Brazil", "Egypt"] },
     ]),
     text("Talk to your teacher.", "- How do you usually get to school or work? 🚌🚶\n- What transport is there in your city?"),
+    suggested("**Sample answers:**\n- *I go by bus. / I walk. / My dad takes me by car.* 🚌🚶\n- *There are buses, taxis and a metro.*"),
   ]),
 
   section("Vocabulary: Transport", [
@@ -61,7 +63,7 @@ export default lesson("a1-9.2", "Getting around", () => [
     table("transport"),
     choose(
       "Choose.",
-      "1. I go to work [*by/on] metro.\n2. She goes to school [*on/by] foot.\n3. [*Get off/Get on] at the third stop — that's your stop!\n4. [*Take/Go] the bus number 5.",
+      "1. I go to work [*by/on/in] metro.\n2. She goes to school [*on/by/in] foot.\n3. [*Get off/Get on/Get in] at the third stop — that's your stop!\n4. [*Take/Go/Make] the bus number 5.",
     ),
   ]),
 
@@ -70,7 +72,7 @@ export default lesson("a1-9.2", "Getting around", () => [
     picture("The town map", ["maps/town.png"], "Remember the map from the last lesson?"),
     choose(
       "Look at the map. Choose.",
-      "1. The café is [*next to/opposite] the supermarket.\n2. The supermarket is [*opposite/next to] the museum.\n3. The pharmacy is [*between/opposite] the school and Green Street.\n4. The bank is on the [*corner/next] of Main Street and River Road.",
+      "1. The café is [*next to/opposite/between] the supermarket.\n2. The supermarket is [*opposite/next to/between] the museum.\n3. The pharmacy is [*between/opposite/on] the school and Green Street.\n4. The bank is on the [*corner/next/opposite] of Main Street and River Road.",
     ),
     trueFalse("Look at the map. True or false?", [
       ["The bank is opposite the café.", true],
@@ -108,11 +110,13 @@ export default lesson("a1-9.2", "Getting around", () => [
       ["The zoo is next to a big mall.", false],
     ]),
     text("Talk to your teacher.", "- Do you use map apps? Which one? 📱\n- What's the best way to get around your city — bus, metro, taxi or on foot? Why?\n- What's bad about transport in your city? (traffic jams? 😩)"),
+    suggested("**Sample answers:**\n- *Yes, I do. 2GIS and Google Maps.* 📱\n- *By metro — it's fast. / On foot — it's free and healthy.*\n- *Traffic jams! And old buses.* 😩"),
   ]),
 
   section("Video: The London Underground", [
     video("Watch: how to use the London Underground (the Tube). What do you need?", "StFAuGQf2mM"),
     text("Talk to your teacher.", "- What can you use for a ticket in London? 💳\n- How many lines are there? What colors?\n- Is the Tube like the metro in your city?"),
+    suggested("**Answers (check with the video):**\n- *A contactless card or an Oyster card.* 💳\n- *There are 11 lines: red, blue, yellow, black…*\n- *No — it's very big. Our metro is small.*"),
   ]),
 
   section("Let's talk: How do I get to…?", [
@@ -120,7 +124,9 @@ export default lesson("a1-9.2", "Getting around", () => [
       "Role-play: a tourist and a local 🧳",
       "**Student A — a tourist:** ask *How do I get to… (the airport / the center / a museum)?*\n\n**Student B — a local:** explain: *Take bus… / the metro… Get off at… Change at… It's next to / opposite…*\n\nUse your real city! Then change roles.",
     ),
+    suggested("**Your lines (a tourist):** *Excuse me! How do I get to the airport? — Which bus? — Where do I get off? — Thank you!*\n\n**Sample student lines (a local):** *Take bus number 10. Get off at the last stop. The airport is opposite the bus stop.* / *Take the metro to Raiymbek. Change to bus 37.*\n\n**Then change roles:** you are a local in your city."),
     text("Talk to your teacher.", "- Do you like taxis or public transport? Why? 🚕🚇\n- E-scooters in the city — good or bad idea? 🛴\n- What's your dream way to travel to school or work? 🚁😄"),
+    suggested("**Sample answers:**\n- *Public transport — it's cheap. / Taxis — they're fast and comfortable.* 🚕🚇\n- *A good idea — they're fast and fun. / Bad — they're dangerous.* 🛴\n- *By helicopter!* 🚁😄"),
   ]),
 
   section("Wrap-up", [

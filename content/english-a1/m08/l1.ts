@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -32,6 +33,7 @@ export default lesson("a1-8.1", "Love it or hate it", () => [
       { q: "🎧 DJs, no real instruments, big parties.", options: ["*electronic / EDM", "classical", "country"] },
     ]),
     text("Talk to your teacher.", "- What music is on your playlist right now? 🎧\n- What music do your parents like? Do you like it too?"),
+    suggested("**Sample answers:**\n- *K-pop and some rap.* 🎧\n- *My parents like old Russian pop. I don't like it! / Yes, I like it too.*"),
   ]),
 
   section("Vocabulary: Things we love", [
@@ -70,7 +72,7 @@ export default lesson("a1-8.1", "Love it or hate it", () => [
     gaps("Write the -ing form.", "1. read → [reading]\n2. dance → [dancing]\n3. swim → [swimming]\n4. watch → [watching]\n5. take → [taking]\n6. shop → [shopping]"),
     choose(
       "Choose.",
-      "1. I love [*dancing/dance] to K-pop.\n2. She [*doesn't mind/don't mind] cooking.\n3. He hates [*getting/gets] up early.\n4. We [*like/likes] watching anime.\n5. My mom [*loves/love] listening to jazz.",
+      "1. I love [*dancing/dance/dances] to K-pop.\n2. She [*doesn't mind/don't mind/isn't mind] cooking.\n3. He hates [*getting/gets/get] up early.\n4. We [*like/likes/liking] watching anime.\n5. My mom [*loves/love/loving] listening to jazz.",
     ),
     order("Make sentences.", ["I don't mind doing homework.", "She loves taking photos.", "They hate going shopping."]),
   ]),
@@ -92,11 +94,14 @@ export default lesson("a1-8.1", "Love it or hate it", () => [
       ["Dana watches reality shows on Friday evening.", true],
       ["Leo takes photos of his dog.", false],
     ]),
+    text("Talk about the listening.", "- What does Dana love? What does Leo hate?\n- K-pop dance challenges, reality shows, old cameras — what do you think about them?\n- What trend do you love right now?"),
+    suggested("**Answers:**\n- *Dana loves dance challenges and her old camera. Leo hates dancing and reality shows.*\n- *I love K-pop challenges! / Reality shows are cringe. / Old cameras are cool.*\n- *I love… (anime, a new game, a song).*"),
   ]),
 
   section("Video: Music genres", [
     video("Watch the video about music genres. Which genre do you like?", "mOHX1ADX1Pg"),
     text("Talk to your teacher.", "- Which genres are in the video?\n- Which genre do you love? Which do you hate? 🎵\n- What music do you listen to when you study? When you're sad? At the gym?"),
+    suggested("**Answers (check with the video):**\n- *Pop, rock, rap, jazz, classical and K-pop.*\n- *I love pop. I hate heavy metal.* 🎵\n- *When I study — lo-fi or classical. When I'm sad — slow songs. At the gym — rap.*"),
   ]),
 
   section("Let's talk: Love it or hate it?", [
@@ -104,10 +109,12 @@ export default lesson("a1-8.1", "Love it or hate it", () => [
       "Game: Love it or hate it? 😍😐😡",
       "Your teacher says a thing. Answer fast and say why!\n\n*pineapple on pizza 🍍🍕 · Mondays · K-pop · horror films 👻 · getting up early · selfies · cleaning your room · video calls · rainy days ☔ · anime*\n\n*I love it! / I don't mind it. / I hate it! It's cringe! 😬*",
     ),
+    suggested("**Things to say (fast!):** *pineapple on pizza, Mondays, K-pop, horror films, getting up early, selfies, cleaning your room, video calls, rainy days, anime.*\n\n**Sample answers:** *I love it! It's sweet. / I don't mind it. / I hate it! It's cringe!* 😬 *I hate Mondays — school!*\n\n**Then the student says things to you.**"),
     text(
       "Talk to your teacher.",
       "- What are you obsessed with right now? 🤩\n- What's a vibe for you? ✨\n- What trend is cringe for you?\n- What do you love doing on the weekend? What do you hate doing?",
     ),
+    suggested("**Sample answers:**\n- *I'm obsessed with this new series.* 🤩\n- *Rain, a cup of tea and music — that's a vibe!* ✨\n- *Dancing on TikTok is cringe.*\n- *I love sleeping and meeting friends. I hate cleaning my room.*"),
   ]),
 
   section("Wrap-up", [
@@ -122,7 +129,7 @@ export default lesson("a1-8.1", "Love it or hate it", () => [
   homework(
     [
       gaps("Write the -ing form.", "1. play → [playing]\n2. write → [writing]\n3. run → [running]\n4. listen → [listening]"),
-      choose("Choose.", "1. My dad [*hates/hate] shopping.\n2. I don't mind [*cooking/cook].\n3. Do you like [*reading/read] books?"),
+      choose("Choose.", "1. My dad [*hates/hate/hating] shopping.\n2. I don't mind [*cooking/cook/cooks].\n3. Do you like [*reading/read/reads] books?"),
     ],
     "Homework: Grammar",
   ),

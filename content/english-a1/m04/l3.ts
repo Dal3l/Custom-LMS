@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -25,6 +26,7 @@ export default lesson("a1-4.3", "Tiny houses", () => [
     box("Today you will…", "- read about life in a tiny house\n- review *there is / there are* and *in, on, under, next to…*\n- describe your dream house"),
     video("Watch a 1-minute tiny house tour. 🏡", "8pENzhIB_78"),
     text("Talk to your teacher.", "- Is a tiny house a good idea for you? Why / why not? 🪵\n- What 5 things do you really need in your home?\n- What's more important for you: a big house or a great place — the sea, the mountains, the city? 🌊🏔️🏙️"),
+    suggested("**Sample answers:**\n- *Yes — it's cool and cheap. / No, it's very small.* 🪵\n- *A bed, a table, a kitchen, a bathroom and Wi-Fi!*\n- *A great place — the mountains!* 🏔️"),
   ]),
 
   section("Vocabulary: Houses", [
@@ -83,12 +85,13 @@ export default lesson("a1-4.3", "Tiny houses", () => [
       { q: "Bo's bed is…", options: ["*under the stairs", "next to the lake", "in the loft"] },
     ]),
     text("Talk to your teacher.", "- What's good about a tiny house? What's bad? 👍👎\n- Can you live in 15 m²? Can your family? 😅\n- What 5 things are in your tiny house? What isn't there?"),
+    suggested("**Sample answers:**\n- *It's cheap and cute. But it's small.* 👍👎\n- *I can! / No, I can't. My family is big!* 😅\n- *A bed, a laptop, a kitchen, a shower and books. There isn't a TV.*"),
   ]),
 
   section("Review: Module 4", [
     choose(
       "Choose.",
-      "1. [*There's/There are] a ladder to the loft.\n2. [Is there/*Are there] any shelves?\n3. There aren't [some/*any] books.\n4. The desk is [*between/next] two windows.\n5. Bo's bed is [*under/on] the stairs.",
+      "1. [*There's/There are/There] a ladder to the loft.\n2. [Is there/*Are there/Is it] any shelves?\n3. There aren't [some/*any/a] books.\n4. The desk is [*between/next/on] two windows.\n5. Bo's bed is [*under/on/at] the stairs.",
     ),
     drag(
       "Complete the text.",
@@ -103,10 +106,12 @@ export default lesson("a1-4.3", "Tiny houses", () => [
       "Design your dream house 🏰",
       "Draw your dream house on the board. Then describe it:\n\n- Where is it? *in the mountains, by the sea, in the city…*\n- Is it big or tiny?\n- What rooms are there?\n- What's in your room?\n- Is there a pool? A cinema? A garden? 🎬🏊🌷",
     ),
+    suggested("**Sample answer:** *My dream house is by the sea. It's big. There are five rooms. In my room there's a big bed and a gaming computer. There's a pool and a garden!* 🏊🌷\n\n**Ask more:** *Is there a cinema? Where's the kitchen?*"),
     text(
       "Talk to your teacher.",
       "- Where do people live in your country — in flats or in houses? 🏢🏠\n- Is a house in the city expensive?\n- Forest, sea, mountains or city — what's the best place for a home? Why?",
     ),
+    suggested("**Sample answers:**\n- *In cities people live in flats. In villages — in houses.* 🏢🏠\n- *Yes, it's very expensive.*\n- *The mountains. The air is clean. / The city — there are shops and cafés.*"),
     tip("*If you have time:* the teacher describes a dream house, the student draws it. Compare!"),
   ]),
 

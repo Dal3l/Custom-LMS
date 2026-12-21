@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -36,6 +37,7 @@ export default lesson("a1-3.5", "When's your birthday?", () => [
       { q: "🎃 Halloween", options: ["*October 31st", "September 30th", "December 31st"] },
     ]),
     text("Talk to your teacher.", "- What's your favorite holiday? Why? 🎉\n- What do you do on New Year's Eve?"),
+    suggested("**Sample answers:**\n- *New Year! There are presents.* 🎉 / *Nauryz — it's spring.*\n- *I have dinner with my family and watch fireworks.*"),
     tip("Don't teach the rule yet — let the student guess and press “Check”. Point at the dates: *first, fourteenth, thirty-first* — today they learn to say them."),
   ]),
 
@@ -76,8 +78,8 @@ export default lesson("a1-3.5", "When's your birthday?", () => [
   section("Grammar: Dates", [
     table("dates"),
     choose(
-      "in or on?",
-      "1. My birthday is [*on/in] May 5th.\n2. Nauryz is [*in/on] March.\n3. Christmas is [*on/in] December 25th.\n4. It's cold [*in/on] January.\n5. The concert is [*on/in] the 3rd of June.\n6. My sister was born [*in/on] 2015.",
+      "Choose the right word.",
+      "1. My birthday is [*on/in/at] May 5th.\n2. Nauryz is [*in/on/at] March.\n3. Christmas is [*on/in/at] December 25th.\n4. It's cold [*in/on/at] January.\n5. The concert is [*on/in/at] the 3rd of June.\n6. My sister was born [*in/on/at] 2015.",
     ),
     quiz("Read and choose. 📅", [
       { q: "🇬🇧 10/02 =", options: ["*the tenth of February", "October second", "the second of October"] },
@@ -110,6 +112,8 @@ export default lesson("a1-3.5", "When's your birthday?", () => [
       ["Arman has an idea for a cake.", true],
       ["Dana says: a fruit cake, please!", false],
     ]),
+    text("Talk about the listening.", "- When are Dana's and Arman's birthdays? When is the party?\n- One party for two — is it a good idea? Why?\n- What's a good birthday cake for you? 🎂"),
+    suggested("**Answers:**\n- *Dana's birthday is on November 18th, Arman's is on November 20th. The party is on Saturday, the 22nd, at six.*\n- *Yes — it's fun and cheap! / No — it's your special day.*\n- *A chocolate cake! / A cheesecake.*"),
   ]),
 
   section("Let's talk: Birthday calendar", [
@@ -117,10 +121,12 @@ export default lesson("a1-3.5", "When's your birthday?", () => [
       "Ask and answer. 🎂",
       "- When's your birthday?\n- When's your mom's / dad's / best friend's birthday?\n- What's the date today? And tomorrow?\n- What's your favorite month? Why?\n- Is summer a good time for a party? 🎉",
     ),
+    suggested("**Sample answers:**\n- *My birthday is on the 5th of May.*\n- *My mom's birthday is on March 12th. My best friend's birthday is in August.*\n- *Today is the 21st of December. Tomorrow is the 22nd.*\n- *June. It's summer and warm.*\n- *Yes, it is! We can have a party outside.* 🎉"),
     text(
       "Make a birthday calendar! 📅",
       "Write 5 people and their birthdays: your family, your friends, a famous person.\n\n*My sister — the 3rd of June. Messi — June 24th.*\n\nTell your teacher. Who has the next birthday? 🎁",
     ),
+    suggested("**Sample answer:** *My mom — the 12th of March. My brother — July 7th. My best friend — the 3rd of June. Messi — June 24th. Dimash — May 24th. The next birthday is my mom's!* 🎁\n\n**Ask more:** *What present is good for her?*"),
     tip("*If you have time:* say a date in numbers (*13/04*), the student says it in words — in both styles: *the thirteenth of April / April thirteenth*. Then change roles."),
   ]),
 
@@ -153,7 +159,7 @@ export default lesson("a1-3.5", "When's your birthday?", () => [
       video("Watch the video: how to say the date in English (American and British).", "QlhY9yQCI98"),
       choose(
         "Choose.",
-        "1. Halloween is [*on/in] October 31st.\n2. It's hot [*in/on] August.\n3. My birthday is on the [*second/two] of June.\n4. 🇺🇸 12/01 = December [*first/twelfth].\n5. Nauryz is [*in/at] spring.\n6. It's on [*the fifth/the five] of May.",
+        "1. Halloween is [*on/in/at] October 31st.\n2. It's hot [*in/on/at] August.\n3. My birthday is on the [*second/two/twice] of June.\n4. 🇺🇸 12/01 = December [*first/twelfth/one].\n5. Nauryz is [*in/at/on] spring.\n6. It's on [*the fifth/the five/fifth] of May.",
       ),
     ],
     "Homework: Grammar and video",

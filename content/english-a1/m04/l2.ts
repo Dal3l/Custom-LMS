@@ -13,6 +13,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -35,6 +36,7 @@ export default lesson("a1-4.2", "Smart home", () => [
     ]),
     tip("Let the student guess and argue: *I think it's real! — No, it's fake!* Then talk."),
     text("Talk to your teacher.", "- What smart gadgets are in your home? Which one is really useful? 🏠\n- Is a smart home a good idea? What's good, and what's bad? 🤔\n- What gadget do you want? Why?"),
+    suggested("**Sample answers:**\n- *A smart speaker. It's really useful — music and the weather!*\n- *Yes, it is. It's easy. But it's expensive.* 🤔\n- *A robot vacuum. I don't like cleaning!*"),
   ]),
 
   section("Vocabulary: Home gadgets", [
@@ -96,13 +98,14 @@ export default lesson("a1-4.2", "Smart home", () => [
       ["Pets aren't OK.", false],
     ]),
     text("Talk to your teacher.", "- Is it a good flat? Why? 👍👎\n- What's the best thing in the flat for you?\n- Is a smart flat expensive? Is it a good idea? 💸"),
+    suggested("**Sample answers:**\n- *Yes, it is. It's modern and nice.* 👍\n- *The smart lights. / The big TV.*\n- *Yes, it's expensive. But it's a good idea.* 💸"),
   ]),
 
   section("Grammar: Is there…? Are there any…?", [
     table("there-questions"),
     choose(
       "Choose.",
-      "1. [*Is there/Are there] a balcony?\n2. [Is there/*Are there] any plants?\n3. Is there a microwave? — No, there [*isn't/aren't].\n4. Are there any pets? — No, there [isn't/*aren't].\n5. There are [*some/any] chairs in the kitchen.\n6. There aren't [some/*any] books.",
+      "1. [*Is there/Are there/Are] a balcony?\n2. [Is there/*Are there/There is] any plants?\n3. Is there a microwave? — No, there [*isn't/aren't/not].\n4. Are there any pets? — No, there [isn't/*aren't/not].\n5. There are [*some/any/a] chairs in the kitchen.\n6. There aren't [some/*any/a] books.",
     ),
     gaps(
       "Read the ad again. Answer.",
@@ -116,7 +119,7 @@ export default lesson("a1-4.2", "Smart home", () => [
     picture("Look at the living room.", ["photos/room-living.jpg"]),
     choose(
       "Look at the photo. Choose.",
-      "1. The table is [*in front of/behind] the sofa.\n2. The window is [*behind/in front of] the armchairs.\n3. The table is [*between/next to] the two sofas.",
+      "1. The table is [*in front of/behind/between] the sofa.\n2. The window is [*behind/in front of/on] the armchairs.\n3. The table is [*between/next to/in] the two sofas.",
     ),
     drag(
       "Complete.",
@@ -128,6 +131,7 @@ export default lesson("a1-4.2", "Smart home", () => [
   section("Video: Smart home tour", [
     video("Watch the first 2–3 minutes of a smart home tour. What gadgets do you see?", "KY1aagQ_ues"),
     text("Talk to your teacher.", "- What gadgets are in the video? Is there a robot vacuum? Are there any smart lights?\n- What gadget is the coolest? 😎\n- What gadget is not useful? 🤔"),
+    suggested("**Answers (check with the video):**\n- *Yes, there is a robot vacuum. Yes, there are smart lights.*\n- *The smart fridge is the coolest!* 😎\n- *A smart toothbrush isn't useful.* 🤔"),
     tip("The video is in natural English — the goal is to see the gadgets and catch a few words. Pause and ask *What's this?*"),
   ]),
 
@@ -136,10 +140,12 @@ export default lesson("a1-4.2", "Smart home", () => [
       "Interview: ask about your teacher's home 🏠",
       "Ask 6 questions:\n\n*Is there a balcony? Is there a dishwasher? Are there any plants? Are there any smart gadgets? Is there a desk in your room? Where is the TV?*\n\nThen your teacher asks you!",
     ),
+    suggested("**Your answers (example):** *Yes, there is a balcony. No, there isn't a dishwasher. Yes, there are some plants. There's a smart speaker. Yes, there's a desk in my room. The TV is in the living room, opposite the sofa.*\n\n**Then ask the student the same 6 questions.** Sample: *No, there isn't a balcony. There are some plants in the kitchen.*"),
     text(
       "Design a smart room 🤖",
       "Draw your dream smart room on the board. Say: *There's a… It's between… There are some…*",
     ),
+    suggested("**Sample answer:** *There's a big bed. There's a smart TV on the wall. The desk is between the bed and the window. There are some smart lights. There's a robot vacuum under the bed!*\n\n**Ask more:** *Is there a gaming chair? Where's the lamp?*"),
   ]),
 
   section("Wrap-up", [
@@ -163,7 +169,7 @@ export default lesson("a1-4.2", "Smart home", () => [
   ),
   homework(
     [
-      choose("Choose.", "1. [*Is there/Are there] a TV in your bedroom?\n2. Are there [*any/some] gadgets in your kitchen?\n3. There are [*some/any] books on the shelf.\n4. Is there a balcony? — Yes, there [*is/are]."),
+      choose("Choose.", "1. [*Is there/Are there/Are] a TV in your bedroom?\n2. Are there [*any/some/a] gadgets in your kitchen?\n3. There are [*some/any/a] books on the shelf.\n4. Is there a balcony? — Yes, there [*is/are/it is]."),
       trueFalse("Correct or not?", [
         ["Is there any plants?", false],
         ["Are there any chairs?", true],

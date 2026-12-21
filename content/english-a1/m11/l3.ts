@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -31,6 +32,7 @@ export default lesson("a1-11.3", "Food trends", () => [
       ["photos/food-avocado.jpg", "avocado toast"],
     ]),
     text("Talk to your teacher.", "- Which food do you like? Which do you want to try? 🤔\n- What food is popular on TikTok or Instagram now?"),
+    suggested("**Sample answers:**\n- *I like sushi. I want to try a Korean corn dog.* 🤔\n- *Bubble tea and Dubai chocolate!*"),
   ]),
 
   section("Vocabulary: Describing food", [
@@ -84,17 +86,19 @@ export default lesson("a1-11.3", "Food trends", () => [
       ["Dubai chocolate went viral on TikTok.", true],
     ]),
     text("Talk to your teacher.", "- Which trend do you want to try? Which one isn't for you? 🤔\n- Are food trends healthy? 🥗🍫\n- Do you wait in a long queue for food? For what? 😅"),
+    suggested("**Sample answers:**\n- *I want to try the cloud bread. Dalgona coffee isn't for me.* 🤔\n- *No, they aren't. There's a lot of sugar.* 🥗🍫\n- *Yes, for new burgers! / No, never.* 😅"),
   ]),
 
   section("Video: Food trends", [
     video("Watch the first 3–4 minutes. A YouTuber makes TikTok food trends. Which food does he make?", "u5Glr8CCoMU"),
     text("Talk to your teacher.", "- Which food from the video do you want to try? 😋\n- Which looks strange? 🤢\n- Is it easy or difficult to cook?"),
+    suggested("**Answers (check with the video):**\n- *I want to try the pancake cereal.* 😋\n- *The pickle ice cream looks strange.* 🤢\n- *It's easy to cook. / It's difficult.*"),
   ]),
 
   section("Review: Module 11", [
     choose(
       "Choose.",
-      "1. There [*is/are] a lot of sugar in bubble tea.\n2. How [*many/much] eggs do you need?\n3. Is there [*any/some] milk?\n4. How much [*is/are] the chocolate bar?",
+      "1. There [*is/are/am] a lot of sugar in bubble tea.\n2. How [*many/much/lot] eggs do you need?\n3. Is there [*any/some/many] milk?\n4. How much [*is/are/am] the chocolate bar?",
     ),
     drag(
       "Complete the recipe.",
@@ -109,7 +113,9 @@ export default lesson("a1-11.3", "Food trends", () => [
       "Food review 🎤",
       "Be a food blogger! Tell your teacher about your favorite food or dish:\n\n- *What is it? Where is it from?*\n- *What's in it?*\n- *Is it sweet, spicy, salty?*\n- *Is it healthy?*\n- *Where can you eat it? How much is it?*\n- *Give it stars: ⭐⭐⭐⭐⭐ — it slaps!*",
     ),
+    suggested("**Sample answer:** *My favorite food is beshbarmak. It's from Kazakhstan. There's meat, pasta and onion in it. It's salty, not spicy. It isn't very healthy, but it's delicious! You can eat it at home or in a restaurant. It's about 3,000 tenge. ⭐⭐⭐⭐⭐ — it slaps!*"),
     text("Talk to your teacher.", "- What's a traditional dish from your country? 🍲\n- What food do tourists love in your country?\n- Can you invent a new food trend? 😄"),
+    suggested("**Sample answers:**\n- *Beshbarmak and baursaks.* 🍲\n- *Tourists love plov and baursaks.*\n- *Baursaks with chocolate!* 😄"),
   ]),
 
   section("Wrap-up", [

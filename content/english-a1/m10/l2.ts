@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,6 +30,7 @@ export default lesson("a1-10.2", "Outfit of the day", () => [
       "Talk about the photos.",
       "- Which outfit do you like? Why? 👗\n- What's your style: comfortable, sporty, classic or something else? 😎\n- What clothes do you wear every day? What do you never wear? 🙅\n- Is fashion important for you? Why / why not?",
     ),
+    suggested("**Sample answers:**\n- *I like the jeans and the white sneakers. It's simple.* 👗\n- *My style is sporty.* 😎\n- *I wear jeans and a hoodie every day. I never wear dresses.* 🙅\n- *Yes, it is. I like nice clothes. / No, comfortable clothes are OK for me.*"),
   ]),
 
   section("Vocabulary: Clothes", [
@@ -85,18 +87,19 @@ export default lesson("a1-10.2", "Outfit of the day", () => [
       ["It's 30° on Mia's beach day.", true],
     ]),
     text("Talk to your teacher.", "- Whose outfit do you like? Why?\n- What do you usually wear to school or work? 🏫💼\n- What do you wear to a party? To the gym?"),
+    suggested("**Sample answers:**\n- *Mia's outfit. The jacket is cool.*\n- *To school I wear a uniform. / To work — a shirt and trousers.* 🏫💼\n- *To a party — a dress. To the gym — a T-shirt and shorts.*"),
   ]),
 
   section("Grammar: Questions, negatives, usually vs now", [
     table("pc-questions"),
     choose(
       "Choose.",
-      "1. [*Are/Is] you wearing a hat?\n2. She [*isn't/aren't] wearing a coat.\n3. Is he wearing glasses? — Yes, he [*is/does].\n4. What [*are/is] they doing?",
+      "1. [*Are/Is/Do] you wearing a hat?\n2. She [*isn't/aren't/doesn't] wearing a coat.\n3. Is he wearing glasses? — Yes, he [*is/does/are].\n4. What [*are/is/do] they doing?",
     ),
     table("ps-vs-pc"),
     choose(
-      "usually or now? Choose.",
-      "1. I usually [*wear/'m wearing] jeans.\n2. Today I [wear/*'m wearing] a dress.\n3. Look! Leo [plays/*is playing] the guitar!\n4. Mia [*goes/is going] to the gym every Monday.",
+      "Usually or now? Choose the right form.",
+      "1. I usually [*wear/'m wearing/wearing] jeans.\n2. Today I [wear/*'m wearing/wears] a dress.\n3. Look! Leo [plays/*is playing/play] the guitar!\n4. Mia [*goes/is going/going] to the gym every Monday.",
     ),
     drag(
       "Complete.",
@@ -108,6 +111,7 @@ export default lesson("a1-10.2", "Outfit of the day", () => [
   section("Video: Clothes", [
     video("Watch the A1 lesson about clothes. Repeat the words!", "He9MZI7j_Nc"),
     text("Talk to your teacher.", "- What new clothes words are in the video?\n- What clothes are your favorite? Why? 💜"),
+    suggested("**Answers (check with the video):**\n- *A scarf, gloves, boots, a sweater, a cap.*\n- *My hoodie. It's warm and comfortable.* 💜"),
   ]),
 
   section("Let's talk: My outfit", [
@@ -115,11 +119,14 @@ export default lesson("a1-10.2", "Outfit of the day", () => [
       "Describe your outfit 👕",
       "*Right now I'm wearing… I usually wear… but today…*\n\nThen describe your teacher's outfit: *You're wearing a…* 😄",
     ),
+    suggested("**Sample answer:** *Right now I'm wearing a black hoodie and jeans. I usually wear a school uniform, but today it's Sunday!*\n\n**About the teacher:** *You're wearing a blue shirt and glasses.* 😄"),
     text(
       "Game: Who is it? 🕵️",
       "Your teacher describes a person's outfit in a photo, a film or a group photo: *She's wearing a red dress and black boots…* — you guess who it is. Then change roles!",
     ),
+    suggested("**Sample descriptions (yours):** *She's wearing a long red dress and black boots. She has long dark hair.* — *Is it Taylor Swift?*\n\n**Then the student describes and you guess:** *He's wearing a black hoodie and a cap…*"),
     text("Talk to your teacher.", "- Is fashion important for you? 🤔\n- Comfortable or stylish — what's more important?\n- Do you buy clothes online or in shops? 🛍️"),
+    suggested("**Sample answers:**\n- *Yes, it is. / No, it isn't.* 🤔\n- *Comfortable! / Stylish.*\n- *Online — it's cheap. / In shops — I can try clothes on.* 🛍️"),
   ]),
 
   section("Wrap-up", [
@@ -134,7 +141,7 @@ export default lesson("a1-10.2", "Outfit of the day", () => [
   homework(
     [
       gaps("Write the word.", "1. 👖 [jeans]\n2. 🧣 a [scarf]\n3. 🧢 a [cap]\n4. 👗 a [dress]\n5. 👟 🇺🇸 [sneakers]"),
-      choose("Choose.", "1. She [*isn't/doesn't] wearing a jacket.\n2. [*Is/Are] he wearing a cap?\n3. I [*don't usually wear/'m not usually wearing] skirts."),
+      choose("Choose.", "1. She [*isn't/doesn't/aren't] wearing a jacket.\n2. [*Is/Are/Does] he wearing a cap?\n3. I [*don't usually wear/'m not usually wearing/doesn't usually wear] skirts."),
     ],
     "Homework: Vocabulary and grammar",
   ),

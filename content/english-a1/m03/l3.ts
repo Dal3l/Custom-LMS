@@ -10,6 +10,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -26,6 +27,7 @@ export default lesson("a1-3.3", "Generations", () => [
       "Talk to your teacher.",
       "- How old are your grandparents? And your parents? (You can guess! 🙂)\n- What's “old” for you — 30? 50? 80? 🤔\n- What do your grandparents say about phones and the internet? 📱\n- What app is “for old people”, for you? 😄\n- What's cool for your generation?",
     ),
+    suggested("**Sample answers:**\n- *My grandparents are seventy. My parents are forty-five.*\n- *Old is eighty! / For me, old is fifty.* 🤔\n- *They say: \"Phones are bad for your eyes!\"* 📱\n- *Facebook and Odnoklassniki are for old people!* 😄\n- *TikTok, games and anime are cool for my generation.*"),
   ]),
 
   section("Vocabulary: Years and generations", [
@@ -94,13 +96,14 @@ export default lesson("a1-3.3", "Generations", () => [
   section("Video: Generations in one minute", [
     video("Watch the short video about generations. What generations do you hear?", "8kHpLG_Dg48"),
     text("Talk to your teacher.", "- What generations are in the video?\n- What's new for you in the video?\n- What generation is the most interesting, for you? Why? 🤔"),
+    suggested("**Answers (check with the video):**\n- *Baby Boomers, Gen X, Millennials, Gen Z and Gen Alpha.*\n- *Gen Alpha is born after 2010. That's new for me.*\n- *Gen Z, because it's my generation. / Gen Alpha — they have AI!*"),
     tip("The video is fast and in natural English — it's OK to understand only the generation names and the years. Watch twice."),
   ]),
 
   section("Review: be and have", [
     choose(
-      "be or have? Choose.",
-      "1. Gen Z [*has/is] smartphones.\n2. My grandparents [*are/have] Baby Boomers.\n3. I [*'m/have] Gen Z.\n4. Gen Alpha [*is/has] very young.\n5. My dad [*has/is] an old flip phone.",
+      "Choose the right word.",
+      "1. Gen Z [*has/is/are] smartphones.\n2. My grandparents [*are/have/has] Baby Boomers.\n3. I [*'m/have/has] Gen Z.\n4. Gen Alpha [*is/has/have] very young.\n5. My dad [*has/is/have] an old flip phone.",
     ),
     drag(
       "Complete the text.",
@@ -114,10 +117,12 @@ export default lesson("a1-3.3", "Generations", () => [
       "Talk to your teacher.",
       "- What generation are you? And your parents? And your grandparents?\n- What does your generation have? What's its favorite app? 📱\n- What's good about your generation? 👍\n- What does Gen Alpha have that you don't have? 🤖",
     ),
+    suggested("**Sample answers:**\n- *I'm Gen Z. My parents are Gen X. My grandparents are Baby Boomers.*\n- *My generation has smartphones. Its favorite app is TikTok.* 📱\n- *We're creative and we know technology.* 👍\n- *Gen Alpha has AI and tablets from age two!* 🤖"),
     text(
       "Mini-debate: Old or new? ⚖️",
       "Choose one and say why:\n\n- Records 💿 or Spotify 🎧?\n- A flip phone or a smartphone?\n- A letter ✉️ or a DM 💬?\n\n*I like records. They're cool and old!*",
     ),
+    suggested("**Sample answers:**\n- *I like Spotify. It's easy and free.* / *I like records. They're cool and old!*\n- *A smartphone — it has apps and a camera. / A flip phone — it's small and cool.*\n- *A DM. It's fast! / A letter. It's special.* ✉️\n\n**Ask more:** *Why? Does your grandma have a flip phone?*"),
   ]),
 
   section("Wrap-up", [

@@ -1,5 +1,4 @@
 import {
-  sort,
   box,
   choose,
   gaps,
@@ -11,6 +10,8 @@ import {
   quiz,
   record,
   section,
+  sort,
+  suggested,
   table,
   text,
   tip,
@@ -28,6 +29,7 @@ export default lesson("a1-11.4", "Practical: Ordering food", () => [
       "Talk to your teacher.",
       "- Do you often eat in restaurants or cafés? 🍽️\n- Do you order food in apps? Which app? 📱\n- What do you usually order? 🍕🍣🍔\n- Restaurant or delivery — what's better? Why?",
     ),
+    suggested("**Sample answers:**\n- *Yes, every weekend. / No, not often.* 🍽️\n- *Yes, I use Wolt / Glovo.* 📱\n- *Pizza and sushi.* 🍕🍣\n- *Delivery — I'm at home in my pajamas! / A restaurant — it's nice.*"),
     tip("Quick review of 5.4 (the coffee shop): *Can I have… / I'd like… / For here or to go?* — the student remembers the phrases."),
   ]),
 
@@ -109,11 +111,14 @@ export default lesson("a1-11.4", "Practical: Ordering food", () => [
       { q: "Why is the courier slow?", options: ["*It's snowing.", "His bike is broken.", "He's lost."] },
       { q: "What does Leo get?", options: ["*20% off the next order", "a free pizza", "his money back"] },
     ]),
+    text("Talk about the listening.", "- What's Leo's order? Why is it late?\n- What's the discount?\n- Are deliveries often late in your city? What do you do?"),
+    suggested("**Answers:**\n- *Two pizzas and a cola. It's snowing, so the courier is slow.*\n- *20% off the next order.*\n- *Sometimes, in winter. I wait or I write to support.*"),
   ]),
 
   section("Video: At the restaurant", [
     video("Watch an A1 restaurant conversation. What do they order?", "lvw_ht29FXE"),
     text("Talk to your teacher.", "- What do the people order?\n- What phrases from the lesson do you hear? 👂"),
+    suggested("**Answers (check with the video):**\n- *Steak and salad, and a lemonade.*\n- *\"Are you ready to order?\", \"I'd like…\", \"Can I have…?\", \"Can we have the check, please?\"* 👂"),
   ]),
 
   section("Let's talk: Waiter and guest", [
@@ -121,7 +126,9 @@ export default lesson("a1-11.4", "Practical: Ordering food", () => [
       "Role-play: at a restaurant 🎭",
       "Make a menu together on the board: 2 starters, 3 main courses, 2 desserts, drinks — with prices!\n\n**Student A — the waiter:** *Good evening! Are you ready to order? Anything to drink? How is everything?*\n\n**Student B — the guest:** *I'd like… Can I have…? Can we have the check, please?*\n\nThen change roles! 🍽️",
     ),
+    suggested("**Your lines (the waiter):** *Good evening! Here's the menu. — Are you ready to order? — Anything to drink? — Any dessert? — How is everything? — Here's your check. Thank you!*\n\n**Sample student lines (the guest):** *I'd like the chicken salad, please. Can I have a lemonade? The soup is great, thank you! Can we have the check, please?*\n\n**Then change roles.**"),
     text("Talk to your teacher.", "- Do people give tips in your country? How much? 💵\n- What's the best restaurant in your city?\n- What's your perfect dinner: starter, main course and dessert? 😋"),
+    suggested("**Sample answers:**\n- *Yes, 10 percent. / Sometimes.* 💵\n- *It's a Georgian restaurant near my home.*\n- *A salad, a steak and cheesecake!* 😋"),
   ]),
 
   section("Wrap-up", [
@@ -136,7 +143,7 @@ export default lesson("a1-11.4", "Practical: Ordering food", () => [
   homework(
     [
       gaps("Complete.", "1. A [table] for two, please.\n2. I'd [like] the fish, please.\n3. Can we have the [check/bill], please?\n4. Extra money for the waiter: a [tip]"),
-      choose("Choose.", "1. [*Are/Do] you ready to order?\n2. Can I [*have/has] a lemonade?\n3. How [*is/are] everything?"),
+      choose("Choose.", "1. [*Are/Do/Is] you ready to order?\n2. Can I [*have/has/having] a lemonade?\n3. How [*is/are/am] everything?"),
     ],
     "Homework: Vocabulary",
   ),

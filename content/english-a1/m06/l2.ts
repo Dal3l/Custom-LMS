@@ -13,6 +13,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -31,6 +32,7 @@ export default lesson("a1-6.2", "How often?", () => [
       "Talk to your teacher.",
       "- What do you do every day — without thinking? 🔁\n- What's a good habit you have? And a bad habit? 😅\n- What habit do you want to start? Why? 👍",
     ),
+    suggested("**Sample answers:**\n- *I check my phone and brush my teeth.* 🔁\n- *A good habit: I walk every day. A bad habit: I eat a lot of chocolate.* 😅\n- *Reading every day. It's good for English!* 👍"),
   ]),
 
   section("Vocabulary: Habits and how often", [
@@ -56,7 +58,7 @@ export default lesson("a1-6.2", "How often?", () => [
     ]),
     choose(
       "Put the word in the right place. Choose.",
-      "1. I [*always have/have always] breakfast.\n2. She [*is often/often is] late.\n3. We [*never eat/eat never] fast food.\n4. They [*sometimes cook/cook sometimes] dinner.",
+      "1. I [*always have/have always/always has] breakfast.\n2. She [*is often/often is/is late often] late.\n3. We [*never eat/eat never/never eats] fast food.\n4. They [*sometimes cook/cook sometimes/cooks sometimes] dinner.",
     ),
   ]),
 
@@ -66,7 +68,9 @@ export default lesson("a1-6.2", "How often?", () => [
       "Magazine quiz: How healthy are your habits?",
       "Answer with *always / usually / often / sometimes / never*:\n\n1. Do you sleep 8 hours? 😴\n2. Do you drink 6–8 glasses of water a day? 💧\n3. Do you eat fruit and vegetables? 🍎\n4. Do you do sport? 🏃\n5. Do you walk 30 minutes a day? 🚶\n6. Do you turn off your phone before bed? 📵\n\n**18–24 points:** Wow, a health star! ⭐\n**10–17 points:** Not bad! 👍\n**0–9 points:** Time for new habits! 😅",
     ),
+    suggested("**Sample answers:**\n- *I sometimes sleep 8 hours.* 😴\n- *I never drink 8 glasses of water.* 💧\n- *I usually eat fruit.* 🍎\n- *I often do sport.* 🏃\n- *I always walk 30 minutes a day.* 🚶\n- *I never turn off my phone before bed.* 📵\n\n**Points:** always = 4, usually = 3, often = 2, sometimes = 1, never = 0."),
     text("Talk to your teacher.", "- What's your score? Are you surprised?\n- What habit do you want to change? 💪\n- Ask your teacher the quiz questions! Who has more points?"),
+    suggested("**Sample answers:**\n- *My score is 14. Yes, I'm surprised!*\n- *I want to drink more water.* 💪\n- *Your answers (example): I always sleep 8 hours. I often drink water. I sometimes do sport…*"),
   ]),
 
   section("Listening: A habits survey", [
@@ -85,13 +89,15 @@ export default lesson("a1-6.2", "How often?", () => [
       ["He drinks a lot of water.", false],
       ["He plays games at night.", true],
     ]),
+    text("Talk about the listening.", "- How often does Arman do sport? What does he drink?\n- Which of Arman's habits are good and which are bad?\n- Give Arman one tip! 💡"),
+    suggested("**Answers:**\n- *He plays football three times a week. He drinks cola, never water.*\n- *Good: he plays football. Bad: fast food, games at night, cola, he's late.*\n- *\"Go to bed at eleven!\" / \"Drink water, not cola!\"*"),
   ]),
 
   section("Grammar: doesn't, Does she…?", [
     table("ps-doesnt"),
     choose(
       "Choose.",
-      "1. Arman [*doesn't/don't] drink water.\n2. [*Does/Do] she cook?\n3. Does he play football? — Yes, he [*does/do].\n4. My sister doesn't [*like/likes] coffee.",
+      "1. Arman [*doesn't/don't/isn't] drink water.\n2. [*Does/Do/Is] she cook?\n3. Does he play football? — Yes, he [*does/do/is].\n4. My sister doesn't [*like/likes/liking] coffee.",
     ),
     gaps("Make it negative ❌.", "1. She plays tennis. → She [doesn't/does not] play tennis.\n2. He drinks coffee. → He doesn't [drink] coffee.\n3. My cat eats fish. → My cat [doesn't/does not] eat fish."),
     drag(
@@ -107,7 +113,9 @@ export default lesson("a1-6.2", "How often?", () => [
       "Survey: your family's habits 📊",
       "Ask your teacher about a person in their family (or a friend):\n\n*How often does he / she do sport? Does he / she cook? Does he / she drink coffee? When does he / she go to bed?*\n\nThen answer about a person in your family!",
     ),
+    suggested("**Your answers (example):** *My husband does sport three times a week. He usually cooks on Sunday. He drinks coffee every morning. He goes to bed at 12.*\n\n**Sample student answer:** *My mom never does sport. She cooks every day. She drinks tea, not coffee. She goes to bed at 11.*"),
     text("Talk to your teacher.", "- Who in your family has the best habits? 🏆\n- What do you never do? 😄\n- What do you always do on Sunday?"),
+    suggested("**Sample answers:**\n- *My grandma. She walks every day and eats vegetables.* 🏆\n- *I never get up at 5!* 😄\n- *I always sleep a lot on Sunday.*"),
   ]),
 
   section("Wrap-up", [
@@ -129,7 +137,7 @@ export default lesson("a1-6.2", "How often?", () => [
         ["sometimes", "40%"],
         ["never", "0%"],
       ]),
-      choose("Choose.", "1. She [*doesn't/don't] eat meat.\n2. [*Does/Do] he walk to work?\n3. I [*often read/read often] in bed.\n4. He [*is never/never is] late."),
+      choose("Choose.", "1. She [*doesn't/don't/isn't] eat meat.\n2. [*Does/Do/Is] he walk to work?\n3. I [*often read/read often/reads often] in bed.\n4. He [*is never/never is/late never] late."),
     ],
     "Homework: Grammar",
   ),

@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -55,16 +56,16 @@ export default lesson("a1-4.4", "Revision 3–4", () => [
   section("Grammar", [
     choose(
       "have / has / don't / doesn't: choose.",
-      "1. My cousin [have/*has] a parrot.\n2. We [*have/has] a big family.\n3. [*Does/Do] she have glasses?\n4. He [don't/*doesn't] have a beard.\n5. Do you have a pet? — Yes, I [*do/does].",
+      "1. My cousin [have/*has/is] a parrot.\n2. We [*have/has/is] a big family.\n3. [*Does/Do/Is] she have glasses?\n4. He [don't/*doesn't/isn't] have a beard.\n5. Do you have a pet? — Yes, I [*do/does/am].",
     ),
     gaps("Write with 's.", "1. the room of my sister → my [sister's] room\n2. the cat of Lily → [Lily's] cat\n3. the car of my dad → my [dad's] car"),
     choose(
       "there is / there are: choose.",
-      "1. [*There's/There are] a lamp on my desk.\n2. [There's/*There are] two windows.\n3. [*Is there/Are there] a balcony?\n4. There aren't [some/*any] plants.",
+      "1. [*There's/There are/There] a lamp on my desk.\n2. [There's/*There are/It's] two windows.\n3. [*Is there/Are there/Are] a balcony?\n4. There aren't [some/*any/a] plants.",
     ),
     choose(
       "Where is it? Choose.",
-      "1. The keys are [*in/on] my bag. 📦\n2. The cat is [*under/on] the bed. ⬇️\n3. The desk is [*between/behind] the bed and the window. ↔️\n4. Let's meet [*on/at] Friday.\n5. The film is [*at/on] 7 o'clock.",
+      "1. The keys are [*in/on/at] my bag. 📦\n2. The cat is [*under/on/between] the bed. ⬇️\n3. The desk is [*between/behind/next] the bed and the window. ↔️\n4. Let's meet [*on/at/in] Friday.\n5. The film is [*at/on/in] 7 o'clock.",
     ),
     drag(
       "Complete the text.",
@@ -112,6 +113,8 @@ export default lesson("a1-4.4", "Revision 3–4", () => [
       { q: "What time?", options: ["*4:00", "2:00", "4:30"] },
       { q: "The game console is…", options: ["*in the living room", "in Dana's bedroom", "in the kitchen"] },
     ]),
+    text("Talk about the listening.", "- Why can't Leo meet on Saturday? When do they meet?\n- What's in Dana's living room? Is Leo afraid of the dog?\n- What do you do with friends on Sunday?"),
+    suggested("**Answers:**\n- *It's his grandma's birthday. They meet on Sunday at four.*\n- *A new game console. Yes, a little — the dog is very big! 😅*\n- *We play games, go to a café or walk in the park.*"),
   ]),
 
   section("Speaking and writing", [
@@ -119,6 +122,7 @@ export default lesson("a1-4.4", "Revision 3–4", () => [
       "Speaking: tell your teacher 🗣️",
       "Talk for 1–2 minutes:\n\n- your family (real, made up or from a TV show): *I have… She has…*\n- one person: what does he / she look like? What's he / she like?\n- your home: *There's… There are…*\n\nYour teacher asks 3 questions!",
     ),
+    suggested("**Sample answer:** *I have a mom, a dad and a sister. My sister's name is Dana. She has long dark hair and brown eyes. She's funny and kind. My home is a flat in Astana. There's a big living room. There are three bedrooms.*\n\n**Your 3 questions:** *How old is your sister? Is there a balcony? What's in your room?*"),
     order("Put the words in order.", ["Does your sister have a pet?", "There are two posters on the wall.", "Are you free on Friday?"]),
     match("Match the questions and the answers.", [
       ["Do you have a brother?", "No, I don't. I'm an only child."],
@@ -134,6 +138,7 @@ export default lesson("a1-4.4", "Revision 3–4", () => [
       "Make a page like Mia's post — about you (real or a made-up character):\n\n1. **My family:** who's in it? Describe 2 people — look and character. Pets?\n2. **My home:** flat or house? What rooms? What's in your room?\n3. **Our day:** a family day or time: *On Sunday at 2 o'clock we…*\n\nAdd photos or drawings. Start now — finish at home!",
     ),
     text("Plan your project. Talk to your teacher.", "- Real family or a made-up family? 🙂\n- What photos or drawings can you add? 📸\n- What's the most interesting thing about your home?"),
+    suggested("**Sample answers:**\n- *A real family. / A made-up family — it's fun!* 🙂\n- *Family photos and a photo of my room.* 📸\n- *My cat sleeps on the TV!*\n\n**Help:** family (3–4 people) + one person in detail + home (*There's… There are…*)."),
   ]),
 
   homework(

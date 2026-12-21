@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -32,6 +33,7 @@ export default lesson("a1-6.1", "Streamer life", () => [
       ["You need a TV studio for streaming.", false],
     ]),
     text("Talk to your teacher.", "- Do you watch streams? Who's your favorite streamer? 📺\n- Is streaming a real job? 🤔"),
+    suggested("**Sample answers:**\n- *Yes, I do. My favorite streamer is MrBeast. / No, I don't.* 📺\n- *Yes, it is. Streamers make money. / No, it's a hobby.* 🤔"),
   ]),
 
   section("Vocabulary: Streaming", [
@@ -87,6 +89,7 @@ export default lesson("a1-6.1", "Streamer life", () => [
       ["She goes to bed at 2 a.m.", true],
     ]),
     text("Talk to your teacher.", "- Is Nova's day cool or tiring? 😎😵\n- What's good and bad about a streamer's life?\n- Can you get up at 11 and go to bed at 2? 😄"),
+    suggested("**Sample answers:**\n- *It's cool! / It's tiring — she works at night.* 😎😵\n- *Good: she plays games and has fans. Bad: she sleeps a little.*\n- *Yes, I can! / No — I get up at 7!* 😄"),
   ]),
 
   section("Grammar: he / she / it", [
@@ -98,7 +101,7 @@ export default lesson("a1-6.1", "Streamer life", () => [
     }),
     choose(
       "Choose.",
-      "1. Nova [*plays/play] games every day.\n2. She [*watches/watch] a series after the stream.\n3. Her cat [*sits/sit] on the desk.\n4. I [*play/plays] games on Saturday.\n5. He [*has/haves] 200 followers.",
+      "1. Nova [*plays/play/is play] games every day.\n2. She [*watches/watch/watchs] a series after the stream.\n3. Her cat [*sits/sit/sitting] on the desk.\n4. I [*play/plays/am play] games on Saturday.\n5. He [*has/haves/have] 200 followers.",
     ),
     gaps("Write the he / she form.", "1. go → she [goes]\n2. have → he [has]\n3. study → she [studies]\n4. watch → he [watches]\n5. work → she [works]\n6. do → he [does]"),
     drag(
@@ -111,6 +114,7 @@ export default lesson("a1-6.1", "Streamer life", () => [
   section("Video: A day of a streamer", [
     video("Watch a day in the life of a Twitch streamer. What does he do?", "jejEoNwM0vE"),
     text("Talk to your teacher.", "- What does he do in the morning? And before the stream?\n- Say 3 things: *He gets up… He eats… He streams…*\n- Is his day like Nova's day?"),
+    suggested("**Answers (check with the video):**\n- *He gets up, has breakfast and goes to the gym. Before the stream he checks his computer.*\n- *He gets up at 10. He eats pasta. He streams in the evening.*\n- *Yes, it is. / No, he gets up early.*"),
     tip("Pause the video every 30–40 seconds and ask *What does he do?* The student answers with he + s."),
   ]),
 
@@ -119,8 +123,10 @@ export default lesson("a1-6.1", "Streamer life", () => [
       "Tell about another person's day 🗣️",
       "Choose a person: your friend, a family member, a blogger or a character.\n\nTell your teacher about their day: *She gets up at… She goes to… In the evening she…*\n\nYour teacher guesses who it is (if it's a famous person)!",
     ),
+    suggested("**Sample answer:** *My sister gets up at 7. She goes to university at 8. She has lunch at 1. In the evening she watches series and talks to her friends.*\n\n**Your questions:** *What time does she go to bed? Does she work?*\n\n**For a famous person:** *He gets up at 6. He goes to the stadium. He plays football…* — *Is it Messi?*"),
     order("Put the words in order.", ["She goes live at 7 p.m.", "He has breakfast at 11.", "My brother watches streams every evening."]),
     text("Talk to your teacher.", "- Who in your family gets up first? Who goes to bed last? 🌅🌙\n- What does your best friend do after school or work?"),
+    suggested("**Sample answers:**\n- *My dad gets up first. My brother goes to bed last.* 🌅🌙\n- *My best friend plays football and does her homework.*"),
   ]),
 
   section("Wrap-up", [
@@ -136,7 +142,7 @@ export default lesson("a1-6.1", "Streamer life", () => [
   homework(
     [
       gaps("Write the he / she form.", "1. play → [plays]\n2. watch → [watches]\n3. go → [goes]\n4. try → [tries]\n5. have → [has]"),
-      choose("Choose.", "1. My sister [*reads/read] a lot.\n2. We [*stream/streams] on Friday.\n3. Our cat [*sleeps/sleep] all day.\n4. Dad [*fixes/fixs] computers."),
+      choose("Choose.", "1. My sister [*reads/read/reades] a lot.\n2. We [*stream/streams/are stream] on Friday.\n3. Our cat [*sleeps/sleep/sleeping] all day.\n4. Dad [*fixes/fixs/fix] computers."),
     ],
     "Homework: Grammar",
   ),

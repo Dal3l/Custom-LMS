@@ -7,11 +7,12 @@ import {
   lesson,
   matchPictures,
   order,
+  picture,
   quiz,
   record,
-  picture,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -34,6 +35,7 @@ export default lesson("a1-2.1", "What's in my bag?", () => [
       { q: "🎧 + 🎮 + 🔋 + 🍫", options: ["*a gamer", "a teacher", "a tourist"] },
     ]),
     text("Talk to your teacher.", "- What 3 things are always in your bag? 👜\n- What's the strangest thing in your bag right now? 😄\n- What's in your teacher's bag, do you think? Guess 3 things!"),
+    suggested("**Sample answers:**\n- *My phone, my keys and my wallet are always in my bag.* 👜\n- *A toy dinosaur! / A banana!* 😄\n- *I think your bag has a laptop, a pen and a water bottle.*"),
   ]),
 
   section("Vocabulary: Things in my bag", [
@@ -101,6 +103,7 @@ export default lesson("a1-2.1", "What's in my bag?", () => [
       { q: "The old thing in the bag is…", options: ["a pen", "*a chocolate bar", "a notebook"] },
     ]),
     text("Talk to your teacher.", "- Is your bag like Aigerim's bag?\n- What's on your keychain? 🔑\n- What color is your phone case?\n- What strange thing is in your bag? 😄"),
+    suggested("**Sample answers:**\n- *Yes, it is. My bag is like her bag. / No, it isn't. My bag is small.*\n- *A small toy and a key card are on my keychain.* 🔑\n- *My phone case is black. / It's pink.*\n- *A tennis ball! / Old candy!* 😄"),
   ]),
 
   section("Grammar: this / that", [
@@ -108,7 +111,7 @@ export default lesson("a1-2.1", "What's in my bag?", () => [
     table("this-that"),
     choose(
       "Near 👇 or far 👉? Choose.",
-      "1. 👇 [*This/That] is my phone.\n2. 👉 [This/*That] is my bag — there, on the chair.\n3. 👇 What's [*this/that]? — It's a charger.\n4. 👉 What's [this/*that]? — It's an umbrella.",
+      "1. 👇 [*This/That/These] is my phone.\n2. 👉 [This/*That/Those] is my bag — there, on the chair.\n3. 👇 What's [*this/that/these]? — It's a charger.\n4. 👉 What's [this/*that/those]? — It's an umbrella.",
     ),
     gaps("Complete with a or an.", "1. It's [a] wallet.\n2. It's [an] umbrella.\n3. This is [an] ID card.\n4. That's [a] laptop.\n5. It's [an] old notebook."),
     drag(
@@ -125,10 +128,12 @@ export default lesson("a1-2.1", "What's in my bag?", () => [
       "Game: the mystery bag 🎒",
       "Your teacher has a bag (real or on the board). Ask: *What's this? What's that?*\n\nGuess: *Is it a phone? Is it a charger?*\n\nThen change roles!",
     ),
+    suggested("**Your lines:** show things one by one (or draw them): *What's this? — Is it a phone? — No, it isn't. — Is it a charger? — Yes, it is!*\n\n**Sample student questions:** *What's this? Is it a pen? Is it a key? What's that? Is it an umbrella?*\n\n**Things for your bag:** *a charger, sunglasses, a wallet, earbuds, an umbrella, a notebook, a lip balm.*"),
     text(
       "Pack your bag! What's in your bag for…",
       "- school or work 🏫\n- the gym 🏋️\n- a trip ✈️\n- a rainy day ☔\n\n*For the gym: a water bottle, headphones, a towel…*",
     ),
+    suggested("**Sample answers:**\n- *For school: a notebook, a pen, a laptop and a sandwich.* 🏫\n- *For the gym: a water bottle, headphones and a towel.* 🏋️\n- *For a trip: a passport, a phone, a charger and sunglasses.* ✈️\n- *For a rainy day: an umbrella and a jacket.* ☔"),
     tip("In a one-to-one online lesson, draw a bag on the board and put things in it with the student. New words are fine — add them to the dictionary."),
   ]),
 
@@ -156,7 +161,7 @@ export default lesson("a1-2.1", "What's in my bag?", () => [
   ),
   homework(
     [
-      choose("This or that?", "1. 👇 [*This/That] is my wallet.\n2. 👉 Look! [This/*That] is my bus!\n3. 👇 What's [*this/that]? — It's my ID card."),
+      choose("Choose the right word.", "1. 👇 [*This/That/These] is my wallet.\n2. 👉 Look! [This/*That/Those] is my bus!\n3. 👇 What's [*this/that/these]? — It's my ID card."),
       order("Put the dialogue in order.", ["What's that?\nIt's my new backpack.\nOh, cool! And what's this?\nIt's a power bank."], "lines"),
     ],
     "Homework: Grammar",

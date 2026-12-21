@@ -12,6 +12,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -33,6 +34,7 @@ export default lesson("a1-12.1", "Where were you?", () => [
     ]),
     tip("This is the first lesson about the past! Start with the warm-up as a guessing game — the grammar comes later."),
     text("Talk to your teacher.", "- Where were you yesterday evening? 🌙\n- Was it a good day?"),
+    suggested("**Sample answers:**\n- *I was at home. / I was at the gym.* 🌙\n- *Yes, it was. / No, it was a bad day.*"),
   ]),
 
   section("Vocabulary: Time in the past", [
@@ -61,7 +63,7 @@ export default lesson("a1-12.1", "Where were you?", () => [
     table("was-were"),
     choose(
       "Choose.",
-      "1. I [*was/were] at home yesterday.\n2. We [was/*were] at the cinema last night.\n3. She [*wasn't/weren't] at school on Monday.\n4. [*Were/Was] you at the party?\n5. Was it good? — Yes, it [*was/were]!",
+      "1. I [*was/were/are] at home yesterday.\n2. We [was/*were/are] at the cinema last night.\n3. She [*wasn't/weren't/aren't] at school on Monday.\n4. [*Were/Was/Did] you at the party?\n5. Was it good? — Yes, it [*was/were/did]!",
     ),
     gaps("Complete with was, were, wasn't or weren't.", "1. My friends [were] at the beach. ✅\n2. It [was] sunny and hot. ✅\n3. I [wasn't/was not] with them. ❌\n4. We [weren't/were not] at home last weekend. ❌"),
     drag(
@@ -110,6 +112,8 @@ export default lesson("a1-12.1", "Where were you?", () => [
       { q: "Where was he last Friday?", options: ["*at the cinema", "at a party", "at home"] },
       { q: "How long was the film?", options: ["*three hours", "two hours", "one hour"] },
     ]),
+    text("Talk about the listening.", "- Where was Leo yesterday? Why?\n- Where was he last Friday? Was the film good?\n- Is a three-hour film OK for you? 🍿"),
+    suggested("**Answers:**\n- *He was in bed all day. He was ill — it was a cold.*\n- *At the cinema with his brother. It was OK.*\n- *No, it's too long! / Yes, if it's a good film.*"),
   ]),
 
   section("Let's talk: Where were you?", [
@@ -117,7 +121,9 @@ export default lesson("a1-12.1", "Where were you?", () => [
       "Game: Find someone who was… 🔍",
       "Ask your teacher, then answer yourself:\n\n*Where were you…*\n- *… yesterday at 8 p.m.?*\n- *… last Saturday?*\n- *… on your last birthday?*\n- *… a year ago in summer?*\n- *… at 7 a.m. today?* 😴\n\n*Were you at home? Was it fun? Who were you with?*",
     ),
+    suggested("**Your answers (example):** *Yesterday at 8 p.m. I was at home. Last Saturday I was at the cinema with my friends. On my last birthday I was at a restaurant. A year ago in summer I was in Turkey. At 7 a.m. today I was in bed!* 😴\n\n**Sample student answers:** *I was at school. I was at my grandma's. I was in Almaty. It was fun!*"),
     text("Talk to your teacher.", "- What was the best day of last month? Why? 🌟\n- Were you on holiday last summer? Where?\n- Was your last weekend boring or fun?"),
+    suggested("**Sample answers:**\n- *My birthday. It was fun!* 🌟\n- *Yes, I was. I was in Turkey. / No, I was at home.*\n- *It was boring. / It was fun — I was at a party.*"),
   ]),
 
   section("Wrap-up", [
@@ -132,7 +138,7 @@ export default lesson("a1-12.1", "Where were you?", () => [
   homework(
     [
       gaps("Complete with was or were.", "1. I [was] tired yesterday.\n2. My parents [were] at work.\n3. The film [was] great!\n4. [Were] you at school last Monday?"),
-      choose("Choose.", "1. She [*wasn't/weren't] at home.\n2. We [*were/was] on holiday last July.\n3. Two days [*ago/last] I was at the dentist."),
+      choose("Choose.", "1. She [*wasn't/weren't/aren't] at home.\n2. We [*were/was/are] on holiday last July.\n3. Two days [*ago/last/past] I was at the dentist."),
     ],
     "Homework: Grammar",
   ),

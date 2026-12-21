@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -28,6 +29,7 @@ export default lesson("a1-9.4", "Practical: Taxi or metro?", () => [
       "Talk to your teacher.",
       "- How do you get to the airport or the station: taxi, metro, bus? Why? 🚕🚇\n- Do you use taxi apps? Are taxis expensive in your city? 📱💸\n- What's good and what's bad about transport in your city? 🤔",
     ),
+    suggested("**Sample answers:**\n- *By taxi — I have big bags. / By bus — it's cheap.* 🚕🚇\n- *Yes, I use Yandex Go. No, taxis aren't expensive.* 📱💸\n- *Good: buses are cheap. Bad: traffic jams.* 🤔"),
   ]),
 
   section("Vocabulary: Taxi and metro", [
@@ -58,7 +60,7 @@ export default lesson("a1-9.4", "Practical: Taxi or metro?", () => [
     ]),
     choose(
       "Choose.",
-      "1. Can you [*take/bring] me to the airport, please?\n2. Can you [*stop/finish] here, please?\n3. A [*single/one] ticket: one way only.\n4. You wait for the train on the [*platform/street].",
+      "1. Can you [*take/bring/go] me to the airport, please?\n2. Can you [*stop/finish/end] here, please?\n3. A [*single/one/only] ticket: one way only.\n4. You wait for the train on the [*platform/street/road].",
     ),
   ]),
 
@@ -107,11 +109,14 @@ export default lesson("a1-9.4", "Practical: Taxi or metro?", () => [
       { q: "What ticket does she buy?", options: ["*a return", "a single", "a travel card for a week"] },
       { q: "The platform is…", options: ["*platform 2", "platform 5", "platform 3"] },
     ]),
+    text("Talk about the listening.", "- Where does Mia want to go? What ticket does she buy? How much is it?\n- Which platform? How does she get there?\n- Ticket machines — are they easy or difficult for you?"),
+    suggested("**Answers:**\n- *To the City Museum. A return ticket. It's three dollars.*\n- *Platform 2. Go down the stairs and turn left.*\n- *Easy. / Difficult — I always ask people.*"),
   ]),
 
   section("Video: Taking a taxi", [
     video("Watch an easy taxi conversation. What phrases do you hear?", "QTqG45KzS0M"),
     text("Talk to your teacher.", "- Where does the passenger go?\n- What phrases from the lesson do you hear? 👂"),
+    suggested("**Answers (check with the video):**\n- *To a hotel in the center.*\n- *\"Can you take me to…?\", \"How long does it take?\", \"How much is it?\", \"Can you stop here, please?\"* 👂"),
   ]),
 
   section("Let's talk: Taxi or metro?", [
@@ -119,7 +124,9 @@ export default lesson("a1-9.4", "Practical: Taxi or metro?", () => [
       "Role-play: get around the city 🎭",
       "**Situation 1 — a taxi 🚕:** You're at the airport. Take a taxi to your hotel. Ask *How long does it take? How much is it?* Stop next to a shop.\n\n**Situation 2 — the metro 🚇:** You're a tourist. Buy a ticket and ask *Which line goes to…? Which platform?*\n\nYour teacher is the driver or the local. Then change roles!",
     ),
+    suggested("**Your lines — Situation 1 (the taxi driver):** *Hello! Where to? — It takes 30 minutes. — It's 5,000 tenge. — Here we are!*\n\n**Your lines — Situation 2 (the local):** *Take the green line. Platform 2. Get off at Central Station.*\n\n**Sample student lines:** *Can you take me to the Hilton Hotel, please? How long does it take? How much is it? Can you stop next to the shop, please? — A single ticket, please. Which line goes to the center? Which platform?*"),
     text("Talk to your teacher.", "- Taxi or metro — which do you choose? When? 🚕🚇\n- Is a taxi expensive in your city?\n- What do you do on a long trip — music, books, sleep? 🎧📚😴"),
+    suggested("**Sample answers:**\n- *The metro — no traffic! A taxi — at night or with bags.* 🚕🚇\n- *No, it isn't. / Yes, in the evening it's expensive.*\n- *I listen to music and sleep.* 🎧😴"),
   ]),
 
   section("Wrap-up", [
@@ -134,7 +141,7 @@ export default lesson("a1-9.4", "Practical: Taxi or metro?", () => [
   homework(
     [
       gaps("Complete.", "1. Can you [take] me to the airport, please?\n2. Can you [stop] here, please?\n3. How [much] is it?\n4. Keep the [change]! 💵"),
-      choose("Choose.", "1. A [*single/one] ticket, please. ➡️\n2. Which [*platform/place] is it? 🚉\n3. The [*next/after] stop is Central Station."),
+      choose("Choose.", "1. A [*single/one/only] ticket, please. ➡️\n2. Which [*platform/place/street] is it? 🚉\n3. The [*next/after/near] stop is Central Station."),
     ],
     "Homework: Vocabulary",
   ),

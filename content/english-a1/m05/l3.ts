@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -28,6 +29,7 @@ export default lesson("a1-5.3", "Screen time", () => [
       "Talk to your teacher. Be honest! 😄",
       "- What's the first thing you do in the morning? Do you check your phone? 📱\n- How many hours a day do you use your phone? Guess!\n- What app do you use every day?\n- Do you use your phone in bed? 🛏️\n- Is your phone in your hand right now? 👀",
     ),
+    suggested("**Sample answers:**\n- *I check my phone. / I turn off the alarm on my phone.* 📱\n- *Five hours a day! / Three hours.*\n- *Instagram, TikTok and WhatsApp.*\n- *Yes, I do. Every night!* 🛏️\n- *Yes, it is!* 👀 😄"),
     tip("Ask the student to check the real screen time on their phone (Settings → Screen Time / Digital Wellbeing). Only if they want to share!"),
   ]),
 
@@ -86,6 +88,7 @@ export default lesson("a1-5.3", "Screen time", () => [
       ["He checks his phone first at 9 o'clock.", false],
     ]),
     text("Talk to your teacher.", "- What do you think about Aidar's screen time? Is it too much? 🤔\n- What's your top app?\n- What can Aidar do? Give him 2 ideas! 💡"),
+    suggested("**Sample answers:**\n- *Yes, it's too much. Seven hours is a lot!* 🤔\n- *YouTube. / TikTok.*\n- *Ideas: \"Turn off notifications!\", \"No phone in bed!\", \"Go to the gym!\"* 💡"),
   ]),
 
   section("Grammar: in / on / at", [
@@ -105,6 +108,7 @@ export default lesson("a1-5.3", "Screen time", () => [
   section("Video: Teens ditch screens", [
     video("Watch the news story: some teens stop using smartphones. Why?", "f7v5GX3WQrU"),
     text("Talk to your teacher.", "- What do the teens do without smartphones?\n- Is it a good idea? Can you do it? 📵\n- One day without a phone — what do you do?"),
+    suggested("**Answers (check with the video):**\n- *They read books, play sport and talk to friends.*\n- *Yes, it's a good idea. But I can't do it!* 📵\n- *I read, I go to the park and I see my friends.*"),
     tip("This is real news English — fast! It's OK to understand only some words: *phone, teens, flip phone, friends*. Watch twice."),
   ]),
 
@@ -113,10 +117,12 @@ export default lesson("a1-5.3", "Screen time", () => [
       "Survey: phone habits 📊",
       "Ask your teacher, then answer yourself:\n\n1. *What time do you check your phone in the morning?*\n2. *Do you use your phone in bed?*\n3. *Do you use your phone at dinner?*\n4. *What app do you use every day?*\n5. *Do you turn off notifications?*\n\nWho is more “phone addicted”? 😄",
     ),
+    suggested("**Your answers (example):** *I check my phone at 7. No, I don't use my phone in bed. No, I don't use it at dinner. I use WhatsApp every day. Yes, I turn off notifications.*\n\n**Sample student answers:** *I check my phone at 6:30! Yes, I use it in bed. I use TikTok every day. No, I don't turn off notifications.*\n\n**Result:** *You're more phone addicted!* 😄"),
     text(
       "Mini-challenge 🏆",
       "Choose one challenge for this week:\n\n- 📵 no phone at dinner\n- 🌙 no phone after 11 p.m.\n- 🔕 turn off notifications from one app\n\nTell your teacher about it in the next lesson!",
     ),
+    suggested("**Sample answer:** *My challenge: no phone after 11 p.m.* 🌙\n\n**Next lesson ask:** *How was your challenge? Was it easy or difficult?*"),
   ]),
 
   section("Wrap-up", [
@@ -131,7 +137,7 @@ export default lesson("a1-5.3", "Screen time", () => [
   homework(
     [
       gaps("Complete.", "1. I [scroll] TikTok in bed. 👆\n2. I [turn] off my phone at 11. 📴\n3. My screen time is 4 hours a [day].\n4. I get 100 [notifications] a day. 🔔"),
-      choose("in, on or at?", "1. [*at/on] 9 o'clock\n2. [*on/in] Tuesday\n3. [*in/at] the morning\n4. [*at/in] night"),
+      choose("in, on or at?", "1. [*at/on/in] 9 o'clock\n2. [*on/in/at] Tuesday\n3. [*in/at/on] the morning\n4. [*at/in/on] night"),
     ],
     "Homework: Vocabulary and grammar",
   ),
