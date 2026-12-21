@@ -186,7 +186,7 @@ export async function listTeacherHomeworks(classId?: string): Promise<TeacherHom
   return sortForTeacher(items);
 }
 
-export type ReviewAnswer = SavedAnswer & { attempts: number; firstAnswer: unknown; firstResult: unknown };
+export type ReviewAnswer = SavedAnswer & { attempts: number };
 
 /** One student's homework for the teacher to check: answers, tries, comments. */
 export async function getHomeworkReview(homeworkId: string, studentId: string) {
@@ -194,7 +194,7 @@ export async function getHomeworkReview(homeworkId: string, studentId: string) {
   const { data: h } = await supabase
     .from("homeworks")
     .select(
-      "id, class_id, lesson_id, created_at, due_at, class:classes(name), lesson:lessons(title, course:courses(language)), homework_exercises(exercise_id, position), homework_students(student_id, submitted_at, reviewed_at, student:profiles(full_name)), homework_answers(exercise_id, student_id, answer, checked_answer, result, first_answer, first_result, attempts), homework_comments(exercise_id, student_id, body)",
+      "id, class_id, lesson_id, created_at, due_at, class:classes(name), lesson:lessons(title, course:courses(language)), homework_exercises(exercise_id, position), homework_students(student_id, submitted_at, reviewed_at, student:profiles(full_name)), homework_answers(exercise_id, student_id, answer, checked_answer, result, attempts), homework_comments(exercise_id, student_id, body)",
     )
     .eq("id", homeworkId)
     .maybeSingle();
@@ -204,7 +204,7 @@ export async function getHomeworkReview(homeworkId: string, studentId: string) {
   const answers: Record<string, ReviewAnswer> = {};
   for (const a of h.homework_answers) {
     if (a.student_id !== studentId) continue;
-    answers[a.exercise_id] = { ...toSavedAnswer(a), attempts: a.attempts, firstAnswer: a.first_answer, firstResult: a.first_result };
+    answers[a.exercise_id] = { ...toSavedAnswer(a), attempts: a.attempts };
   }
   const comments: Record<string, string> = {};
   for (const c of h.homework_comments) if (c.student_id === studentId) comments[c.exercise_id] = c.body;

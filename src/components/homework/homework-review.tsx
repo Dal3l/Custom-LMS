@@ -73,9 +73,6 @@ export async function HomeworkReview({
             studentId={review.studentId}
             exercise={e}
             attempts={a?.attempts ?? 0}
-            firstAnswer={a?.firstAnswer ?? null}
-            firstResult={a?.firstResult ?? null}
-            lastAnswer={a ? (a.checkedAnswer ?? a.answer) : null}
             comment={review.comments[e.id] ?? ""}
           />,
         ];
