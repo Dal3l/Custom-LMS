@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("c1-11.2", "Little by little", () => [
       "Talk to your teacher.",
       "- How many did you get right? Were your guesses too optimistic or too pessimistic?\n- Why do you think most people believe the world is getting worse?\n- What has improved in your country in your lifetime? What has got worse?",
     ),
+    suggested("**Sample answers:**\n- *I got three right — I was too pessimistic.*\n- *Bad news gets more attention — and slow improvements aren't news.*\n- *Improved: the internet, roads, travel. Worse: housing prices.*"),
     tip("Rosling found that most people — including experts — score worse than random on these questions, because they systematically overestimate how bad things are. It doesn't mean there are no problems: progress and inequality can grow at the same time. That's today's topic."),
   ]),
 
@@ -122,7 +124,7 @@ export default lesson("c1-11.2", "Little by little", () => [
     table("advanced-comparison"),
     choose(
       "Choose the correct option.",
-      "1. Seoul is [*by far/far by] the largest city in Korea.\n2. Rent in Almaty is [*nowhere near/nowhere] as high as in Seoul.\n3. The new school is [*every bit as/every as] good as the private one.\n4. Korea's population is more than [*twice/two times as] the size of Kazakhstan's.\n5. [*The more/More] you earn, the more tax you pay.\n6. [*The vast majority/A vast majority of the] of people agreed.\n7. Only [*a handful/a hand] of families own most of the land.\n8. The new phone costs [*a fraction of/a fraction] the price of the old one.",
+      "1. Seoul is [*by far/far by/by farther] the largest city in Korea.\n2. Rent in Almaty is [*nowhere near/nowhere/nowhere near of] as high as in Seoul.\n3. The new school is [*every bit as/every as/every bit] good as the private one.\n4. Korea's population is more than [*twice/two times as/double of] the size of Kazakhstan's.\n5. [*The more/More/Most] you earn, the more tax you pay.\n6. [*The vast majority/A vast majority of the/The vast majorities] of people agreed.\n7. Only [*a handful/a hand/a handfully] of families own most of the land.\n8. The new phone costs [*a fraction of/a fraction/a fraction off] the price of the old one.",
     ),
     gaps(
       "Rewrite the sentences. Use two to four words.",
@@ -164,6 +166,7 @@ export default lesson("c1-11.2", "Little by little", () => [
       "After the video: talk about it.",
       "- Are you convinced by Wilkinson's argument? What would a critic say?\n- Is inequality in your country growing or shrinking? How do you know?\n- Which is more important: making everyone richer, or making the gap smaller?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Partly — more equal societies seem healthier; a critic would say correlation isn't causation.*\n- *I'd say it's growing — prices in big cities have risen much faster than salaries.*\n- *Both — but reducing the gap builds trust.*"),
     tip("The talk is about 17 minutes. If time is short, watch the first 8–9 minutes (the main graphs). Ask the student to describe one graph using today's language: *Countries like X have nowhere near as many problems as… The more unequal…, the more…*"),
   ]),
 
@@ -192,6 +195,8 @@ export default lesson("c1-11.2", "Little by little", () => [
       "Complete the phrases from the podcast.",
       "1. Almaty is [nowhere] near as big as Seoul.\n2. Salaries in Seoul are [considerably] higher.\n3. It's still a [fraction] of Seoul prices.\n4. There's huge competition for a [handful] of jobs.\n5. It's every [bit] as much about who you know as what you know.\n6. The more expensive life becomes, the [fewer] children people feel they can afford.",
     ),
+    text("Talk about the listening.", "- How are Korea and Kazakhstan similar and different?\n- What's the problem with money and housing for young people?\n- Which country would be easier for you at 25? Why?"),
+    suggested("**Answers:** *Korea: ~51 million, half around Seoul; Kazakhstan: ~20 million in a country 25+ times bigger — young people move to Almaty and Astana, but Almaty (~2 million) is nowhere near as big as Seoul. Salaries in Seoul are considerably higher, but rent takes a huge share of income; buying a flat is a fantasy; rent in Almaty has also risen.*\n\n**Sample opinion:** *Kazakhstan — family support and lower costs.*"),
   ]),
 
   section("Let's talk: Compare two countries", [
@@ -199,6 +204,7 @@ export default lesson("c1-11.2", "Little by little", () => [
       "Compare like a C1 speaker 🗺️",
       "Choose two countries you know (yours and one you've visited, lived in or read about). Compare them for 2–3 minutes on:\n\n- 🏠 housing and the cost of living\n- 💼 work and working hours\n- 🎓 education and social mobility\n- 👨‍👩‍👧 family life\n- 🚌 cities, transport and public services\n\nThen answer your teacher's follow-up: *Where would you rather be twenty-five — and why?*\n\nUse: *by far, considerably, nowhere near as, every bit as, twice as… as, a fraction of, the vast majority of, a handful of, the more… the more*",
     ),
+    suggested("**Sample comparison (Kazakhstan / Germany):** *Housing in Almaty is nowhere near as expensive as in Munich, although salaries are considerably lower. Germans work by far fewer hours per year. Education in Germany is free at university, whereas here a significant proportion of students pay. Family life here is much closer — the vast majority of young people live with their parents until they marry.*\n\n**Check:** advanced comparison and quantity expressions."),
     tip("Correct vague comparisons: push from *much cheaper* to *a fraction of the price*, from *a lot of people* to *the vast majority* or *one in three*. Remind the student to hedge facts they're not sure of (*I believe…, roughly…, as far as I know…*). In a group: pairs compare different countries, then present the most surprising difference."),
   ]),
 
@@ -220,7 +226,7 @@ export default lesson("c1-11.2", "Little by little", () => [
       video("Watch: BBC Learning English — The… the… comparatives (English In A Minute).", "DfFd39RkWIs"),
       choose(
         "Choose the correct option.",
-        "1. The train is [*considerably/considerable] faster than the bus.\n2. Prices here are [*nowhere near/not near] as high as in the capital.\n3. [*The sooner/Sooner], the better.\n4. Only [*a handful of/a hand of] students passed.\n5. She earns [*three times/three time] as much as I do.\n6. The vast majority of people [*are/is] in favor.",
+        "1. The train is [*considerably/considerable/consider] faster than the bus.\n2. Prices here are [*nowhere near/not near/nowhere near of] as high as in the capital.\n3. [*The sooner/Sooner/Soonest], the better.\n4. Only [*a handful of/a hand of/a handfully of] students passed.\n5. She earns [*three times/three time/three times more] as much as I do.\n6. The vast majority of people [*are/is/be] in favor.",
       ),
       gaps(
         "Complete with one word.",

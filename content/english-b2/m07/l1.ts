@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -46,6 +47,7 @@ export default lesson("b2-7.1", "She accused me of lying", () => [
       "Talk to your teacher.",
       "- What do friends or families usually argue about? 🤔\n- Are you quick to forgive, or do you hold a grudge?\n- Who usually apologizes first in an argument — you or the other person?",
     ),
+    suggested("**Sample answers:**\n- *Money, housework and who forgot to call whom!* 🤔\n- *I'm quick to forgive, but I don't forget.*\n- *Usually me — I can't stand the silence.*"),
     tip("Notice the verbs in the story: *accuses him of…, refuses to…, suggests meeting…* — today's grammar. Keep the talk light; nobody has to share a real argument if they don't want to."),
   ]),
 
@@ -123,7 +125,7 @@ export default lesson("b2-7.1", "She accused me of lying", () => [
     table("reporting-verbs"),
     choose(
       "Choose.",
-      "1. She accused me [*of lying/to lie]. 😠\n2. He refused [*to apologize/apologizing].\n3. They suggested [*going/to go] for a walk.\n4. My mum reminded me [*to call/calling] Grandma.\n5. He denied [*taking/to take] the money.\n6. I apologized [*for being/to be] late.\n7. She offered [*to help/helping] me with the move.\n8. They blamed me [*for losing/to lose] the keys.",
+      "1. She accused me [*of lying/to lie/for lie]. 😠\n2. He refused [*to apologize/apologizing/apologize].\n3. They suggested [*going/to go/go] for a walk.\n4. My mum reminded me [*to call/calling/call] Grandma.\n5. He denied [*taking/to take/take] the money.\n6. I apologized [*for being/to be/for be] late.\n7. She offered [*to help/helping/help] me with the move.\n8. They blamed me [*for losing/to lose/of lose] the keys.",
     ),
     gaps(
       "Complete with the right form of the verb in brackets.",
@@ -188,6 +190,8 @@ export default lesson("b2-7.1", "She accused me of lying", () => [
       "Complete the sentences from the story.",
       "1. He accused Daniyar [of] eating it without asking.\n2. At first, Daniyar denied [eating] so much.\n3. He insisted that he hadn't [known] it was for a party.\n4. He blamed Lucas [for] leaving the pot in a shared kitchen.\n5. Daniyar finally apologized for [eating] the food without asking.\n6. He promised [to] put a label on anything he leaves in the kitchen.",
     ),
+    text("Talk about the listening.", "- What did Daniyar do? How did the argument develop?\n- Which sentence made it go \"really wrong\"? Why?\n- Who was right, in your opinion? How should they make up?"),
+    suggested("**Answers:** *He came back at midnight, starving, and ate two bowls of Lucas's feijoada, thinking it was for everyone. Lucas accused him; Daniyar first denied eating much, then admitted two bowls but insisted he hadn't known. \"You never think about anyone else\" — that's criticism, not a complaint.*\n\n**Sample opinion:** *Both — Daniyar should apologize, Lucas should leave a note next time.*"),
   ]),
 
   section("Let's talk: Tell it fairly", [
@@ -195,6 +199,7 @@ export default lesson("b2-7.1", "She accused me of lying", () => [
       "⚖️ Be the judge",
       "Tell your teacher about an argument — a real one (yours, a friend's, from a film or series) or an invented one. Tell it **fairly**, like Ji-woo: both sides, no taking sides.\n\nUse at least **six** reporting verbs: *accused… of, denied, admitted, insisted on / that, blamed… for, apologized for, refused to, suggested, promised to, offered to*.\n\nThen your teacher asks: *Who was right? What should each person have done?* (module 5 grammar!) 😉",
     ),
+    suggested("**Sample story:** *Two flatmates had an argument about cleaning. Aliya accused Dana of never washing the dishes. Dana denied being lazy and insisted that she had cleaned the bathroom all week. Aliya admitted forgetting that, but blamed Dana for leaving the kitchen in a mess. In the end, Dana apologized for not doing the dishes, and Aliya suggested making a cleaning rota. They both promised to stick to it.*\n\n**Your role:** ask *Who was right, in your opinion? What would you have done?*"),
     tip("Count the reporting verbs the student uses and note the pattern mistakes. Then swap: you tell a short story (e.g. two neighbors and a noisy party) using the wrong patterns on purpose — the student corrects you."),
   ]),
 
@@ -216,7 +221,7 @@ export default lesson("b2-7.1", "She accused me of lying", () => [
       video("Watch: BBC Learning English — 6 Minute Vocabulary: reporting verbs like 'insist', 'demand' and 'advise'.", "Pu_3OgQxe2s"),
       choose(
         "Choose.",
-        "1. He admitted [*cheating/to cheat] in the test.\n2. My friend offered [*to drive/driving] me to the airport.\n3. She insisted [*on paying/to pay] for everything.\n4. The doctor advised me [*to rest/resting] for a week.\n5. They accused the company [*of lying/for lying] to customers.\n6. I suggested [*taking/to take] a taxi.",
+        "1. He admitted [*cheating/to cheat/cheat] in the test.\n2. My friend offered [*to drive/driving/drive] me to the airport.\n3. She insisted [*on paying/to pay/in paying] for everything.\n4. The doctor advised me [*to rest/resting/rest] for a week.\n5. They accused the company [*of lying/for lying/of lie] to customers.\n6. I suggested [*taking/to take/take] a taxi.",
       ),
       gaps(
         "Report the sentences.",

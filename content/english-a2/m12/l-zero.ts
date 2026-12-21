@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -78,7 +79,7 @@ export default lesson("a2-12.zero", "If you heat ice, it melts", () => [
     video("Watch: the zero conditional (American English).", "I_MTvDhSJOc"),
     choose(
       "Choose.",
-      "1. If you heat water to 100 °C, it [*boils/will boil].\n2. If I [*eat/will eat] late, I sleep badly.\n3. Plants die if they [*don't get/won't get] water. 🌱\n4. When you mix yellow and blue, you [*get/got] green.\n5. If you're cold, [*close/you close] the window!\n6. My dog [*barks/barked] if somebody rings the bell. 🐕\n7. If you don't sleep enough, you [*feel/will feel] tired the next day.\n8. If it's sunny, my cat always [*sleeps/is sleep] on the window. 🐈",
+      "1. If you heat water to 100 °C, it [*boils/will boil/boiling].\n2. If I [*eat/will eat/ate] late, I sleep badly.\n3. Plants die if they [*don't get/won't get/doesn't get] water. 🌱\n4. When you mix yellow and blue, you [*get/got/gets] green.\n5. If you're cold, [*close/you close/closing] the window!\n6. My dog [*barks/barked/bark] if somebody rings the bell. 🐕\n7. If you don't sleep enough, you [*feel/will feel/felt] tired the next day.\n8. If it's sunny, my cat always [*sleeps/is sleep/sleep] on the window. 🐈",
     ),
     gaps(
       "Complete with the right form.",
@@ -142,7 +143,7 @@ export default lesson("a2-12.zero", "If you heat ice, it melts", () => [
     }),
     choose(
       "Choose the right form.",
-      "1. If you heat ice, it [*melts/will melt]. (always)\n2. If it's sunny tomorrow, we [*'ll go/go] to the lake.\n3. If I'm hungry, I usually [*eat/will eat] an apple.\n4. If you don't hurry, you [*'ll miss/miss] the train tonight!\n5. Water [*boils/will boil] if it reaches 100 °C.\n6. If Dana calls this evening, I [*'ll tell/tell] her the news.\n7. My phone [*switches/will switch] off if the battery is below 1%.\n8. If I see Arman at the party on Saturday, I [*'ll say/say] hello.",
+      "1. If you heat ice, it [*melts/will melt/melted]. (always)\n2. If it's sunny tomorrow, we [*'ll go/go/went] to the lake.\n3. If I'm hungry, I usually [*eat/will eat/ate] an apple.\n4. If you don't hurry, you [*'ll miss/miss/missed] the train tonight!\n5. Water [*boils/will boil/boiled] if it reaches 100 °C.\n6. If Dana calls this evening, I [*'ll tell/tell/told] her the news.\n7. My phone [*switches/will switch/switched] off if the battery is below 1%.\n8. If I see Arman at the party on Saturday, I [*'ll say/say/said] hello.",
     ),
   ]),
 
@@ -161,6 +162,8 @@ export default lesson("a2-12.zero", "If you heat ice, it melts", () => [
       "Listen again. Complete the hacks.",
       "1. If I [can't/cannot] sleep, I don't look at my phone.\n2. I read a paper book for ten [minutes].\n3. If you put bananas next to other fruit, the other fruit [gets] soft.\n4. If I want to remember new words, I say them out [loud].\n5. If I just sit and read, I [forget] everything.\n6. If you're stressed, [go] for a walk.",
     ),
+    text("Talk about the listening.", "- What are Aigerim's, Tom's and Daniyar's life hacks?\n- What's the host's hack?\n- Which hack will you try? Do you have a better one? 💡"),
+    suggested("**Answers:** *Aigerim reads a paper book when she can't sleep; Tom keeps bananas away from other fruit; Daniyar says new words out loud and walks around. Host: if you're stressed, go for a walk.*\n\n**Sample opinion:** *Walking and saying words out loud — I'll try it!*"),
   ]),
 
   section("Let's talk: Life hacks and my rules", [
@@ -168,11 +171,14 @@ export default lesson("a2-12.zero", "If you heat ice, it melts", () => [
       "My life hacks 💡",
       "Finish the sentences about you. Then ask your teacher!\n\n- If I can't sleep, I…\n- If I'm stressed, I…\n- If I'm late, I…\n- If I don't understand a word in English, I…\n- If my phone battery is low, I…",
     ),
+    suggested("**Sample answers:**\n- *If I can't sleep, I read a book.*\n- *If I'm stressed, I go for a walk.*\n- *If I'm late, I take a taxi.*\n- *If I don't understand a word, I look it up.*\n- *If my phone battery is low, I turn on power-saving mode.*\n\n**Check:** Zero Conditional: *If + Present, Present*."),
     text(
       "Game: What happens if…? ⛓️",
       "Your teacher starts: *If you don't sleep, you feel tired.* You continue: *If you feel tired, you drink a lot of coffee.* Your teacher: *If you drink a lot of coffee…* How long can you go? 😄",
     ),
+    suggested("**Sample chain:** *If you don't sleep, you feel tired. → If you feel tired, you drink a lot of coffee. → If you drink a lot of coffee, you can't sleep. → If you can't sleep… (back to start!)* 😄"),
     text("Talk to your teacher.", "- What's the best life hack you know?\n- What do you do if you have a cold? 🤒\n- What happens in your city if it snows a lot? ❄️"),
+    suggested("**Sample answers:**\n- *Put your phone in a glass to make the music louder!*\n- *If I have a cold, I drink tea with honey.* 🤒\n- *If it snows a lot, there's terrible traffic.* ❄️"),
     tip("*If you have time:* mix the conditionals — ask about tomorrow and about always: *What do you usually do if it rains? — What will you do if it rains tomorrow?* The student answers both, with the right form."),
   ]),
 
@@ -207,7 +213,7 @@ export default lesson("a2-12.zero", "If you heat ice, it melts", () => [
     [
       choose(
         "Zero or first? Choose.",
-        "1. If you heat water, it [*boils/will boil].\n2. If I see Mia tomorrow, I [*'ll give/give] her the book.\n3. If my cat is hungry, it always [*meows/will meow]. 🐈\n4. If it's cold this weekend, we [*won't go/don't go] to the mountains.\n5. Plants [*grow/will grow] faster if they get a lot of sun.\n6. If you don't leave now, you [*'ll be/are] late for the meeting!",
+        "1. If you heat water, it [*boils/will boil/boiled].\n2. If I see Mia tomorrow, I [*'ll give/give/gave] her the book.\n3. If my cat is hungry, it always [*meows/will meow/meowed]. 🐈\n4. If it's cold this weekend, we [*won't go/don't go/didn't go] to the mountains.\n5. Plants [*grow/will grow/grew] faster if they get a lot of sun.\n6. If you don't leave now, you [*'ll be/are/were] late for the meeting!",
       ),
       gaps(
         "Write the verbs in the right form.",

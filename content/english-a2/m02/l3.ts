@@ -12,6 +12,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -32,6 +33,7 @@ export default lesson("a2-2.3", "Urban legends", () => [
     ]),
     tip("Let the student choose, but don't press “Check” yet — check after the reading. It's OK to guess wrong — that's the fun! Ask: *Who told you that? Where did you hear it?*"),
     text("Talk to your teacher.", "- Do you believe everything you read online? 📱\n- What “facts” did you believe when you were a child? 😄"),
+    suggested("**Sample answers:**\n- *No, I don't. A lot of things online are fake.* 📱\n- *I believed that if you swallow gum, it stays in your stomach for 7 years!* 😄"),
   ]),
 
   section("Vocabulary: True or false?", [
@@ -99,6 +101,7 @@ export default lesson("a2-2.3", "Urban legends", () => [
       { q: "What could the goldfish do in the tests?", options: ["*find food and push buttons", "talk to people", "jump out of the water"] },
     ]),
     text("Talk to your teacher.", "- How many did you guess right in the warm-up? 🏆\n- Which fact surprised you the most? 😲\n- Do you know other “facts” that are myths?"),
+    suggested("**Sample answers:**\n- *I guessed three right.* 🏆\n- *That goldfish can remember things for months!* 😲\n- *\"We use only 10% of our brain\" — it's a myth.*"),
   ]),
 
   section("Listening: The ghost on the road", [
@@ -114,17 +117,20 @@ export default lesson("a2-2.3", "Urban legends", () => [
     ]),
     order("Put the story in order.", ["A man was driving home.\nHe saw a girl at the side of the road.\nShe got into the car.\nThe back seat was empty.\nAn old woman opened the door."], "lines"),
     tip("This is one of the most famous urban legends in the world — “the vanishing hitchhiker”. Ask: *Do you believe it? Do you know a similar story from your country?*"),
+    text("Talk about the listening.", "- What was the girl wearing? What happened when they arrived?\n- Who was the girl? Why was she on the road that night?\n- Do you know a scary story like this from your country? 👻"),
+    suggested("**Answers:** *A white dress; she was very wet. The back seat was empty. She was the old woman's daughter — she died on that road twenty years ago, and that night was her birthday.*\n\n**Sample opinion:** *Yes — my grandma tells a story about a ghost in an old house.*"),
   ]),
 
   section("Video: The truth in urban legends", [
     video("Watch the first 4–5 minutes. This is slow, clear English for learners. Why do people tell urban legends?", "MgSNI_RpZUY"),
     text("Talk to your teacher.", "- Why do people tell urban legends, in the video? 🤔\n- Which legend from the video do you remember?"),
+    suggested("**Help (answers depend on the video):**\n- *People tell them because they're exciting and a bit scary — and they often teach a lesson.* 🤔\n- *I remember the legend about…*"),
   ]),
 
   section("Review: Module 2", [
     choose(
       "Choose.",
-      "1. The man [*was driving/drove] home when he saw a girl.\n2. [*While/When] he was driving, she didn't say anything.\n3. When they arrived, he [*turned/was turning] around.\n4. The teenagers [*were shoveling/shoveled] snow when they noticed the alligator.\n5. What [*were/was] you doing at 10 last night?\n6. The girl [*was standing/stood] by the road in the rain.\n7. In 2003 Yang Liwei [*was flying/flew] around the Earth when he looked for the wall.\n8. When the old woman [*opened/was opening] the door, he told her the story.",
+      "1. The man [*was driving/drove/drives] home when he saw a girl.\n2. [*While/When/During] he was driving, she didn't say anything.\n3. When they arrived, he [*turned/was turning/turns] around.\n4. The teenagers [*were shoveling/shoveled/shovel] snow when they noticed the alligator.\n5. What [*were/was/did] you doing at 10 last night?\n6. The girl [*was standing/stood/stands] by the road in the rain.\n7. In 2003 Yang Liwei [*was flying/flew/flies] around the Earth when he looked for the wall.\n8. When the old woman [*opened/was opening/opens] the door, he told her the story.",
     ),
     gaps(
       "Complete with the right form.",
@@ -157,7 +163,9 @@ export default lesson("a2-2.3", "Urban legends", () => [
       "Tell a legend 🕯️",
       "Retell “The ghost on the road” in your own words — like you're telling it at night by a campfire. 🔥\n\nOR tell a legend, a rumor or a strange story from your city or country.\n\n*They say… One night… Suddenly… Nobody knows…*",
     ),
+    suggested("**Sample retelling:** *They say one rainy night a man was driving home when he saw a girl by the road. He stopped and she got in the car. She didn't say anything. When they arrived at her house, he turned around — and she wasn't there! Her mother opened the door and said: \"My daughter died ten years ago on that road…\"* 🕯️\n\n**Ask more:** *Do you believe it? Do you know a story like this?*"),
     text("Talk to your teacher.", "- How can you check if a story online is true? 🔍\n- Did you ever share something fake by mistake? 😅\n- Why do fake stories go viral so fast? 📈"),
+    suggested("**Sample answers:**\n- *Check other websites. Look at the date and the author.* 🔍\n- *Yes, once — a fake photo of a shark on a road!* 😅\n- *Because they're shocking and people share them without checking.* 📈"),
     tip("*If you have time:* “Two facts and a myth” — the student says 3 “facts” about themselves or the world, one is a myth. You guess with *Really? Can you prove it?*"),
   ]),
 
@@ -193,7 +201,7 @@ export default lesson("a2-2.3", "Urban legends", () => [
   ),
   homework(
     [
-      choose("Choose.", "1. While I [*was walking/walked] home, I saw a strange light.\n2. She [*was sleeping/slept] when the phone rang.\n3. When he heard the noise, he [*called/was calling] the police.\n4. [*Were/Did] you watching the news?\n5. The video [*went/was going] viral in one day.\n6. [*While/When] we were watching the film, the lights went off."),
+      choose("Choose.", "1. While I [*was walking/walked/walk] home, I saw a strange light.\n2. She [*was sleeping/slept/sleeps] when the phone rang.\n3. When he heard the noise, he [*called/was calling/calls] the police.\n4. [*Were/Did/Was] you watching the news?\n5. The video [*went/was going/goes] viral in one day.\n6. [*While/When/During] we were watching the film, the lights went off."),
     ],
     "Homework: Grammar",
   ),

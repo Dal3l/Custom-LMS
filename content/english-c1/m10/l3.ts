@@ -10,6 +10,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -42,6 +43,7 @@ export default lesson("c1-10.3", "The quiet leaders", () => [
       "Talk to your teacher.",
       "- Which answer surprised you? Why do we often imagine leaders as loud and confident?\n- Think of a quiet person who influenced you. What did they do?\n- Are you more of an introvert or an extrovert? Does it change in English?",
     ),
+    suggested("**Sample answers:**\n- *That introverts can be just as effective leaders — we imagine leaders as loud from films.*\n- *My grandfather — he never shouted, but everyone listened.*\n- *An introvert — in English, even more so.*"),
     tip("The boycott lasted 381 days. Parks had been secretary of the local NAACP branch for years — her refusal was a quiet act, but not an accident. Use this to start the theme: quiet doesn't mean passive."),
   ]),
 
@@ -146,6 +148,7 @@ export default lesson("c1-10.3", "The quiet leaders", () => [
       "After the video: talk about it.",
       "- What is the main argument of the video? Do you agree?\n- Which idea from the video connects to Zarina's article?\n- Can loud and quiet people lead well together? How?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Quiet leaders listen more, so proactive teams perform better under them.*\n- *Darwin Smith — humble but determined, like the leaders in Zarina's article.*\n- *Yes — one inspires, the other listens and plans.*"),
     tip("The video is short — watch it twice: first for the main idea, then for two examples or arguments. Ask the student to summarize it in 30 seconds using the passive: *It is argued that… Quiet leaders are said to…*"),
   ]),
 
@@ -174,6 +177,8 @@ export default lesson("c1-10.3", "The quiet leaders", () => [
       "Complete the phrases from the recording.",
       "1. He was [made] director in 1988.\n2. It's [said] that the old director recommended him.\n3. He had the old storeroom [turned] into a lab.\n4. Each teacher was [given] a bag of food.\n5. In 1999, he was [offered] a position at the ministry.\n6. He had them [interview] the teachers instead.",
     ),
+    text("Talk about the listening.", "- Why was Bolat chosen as director?\n- What did he do at his first meeting? What happened a year later?\n- Do you know a quiet leader like Bolat?"),
+    suggested("**Answers:** *He never complained in meetings — he listened and then quietly fixed problems. He asked each teacher what they would change and wrote it in a green notebook; a year later half the ideas were done — e.g. a storeroom turned into a chemistry lab with parents' help.*\n\n**Sample opinion:** *Yes — my first coach never shouted, but everyone respected him.*"),
   ]),
 
   section("Let's talk: Who is a real leader?", [
@@ -181,6 +186,7 @@ export default lesson("c1-10.3", "The quiet leaders", () => [
       "Discuss and decide 🗣️",
       "1. **Who can be called a real leader?** Give your own definition in one sentence. Then defend it.\n2. Rank these leaders from 1 to 5 and explain your order: Rosa Parks, Darwin Smith, Grandpa Bolat, Ruslan (10.2), a famous loud leader of your choice.\n3. Is leadership a talent you're born with, or a skill you can learn?\n4. What can extroverts learn from introverts — and the other way round?\n5. Tell a story about a quiet person who influenced you.\n\nUse: *X is often said to… · It could be argued that… · He had people… · She got everyone to… · What commands respect is… · Behind the scenes, …*",
     ),
+    suggested("**Sample answers:**\n1. *A real leader is someone people choose to follow, not someone they have to obey.*\n2. *1 — Rosa Parks (one quiet act changed history), 2 — Grandpa Bolat, 3 — Ruslan, 4 — Darwin Smith, 5 — the loud leader.*\n3. *Mostly learned — through experience and mistakes.*\n\n**Your role:** challenge the ranking: *Why is Rosa Parks above Ruslan?*"),
     tip("Aim for 2–3 minutes of connected speech per question (Speaking Part 4 style). Push the student to give examples from the reading and listening, and to disagree with you. In a group: each student argues for one leader in the ranking, then the group agrees on a final order."),
   ]),
 
@@ -202,7 +208,7 @@ export default lesson("c1-10.3", "The quiet leaders", () => [
       video("Watch: BBC Ideas — The quiet power of introverts (~4 minutes).", "o1Y4Z0oh1GE"),
       choose(
         "Module 10 review: choose the correct option.",
-        "1. Rosa Parks is said [*to have been/to be] an experienced activist before 1955.\n2. It [*was felt/felt] that the director was too quiet.\n3. Bolat had the parents [*paint/to paint] the walls.\n4. He got the farmers [*to bring/bring] food.\n5. [*Having been offered/Having offered] a job in the capital, he refused it.\n6. Quiet leaders are thought [*to listen/listening] more carefully.",
+        "1. Rosa Parks is said [*to have been/to be/having been] an experienced activist before 1955.\n2. It [*was felt/felt/was feeling] that the director was too quiet.\n3. Bolat had the parents [*paint/to paint/painting] the walls.\n4. He got the farmers [*to bring/bring/bringing] food.\n5. [*Having been offered/Having offered/Having been offer] a job in the capital, he refused it.\n6. Quiet leaders are thought [*to listen/listening/to listening] more carefully.",
       ),
       gaps(
         "Word building. Complete with the correct form of the word in brackets.",

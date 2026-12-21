@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("b2-12.wf", "Word formation", () => [
       "Race! ⏱️",
       "You have 60 seconds for each word. How many words of the same family can you make?\n\n- **create** (creative, creativity, creation, creator, recreate…)\n- **decide**\n- **employ**\n- **success**\n\nYour teacher plays too. Who has more words? 🏆",
     ),
+    suggested("**Sample answers:**\n- *decide: decision, decisive, indecisive, decisively, undecided*\n- *employ: employer, employee, employment, unemployed, unemployment*\n- *success: succeed, successful, unsuccessful, successfully, succession*\n\n🏆 *Count only real words — check the spelling!*"),
     quiz("Which word fits? Choose.", [
       { q: "Her ___ surprised everyone. (HONEST)", options: ["*honesty", "honestly", "honest"] },
       { q: "The plan was completely ___. (SUCCESS)", options: ["*unsuccessful", "successfully", "success"] },
@@ -89,7 +91,7 @@ export default lesson("b2-12.wf", "Word formation", () => [
     table("wf-prefixes"),
     choose(
       "Choose the correct form.",
-      "1. This old map is completely [*useless/useful] — half the streets don't exist any more!\n2. It's a very [*ambitious/ambitional] project.\n3. Is the museum [*accessible/accessable] by wheelchair?\n4. Sadly, the story is [*unbelievable/inbelievable] — but true.\n5. Parking here is [*illegal/unlegal].\n6. I think you [*misunderstood/disunderstood] me.\n7. The metro is always [*overcrowded/undercrowded] at 8 a.m.\n8. She answered very [*politely/polite].",
+      "1. This old map is completely [*useless/useful/usefully] — half the streets don't exist any more!\n2. It's a very [*ambitious/ambitional/ambition] project.\n3. Is the museum [*accessible/accessable/access] by wheelchair?\n4. Sadly, the story is [*unbelievable/inbelievable/disbelievable] — but true.\n5. Parking here is [*illegal/unlegal/dislegal].\n6. I think you [*misunderstood/disunderstood/ununderstood] me.\n7. The metro is always [*overcrowded/undercrowded/overcrowd] at 8 a.m.\n8. She answered very [*politely/polite/politeness].",
     ),
     gaps(
       "Two changes! Make the word from the CAPITALS.",
@@ -126,6 +128,8 @@ export default lesson("b2-12.wf", "Word formation", () => [
       ["Dictionaries add only a few new words every ten years.", false],
       ["Kate thinks ordinary people can create words too.", true],
     ]),
+    text("Talk about the listening.", "- What are compounds and blends? Give examples from the podcast.\n- How do words change their part of speech?\n- Who decides when a word is \"real\"? What word would you add to the dictionary?"),
+    suggested("**Answers:** *Compounds join two words (smartphone, laptop); blends mix them (brunch, smog, staycation, hangry). Google and text became verbs. Nobody — dictionaries watch how people use words; if a word is used widely for a few years, it gets in.*\n\n**Sample opinion:** *\"Hangry\" — I use it every day!*"),
   ]),
 
   section("Let's talk: Coin a word", [
@@ -133,10 +137,12 @@ export default lesson("b2-12.wf", "Word formation", () => [
       "Coin a word! 🪙",
       "Invent a new English word for something that doesn't have a name yet. Use a blend, a compound, a prefix or a suffix.\n\n*Example: **phonesia** (phone + amnesia) — the feeling when you forget why you picked up your phone. 📱🤔*\n\nExplain your word: What does it mean? How did you make it? Use it in two sentences. Would it catch on?",
     ),
+    suggested("**Sample words:**\n- *\"Hangry\" (hungry + angry) — already exists!*\n- *\"Scrollnight\" — the time you lose scrolling before sleep. I lost two hours to scrollnight yesterday.*\n- *\"Unfollowable\" — a person you can't stop following.*\n\n**Your questions:** *How did you make it? Would people use it? Is it a blend or a compound?*"),
     text(
       "Talk to your teacher.",
       "- Which new English words do you use in your language? 🗣️\n- Do you like it when new words appear — or does it annoy you?\n- Which English word do you find the most difficult to spell? Why? 😅\n- How do you learn word families — lists, apps, reading?",
     ),
+    suggested("**Sample answers:**\n- *\"Deadline\", \"chill\", \"cringe\".* 🗣️\n- *I like it — language should change.*\n- *\"Necessary\" — one c, two s!* 😅\n- *Reading — I notice the families in texts.*"),
     tip("*If you have time:* a quick-fire game — you say a root (*nation, act, comfort, depend, care*), the student gives the noun, adjective and adverb in 10 seconds: *nation — national — nationally — nationality*."),
   ]),
 

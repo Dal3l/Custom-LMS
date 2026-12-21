@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("b2-5.4", "Practical: Formal emails and complaints", () =>
       "Talk to your teacher.",
       "- Have you ever complained to a company — by email, on the phone or in a shop? What happened?\n- Do you prefer to complain by email or on the phone? Why?\n- What makes a company's customer service good — or terrible? 😤",
     ),
+    suggested("**Sample answers:**\n- *Yes — my order arrived broken, I emailed and got a refund.*\n- *By email — I have a written record.*\n- *Good: fast and polite. Terrible: robots and endless waiting music.* 😤"),
     tip("Point out the register: in English, formal emails avoid contractions (*I'm → I am*), phrasal verbs (*get back to → reply*) and direct questions (*Can you…? → I would be grateful if you could…*). In the US, *Sincerely* is more common than *Yours faithfully / sincerely*."),
   ]),
 
@@ -134,8 +136,8 @@ export default lesson("b2-5.4", "Practical: Formal emails and complaints", () =>
   section("Language: Formal emails", [
     table("formal-email"),
     choose(
-      "Formal or informal? Choose the formal option.",
-      "1. [*I am writing with regard to/I'm writing about] my order.\n2. [*I would be grateful if you could/Can you] send me a refund.\n3. The product [*did not/didn't] work.\n4. I [*received/got] the parcel yesterday.\n5. I would like to [*request/ask for some] compensation.\n6. [*I look forward to hearing from you./Hope to hear from you soon!]\n7. [*However/But], it arrived two weeks late.\n8. Please [*contact/get in touch with] me at the number below.",
+      "Choose the formal option.",
+      "1. [*I am writing with regard to/I'm writing about/Hey, so this is about] my order.\n2. [*I would be grateful if you could/Can you/Gimme] send me a refund.\n3. The product [*did not/didn't/doesn't worked] work.\n4. I [*received/got/was received] the parcel yesterday.\n5. I would like to [*request/ask for some/demand you give me] compensation.\n6. [*I look forward to hearing from you./Hope to hear from you soon!/Bye for now, xx]\n7. [*However/But/Plus also], it arrived two weeks late.\n8. Please [*contact/get in touch with/text] me at the number below.",
     ),
     sort("Formal or informal? Sort. 🧩", {
       "🎩 formal": ["I regret to inform you that…", "I would appreciate a prompt reply.", "Furthermore, …", "Yours faithfully,"],
@@ -175,6 +177,8 @@ export default lesson("b2-5.4", "Practical: Formal emails and complaints", () =>
       "1. I'm [afraid] there's a problem with it.\n2. I'm sorry, but that's not really [acceptable].\n3. I'd also like to [point] out that this is my third call.\n4. What I'd [like] is a replacement oven within a week.\n5. Could I speak to someone who can make that [decision], please?\n6. And just to [confirm]: Mr. Ortiz will reply within two working days.",
     ),
     table("complaint-call"),
+    text("Talk about the listening.", "- What are Asel's two problems with the oven?\n- How does she explain the problem? What does she want?\n- Was Asel a good complainer? Which phrases did she use?"),
+    suggested("**Answers:** *It arrived two weeks late (17 March, not 3 March), so they cancelled orders including a wedding cake; the glass door is cracked and the temperature stays at about 40°C. She explains clearly, gives the reference and details, and asks for a solution.*\n\n**Sample opinion:** *Yes — polite, clear and even funny: \"the dough just sat there looking sad\".*"),
   ]),
 
   section("Role play: Talking to a company", [
@@ -182,6 +186,7 @@ export default lesson("b2-5.4", "Practical: Formal emails and complaints", () =>
       "📞 Role play",
       "Choose a situation. The student is the **customer**, the teacher is the **customer service agent**. Then swap.\n\n**A.** 📱 Your new phone stopped working after two weeks. The shop says it's “your fault”.\n\n**B.** ✈️ Your flight was cancelled, and the airline offers you a seat in three days' time.\n\n**C.** 🏨 You booked a room with a sea view. You got a room next to the kitchen.\n\n**Customer:** stay polite but firm, explain the problem clearly, say what you want, ask for a manager if necessary, confirm the next step.\n\n**Agent:** apologize, ask for details (reference number…), first offer something small, then something better.",
     ),
+    suggested("**Your lines (the agent):** *Thank you for calling. How can I help? — I'm sorry to hear that. Could I have your order number? — I'm afraid the warranty doesn't cover water damage. — Let me see what I can do. — I can offer you a voucher or a seat on another airline tomorrow.*\n\n**Sample student lines (the customer):** *I'm calling about a phone I bought two weeks ago. It stopped working and it wasn't my fault. I'd like a replacement or a full refund. I'm afraid that's not acceptable. Could I speak to your manager, please?*"),
     tip("As the agent, make it realistically difficult: put the student on hold, offer a bad solution, misunderstand once. Then give feedback on tone (*I'm afraid… / That's not really acceptable / What I'd like is…*) and on staying calm. Swap roles so the student practices apologizing too."),
   ]),
 
@@ -211,7 +216,7 @@ export default lesson("b2-5.4", "Practical: Formal emails and complaints", () =>
       video("Watch: British Council — English for Emails: Formal and informal language.", "3-QoPcJHQws"),
       choose(
         "Choose the formal option.",
-        "1. [*I am writing to inquire about/Just wanted to ask about] your summer courses.\n2. [*Could you please inform me/Tell me] when the course starts.\n3. [*In addition/Plus], I would like to know the price.\n4. I [*would appreciate/'d love] a reply by Friday.\n5. [*Unfortunately/Sadly enough], the room was not clean.\n6. [*Yours sincerely/Love], Anna Petrova",
+        "1. [*I am writing to inquire about/Just wanted to ask about/Yo, what about] your summer courses.\n2. [*Could you please inform me/Tell me/Say me] when the course starts.\n3. [*In addition/Plus/And also too], I would like to know the price.\n4. I [*would appreciate/'d love/want now] a reply by Friday.\n5. [*Unfortunately/Sadly enough/Oops], the room was not clean.\n6. [*Yours sincerely/Love/Cheers mate], Anna Petrova",
       ),
       gaps(
         "Complete the formal phrases.",

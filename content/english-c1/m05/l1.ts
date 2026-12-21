@@ -10,6 +10,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
       "Talk to your teacher.",
       "- Which myth have you heard most often? Where do you think it comes from?\n- What health advice did your grandparents give you? Was it right?\n- Do you always follow your doctor's advice? Be honest! 🙈",
     ),
+    suggested("**Sample answers:**\n- *\"Don't go out with wet hair or you'll get ill\" — from grandparents.*\n- *\"Eat soup every day\" — probably right!*\n- *Not always — I stop the antibiotics too early.* 🙈"),
     tip("Fun fact for statement 2: the American doctor Donald Unger cracked the knuckles of only one hand for over 60 years — and found no arthritis in either hand. He received an Ig Nobel prize in 2009. Keep the last question for the reading: about half of patients don't follow long-term treatment."),
   ]),
 
@@ -129,7 +131,7 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
     table("subjunctive"),
     choose(
       "Choose the correct option.",
-      "1. The doctor recommended that she [*take/takes] a week off.\n2. It's essential that he [*not drink/doesn't drink] alcohol with this medicine.\n3. They insisted that the meeting [*be/was being] postponed.\n4. I suggest that you [*get/will get] a second opinion.\n5. It's vital that every patient [*be/is being] informed about side effects.\n6. The coach demanded that the players [*arrive/arrived] at seven.\n7. It's advisable that visitors [*wear/wearing] a mask.\n8. She suggested [*that we go/us to go] for a walk.",
+      "1. The doctor recommended that she [*take/takes/taking] a week off.\n2. It's essential that he [*not drink/doesn't drink/not drinks] alcohol with this medicine.\n3. They insisted that the meeting [*be/was being/being] postponed.\n4. I suggest that you [*get/will get/getting] a second opinion.\n5. It's vital that every patient [*be/is being/being] informed about side effects.\n6. The coach demanded that the players [*arrive/arrived/arriving] at seven.\n7. It's advisable that visitors [*wear/wearing/to wearing] a mask.\n8. She suggested [*that we go/us to go/that we going] for a walk.",
     ),
     gaps(
       "Rewrite the sentences with the subjunctive.",
@@ -168,6 +170,8 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
       "Complete the sentences from the briefing.",
       "1. It's essential that you [tell] me immediately.\n2. I insist that nobody [continue] upwards with those symptoms.\n3. It's advisable that you [drink] a little every half an hour.\n4. It's vital that the last person in the group always [be] able to see someone in front of them.\n5. I'd suggest that you [keep] it in the top pocket of your backpack.\n6. I insist that we [leave] the lake by one o'clock, whatever happens.",
     ),
+    text("Talk about the listening.", "- Which symptoms should hikers report immediately? What happens then?\n- What does Ruslan say about water?\n- What's the most important safety rule for you on a hike?"),
+    suggested("**Answers:** *A headache that gets worse, dizziness or feeling sick — that person goes down with an assistant, and nobody argues; \"the mountain will still be here next week\". Each person should bring two liters; extra bottles are in the van and he strongly recommends taking one.*\n\n**Sample opinion:** *Tell someone your route — and turn back in time.*"),
   ]),
 
   section("Let's talk: The professional's advice", [
@@ -175,6 +179,7 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
       "Give formal recommendations 📋",
       "Choose a role and give **four formal recommendations** (1–2 minutes). Then your teacher asks questions — answer as the professional.\n\n- 🩺 **A doctor** to a patient who works 12 hours a day and sleeps five.\n- 🏔️ **A safety instructor** to a group of teenagers going camping.\n- 💼 **A manager** to a team that's about to launch a big project.\n- 🍎 **A sports coach** to a team before an important match.\n\nUse: *I'd recommend that you… / It's essential that… / I must insist that you not… / It's advisable that…*\n\nThen say the same advice **like a friend**: *You'd better… / If I were you, I'd…* — and compare.",
     ),
+    suggested("**Sample recommendations (doctor):** *I would recommend that you reduce your working hours. It's essential that you sleep at least seven hours. I suggest that you not check emails after nine. It's vital that you take regular breaks.*\n\n**Your questions:** *But I can't change my job — what then? Is it really dangerous?*\n\n**Check:** the subjunctive: *recommend that you reduce, essential that he be*."),
     tip("The contrast between formal and friendly is the point: the subjunctive belongs in formal speech, letters and instructions. Correct *I suggest that he goes / to go* → *that he go* in the formal version, but accept *I suggest he goes* as normal informal English. In a group: students take turns in role, others ask difficult questions."),
   ]),
 
@@ -196,7 +201,7 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
       video("Watch: BBC Learning English — Hunting down the subjunctive.", "LkxwmoJZwtk"),
       choose(
         "Choose.",
-        "1. I suggest that he [*apply/applies] for the job.\n2. It's crucial that she [*not miss/doesn't miss] the deadline.\n3. They demanded that the manager [*resign/resigns].\n4. It's important that every child [*be/is being] vaccinated.\n5. The teacher recommended that we [*read/reading] more in English.\n6. She insisted that he [*not tell/didn't tell] anyone.\n7. It's imperative that the report [*be finished/is finishing] by Friday.\n8. My doctor advised me [*to rest/that I resting].",
+        "1. I suggest that he [*apply/applies/applying] for the job.\n2. It's crucial that she [*not miss/doesn't miss/not misses] the deadline.\n3. They demanded that the manager [*resign/resigns/resigning].\n4. It's important that every child [*be/is being/being] vaccinated.\n5. The teacher recommended that we [*read/reading/to reading] more in English.\n6. She insisted that he [*not tell/didn't tell/not tells] anyone.\n7. It's imperative that the report [*be finished/is finishing/be finishing] by Friday.\n8. My doctor advised me [*to rest/that I resting/resting].",
       ),
       gaps(
         "Complete with the right form of the verb in brackets.",

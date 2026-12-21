@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -32,6 +33,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       "Talk to your teacher.",
       "- What were the people doing in the park? Say 3 things.\n- Do you like parks like this? What do you usually do there? 🌳\n- Where were you last Sunday at 3 p.m.? 🤔",
     ),
+    suggested("**Sample answers:**\n- *They were lying on the grass, talking and having a picnic.*\n- *Yes! I usually walk there or ride a bike.* 🌳\n- *I was sleeping! / I was watching a film at home.* 🤔"),
   ]),
 
   section("Vocabulary: Everyday actions", [
@@ -101,6 +103,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       { q: "Why did Mr. Brown walk to the 9th floor?", options: ["*The elevator wasn't working.", "He likes stairs.", "Max wanted to run."] },
     ]),
     text("Talk to your teacher.", "- Whose situation was the worst? Why? 😅\n- Was there a power cut in your home? What were you doing?\n- What can't you do without electricity? 🔌"),
+    suggested("**Sample answers:**\n- *Tom's situation — he was having a shower!* 😅\n- *Yes, last winter. I was doing my homework.*\n- *I can't charge my phone, cook or use the internet.* 🔌"),
   ]),
 
   section("Grammar: was / were + -ing", [
@@ -112,7 +115,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
     table("past-cont"),
     choose(
       "Choose.",
-      "1. At 8:15 I [*was having/had have] a shower.\n2. My parents [*were watching/was watching] a film.\n3. [*Were/Did] you sleeping at midnight?\n4. She [*wasn't/didn't] working yesterday at 5.\n5. What [*were you doing/did you doing] at 9 p.m.?\n6. The sun [*was shining/were shining] all day.\n7. We [*weren't/wasn't] waiting for the bus.\n8. [*Was/Were] your brother playing games?",
+      "1. At 8:15 I [*was having/had have/were having] a shower.\n2. My parents [*were watching/was watching/watching] a film.\n3. [*Were/Did/Was] you sleeping at midnight?\n4. She [*wasn't/didn't/weren't] working yesterday at 5.\n5. What [*were you doing/did you doing/was you doing] at 9 p.m.?\n6. The sun [*was shining/were shining/shining] all day.\n7. We [*weren't/wasn't/didn't] waiting for the bus.\n8. [*Was/Were/Did] your brother playing games?",
     ),
     gaps(
       "What were they doing at 8:15? Use the verbs.",
@@ -159,11 +162,14 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       ["Mr. Hall was eating a chicken sandwich.", true],
       ["Ms. Park was very hungry, she said.", false],
     ]),
+    text("Talk about the listening.", "- Where was Mr. Hall between 1 and 2? What was he doing?\n- Who ate the cake? How did the detective know?\n- Would you be a good detective? Why? 🕵️"),
+    suggested("**Answers:** *He was having lunch at the café across the street with Jen. Ms. Park ate it — there was chocolate on her keyboard.*\n\n**Sample opinion:** *Yes — I notice small things!*"),
   ]),
 
   section("Video: What were you doing?", [
     video("Watch a short video with easy examples. Write down 3 sentences with was / were + -ing.", "etvW0FOD_so"),
     text("Talk to your teacher.", "- Read your 3 sentences. Are they correct? ✅\n- What were you doing at this time yesterday?"),
+    suggested("**Sample answers:**\n- *I was playing games. / I was having dinner with my family.*\n- *At this time yesterday I was sitting in a café.*\n\n**Check:** *was / were + -ing* in every sentence."),
   ]),
 
   section("Let's talk: The alibi game", [
@@ -171,11 +177,13 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       "Game: The alibi 🕵️",
       "Yesterday between 7 and 9 p.m., someone took the last pizza from the fridge! 🍕\n\n**You and your teacher are the suspects.** Think about your alibi for 1 minute: *Where were you? Who were you with? What were you doing? What were you wearing? What was on TV?*\n\nThen the detective asks questions. Same answers = free! Different answers = guilty! 😄",
     ),
+    suggested("**How to play:** the student is the suspect first; you are the detective. Ask fast: *Where were you at 8? Who were you with? What were you doing? What were you eating? What was on TV? What was your friend wearing?*\n\n**Sample student answers:** *I was at my friend's house. We were watching a football match. We were eating chips. My friend was wearing a red T-shirt.*\n\n**Then change roles:** you have an alibi — e.g. *I was at the gym. I was running on the treadmill and listening to a podcast.*"),
     tip("Play it twice: first you are the detective, then the student. Ask fast follow-up questions: *What were you eating? What was your friend wearing? Was it raining?* — the liar makes mistakes."),
     text(
       "Talk to your teacher.",
       "- What were you doing at 7 a.m. today? And at 10 p.m. yesterday? ⏰\n- What were you doing at midnight on New Year's Eve? 🎆\n- Where were you when you heard some big news? 📰",
     ),
+    suggested("**Sample answers:**\n- *At 7 a.m. I was sleeping. At 10 p.m. yesterday I was watching a series.* ⏰\n- *I was watching fireworks with my family.* 🎆\n- *I was sitting in class when I heard about…*"),
     tip("*If you have time:* “Freeze!” — the student mimes an action, you say *Freeze!* and ask *What were you doing?* — *I was walking the dog!* Then change roles."),
   ]),
 
@@ -206,7 +214,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
   homework(
     [
       video("Watch the grammar video: the Past Continuous.", "liX95VS4a14"),
-      choose("Choose.", "1. I [*was reading/were reading] at 10.\n2. We [*weren't/wasn't] sleeping.\n3. What [*was/were] he doing?\n4. [*Were/Was] they waiting for the bus?\n5. My mom [*was cooking/cooking] dinner.\n6. [*Was/Did] it raining?"),
+      choose("Choose.", "1. I [*was reading/were reading/reading] at 10.\n2. We [*weren't/wasn't/didn't] sleeping.\n3. What [*was/were/did] he doing?\n4. [*Were/Was/Did] they waiting for the bus?\n5. My mom [*was cooking/cooking/were cooking] dinner.\n6. [*Was/Did/Were] it raining?"),
       gaps("Write the -ing form.", "1. have → [having]\n2. sit → [sitting]\n3. lie → [lying]\n4. swim → [swimming]\n5. write → [writing]\n6. run → [running]\n7. make → [making]\n8. play → [playing]"),
     ],
     "Homework: Grammar",

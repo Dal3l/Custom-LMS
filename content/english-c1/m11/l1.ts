@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("c1-11.1", "All things considered…", () => [
       "Talk to your teacher.",
       "- Which answer surprised you? Did you know apples and tulips come from the mountains of Kazakhstan?\n- Look at what you're wearing and what you ate today. How many countries are involved?\n- Is the world becoming more similar, or are differences just hidden better?",
     ),
+    suggested("**Sample answers:**\n- *Yes — I didn't know apples came from the Almaty region!*\n- *My T-shirt is from Bangladesh, my phone from China, my coffee from Brazil.*\n- *More similar on the surface — but people keep their own habits underneath.*"),
     tip("The wild ancestor of the domestic apple still grows in the Tian Shan near Almaty — the city's name is often linked to the word for “apple”. Wild tulips also come from Central Asia; they reached the Netherlands via the Ottoman Empire. A nice reminder that globalization is not new."),
   ]),
 
@@ -121,7 +123,7 @@ export default lesson("c1-11.1", "All things considered…", () => [
     table("absolute-participles"),
     choose(
       "Choose the correct option.",
-      "1. [*Having lived/Living] in Seoul for five years, Lucas speaks good Korean.\n2. [*Not knowing/Not known] anyone in the city, she felt lonely at first.\n3. [*Having been told/Having told] the shop was closed, we went home.\n4. The meeting [*over/finished it], we went for lunch.\n5. [*Weather permitting/Permitting weather], we'll hike tomorrow.\n6. [*With prices rising/Prices rise], many families travel less.\n7. [*All things considered/All considering things], the trip was a success.\n8. [*Being/Been] a cosmopolitan city, Almaty has restaurants from every continent.",
+      "1. [*Having lived/Living/Lived] in Seoul for five years, Lucas speaks good Korean.\n2. [*Not knowing/Not known/Not know] anyone in the city, she felt lonely at first.\n3. [*Having been told/Having told/Having been tell] the shop was closed, we went home.\n4. The meeting [*over/finished it/overing], we went for lunch.\n5. [*Weather permitting/Permitting weather/Weather permits], we'll hike tomorrow.\n6. [*With prices rising/Prices rise/With prices rise], many families travel less.\n7. [*All things considered/All considering things/All thing considering], the trip was a success.\n8. [*Being/Been/Be] a cosmopolitan city, Almaty has restaurants from every continent.",
     ),
     gaps(
       "Rewrite the sentences with participle clauses or absolute constructions. Use two to four words.",
@@ -161,6 +163,7 @@ export default lesson("c1-11.1", "All things considered…", () => [
       "After the video: talk about it.",
       "- Before the talk, how globalized did you think the world was? Did the numbers surprise you?\n- How does his argument connect to Asel's column?\n- How “global” is your own daily life — calls, friends, news, food, money?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *I thought it was much more globalized — but most calls, investment and trade are still local.*\n- *Asel's bakery is local, even in a global economy.*\n- *My friends and food are local; my news and entertainment are global.*"),
     tip("The talk is about 17 minutes. If time is short, watch from the start to around 8 minutes (the quiz and the main data). The audience quiz at the start works well in class: pause and let the student guess first."),
   ]),
 
@@ -189,6 +192,8 @@ export default lesson("c1-11.1", "All things considered…", () => [
       "Complete the phrases from the conversation.",
       "1. [Having] flown for fourteen hours, I wasn't going to look for authentic coffee.\n2. When I first arrived, not [speaking] much Korean, the familiar things saved me.\n3. [Being] uprooted is hard enough.\n4. Globalization looks different depending on [whether] you're a tourist or someone who's moved.\n5. So, all things [considered], are we for it or against it?\n6. The flight [being] so long…",
     ),
+    text("Talk about the listening.", "- What was strange for Lucas in Lisbon?\n- How does Ji-woo disagree?\n- Are cities becoming the same? What makes your city unique?"),
+    suggested("**Answers:** *He found the same coffee shop as the one below his flat — same logo, music and toast; every \"cool\" neighborhood looks alike. Ji-woo says that's only the surface — five minutes away, Seoul is still Seoul: the language, queuing, food at 2 a.m.*\n\n**Sample opinion:** *On the surface, yes. Our food and hospitality are still unique.*"),
   ]),
 
   section("Let's talk: Weighing the pros and cons", [
@@ -196,6 +201,7 @@ export default lesson("c1-11.1", "All things considered…", () => [
       "Weigh it up ⚖️",
       "Discuss each question. For each one, give at least one argument **for** and one **against**, then your conclusion.\n\n1. Should cities limit international chains in historic centers?\n2. Is it better for a country to make its own food, or to import what's cheapest?\n3. Has the internet made people more cosmopolitan — or more insular?\n4. Is it a good idea to outsource work to other countries?\n5. Would you rather live in a very cosmopolitan city or a place with a strong local identity?\n\nUse: *On the one hand… On the other hand… · That said, … · Having said that, … · All things considered, … · Generally speaking, … · Weighing it all up, …*",
     ),
+    suggested("**Sample answers:**\n1. *For: protects local character. Against: chains create jobs. Conclusion: limit, not ban.*\n2. *For own food: security. For imports: cheaper and more variety. Conclusion: a balance.*\n3. *For: we can talk to anyone. Against: we live in bubbles. Conclusion: closer in contact, not always in understanding.*\n\n**Check:** *On the one hand… Admittedly… On balance…*"),
     tip("This is C1 Speaking Part 4 practice: 1–2 minutes per question, balanced arguments, a clear conclusion. Push for participle clauses in the conclusion (*Having weighed both sides, I'd say…*). In a group: pairs take opposite sides, then switch."),
   ]),
 
@@ -217,7 +223,7 @@ export default lesson("c1-11.1", "All things considered…", () => [
       video("Watch: BBC Learning English — How to use participle clauses (English Masterclass).", "H8E5EF0IEN0"),
       choose(
         "Choose the correct option.",
-        "1. [*Having been invited/Having invited] to the wedding, we bought a gift.\n2. [*Not having/Not had] a visa, she couldn't travel.\n3. The concert [*over/overed], the crowd went home.\n4. [*Generally speaking/General speaking], young people travel more.\n5. [*With/As] the borders closed, tourism stopped.\n6. Walking along the river, [*I saw/the view was] a heron.",
+        "1. [*Having been invited/Having invited/Having been invite] to the wedding, we bought a gift.\n2. [*Not having/Not had/Not have] a visa, she couldn't travel.\n3. The concert [*over/overed/overing], the crowd went home.\n4. [*Generally speaking/General speaking/Generally speak], young people travel more.\n5. [*With/As/Due] the borders closed, tourism stopped.\n6. Walking along the river, [*I saw/the view was/it was seen] a heron.",
       ),
       gaps(
         "Complete with one word.",

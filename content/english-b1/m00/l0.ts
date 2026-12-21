@@ -4,14 +4,15 @@ import {
   drag,
   gaps,
   homework,
-  listening,
   lesson,
+  listening,
   match,
   order,
   quiz,
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -32,16 +33,17 @@ export default lesson("b1-0.1", "Entry test: A2 check", () => [
       "Talk to your teacher.",
       "- When did you last really need English? What happened — and how did it go?\n- What can you already do in English that you couldn't do a year ago?\n- Imagine it's one year from now and your English is much better. What are you doing with it? 🎯",
     ),
+    suggested("**Sample answers:**\n- *Last month I had to call a hotel in Turkey. I was nervous, but they understood me and I booked the room.*\n- *A year ago I couldn't follow a series without subtitles. Now I can watch some shows in English.*\n- *I'm working for an international company and travelling a lot.* 🎯\n\n**Ask more:** *Why is that important to you? What's stopping you now?*"),
   ]),
 
   section("Grammar: past and present perfect", [
     choose(
-      "Past Simple or Past Continuous? Choose.",
-      "1. I [*was walking/walked] home when it started to rain.\n2. While we [*were having/had] dinner, the lights went out.\n3. She [*didn't hear/wasn't hearing] the phone because the music was loud.\n4. What [*were you doing/did you do] at nine last night? — I was watching a film.\n5. When the teacher came in, we [*stopped/were stopping] talking.\n6. He [*broke/was breaking] his arm when he was skiing.\n7. When I looked out of the window, it [*was snowing/snowed].\n8. My parents [*met/were meeting] at university in 1998.",
+      "Choose the right form.",
+      "1. I [*was walking/walked/walking] home when it started to rain.\n2. While we [*were having/had/has] dinner, the lights went out.\n3. She [*didn't hear/wasn't hearing/not hear] the phone because the music was loud.\n4. What [*were you doing/did you do/you did] at nine last night? — I was watching a film.\n5. When the teacher came in, we [*stopped/were stopping/stop] talking.\n6. He [*broke/was breaking/breaked] his arm when he was skiing.\n7. When I looked out of the window, it [*was snowing/snowed/snowing].\n8. My parents [*met/were meeting/has met] at university in 1998.",
     ),
     choose(
-      "Present Perfect or Past Simple? Choose.",
-      "1. We [*moved/have moved] to Almaty in 2019.\n2. I [*have lived/live] here since I was ten.\n3. [*Did you see/Have you seen] the match last night?\n4. I [*have known/know] Dana for five years.\n5. How long [*have you had/do you have] your phone?\n6. They [*got/have got] married two years ago.\n7. I [*have visited/visit] five countries so far.\n8. When [*did you start/have you started] learning English?",
+      "Choose the right form.",
+      "1. We [*moved/have moved/moving] to Almaty in 2019.\n2. I [*have lived/live/am living] here since I was ten.\n3. [*Did you see/Have you seen/Do you saw] the match last night?\n4. I [*have known/know/am knowing] Dana for five years.\n5. How long [*have you had/do you have/you have] your phone?\n6. They [*got/have got/getted] married two years ago.\n7. I [*have visited/visit/visiting] five countries so far.\n8. When [*did you start/have you started/you started] learning English?",
     ),
     drag(
       "Complete the sentences.",
@@ -53,11 +55,11 @@ export default lesson("b1-0.1", "Entry test: A2 check", () => [
   section("Grammar: the future and modal verbs", [
     choose(
       "will, going to or Present Continuous? Choose.",
-      "1. Look at those black clouds! It [*'s going to/will] rain.\n2. I'm [*meeting/meet] Arman at six tomorrow — we booked a table.\n3. A: I'm cold. B: [*I'll close/I close] the window.\n4. We've bought the tickets — we [*'re going to/will to] visit Rome in June.\n5. I don't think the test [*will/is going] be difficult.\n6. [*Shall/Do] we go for a walk after class?\n7. She [*might/must] come to the party — she isn't sure yet.\n8. If you're tired, I [*'ll drive/drive].",
+      "1. Look at those black clouds! It [*'s going to/will/going] rain.\n2. I'm [*meeting/meet/meets] Arman at six tomorrow — we booked a table.\n3. A: I'm cold. B: [*I'll close/I close/I closing] the window.\n4. We've bought the tickets — we [*'re going to/will to/going] visit Rome in June.\n5. I don't think the test [*will/is going/going to] be difficult.\n6. [*Shall/Do/Are] we go for a walk after class?\n7. She [*might/must/mustn't] come to the party — she isn't sure yet.\n8. If you're tired, I [*'ll drive/drive/driving].",
     ),
     choose(
       "must, have to or should? Choose.",
-      "1. You look tired. You [*should/must to] go to bed early.\n2. At our school, students [*have to/has to] wear a uniform.\n3. You [*mustn't/don't have to] use your phone during the exam.\n4. It's Sunday tomorrow, so I [*don't have to/mustn't] get up early.\n5. You [*should/shouldn't] see a doctor about that cough.\n6. [*Do you have to/Must you to] work on Saturdays?\n7. Drivers [*must/must not] stop at a red light.\n8. She [*didn't have to/mustn't] pay — the concert was free.",
+      "1. You look tired. You [*should/must to/shoulds] go to bed early.\n2. At our school, students [*have to/has to/having] wear a uniform.\n3. You [*mustn't/don't have to/don't must] use your phone during the exam.\n4. It's Sunday tomorrow, so I [*don't have to/mustn't/not have] get up early.\n5. You [*should/shouldn't/should to] see a doctor about that cough.\n6. [*Do you have to/Must you to/Have you to] work on Saturdays?\n7. Drivers [*must/must not/musts] stop at a red light.\n8. She [*didn't have to/mustn't/not had] pay — the concert was free.",
     ),
   ]),
 
@@ -68,11 +70,11 @@ export default lesson("b1-0.1", "Entry test: A2 check", () => [
     ),
     choose(
       "Quantities, too and enough: choose.",
-      "1. How [*much/many] time do we have?\n2. There are only [*a few/a little] people here.\n3. Can I have [*a little/a few] sugar in my tea?\n4. This coffee is [*too/enough] hot to drink.\n5. I'm not old [*enough/too] to drive.\n6. We don't have [*enough money/money enough] for a taxi.\n7. There's [*too much/too many] noise in this café.\n8. I didn't buy [*anything/something] at the market.",
+      "1. How [*much/many/lot] time do we have?\n2. There are only [*a few/a little/a little of] people here.\n3. Can I have [*a little/a few/many] sugar in my tea?\n4. This coffee is [*too/enough/very much] hot to drink.\n5. I'm not old [*enough/too/so] to drive.\n6. We don't have [*enough money/money enough/enough of money] for a taxi.\n7. There's [*too much/too many/too lot] noise in this café.\n8. I didn't buy [*anything/something/nothing] at the market.",
     ),
     choose(
       "Choose the right word.",
-      "1. The film was really [*boring/bored]. I fell asleep!\n2. I was [*surprised/surprising] by the ending.\n3. That's the woman [*who/which] lives next door.\n4. This is the book [*that/who] changed my life.\n5. I enjoy [*cooking/to cook] for my friends.\n6. Last year I decided [*to learn/learning] Spanish.\n7. Is this bag [*yours/your]?\n8. [*Whose/Who's] phone is this?",
+      "1. The film was really [*boring/bored/bore]. I fell asleep!\n2. I was [*surprised/surprising/surprise] by the ending.\n3. That's the woman [*who/which/what] lives next door.\n4. This is the book [*that/who/what] changed my life.\n5. I enjoy [*cooking/to cook/cook] for my friends.\n6. Last year I decided [*to learn/learning/learn] Spanish.\n7. Is this bag [*yours/your/you]?\n8. [*Whose/Who's/Who] phone is this?",
     ),
   ]),
 
@@ -95,6 +97,8 @@ export default lesson("b1-0.1", "Entry test: A2 check", () => [
       ["His contract is for one year.", false],
       ["Tom is going to pay for the festival tickets.", true],
     ]),
+    text("Talk about the listening.", "- How long has Tom been in his new job? What was difficult at first?\n- Why did he choose a flat near the river?\n- Would you move to another city for a good job? Why / why not?"),
+    suggested("**Answers:** *About three months (since March). He didn't know anyone and it was very cold — minus thirty. The flat is cheaper and he can walk to work in fifteen minutes.*\n\n**Sample opinion:** *Yes, for a few years — it's a great experience. / No, I'd miss my family too much.*"),
   ]),
 
   section("Vocabulary", [
@@ -170,6 +174,7 @@ export default lesson("b1-0.1", "Entry test: A2 check", () => [
       "Speaking: talk to your teacher for 2–3 minutes 🗣️",
       "- A change in your life in the last year: *I've started… I moved… I've been…*\n- A day you remember well: *I was … when suddenly…*\n- Your plans for next year: *I'm going to… I might… I'll probably…*\n- Your town now and ten years ago: *It's bigger / busier… There are more…*\n\nYour teacher listens and makes notes. 📝",
     ),
+    suggested("**Sample answers:**\n- *I've started a new job this year. I've been working there for six months, and I've learned a lot.*\n- *I was walking home from work when suddenly I saw my old school friend — I hadn't seen her for ten years!*\n- *Next year I'm going to take an exam. I might move to Astana. I'll probably buy a car.*\n- *My town is much busier than ten years ago. There are more cafés, but the traffic is worse.*\n\n**Notes for you:** check the Present Perfect vs the Past Simple, past narrative tenses and future forms — the A2 basics B1 builds on."),
   ]),
 
   section("Your result", [
@@ -190,7 +195,7 @@ export default lesson("b1-0.1", "Entry test: A2 check", () => [
       ),
       choose(
         "Choose.",
-        "1. How [*many/much] languages do you speak?\n2. This bag is [*heavier/more heavy] than mine.\n3. You [*shouldn't/don't should] eat so much sugar.\n4. I've been here [*for/since] two hours.\n5. I'm [*bored/boring] — let's do something!\n6. She's the girl [*who/which] won the race.\n7. We [*didn't have to/mustn't] wait — the doctor saw us at once.\n8. I think it [*will/is] be sunny tomorrow.",
+        "1. How [*many/much/lot] languages do you speak?\n2. This bag is [*heavier/more heavy/more heavier] than mine.\n3. You [*shouldn't/don't should/not should] eat so much sugar.\n4. I've been here [*for/since/during] two hours.\n5. I'm [*bored/boring/bore] — let's do something!\n6. She's the girl [*who/which/what] won the race.\n7. We [*didn't have to/mustn't/not have] wait — the doctor saw us at once.\n8. I think it [*will/is/going] be sunny tomorrow.",
       ),
       write("What is the most difficult thing in English for you? What are you going to do about it this year? (50+ words)", 50),
       record("Record a 1-minute introduction: who you are, what you do, and why you want to reach B1. 🎤", 60),

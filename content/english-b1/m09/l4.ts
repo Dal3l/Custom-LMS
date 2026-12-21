@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b1-9.4", "Practical: Taking messages", () => [
       "Talk to your teacher.",
       "- Which of these do you use? Which ones are OK in a work chat, and which only with friends? 💼😄\n- Do you prefer calls, voice messages or texts? Why?\n- Have you ever forgotten to pass on an important message? What happened? 😬",
     ),
+    suggested("**Sample answers:**\n- *I use \"asap\" and \"btw\" at work; \"lol\" only with friends.* 💼😄\n- *Texts — I can answer when I'm ready. / Voice messages — they're faster.*\n- *Yes — my mom asked me to tell my dad about a meeting, and I forgot!* 😬"),
     tip("Ask the student to write a short message using three abbreviations, then “translate” it into full English. Note: in formal emails, avoid most of them (FYI and ASAP are common at work, but not with clients)."),
   ]),
 
@@ -49,6 +51,7 @@ export default lesson("b1-9.4", "Practical: Taking messages", () => [
       "After the video: talk to your teacher.",
       "- What went wrong in the video? What should the person do better?\n- Which useful phrases did you hear? Write down three.",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The person didn't write down the number / didn't check the spelling. They should read the message back.*\n- *\"Can I take a message?\", \"Could you spell that?\", \"Let me read that back to you.\"*"),
   ]),
 
   section("Phrases: On the phone", [
@@ -67,7 +70,7 @@ export default lesson("b1-9.4", "Practical: Taking messages", () => [
     ]),
     choose(
       "Choose the best phrase.",
-      "1. [*Could I speak to/Give me] Mr. Park, please?\n2. I'm afraid he's [*not available/not here, bye] at the moment.\n3. [*Can I take a message?/What do you want?]\n4. [*Could you spell that, please?/Spell it!]\n5. [*Let me read that back to you./I didn't hear anything.]\n6. [*Could you ask him to call me back?/Tell him call me.]\n7. [*I'll make sure he gets the message./Maybe I'll remember.]\n8. [*Thanks for your help./OK, that's all, finished.]",
+      "1. [*Could I speak to/Give me/Bring me] Mr. Park, please?\n2. I'm afraid he's [*not available/not here, bye/not available, go away] at the moment.\n3. [*Can I take a message?/What do you want?/Stop calling.]\n4. [*Could you spell that, please?/Spell it!/Your name is boring.]\n5. [*Let me read that back to you./I didn't hear anything./Bye!]\n6. [*Could you ask him to call me back?/Tell him call me./Call me, OK? Bye.]\n7. [*I'll make sure he gets the message./Maybe I'll remember./Write it yourself.]\n8. [*Thanks for your help./OK, that's all, finished./Don't call again.]",
     ),
     quiz("Spelling and numbers. How do people usually say it?", [
       { q: "The number 0 in a phone number (British English):", options: ["*“oh”", "“zero-zero”", "“nothing”"] },
@@ -100,6 +103,8 @@ export default lesson("b1-9.4", "Practical: Taking messages", () => [
       ["Asel doesn't know Kenji.", false],
       ["Leo leaves a voice message for Madina.", true],
     ]),
+    text("Talk about the listening.", "- What's the message for Dana? What's Tom's number?\n- What does the woman order? Why mustn't Asel call Kenji?\n- What does Leo ask Madina?"),
+    suggested("**Answers:** *The book cover is approved — call Tom Baker back after two; 701 455 2891. A chocolate birthday cake for 20 people on Saturday, for Laura — it's a surprise party. To text the address; he'll be late — about 7:15.*"),
   ]),
 
   section("Practice: Pass it on", [
@@ -138,10 +143,12 @@ export default lesson("b1-9.4", "Practical: Taking messages", () => [
       "Role-play cards 📞",
       "Sit back to back (or turn off the camera) — on the phone you can't see the other person!\n\n**Card A:** Call a hotel. You want to speak to the manager about your booking (name: your name; dates: 12–15 May). The manager isn't there — leave a message.\n\n**Card B:** You're the receptionist at a language school. Someone calls for a teacher who is in class. Take a message: name, number, reason, best time to call back.\n\n**Card C:** Leave a voice message for a friend: change your plans for the weekend and ask them to call you back.",
     ),
+    suggested("**Your lines (Card A — the hotel receptionist):** *Good morning, Grand Hotel. — I'm afraid the manager isn't available at the moment. Can I take a message? — Could you spell your name, please? — Let me read that back to you: a booking for 12 to 15 May. I'll make sure he gets the message.*\n\n**Your lines (Card B — the caller):** *Hello, could I speak to Ms. Ivanova, please? — Could you ask her to call me back? My number is 8 701 555 23 41. It's about my son's course. After 6 is best.*\n\n**Sample student voice message (Card C):** *Hi, it's me! I'm afraid I can't make it on Saturday — something came up. Could we meet on Sunday instead? Call me back when you get this. Bye!*"),
     text(
       "Then: pass it on!",
       "After each call, the person who took the message tells a third person (your teacher in another role): *Mr. … called. He said… He asked you to…*",
     ),
+    suggested("**Sample report:** *Mr. Smith called. He said he had a booking for 12 to 15 May. He asked you to call him back this afternoon. He said it was urgent.*\n\n**Check:** reported speech: *said that…, asked you to…*"),
     tip("Use real names that need spelling and long phone numbers. If the student doesn't check the details, “give” a wrong number on purpose and see if they read it back. Give feedback on politeness, spelling and reported speech."),
   ]),
 
@@ -166,7 +173,7 @@ export default lesson("b1-9.4", "Practical: Taking messages", () => [
       ),
       choose(
         "Choose.",
-        "1. Leo called. He said he [*would/will] be late.\n2. She asked you [*to call/call] her back.\n3. Tom said the cover [*was/is being] approved.\n4. He asked if you [*could/can't] send the file.\n5. Your mom told me [*not to forget/don't forget] the bread.\n6. They said they [*had/have] already left.",
+        "1. Leo called. He said he [*would/will/wills] be late.\n2. She asked you [*to call/call/calling] her back.\n3. Tom said the cover [*was/is being/were] approved.\n4. He asked if you [*could/can't/could to] send the file.\n5. Your mom told me [*not to forget/don't forget/no forget] the bread.\n6. They said they [*had/have/has] already left.",
       ),
       match("Match the abbreviations and their meanings.", [
         ["ASAP", "as soon as possible"],

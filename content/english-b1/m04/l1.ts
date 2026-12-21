@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -32,10 +33,12 @@ export default lesson("b1-4.1", "This time next year", () => [
       "Game: Crystal ball 🔮",
       "Your teacher is a fortune teller! Choose three cards — your teacher makes predictions about your next year. Then swap and predict your teacher's future.\n\n🃏 work · 🃏 travel · 🃏 love · 🃏 money · 🃏 health · 🃏 a surprise\n\n*I can see… Next spring you'll… By December you'll be…* — do you believe the predictions? 😄",
     ),
+    suggested("**Sample predictions:** *I can see a lot of travel. Next spring you'll go somewhere warm. By December you'll be working in a new office! And a surprise — you'll meet an old friend.* 🔮\n\n**Then swap:** the student predicts your year with *will / will be + -ing*."),
     text(
       "Talk to your teacher.",
       "- Think about this day exactly one year ago. Where were you, and what were you worried about? Did it all turn out OK?\n- What's one thing you really want to be different in your life one year from now? 🌱\n- Do you like making long-term plans, or do you prefer to see what happens? Why?",
     ),
+    suggested("**Sample answers:**\n- *I was preparing for my exams and worried I'd fail. It turned out OK!*\n- *I'd like to have my own flat.* 🌱\n- *I prefer to see what happens — plans change anyway.*"),
     tip("Share your own answers — especially a plan that didn't work out the way you expected. Use the Future Continuous naturally (*Next summer I'll probably be teaching online from the mountains…*) but don't explain it yet."),
   ]),
 
@@ -103,6 +106,8 @@ export default lesson("b1-4.1", "This time next year", () => [
       ["Kenji has been climbing for many years.", false],
       ["Kenji wants to climb a big mountain before he's thirty-five.", true],
     ]),
+    text("Talk about the listening.", "- What will Dana, Daniyar and Kenji be doing this time next year?\n- What's Kenji's advice about plans?\n- What will you be doing this time next year?"),
+    suggested("**Answers:** *Dana will be working as a junior designer. Daniyar will be preparing for his final exams (and applying for a scholarship in Korea). Kenji will be testing his language app and climbing in the mountains. Plans are important, but be flexible.*\n\n**Sample opinion:** *I'll be studying at university / working in a new job.*"),
   ]),
 
   section("Grammar: Future Continuous", [
@@ -113,8 +118,8 @@ export default lesson("b1-4.1", "This time next year", () => [
     ]),
     table("future-continuous"),
     choose(
-      "Future Simple or Future Continuous? Choose.",
-      "1. Don't call me at 8 — I [*'ll be having/'ll have] dinner with my parents.\n2. I'm tired. I think I [*'ll go/'ll be going] to bed early tonight.\n3. This time tomorrow we [*'ll be flying/'ll fly] to Dubai! ✈️\n4. In ten years' time, she [*'ll be running/'ll run] her own company.\n5. A: The phone's ringing. B: OK, I [*'ll answer/'ll be answering] it.\n6. [*Will you be using/Will you use] your laptop this evening? Can I borrow it?\n7. At midnight on New Year's Eve, we [*'ll be watching/'ll watch] the fireworks. 🎆\n8. I promise I [*'ll help/'ll be helping] you with your homework.",
+      "Choose the right form.",
+      "1. Don't call me at 8 — I [*'ll be having/'ll have/'ll having] dinner with my parents.\n2. I'm tired. I think I [*'ll go/'ll be going/'ll going] to bed early tonight.\n3. This time tomorrow we [*'ll be flying/'ll fly/'ll flying] to Dubai! ✈️\n4. In ten years' time, she [*'ll be running/'ll run/'ll running] her own company.\n5. A: The phone's ringing. B: OK, I [*'ll answer/'ll be answering/answering] it.\n6. [*Will you be using/Will you use/Will you using] your laptop this evening? Can I borrow it?\n7. At midnight on New Year's Eve, we [*'ll be watching/'ll watch/'ll watching] the fireworks. 🎆\n8. I promise I [*'ll help/'ll be helping/'ll helping] you with your homework.",
     ),
     gaps(
       "Complete with the Future Continuous.",
@@ -126,7 +131,7 @@ export default lesson("b1-4.1", "This time next year", () => [
     table("time-clauses"),
     choose(
       "Choose the right form.",
-      "1. I'll call you when I [*get/will get] home.\n2. As soon as the results [*come/will come] out, I'll tell you.\n3. Before I [*start/will start] university, I'm going to travel.\n4. We'll wait here until the rain [*stops/will stop]. ☔\n5. When she [*graduates/will graduate], she'll look for a job abroad.\n6. I [*'ll buy/buy] a car as soon as I have enough money.\n7. After we [*finish/will finish] the project, we'll have a party. 🎉\n8. I won't leave until you [*tell/will tell] me the truth!",
+      "1. I'll call you when I [*get/will get/got] home.\n2. As soon as the results [*come/will come/coming] out, I'll tell you.\n3. Before I [*start/will start/will starting] university, I'm going to travel.\n4. We'll wait here until the rain [*stops/will stop/stopping]. ☔\n5. When she [*graduates/will graduate/graduating], she'll look for a job abroad.\n6. I [*'ll buy/buy/'ll buying] a car as soon as I have enough money.\n7. After we [*finish/will finish/finishing] the project, we'll have a party. 🎉\n8. I won't leave until you [*tell/will tell/telling] me the truth!",
     ),
     drag(
       "Complete Daniyar's message.",
@@ -161,10 +166,12 @@ export default lesson("b1-4.1", "This time next year", () => [
       "Game: Where will I be? 🔮",
       "Your teacher thinks of a time and place in the future (*Next Saturday at 10 a.m.…*). Ask Yes / No questions with the Future Continuous to guess what they'll be doing!\n\n*Will you be sleeping? Will you be working? Will you be eating something? Will you be with other people?*\n\nThen swap — your teacher guesses about you. 🎯",
     ),
+    suggested("**Your situation (example):** *Next Saturday at 10 a.m.* → *I'll be having brunch with my sister in a café.*\n\n**Sample student questions:** *Will you be sleeping? — No. Will you be eating something? — Yes! Will you be with other people? — Yes, one person. Will you be at home? — No…*\n\n**Check:** *Will you be + -ing?*"),
     text(
       "Talk to your teacher.",
       "- What will you be doing this time next year? And in five years' time? Be specific — where, with whom? 📍\n- What's one goal you've set for this year? What will you do as soon as you achieve it? 🏆\n- Would you ever take a gap year or make a big career change? What would you do?\n- What's more important for you in a job: money, interest, or free time? Why?",
     ),
+    suggested("**Sample answers:**\n- *This time next year I'll be studying in Astana. In five years I'll be working as a lawyer.* 📍\n- *I want to pass my driving test. As soon as I pass it, I'll drive to the mountains.* 🏆\n- *Maybe a career change — I'd love to work with animals.*\n- *Interesting work is more important than money for me.*"),
     tip("*If you have time:* “Future timeline” 📈 — the student draws a line from now to 10 years from now and marks 4–5 points (*Next summer… In 2028… When I'm 30…*). You ask: *What will you be doing then? What will you do before that?*"),
   ]),
 
@@ -186,7 +193,7 @@ export default lesson("b1-4.1", "This time next year", () => [
       video("Watch: the Future Continuous (future progressive).", "Fsz3T4MT2gc"),
       choose(
         "Choose.",
-        "1. Call me after 6 — I [*'ll be driving/drive] until then.\n2. I'll tell you as soon as I [*know/will know].\n3. This time next month, we [*'ll be living/live] in our new flat.\n4. A: I'm hungry. B: I [*'ll make/'ll be making] you a sandwich.\n5. Before you [*go/will go], close the window, please.\n6. At 10 tomorrow, she [*'ll be giving/gives] a presentation.\n7. I won't go out until I [*finish/will finish] my essay.\n8. In 2040, many people [*will be working/work already] from home.",
+        "1. Call me after 6 — I [*'ll be driving/drive/'ll driving] until then.\n2. I'll tell you as soon as I [*know/will know/knowing].\n3. This time next month, we [*'ll be living/live/'ll living] in our new flat.\n4. A: I'm hungry. B: I [*'ll make/'ll be making/'ll making] you a sandwich.\n5. Before you [*go/will go/going], close the window, please.\n6. At 10 tomorrow, she [*'ll be giving/gives/'ll giving] a presentation.\n7. I won't go out until I [*finish/will finish/finishing] my essay.\n8. In 2040, many people [*will be working/work already/will working] from home.",
       ),
     ],
     "Homework: Grammar",

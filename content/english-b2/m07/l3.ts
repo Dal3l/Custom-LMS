@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -39,6 +40,7 @@ export default lesson("b2-7.3", "Back in Black", () => [
       "Talk to your teacher.",
       "- How does the song make you feel? Is it a sad song or a powerful one? 🤘\n- Why do you think the band decided to carry on?\n- Do you know other people or bands who made a comeback after a terrible loss or failure?",
     ),
+    suggested("**Sample answers:**\n- *Powerful — it's about coming back stronger.* 🤘\n- *Because music was what their singer would have wanted.*\n- *Yes — Queen continued after Freddie; athletes who returned after injuries.*"),
     tip("Rock easter egg 🎸 from the course programme. Let the student guess the quiz first — the reading tells the whole story. The song's title is a tribute: the band came “back” — dressed in black."),
   ]),
 
@@ -159,8 +161,10 @@ export default lesson("b2-7.3", "Back in Black", () => [
     ),
     choose(
       "Review: module 7 grammar. Choose.",
-      "1. The drummer accused Leo [*of wasting/to waste] everybody's time.\n2. Leo apologized [*for saying/to say] some things.\n3. They agreed [*to play/playing] only for fun.\n4. Ruslan's friends kept telling him [*to forget/forgetting] about it.\n5. The rescuer said the best rescuers [*are/were] often people who have been lost. (still true)\n6. Leo's dad said Leo [*had started/starts] the band because he loved it.",
+      "1. The drummer accused Leo [*of wasting/to waste/for waste] everybody's time.\n2. Leo apologized [*for saying/to say/of saying] some things.\n3. They agreed [*to play/playing/play] only for fun.\n4. Ruslan's friends kept telling him [*to forget/forgetting/forget] about it.\n5. The rescuer said the best rescuers [*are/were/being] often people who have been lost. (still true)\n6. Leo's dad said Leo [*had started/starts/starting] the band because he loved it.",
     ),
+    text("Talk about the listening.", "- What happened to Leo's band? What was the turning point?\n- What did they agree to do? What happened next?\n- Do you know another great comeback story?"),
+    suggested("**Answers:** *Their album sold about 300 copies, the singer left and the drummer accused Leo of wasting time. His dad played an old cassette and said, \"You didn't start this to be famous.\" They agreed to play only for fun — and then people started coming to their concerts.*\n\n**Sample opinion:** *Yes — a footballer who came back after a terrible injury.*"),
   ]),
 
   section("Let's talk: Picking yourself up", [
@@ -172,6 +176,7 @@ export default lesson("b2-7.3", "Back in Black", () => [
       "💪 Your story",
       "- Tell your teacher about a setback — yours, someone you know, a famous person or a team. What happened? What was the turning point? (1–2 minutes)\n- What do you think makes some people more resilient than others?\n- Leo's dad said: “You didn't start this to be famous.” Is there something you started for love, not for success? 🎸",
     ),
+    suggested("**Sample answer:** *When I failed my university entrance exam, I felt my life was over. The turning point was a talk with my grandfather — he told me he had failed three times. I studied for another year and got in. I think resilient people have support and see failure as information, not as the end.*\n\n**Sample (for love):** *Painting — I'll never be famous, but it makes me happy.*"),
     tip("Be sensitive: the student chooses how personal to be (a sports team or a film character is fine). Push for reporting verbs and reported speech in the story: *My coach told me… My friends encouraged me to…*"),
   ]),
 

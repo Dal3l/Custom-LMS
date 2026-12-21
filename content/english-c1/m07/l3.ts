@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -40,6 +41,7 @@ export default lesson("c1-7.3", "Twenty minutes at Wembley", () => [
       "Talk to your teacher.",
       "- Have you ever seen Queen perform — on video, in a film, anywhere? What do you remember?\n- What's the best live performance you've ever seen — a concert, a play, a match, a speech?\n- Why do you think some performances become legendary while others are forgotten?",
     ),
+    suggested("**Sample answers:**\n- *Yes — in the film \"Bohemian Rhapsody\". The crowd singing along is unforgettable.*\n- *A small jazz concert in Almaty — the musicians were improvising and laughing.*\n- *Timing, emotion and a moment people share — and sometimes luck.*"),
     tip("Queen played for about twenty minutes — that's the point of the lesson's title. In 2005 a poll of musicians and journalists for British TV named their set the greatest live performance in rock history. Many students know the story from the 2018 film Bohemian Rhapsody."),
   ]),
 
@@ -125,6 +127,7 @@ export default lesson("c1-7.3", "Twenty minutes at Wembley", () => [
       "After the video: talk about it.",
       "- Describe what you see in the crowd. *What strikes you most is…*\n- How does Freddie Mercury use the space of the stage? His voice? His body?\n- Which details from the article can you see in the video?\n- Is the performance still electrifying today, or do you need to know the story to feel it?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *What strikes me most is that 72,000 people are clapping at exactly the same time.*\n- *He moves across the whole stage, plays with the crowd and uses his voice like an instrument.*\n- *The \"Ay-oh\" call and response, the clapping in \"Radio Ga Ga\".*\n- *I think it's still electrifying — but knowing the story makes it even stronger.*"),
     tip("Watch once without stopping. Then watch the crowd clapping again and ask the student to describe it in detail, using clefts and fronting: *Such was the energy that… What I didn't expect was…*"),
   ]),
 
@@ -153,12 +156,14 @@ export default lesson("c1-7.3", "Twenty minutes at Wembley", () => [
       "Complete the sentences from the podcast.",
       "1. What he [liked] was the cricket.\n2. It wasn't [until] then that I understood what a stadium concert could be.\n3. What impresses me [most] is how tight the band is.\n4. If the crowd hadn't [answered], it would have been a disaster.\n5. Their hands are [free] — so they clap.\n6. And they won him [over] too.",
     ),
+    text("Talk about the listening.", "- How did Laura's grandfather end up watching Queen?\n- How did Leo discover Live Aid? What struck him as a musician?\n- Is there a performance that gave you goosebumps?"),
+    suggested("**Answers:** *He came in to complain that the cricket wasn't on, sat down and didn't move until it was over: \"Well, that man can certainly sing.\" His dad showed him on YouTube at fifteen; the crowd clapping in \"Radio Ga Ga\" — and the band's discipline.*\n\n**Sample opinion:** *A choir singing in an old church.*"),
   ]),
 
   section("Module review: emphasis", [
     choose(
       "Choose.",
-      "1. What made the difference [*was/were] preparation.\n2. It wasn't until the second song [*that/when] the crowd relaxed.\n3. All it took [*was/were] one note.\n4. So powerful [*was his voice/his voice was] that the stadium fell silent.\n5. Little [*did they know/they knew] that history was being made.\n6. Such [*was the noise/the noise was] that the band couldn't hear themselves.\n7. Only then [*did the magic happen/the magic happened].\n8. What he did [*was walk/was walked] to the front of the stage.",
+      "1. What made the difference [*was/were/being] preparation.\n2. It wasn't until the second song [*that/when/which] the crowd relaxed.\n3. All it took [*was/were/being] one note.\n4. So powerful [*was his voice/his voice was/his voice did] that the stadium fell silent.\n5. Little [*did they know/they knew/they did know] that history was being made.\n6. Such [*was the noise/the noise was/the noise did] that the band couldn't hear themselves.\n7. Only then [*did the magic happen/the magic happened/the magic did happen].\n8. What he did [*was walk/was walked/was walking] to the front of the stage.",
     ),
     drag(
       "Complete the paragraph with the words.",
@@ -176,6 +181,7 @@ export default lesson("c1-7.3", "Twenty minutes at Wembley", () => [
       "Discuss 🗣️",
       "- The article says great moments are “rarely accidental”. Do you agree?\n- Think of a performance you'll never forget — a concert, a play, a match, a speech, even a teacher's lesson. What made it special?\n- Laura says a moment like Live Aid couldn't happen today. Leo disagrees. Who's right?\n- Should audiences put their phones away at concerts? Should venues ban them?\n\nUse: *What made it unforgettable was… / It wasn't until… that… / Such was… that… / Little did I know…*",
     ),
+    suggested("**Sample answers:**\n- *I agree — Queen rehearsed for days; it only looked spontaneous.*\n- *A teacher's lesson where she told her own story — what made it special was the honesty.*\n- *Leo's right, partly — moments still happen, but they're shared on phones, not lived together.*\n- *Sample extra: \"Is it the performer or the audience that makes a moment legendary?\" — Both.*"),
     tip("The sort has a suggested answer only — let the student disagree and argue. Push for extended, structured answers (1–2 minutes each) with emphasis structures from the module. In a group: each student tells the story of an unforgettable performance; the group votes for the most vivid story."),
   ]),
 

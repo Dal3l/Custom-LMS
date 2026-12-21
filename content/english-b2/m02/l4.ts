@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -36,6 +37,7 @@ export default lesson("b2-2.4", "Revision 1–2", () => [
       "Talk to your teacher.",
       "- Which lesson of modules 1–2 did you enjoy most? Why?\n- Which grammar point still feels difficult?\n- Tell me one new word or phrase you've used outside our lessons. 😊",
     ),
+    suggested("**Sample answers:**\n- *The lesson about coincidences — the stories were amazing.*\n- *The Past Perfect Continuous — I still forget to use it.*\n- *\"Apparently\" — I use it all the time now!* 😊"),
     tip("Every task gives points. Don't help during the tasks; check after each part and explain the exam tip. Score guide: 80%+ excellent; 65–80% good — review the weak topics in the next warm-ups; under 65% — go back to the grammar sections of modules 1–2."),
   ]),
 
@@ -126,12 +128,14 @@ export default lesson("b2-2.4", "Revision 1–2", () => [
       ["6. The man's mother uses his nickname.", false],
       ["8. Visitors can take photos with flash.", false],
     ]),
+    text("Talk about the listening.", "- Which extract was the most difficult? Why?\n- What helped you choose the answers?"),
+    suggested("**Answers (key points):** *1 — he thinks it went well; the best moment was his question about next year. 2 — the view the next morning made her forget the problems; she's booked another trip. 3 — he was impressed by how calm Juliane stayed. 4 — she's asking if the flat is still available and if pets are allowed.*\n\n**Tip:** listen for the speaker's attitude, not just words you recognize."),
   ]),
 
   section("Grammar check", [
     choose(
       "Choose the right answer.",
-      "1. Who [*told/did tell] you about the party?\n2. Do you know where [*the museum is/is the museum]?\n3. A: I've never been to Japan. B: [*Haven't you?/Didn't you?]\n4. I [*do/am] like your idea — it's just a bit expensive.\n5. We [*had been driving/have been driving] for hours when the car broke down.\n6. By the time we arrived, the film [*had started/had been starting].\n7. It was [*such/so] a long day that I fell asleep at eight.\n8. The view was [*so/such] beautiful that nobody spoke.",
+      "1. Who [*told/did tell/did told] you about the party?\n2. Do you know where [*the museum is/is the museum/does the museum is]?\n3. A: I've never been to Japan. B: [*Haven't you?/Didn't you?/Hadn't you?]\n4. I [*do/am/does] like your idea — it's just a bit expensive.\n5. We [*had been driving/have been driving/has been driving] for hours when the car broke down.\n6. By the time we arrived, the film [*had started/had been starting/has started].\n7. It was [*such/so/so much] a long day that I fell asleep at eight.\n8. The view was [*so/such/such a] beautiful that nobody spoke.",
     ),
     gaps(
       "Complete with one or two words.",
@@ -173,6 +177,7 @@ export default lesson("b2-2.4", "Revision 1–2", () => [
       "Answer your teacher's questions 🗣️",
       "In B2 First Speaking Part 1, the examiner asks you questions about yourself. Answer with 2–3 sentences, give a reason or an example.\n\n- What do people usually notice first about you?\n- Who in your family are you most similar to? In what way?\n- Tell me about a journey you remember well.\n- Have you ever had a lucky escape?\n- What would you like to change about your daily routine?\n- Do you prefer spending free time alone or with other people? Why?",
     ),
+    suggested("**Sample answers:**\n- *People usually notice my laugh — it's quite loud!*\n- *My dad — we're both stubborn and we both love football.*\n- *A train journey across Kazakhstan — two days, and I met so many interesting people.*\n- *Yes — I'd just got off a bus when it crashed into a tree. Luckily, nobody was hurt.*\n\n**Tip:** 2–3 sentences + a reason or an example."),
     tip("About 2 minutes. Give feedback on extending answers (*because…, for example…, actually…*) and on the grammar of modules 1–2."),
   ]),
 
@@ -211,7 +216,7 @@ export default lesson("b2-2.4", "Revision 1–2", () => [
     [
       choose(
         "Choose.",
-        "1. Which team [*won/did win] the match?\n2. I wonder [*if/that] she's coming.\n3. A: She can't swim. B: [*Can't she?/Doesn't she?]\n4. We [*had been living/had lived] there for ten years when we moved.\n5. It was [*so/such] cold that the river froze.\n6. [*Apparently/Hopefully], he's getting married next month — his sister told me.",
+        "1. Which team [*won/did win/did won] the match?\n2. I wonder [*if/that/what] she's coming.\n3. A: She can't swim. B: [*Can't she?/Doesn't she?/Isn't she?]\n4. We [*had been living/had lived/has been lived] there for ten years when we moved.\n5. It was [*so/such/such a] cold that the river froze.\n6. [*Apparently/Hopefully/Apparent], he's getting married next month — his sister told me.",
       ),
       gaps(
         "Word formation.",

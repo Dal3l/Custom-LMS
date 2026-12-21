@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b1-7.1", "I'll never forget meeting…", () => [
       "Talk to your teacher.",
       "- Which proverb do you agree with most? Which one is NOT true for you? Why?\n- Is there a similar proverb about friendship in your language? Translate it! 🌍\n- What's more important in a friend: being similar to you, or being different?",
     ),
+    suggested("**Sample answers:**\n- *\"A friend in need is a friend indeed\" — I agree. \"Old friends are the best\" isn't always true for me.*\n- *Yes: \"Не имей сто рублей, а имей сто друзей\" — \"Don't have 100 roubles, have 100 friends.\"* 🌍\n- *Being different — you learn more from each other.*"),
     tip("Explain proverbs the student doesn't know with a short example from your life. Ask for a proverb in their language — it's always a great conversation starter."),
   ]),
 
@@ -123,7 +125,7 @@ export default lesson("b1-7.1", "I'll never forget meeting…", () => [
     table("verb-patterns"),
     choose(
       "Choose the right form.",
-      "1. I enjoy [*spending/to spend] time with my grandparents.\n2. She decided [*to move/moving] to another city.\n3. Do you mind [*waiting/to wait] a few minutes?\n4. He promised [*to call/calling] me, but he didn't.\n5. I'm really good at [*listening/to listen] to people.\n6. They agreed [*to meet/meeting] on Saturday.\n7. Avoid [*arguing/to argue] when you're tired.\n8. I'd love [*to see/seeing] you again soon!",
+      "1. I enjoy [*spending/to spend/spend] time with my grandparents.\n2. She decided [*to move/moving/move] to another city.\n3. Do you mind [*waiting/to wait/wait] a few minutes?\n4. He promised [*to call/calling/call] me, but he didn't.\n5. I'm really good at [*listening/to listen/listen] to people.\n6. They agreed [*to meet/meeting/meet] on Saturday.\n7. Avoid [*arguing/to argue/argue] when you're tired.\n8. I'd love [*to see/seeing/see] you again soon!",
     ),
     gaps(
       "Complete with the -ing form or to + verb.",
@@ -139,7 +141,7 @@ export default lesson("b1-7.1", "I'll never forget meeting…", () => [
     table("remember-stop-try"),
     choose(
       "Choose the right form.",
-      "1. I'll never forget [*meeting/to meet] you for the first time. 🥰\n2. Don't forget [*to buy/buying] milk on your way home!\n3. I remember [*playing/to play] in the snow as a child.\n4. Please remember [*to lock/locking] the door when you leave.\n5. He stopped [*smoking/to smoke] five years ago. 🚭\n6. We stopped [*to have/having] a coffee on our long drive. ☕\n7. I tried [*to open/opening] the window, but it was stuck.\n8. Can't sleep? Try [*drinking/to drink] warm milk before bed.",
+      "1. I'll never forget [*meeting/to meet/meet] you for the first time. 🥰\n2. Don't forget [*to buy/buying/buy] milk on your way home!\n3. I remember [*playing/to play/play] in the snow as a child.\n4. Please remember [*to lock/locking/lock] the door when you leave.\n5. He stopped [*smoking/to smoke/smoke] five years ago. 🚭\n6. We stopped [*to have/having/have] a coffee on our long drive. ☕\n7. I tried [*to open/opening/opened] the window, but it was stuck.\n8. Can't sleep? Try [*drinking/to drink/drank] warm milk before bed.",
     ),
     drag(
       "Complete Saule's memories.",
@@ -174,10 +176,12 @@ export default lesson("b1-7.1", "I'll never forget meeting…", () => [
       "Tell the story of an important person 💞",
       "Think of someone important in your life — a friend, a partner, a mentor, a relative. Tell your teacher:\n\n- How did you meet? Do you remember meeting them? What did you think at first?\n- What do you enjoy doing together?\n- Have you ever fallen out? How did you make up?\n- Why do you look up to them / can count on them?\n- What do you hope to do together in the future?",
     ),
+    suggested("**Sample answer:** *I'd like to talk about my friend Dana. We met at university — at first I thought she was really arrogant! But we got on well when we did a project together. We love going hiking. We fell out once when she forgot my birthday, but we made up the next day. I look up to her because she's so brave, and I can always count on her.* 💞\n\n**Your questions:** *How did you make up? What would you do without her?*\n\n**Check:** phrasal verbs: *get on, fall out, make up, look up to, count on*."),
     text(
       "Talk to your teacher.",
       "- Is it possible to stay friends with an ex? Why / why not? 💔\n- Have you ever drifted apart from a close friend? Would you like to get back in touch?\n- What do you refuse to do, even for a friend? 🙅\n- What's something you'll never forget doing with your friends?",
     ),
+    suggested("**Sample answers:**\n- *I think it's possible, but only after some time.* 💔\n- *Yes — my school best friend. I'd love to get back in touch.*\n- *I refuse to lie for a friend.* 🙅\n- *Our road trip to Lake Issyk-Kul after graduation.*"),
     tip("*If you have time:* “Friendship timeline” — the student draws a line of one friendship and marks 5 moments (*met, fell out, made up, moved away, met again*). You ask questions with *remember / forget / try / stop*."),
   ]),
 
@@ -199,7 +203,7 @@ export default lesson("b1-7.1", "I'll never forget meeting…", () => [
       video("Watch: verbs + gerund or infinitive (stop, remember, forget).", "s1htxRUiLNk"),
       choose(
         "Choose.",
-        "1. I don't mind [*helping/to help] you.\n2. We decided [*to go/going] to the mountains.\n3. I remember [*visiting/to visit] this place as a child.\n4. Don't forget [*to send/sending] me the photos!\n5. She stopped [*eating/to eat] meat last year.\n6. He's afraid of [*flying/to fly].\n7. They refused [*to pay/paying] for the broken window.\n8. Try [*turning/to turning] it off and on again. 💻",
+        "1. I don't mind [*helping/to help/help] you.\n2. We decided [*to go/going/go] to the mountains.\n3. I remember [*visiting/to visit/visit] this place as a child.\n4. Don't forget [*to send/sending/send] me the photos!\n5. She stopped [*eating/to eat/ate] meat last year.\n6. He's afraid of [*flying/to fly/fly].\n7. They refused [*to pay/paying/pay] for the broken window.\n8. Try [*turning/to turning/turned] it off and on again. 💻",
       ),
     ],
     "Homework: Grammar",

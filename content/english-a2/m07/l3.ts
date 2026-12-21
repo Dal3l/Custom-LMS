@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -29,6 +30,7 @@ export default lesson("a2-7.3", "Digital detox", () => [
       "Talk to your teacher. Be honest! 😄",
       "- Check your screen time now (if you can). Are you surprised? 📱\n- What's the first thing you do in the morning? And the last thing at night?\n- How long have you had social media? Has it changed your life — for better or worse?\n- When was the last time you spent a whole day without your phone? What happened?",
     ),
+    suggested("**Sample answers:**\n- *Six hours! Yes, I'm surprised.* 📱\n- *I check my messages — and I watch TikTok before I sleep.*\n- *For eight years. Worse — I sleep less.*\n- *Last summer in the mountains — there was no signal!*"),
     tip("Check your own screen time together with the student — honesty from the teacher makes the student open up. Don't judge; the goal is to talk, not to make anyone feel guilty."),
   ]),
 
@@ -121,12 +123,14 @@ export default lesson("a2-7.3", "Digital detox", () => [
       ["Leo cooked lunch for his family on Sunday.", true],
       ["Leo is going to do a detox every weekend.", false],
     ]),
+    text("Talk about the listening.", "- Why did Leo do a digital detox? What was his screen time?\n- What did he do at the weekend? How did he feel?\n- Could you do a detox weekend? What would you do?"),
+    suggested("**Answers:** *He checked his phone every two minutes — seven hours a day. He went hiking with his brother and cooked lunch for his family. Terrible on Friday, more relaxed later.*\n\n**Sample opinion:** *Maybe — I'd go to the mountains with friends.*"),
   ]),
 
   section("Review: Module 7", [
     choose(
       "Choose.",
-      "1. I've [*just/yet] turned off my phone.\n2. Have you deleted the app [*yet/already]?\n3. She's had her phone [*for/since] three years.\n4. I haven't used Instagram [*since/for] Monday.\n5. We've [*already/yet] finished — we were fast!\n6. How long [*have you had/do you have] this laptop?\n7. He hasn't called me [*yet/just].\n8. They've known each other [*since/for] they were kids.",
+      "1. I've [*just/yet/ever] turned off my phone.\n2. Have you deleted the app [*yet/already/still]?\n3. She's had her phone [*for/since/during] three years.\n4. I haven't used Instagram [*since/for/during] Monday.\n5. We've [*already/yet/ever] finished — we were fast!\n6. How long [*have you had/do you have/you have had] this laptop?\n7. He hasn't called me [*yet/just/already].\n8. They've known each other [*since/for/during] they were kids.",
     ),
     gaps(
       "Complete with just, already, yet, for or since.",
@@ -159,10 +163,12 @@ export default lesson("a2-7.3", "Digital detox", () => [
       "Talk to your teacher.",
       "- Could you live without social media for a week? Which app would you miss most? 📱\n- What do you use your phone for that is really useful? And what is just a habit? 🤔\n- Do you have any phone rules at home? (no phones at dinner, in the bedroom…) 🏠\n- How do you feel when people look at their phones while you're talking to them? 😤",
     ),
+    suggested("**Sample answers:**\n- *Yes, I could. I'd miss Instagram.* 📱\n- *Maps and online banking are useful. Scrolling is just a habit.* 🤔\n- *Yes — no phones at dinner.* 🏠\n- *I feel ignored. It's rude.*"),
     text(
       "Make a plan 📝",
       "Make your own realistic detox plan for next week — 3 rules.\n\n*I'm going to mute all group chats after 9 p.m. I'm not going to take my phone to the dinner table…*\n\nYour teacher asks: *Which rule will be the most difficult? Why?* Next lesson — tell your teacher if you kept your rules! 🤞",
     ),
+    suggested("**Sample plan:** *I'm going to put my phone in another room at night. I'm not going to check social media before breakfast. I'm going to turn off notifications from games.* 📝\n\n**Sample answer:** *The first rule will be the most difficult — I use my phone as an alarm.*"),
     tip("*If you have time:* “Phone-free challenge” — both put your phones in another room for the rest of the lesson. How do you feel after 10 minutes? 😄"),
   ]),
 
@@ -196,7 +202,7 @@ export default lesson("a2-7.3", "Digital detox", () => [
     [
       choose(
         "Choose.",
-        "1. I've had Instagram [*since/for] 2018.\n2. Have you finished your detox [*yet/already]?\n3. She's [*just/yet] switched off her phone.\n4. How long [*have you known/do you know] Kate?\n5. We haven't seen him [*for/since] ages.\n6. I've [*already/yet] deleted TikTok!",
+        "1. I've had Instagram [*since/for/during] 2018.\n2. Have you finished your detox [*yet/already/still]?\n3. She's [*just/yet/ever] switched off her phone.\n4. How long [*have you known/do you know/you have known] Kate?\n5. We haven't seen him [*for/since/during] ages.\n6. I've [*already/yet/ever] deleted TikTok!",
       ),
     ],
     "Homework: Grammar",

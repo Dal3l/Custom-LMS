@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,10 +30,12 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
       "Game: How sure are you? 🎯",
       "Your teacher asks about **your** next week. Answer with the scale:\n\n✅✅ **definitely** · ✅ **probably** · 🤷 **I might** · ❌ **probably not** · ❌❌ **definitely not**\n\n- Will you eat pizza this week? 🍕\n- Will you go to bed before 11 tonight? 😴\n- Will you call your grandparents? 👵\n- Will you do sport? 🏃\n- Will you buy something you don't need? 🛍️\n- Will you be late for something? ⏰\n\nThen ask your teacher the same questions!",
     ),
+    suggested("**Sample answers:** *Will you eat pizza this week? — Probably! 🍕 Will you go to bed before 11? — Probably not. 😴 Will you call your grandparents? — Definitely!*\n\n**More questions:** *Will you do sport? Will you watch a film? Will you be late for something?*\n\n**Then change roles:** the student asks you."),
     text(
       "Talk to your teacher.",
       "- Are you a “yes or no” person or a “maybe” person? Is it good or bad? 🤷\n- When a friend says “maybe”, what does it really mean in your country? 😄\n- Do you make decisions fast or slowly? What was a fast decision you were happy about?",
     ),
+    suggested("**Sample answers:**\n- *I'm a \"maybe\" person. It's bad — I can't decide!* 🤷\n- *\"Maybe\" often means \"no\"!* 😄\n- *Slowly. But I decided to learn English fast — and I'm happy.*"),
     tip("The answers will come out naturally with *will* — that's fine. Notice when the student says *maybe I will…* and say: *Great — and today we'll learn a shorter way: I might!*"),
   ]),
 
@@ -112,7 +115,7 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
     table("might-will"),
     choose(
       "Choose.",
-      "1. Take an umbrella. It [*might rain/might rains].\n2. I'm not sure. I [*might/might to] go to the party.\n3. He [*might not/doesn't might] come — he's sick.\n4. We [*might move/might moving] to Astana next year.\n5. Call her later. She [*might be/might is] busy now.\n6. I don't know what to cook. I [*might make/might made] pasta.\n7. Don't wait for me — I [*might not/might don't] finish on time.\n8. They [*might buy/might to buy] a new car this year.",
+      "1. Take an umbrella. It [*might rain/might rains/might raining].\n2. I'm not sure. I [*might/might to/mights] go to the party.\n3. He [*might not/doesn't might/might not to] come — he's sick.\n4. We [*might move/might moving/might moves] to Astana next year.\n5. Call her later. She [*might be/might is/might are] busy now.\n6. I don't know what to cook. I [*might make/might made/might making] pasta.\n7. Don't wait for me — I [*might not/might don't/don't might] finish on time.\n8. They [*might buy/might to buy/might buys] a new car this year.",
     ),
     gaps(
       "Not sure? Use might or might not.",
@@ -131,7 +134,7 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
     ]),
     choose(
       "Decided before or now? Choose.",
-      "1. (Waiter: “What would you like?”) — I [*'ll have/'m going to have] the soup, please.\n2. I bought a ticket last week. I [*'m going to/'ll] see the match on Sunday.\n3. Oh no, I forgot my wallet! — Don't worry, I [*'ll pay/'m going to pay].\n4. We decided last week: we [*'re going to paint/'ll paint] the kitchen.\n5. It's cold in here. — I [*'ll close/'m going to close] the window.\n6. I [*won't/'m not going] forget your birthday this year, I promise!",
+      "1. (Waiter: “What would you like?”) — I [*'ll have/'m going to have/have will] the soup, please.\n2. I bought a ticket last week. I [*'m going to/'ll/going to] see the match on Sunday.\n3. Oh no, I forgot my wallet! — Don't worry, I [*'ll pay/'m going to pay/pay will].\n4. We decided last week: we [*'re going to paint/'ll paint/are paint] the kitchen.\n5. It's cold in here. — I [*'ll close/'m going to close/close will] the window.\n6. I [*won't/'m not going/don't will] forget your birthday this year, I promise!",
     ),
     drag(
       "Complete the conversation.",
@@ -179,6 +182,8 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
       ["Leo will buy Dana a sandwich.", true],
       ["Leo is sure they will have time to buy a shirt.", false],
     ]),
+    text("Talk about the listening.", "- What problems does Dana have this morning?\n- What does Leo offer to do? What does Dana promise?\n- Do you have a friend like Leo? What did they do for you?"),
+    suggested("**Answers:** *Her phone is at 2%, she missed the bus, she has an interview at eleven, and there's coffee on her shirt. Leo lends her his charger, drives her, and buys her a sandwich. She promises to pay him back and take him to dinner if she gets the job.*\n\n**Sample opinion:** *Yes — my friend drove me to the airport at 4 a.m.!*"),
   ]),
 
   section("Let's talk: Promises and offers", [
@@ -186,10 +191,12 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
       "Game: I'll help! 🦸",
       "Your teacher says a problem — offer help fast with **I'll…**!\n\n*I'm hungry. · My car won't start. · I can't find my keys. · I don't understand my homework. · I'm bored. · My cat is on the roof! 🐈*\n\nThen you say a problem, and your teacher offers help. The funniest offer wins! 😄",
     ),
+    suggested("**Sample offers:** *I'm hungry. — I'll make you a sandwich! · My car won't start. — I'll give you a lift. · I can't find my keys. — I'll help you look. · I don't understand my homework. — I'll explain it. · I'm bored. — I'll tell you a joke! · My cat is on the roof! — I'll call the fire brigade!* 🐈\n\n**Your problems for the student:** *I've lost my phone. · I'm cold. · I'm late for work. · My bag is too heavy.*"),
     text(
       "Talk to your teacher.",
       "- Who do you call first when you have a problem? Why that person? 📞\n- Did you ever break a promise? What happened? 😬\n- What's a promise you made to yourself this year? Are you keeping it? 🤞\n- What might you do this weekend? What will you definitely do?",
     ),
+    suggested("**Sample answers:**\n- *My mom — she always knows what to do.* 📞\n- *Yes, I promised to help my friend move, but I forgot.* 😬\n- *I promised to do sport three times a week. Not really!* 🤞\n- *I might go to the cinema. I'll definitely visit my grandma.*"),
     tip("*If you have time:* “Fortune teller” 🔮 — the student reads your palm (or your coffee cup!) and predicts your next month: *You'll meet someone interesting… You might get a present…* Then change roles."),
   ]),
 
@@ -221,7 +228,7 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
       video("Watch the grammar video: might and might not.", "x8Yl6nX-6QQ"),
       choose(
         "Choose.",
-        "1. I [*might/might to] be late tonight.\n2. She [*might not/doesn't might] know the answer.\n3. It's cloudy — it [*might rain/might rains].\n4. We might [*go/going] to the cinema.\n5. He [*might be/might is] at home.\n6. They [*might not/might don't] like the idea.",
+        "1. I [*might/might to/mights] be late tonight.\n2. She [*might not/doesn't might/might not to] know the answer.\n3. It's cloudy — it [*might rain/might rains/might raining].\n4. We might [*go/going/went] to the cinema.\n5. He [*might be/might is/might are] at home.\n6. They [*might not/might don't/don't might] like the idea.",
       ),
     ],
     "Homework: Grammar — might",

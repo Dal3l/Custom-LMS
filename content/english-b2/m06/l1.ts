@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b2-6.1", "It is believed that…", () => [
       "Talk to your teacher.",
       "- Did video really “kill” the radio star? What do you think the song would be about today?\n- Where do you get your news: TV, websites, social media, friends?\n- Have you ever believed a story that turned out to be false? 🙈",
     ),
+    suggested("**Sample answers:**\n- *Not really — but today it would be \"TikTok killed the TV star\".*\n- *Mostly Telegram channels and news websites.*\n- *Yes — a story that a famous actor had died. He hadn't!* 🙈"),
     tip("Rock easter egg 🎸: MTV started on 1 August 1981, and this was the first video it played. The song (1979) is about a singer whose career is ended by new technology. Use it to start the theme: how media changes — and how news spreads."),
   ]),
 
@@ -117,7 +119,7 @@ export default lesson("b2-6.1", "It is believed that…", () => [
     table("passive-forms"),
     choose(
       "Choose.",
-      "1. A new bridge [*is being built/is building] over the river. 🌉\n2. The painting [*has been found/has found] after twenty years.\n3. When we arrived, the road [*was being repaired/was repairing].\n4. The story [*had been shared/had shared] a million times before anyone checked it.\n5. By next June, the new metro line [*will have been finished/will have finished].\n6. The suspect [*is being questioned/is questioned] by police right now.\n7. Two people [*have been injured/have injured] in the accident.\n8. I felt like I [*was being watched/was watching]. 👀",
+      "1. A new bridge [*is being built/is building/is been built] over the river. 🌉\n2. The painting [*has been found/has found/has been find] after twenty years.\n3. When we arrived, the road [*was being repaired/was repairing/was been repaired].\n4. The story [*had been shared/had shared/had been share] a million times before anyone checked it.\n5. By next June, the new metro line [*will have been finished/will have finished/will have been finish].\n6. The suspect [*is being questioned/is questioned/is being question] by police right now.\n7. Two people [*have been injured/have injured/have been injure] in the accident.\n8. I felt like I [*was being watched/was watching/was being watch]. 👀",
     ),
     gaps(
       "Complete with the passive form of the verb.",
@@ -185,6 +187,8 @@ export default lesson("b2-6.1", "It is believed that…", () => [
       "Complete the sentences from the news.",
       "1. A painting that had been missing for more than twenty years has [been] found.\n2. It is now [being] examined by experts.\n3. The previous owner is [thought] to have bought the painting at a market.\n4. Two hikers who had been [reported] missing have been found.\n5. It is [rumored] that a famous British rock band will appear at the festival.\n6. Drivers are being [advised] to stay off the mountain roads.",
     ),
+    text("Talk about the listening.", "- Where was the painting found? How did it get there?\n- How were the hikers found? Why was it easier?\n- Which news story did you find most interesting? Why?"),
+    suggested("**Answers:** *In a garage, wrapped in an old carpet, by a family who'd just bought the house; the previous owner is thought to have bought it at a market in the 1990s without knowing it was stolen. A rescue drone spotted them; they had told a friend their route.*\n\n**Sample opinion:** *The painting — I'd love to find something like that!*"),
   ]),
 
   section("Let's talk: Report it carefully", [
@@ -192,6 +196,7 @@ export default lesson("b2-6.1", "It is believed that…", () => [
       "📰 You are the reporter",
       "Your teacher tells you a piece of “news” (true or invented). Report it **carefully** — say only what is known, and use reporting passives for what isn't proven:\n\n- *It is reported that… / It is believed that…*\n- *He is said to be… / She is thought to have…*\n- *The building is being… / Nobody has been…*\n- *This hasn't been confirmed yet.*\n\nThen swap: tell your teacher a rumor from your town, school or work (it can be invented!). Your teacher asks: *Who's the source? How do you know?* 🔍",
     ),
+    suggested("**Your \"news\" (example):** *A famous singer has been seen in Almaty. Apparently she's going to give a secret concert. Some people say she's bought a flat.*\n\n**Sample student report:** *It is reported that a famous singer has been seen in Almaty. She is said to be planning a concert, though this hasn't been confirmed. She is also rumored to have bought a flat, but nobody has been able to prove it.*"),
     tip("Example news: *A cat has been elected mayor of a small town. People say it is very popular. Apparently it was found as a kitten in the town hall.* → *A cat is said to have been elected… It is believed to have been found…* Praise careful language: the point is not to claim more than you know."),
   ]),
 
@@ -213,7 +218,7 @@ export default lesson("b2-6.1", "It is believed that…", () => [
       video("Watch: TED-Ed — How false news can spread (Noah Tavlin).", "cSKGa_7XJkg"),
       choose(
         "Choose.",
-        "1. The new school [*is being built/is building] next to the park.\n2. The missing dog [*has been found/has found]! 🐶\n3. She is said [*to have won/to win] the lottery last year.\n4. It [*is believed/believes] that the fire started in the kitchen.\n5. The film [*had been seen/had seen] by millions before it won the prize.\n6. The singer is rumored [*to be/being] planning a new album.",
+        "1. The new school [*is being built/is building/is been built] next to the park.\n2. The missing dog [*has been found/has found/has been find]! 🐶\n3. She is said [*to have won/to win/having won] the lottery last year.\n4. It [*is believed/believes/is believing] that the fire started in the kitchen.\n5. The film [*had been seen/had seen/had been saw] by millions before it won the prize.\n6. The singer is rumored [*to be/being/be] planning a new album.",
       ),
       gaps(
         "Complete with the passive form of the verb.",

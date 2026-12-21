@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -31,6 +32,7 @@ export default lesson("a2-5.3", "Jobs of the future", () => [
       "Talk to your teacher.",
       "- What did you want to be when you were 7? Why? 👩‍🚀👨‍🚒\n- What do your parents do? Did their jobs exist 50 years ago?\n- What part of your work or study is boring? Could a robot do it? 🤖\n- Is it more important for you to love your job or to earn a lot? 💖💰",
     ),
+    suggested("**Sample answers:**\n- *An astronaut — I loved space.* 👩‍🚀\n- *My mom is a teacher — yes. My dad is a programmer — no.*\n- *Writing reports — yes, AI can do it.* 🤖\n- *To love my job — but money is important too.* 💖💰"),
     tip("Tell the student what you wanted to be as a child — it always gets a laugh and opens the topic. Don't correct mistakes in this part."),
   ]),
 
@@ -119,17 +121,20 @@ export default lesson("a2-5.3", "Jobs of the future", () => [
       ["Emma's first tip is to learn a new skill every year.", true],
       ["Emma says foreign languages aren't important now.", false],
     ]),
+    text("Talk about the listening.", "- What advice does Emma give Tom and Saule?\n- What are Emma's three tips for everyone?\n- Which tip is the most useful for you? Why?"),
+    suggested("**Answers:** *Tom: be a translator plus something else (e.g. medicine or law). Saule: learn to work with the new technology / retrain. Tips: keep learning, work on things robots can't do well, speak a foreign language.*\n\n**Sample opinion:** *Keep learning — the world changes fast.*"),
   ]),
 
   section("Video: Will robots take our jobs?", [
     video("Watch a short BBC News video (under 2 minutes). Which jobs does it talk about?", "skG3okhx2TU"),
     text("Talk to your teacher.", "- Which jobs from the video will change, do you think?\n- Are you worried about AI and jobs? Why / why not? 🤔"),
+    suggested("**Sample answers:**\n- *Drivers, cashiers and translators.* 🤔\n- *A little — but new jobs will appear. / No — robots can't be creative.*"),
   ]),
 
   section("Review: Module 5", [
     choose(
       "Choose.",
-      "1. I think robots [*will do/do will] more jobs in the future.\n2. It's cloudy. It [*might/might to] rain.\n3. The phone's ringing! — I [*'ll get/'m going to get] it!\n4. AI [*won't/doesn't will] replace teachers, I think.\n5. I don't know yet. I [*might/will definitely] study law.\n6. We decided last month: we [*'re going to/'ll] move to Almaty.\n7. Don't worry, I [*won't/might not to] tell anyone.\n8. She'll [*probably/probable] get the job.",
+      "1. I think robots [*will do/do will/will does] more jobs in the future.\n2. It's cloudy. It [*might/might to/mights] rain.\n3. The phone's ringing! — I [*'ll get/'m going to get/get will] it!\n4. AI [*won't/doesn't will/willn't] replace teachers, I think.\n5. I don't know yet. I [*might/will definitely/definitely] study law.\n6. We decided last month: we [*'re going to/'ll/going] move to Almaty.\n7. Don't worry, I [*won't/might not to/don't will] tell anyone.\n8. She'll [*probably/probable/probability] get the job.",
     ),
     gaps(
       "Complete with will, won't, might or might not.",
@@ -162,10 +167,12 @@ export default lesson("a2-5.3", "Jobs of the future", () => [
       "Your job, your future 💼",
       "Talk about **your** job or the job you want:\n\n- What do you do every day at work / school? Which part could a robot do? 🤖\n- Which part will never be automated? Why?\n- What new skill will you need in 5 years?\n- Do you use AI at work or for study now? For what? 💻\n- Would you work remotely from another country? Where? 🌍",
     ),
+    suggested("**Sample answer:** *I'm a student. Every day I read, write essays and do tests. AI could check my tests. But it can't talk to my friends or play football for me! In 5 years I'll need digital skills. I use ChatGPT for ideas. I'd like to work remotely two days a week.* 💼\n\n**Ask more:** *Would you like a robot colleague? What job will never disappear?*"),
     text(
       "Agree or disagree? 🤔",
       "- “In the future, everyone will be a freelancer.”\n- “A degree won't be important — skills will.”\n- “AI will make people lazy.”\n- “People will work less and have more free time.”",
     ),
+    suggested("**Sample answers:**\n- *I agree — a lot of young people work online.*\n- *I partly agree — skills are important, but a degree helps too.*\n- *Yes — people won't remember anything!* 😅\n- *I don't think so — we'll just do different work.*\n\n**Phrases:** *I agree / disagree, because… · That's true, but… · In my opinion…*"),
     tip("*If you have time:* “Job interview 2050” 🚀 — you interview the student for a job of the future (robot repairer, Mars tour guide, AI trainer): *Why are you the best person for this job? What skills do you have?*"),
   ]),
 
@@ -200,7 +207,7 @@ export default lesson("a2-5.3", "Jobs of the future", () => [
       video("Watch: will or going to? (BBC, under 1 minute)", "T-L0BBB2icQ"),
       choose(
         "Choose.",
-        "1. Look at the sky! It's [*going to/will] rain.\n2. I think people [*will/are going] live on Mars one day.\n3. — We have no milk! — Oh, I [*'ll/'m going to] buy some.\n4. I [*'m going to/'ll] study medicine — I applied last month.\n5. She [*might/might to] call you later.\n6. I promise I [*'ll/'m going to] help you tomorrow.",
+        "1. Look at the sky! It's [*going to/will/go to] rain.\n2. I think people [*will/are going/are] live on Mars one day.\n3. — We have no milk! — Oh, I [*'ll/'m going to/'m] buy some.\n4. I [*'m going to/'ll/'m] study medicine — I applied last month.\n5. She [*might/might to/mights] call you later.\n6. I promise I [*'ll/'m going to/'m] help you tomorrow.",
       ),
     ],
     "Homework: Grammar",

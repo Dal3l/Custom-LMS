@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("b2-2.2", "Such a strange day", () => [
       "Talk to your teacher.",
       "- Which one is the hardest to believe? Why?\n- Has a strange coincidence ever happened to you or someone in your family?\n- Do you think coincidences mean something — or are they just chance?",
     ),
+    suggested("**Sample answers:**\n- *The twins with the same names and jobs — it sounds invented.*\n- *Yes — I met my old teacher on a beach in Thailand!*\n- *Just chance — but it's fun to think they mean something.*"),
     tip("Only the lightning story is invented. The reading explains why so many “impossible” coincidences really happen."),
   ]),
 
@@ -115,8 +117,8 @@ export default lesson("b2-2.2", "Such a strange day", () => [
     ]),
     table("so-such"),
     choose(
-      "so or such? Choose.",
-      "1. The film was [*so/such] boring that I fell asleep.\n2. It was [*such/so] a boring film that I fell asleep.\n3. She speaks [*so/such] quickly that I can't understand her.\n4. We had [*such/so] terrible weather that we stayed inside all week. 🌧️\n5. There were [*so/such] many people that we couldn't get in.\n6. He's [*such/so] a good cook that we always eat at his place.\n7. I've got [*so/such] much work that I can't go out.\n8. They're [*such/so] nice people!",
+      "Choose the right word.",
+      "1. The film was [*so/such/too] boring that I fell asleep.\n2. It was [*such/so/too] a boring film that I fell asleep.\n3. She speaks [*so/such/such a] quickly that I can't understand her.\n4. We had [*such/so/so much] terrible weather that we stayed inside all week. 🌧️\n5. There were [*so/such/such a] many people that we couldn't get in.\n6. He's [*such/so/too] a good cook that we always eat at his place.\n7. I've got [*so/such/such a] much work that I can't go out.\n8. They're [*such/so/so much] nice people!",
     ),
     gaps(
       "Join the sentences with so… that or such… that.",
@@ -128,7 +130,7 @@ export default lesson("b2-2.2", "Such a strange day", () => [
     table("story-linkers"),
     choose(
       "Choose the best adverb or linker.",
-      "1. I'd lost my keys. [*Luckily/Unluckily], my neighbor had a spare set.\n2. [*Apparently/Hopefully], the Jim twins both had dogs called Toy. (= I've heard / read that)\n3. [*The moment/Eventually] I saw her face, I knew something was wrong.\n4. We waited for hours, and [*eventually/at first] the bus came.\n5. [*At first/At last] I didn't like him, but now he's my best friend.\n6. [*Hopefully/Obviously] the weather will be better tomorrow. 🤞\n7. I was cooking. [*Meanwhile/Eventually], my brother was watching TV.\n8. [*Surprisingly/Obviously], nobody was hurt — it was a terrible crash.",
+      "1. I'd lost my keys. [*Luckily/Unluckily/Unfortunate], my neighbor had a spare set.\n2. [*Apparently/Hopefully/Apparent], the Jim twins both had dogs called Toy. (= I've heard / read that)\n3. [*The moment/Eventually/At the moment of] I saw her face, I knew something was wrong.\n4. We waited for hours, and [*eventually/at first/at last of] the bus came.\n5. [*At first/At last/In first] I didn't like him, but now he's my best friend.\n6. [*Hopefully/Obviously/Hopeful] the weather will be better tomorrow. 🤞\n7. I was cooking. [*Meanwhile/Eventually/In the meantime of], my brother was watching TV.\n8. [*Surprisingly/Obviously/Surprising], nobody was hurt — it was a terrible crash.",
     ),
     drag(
       "Complete the story with linkers and adverbs.",
@@ -170,6 +172,8 @@ export default lesson("b2-2.2", "Such a strange day", () => [
       "Complete what they said. Listen again if you need.",
       "1. Laura: This hill is [so] steep that my legs are shaking.\n2. Laura: That's [such] a nice thing to do.\n3. Kenji: [Apparently], she'd been sending applications everywhere.\n4. Laura: What are the [odds]?\n5. Laura: At [first] I didn't recognize her.\n6. Laura: [Obviously], I'd completely forgotten.",
     ),
+    text("Talk about the listening.", "- What's the coincidence in Kenji's story?\n- Did Kenji and Aliya know at the interview?\n- Fate or a small city? Do you have a story like this?"),
+    suggested("**Answers:** *Kenji returned a lost wallet to an older man, who told him his daughter was looking for a job. The daughter was Aliya — the photo of the little girl with the big dog was the same. Neither of them knew.*\n\n**Sample opinion:** *A small city! I met my teacher's son at a party in another country.*"),
   ]),
 
   section("Let's talk: Tell it like a storyteller", [
@@ -177,6 +181,7 @@ export default lesson("b2-2.2", "Such a strange day", () => [
       "The coincidence story 🎬",
       "Tell a strange, lucky or funny story — about a coincidence, a lucky escape or an amazing meeting (yours, someone you know, or one you've read about). 2 minutes.\n\nMake it vivid:\n- start with a hook: *You won't believe what happened last week…*\n- background with *had been + -ing*\n- at least two comment adverbs: *Luckily… Apparently… Surprisingly…*\n- one *so… that* and one *such… that*\n- an ending: *In the end… / What are the odds?*\n\nThen discuss: Do you believe in fate? Why / why not?",
     ),
+    suggested("**Sample story:** *You won't believe what happened last year. I'd been looking for a flat for months when I finally found one. On the first day, I was unpacking when my new neighbor knocked on the door — and it was my best friend from primary school! Apparently, she'd been living there for two years. Luckily, we get on as well as we did at seven!*\n\n**Check:** a hook, *had been + -ing*, comment adverbs (*apparently, luckily, surprisingly*), *so / such… that*."),
     tip("Give feedback on storytelling, not just grammar: was there a hook, did the story build up, was the ending clear? In a group: students vote for the most surprising story."),
   ]),
 
@@ -197,7 +202,7 @@ export default lesson("b2-2.2", "Such a strange day", () => [
     [
       choose(
         "Choose.",
-        "1. The hotel was [*so/such] expensive that we left after one night.\n2. It was [*such/so] an expensive hotel that we left after one night.\n3. She was [*so/such] tired that she fell asleep on the bus.\n4. [*Apparently/Hopefully], he's moved to Canada. That's what his sister said.\n5. [*Eventually/At first], after three hours, the plane took off.\n6. [*Luckily/Unluckily], I had an umbrella, so I didn't get wet. ☂️\n7. There was [*so/such] little time that we took a taxi.\n8. [*The moment/Meanwhile] I opened the door, the cat ran out.",
+        "1. The hotel was [*so/such/such a] expensive that we left after one night.\n2. It was [*such/so/so much] an expensive hotel that we left after one night.\n3. She was [*so/such/such a] tired that she fell asleep on the bus.\n4. [*Apparently/Hopefully/Apparent], he's moved to Canada. That's what his sister said.\n5. [*Eventually/At first/At finally], after three hours, the plane took off.\n6. [*Luckily/Unluckily/Lucky], I had an umbrella, so I didn't get wet. ☂️\n7. There was [*so/such/such a] little time that we took a taxi.\n8. [*The moment/Meanwhile/In the moment of] I opened the door, the cat ran out.",
       ),
       gaps(
         "Rewrite with so or such.",

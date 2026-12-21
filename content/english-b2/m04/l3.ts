@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -40,6 +41,7 @@ export default lesson("b2-4.3", "Predictions that went wrong", () => [
       "Talk to your teacher.",
       "- Which prediction is the funniest — and which one is the most understandable for its time?\n- Why do intelligent, expert people make such wrong predictions?\n- Have you ever been completely wrong about something new — a phone, an app, a song, a person? 😄",
     ),
+    suggested("**Sample answers:**\n- *\"There's no reason anyone would want a computer at home\" — funny now, but understandable in 1977.*\n- *They base predictions on what they know; real change is hard to imagine.*\n- *Yes — I thought TikTok would disappear in a year!* 😄"),
     tip("The reading tells the full stories. Point out that some quotes are reported, not recorded — that's why we say *is reported to have said*."),
   ]),
 
@@ -143,6 +145,7 @@ export default lesson("b2-4.3", "Predictions that went wrong", () => [
       "After the video: talk about it.",
       "- Which of Clarke's predictions came true? Which haven't (yet)?\n- Clarke spoke in 1964. Why do you think he was so much better than the experts in the reading?\n- What prediction would you make today that might sound strange in 2064? 😄",
     ),
+    suggested("**Help (answers depend on the video):**\n- *He predicted working from anywhere and instant communication — true. Some ideas haven't happened yet.*\n- *He imagined freely and didn't think only about today's technology.*\n- *By 2064 people will be talking to their houses — or living on the Moon!* 😄"),
     tip("Clarke famously said that a businessman could work from Tahiti or Bali as well as from London. Ask: *Did he foresee remote work? What would he be amazed by today?* Encourage *He predicted that people would…* (the future in the past)."),
   ]),
 
@@ -173,8 +176,10 @@ export default lesson("b2-4.3", "Predictions that went wrong", () => [
     ),
     choose(
       "Review: future forms. Choose.",
-      "1. In thirty years, AI [*will have changed/will change] most jobs.\n2. The head of Microsoft thought the iPhone [*would/will] fail.\n3. Most new cars are [*likely/bound] to be electric — it's probable, not certain.\n4. This time next year, Helen [*will be teaching/will have taught] at a new university.\n5. Metcalfe [*was going to/is going to] be famous for his prediction — for the wrong reason!\n6. We [*'re unlikely to/'re bound to] live on Mars in large numbers soon.",
+      "1. In thirty years, AI [*will have changed/will change/will changing] most jobs.\n2. The head of Microsoft thought the iPhone [*would/will/wills] fail.\n3. Most new cars are [*likely/bound/sure] to be electric — it's probable, not certain.\n4. This time next year, Helen [*will be teaching/will have taught/will teaching] at a new university.\n5. Metcalfe [*was going to/is going to/will going to] be famous for his prediction — for the wrong reason!\n6. We [*'re unlikely to/'re bound to/'ll unlikely] live on Mars in large numbers soon.",
     ),
+    text("Talk about the listening.", "- What does a futurist do?\n- Why are predictions so often wrong?\n- What did the head of Microsoft miss about the iPhone?"),
+    suggested("**Answers:** *Studies trends and imagines different possible futures so governments and companies can prepare. We think in straight lines, but change is slow, slow — then suddenly fast. He judged it as a phone, not as a computer in your pocket.*\n\n**Sample opinion:** *I think AI is changing like that right now.*"),
   ]),
 
   section("Let's talk: Predictions for 2056", [
@@ -186,6 +191,7 @@ export default lesson("b2-4.3", "Predictions that went wrong", () => [
       "Your predictions 🔮",
       "Make **three predictions** for the world in 2056 (30 years from now) and give each one a probability — like a superforecaster:\n\n- *I'd say there's about an 80% chance that…*\n- *By 2056, … will (probably) have…*\n- *People will be …-ing…*\n- *It's highly unlikely that…*\n\nYour teacher challenges each prediction: *Why? What could go wrong?* Then swap roles. Finally: which of your predictions would Ken Olsen have laughed at? 😄",
     ),
+    suggested("**Sample predictions:**\n- *I'd say there's about an 80% chance that most cars will be electric by 2056.*\n- *By 2056, scientists will probably have found a cure for many cancers.*\n- *People will be working three or four days a week.*\n- *It's highly unlikely that we'll have a city on Mars.*\n\n**Your challenges:** *Why? What evidence? What could stop it? Why not 100%?*"),
     tip("The sort has no single right answer — the checking shows one view; discuss differences. Push for reasons and probabilities, not just *I think*. This is good practice for discussion and debate in later modules."),
   ]),
 

@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -46,6 +47,7 @@ export default lesson("a2-3.animals", "Amazing animals", () => [
     ]),
     tip("Most students are sure the first four are true! After “Check”, explain: a goldfish remembers things for months; bats can see (many also use sound); bulls can't see red well — they run at the moving cape; ostriches lie down flat with their heads on the ground, so from far away it looks like they're in the sand. Ask: *Which myth did you believe?*"),
     text("Talk to your teacher.", "- What's your favorite animal? Why? 🐾\n- What animals live in your country? 🇰🇿\n- Are you scared of any animals? 🕷️🐍"),
+    suggested("**Sample answers:**\n- *Cats — they're cute and independent.* 🐾\n- *Horses, wolves, eagles and saiga.* 🇰🇿\n- *Yes, I'm scared of spiders and snakes!* 🕷️🐍"),
   ]),
 
   section("Vocabulary: Animals", [
@@ -127,7 +129,7 @@ export default lesson("a2-3.animals", "Amazing animals", () => [
     box("Remember? 🔍", "**faster than** — comparing two · **the fastest** — number one in a group · **as fast as** — the same\n\n*A sloth is slower **than** a turtle. The cheetah is **the fastest** land animal. A crow is **as clever as** a 7-year-old child in some tests.*"),
     choose(
       "Choose.",
-      "1. The cheetah is [*the fastest/the faster] land animal in the world. 🐆\n2. An ostrich's eye is [*bigger/biggest] than its brain. 🦤\n3. The blue whale is the [*biggest/most big] animal on Earth. 🐋\n4. A giraffe's tongue is longer [*than/as] my arm! 🦒\n5. Some crows are as clever [*as/than] young children. 🐦‍⬛\n6. Sloths are [*slower/more slow] than turtles. 🦥\n7. The snow leopard's tail is almost as long [*as/like] its body. 🐆\n8. Elephants are the [*heaviest/heavier] land animals. 🐘",
+      "1. The cheetah is [*the fastest/the faster/fastest] land animal in the world. 🐆\n2. An ostrich's eye is [*bigger/biggest/big] than its brain. 🦤\n3. The blue whale is the [*biggest/most big/bigger] animal on Earth. 🐋\n4. A giraffe's tongue is longer [*than/as/that] my arm! 🦒\n5. Some crows are as clever [*as/than/like] young children. 🐦‍⬛\n6. Sloths are [*slower/more slow/slowest] than turtles. 🦥\n7. The snow leopard's tail is almost as long [*as/like/than] its body. 🐆\n8. Elephants are the [*heaviest/heavier/heavy] land animals. 🐘",
     ),
     gaps(
       "Complete with the right form.",
@@ -158,11 +160,14 @@ export default lesson("a2-3.animals", "Amazing animals", () => [
       ["Snow leopards are very common.", false],
       ["The snow leopard fact is from Kazakhstan.", true],
     ]),
+    text("Talk about the listening.", "- Which bird can fly backwards? Which animal has fingerprints like ours?\n- What's special about the snow leopard?\n- Which fact was the most surprising for you? 🐾"),
+    suggested("**Answers:** *The hummingbird. The koala. The snow leopard can't roar — it makes a soft \"chuff\" sound, and it's very rare.*\n\n**Sample opinion:** *Cows have best friends — so cute!*"),
   ]),
 
   section("Video: Sea otters hold hands", [
     video("Watch: sea otters in the open ocean (BBC Earth).", "FukcZF9ARy8"),
     text("Talk to your teacher.", "- Why do the otters hold hands? Why is the open ocean dangerous for them? 🌊\n- Which animal from today is the cutest? The strangest? The cleverest? Why?"),
+    suggested("**Help (check with the video):**\n- *They hold hands so they don't float away from each other while they sleep. The ocean is dangerous because the water moves and there are predators.* 🌊\n- *The otters are the cutest. The octopus is the strangest. The crow is the cleverest.*"),
   ]),
 
   section("Let's talk: My amazing animal", [
@@ -170,10 +175,12 @@ export default lesson("a2-3.animals", "Amazing animals", () => [
       "Mini presentation 🎤",
       "Choose an animal — from today or your own. Tell your teacher in 1 minute:\n\n- Where does it live? What does it eat?\n- What does it look like? (fur, feathers, a tail…)\n- What's surprising about it? 🤯\n- Compare it: *It's faster than… It's the… It's as … as…*",
     ),
+    suggested("**Sample answer:** *My animal is the cheetah. It lives in Africa. It eats meat. It has yellow fur with black spots and a long tail. It's the fastest land animal in the world — it can run 110 km an hour! It's faster than a car in the city!* 🐆\n\n**Ask more:** *How long does it live? Is it dangerous for people?*"),
     text(
       "Debate: zoos 🦁",
       "Are zoos good or bad for animals?\n\n*I think… because… · But… · In my opinion…*\n\nYour teacher takes the other side!",
     ),
+    suggested("**Sample arguments:**\n- *For zoos: animals are safe, children learn about them, zoos help endangered animals.*\n- *Against zoos: animals are not free, cages are small, they are often sad.*\n\n**Your side (take the opposite):** *That's true, but… In my opinion…*"),
     tip("*If you have time:* “20 questions” — think of an animal; the student asks only yes / no questions: *Does it have fur? Is it bigger than a dog? Can it fly?* Then change roles."),
   ]),
 

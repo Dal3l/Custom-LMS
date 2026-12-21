@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -46,6 +47,7 @@ export default lesson("b2-9.2", "Innocent until proven guilty", () => [
       "Talk to your teacher.",
       "- What does “innocent until proven guilty” mean? Why is it important?\n- Do you know any famous trials — real or from films and series? 🎬\n- Would you like to be a judge or a lawyer? Why (not)?",
     ),
+    suggested("**Sample answers:**\n- *A person isn't guilty until the court proves it — it protects innocent people.*\n- *Yes — the O. J. Simpson trial. / \"12 Angry Men\".* 🎬\n- *Not a judge — the responsibility is too big.*"),
     tip("Notice the passives in the stages: *is reported, is arrested, is charged, is found guilty* — today we review the passive with modals."),
   ]),
 
@@ -123,7 +125,7 @@ export default lesson("b2-9.2", "Innocent until proven guilty", () => [
     table("modal-passive"),
     choose(
       "Choose.",
-      "1. Criminals [*should be punished/should punish] fairly.\n2. The accident [*could have been prevented/could prevent] with better lights.\n3. His guilt [*must be proved/must prove] in court.\n4. The witness [*might have been influenced/might have influenced] by the police.\n5. Phones [*mustn't be used/mustn't use] in the courtroom. 📵\n6. He [*should have been told/should have told] about his rights when he was arrested.\n7. The case [*will be heard/will hear] next month.\n8. The painting [*can't have been stolen/can't have stolen] — it's still on the wall!",
+      "1. Criminals [*should be punished/should punish/should be punish] fairly.\n2. The accident [*could have been prevented/could prevent/could been prevented] with better lights.\n3. His guilt [*must be proved/must prove/must be prove] in court.\n4. The witness [*might have been influenced/might have influenced/might been influenced] by the police.\n5. Phones [*mustn't be used/mustn't use/mustn't be use] in the courtroom. 📵\n6. He [*should have been told/should have told/should been told] about his rights when he was arrested.\n7. The case [*will be heard/will hear/will be hear] next month.\n8. The painting [*can't have been stolen/can't have stolen/can't been stolen] — it's still on the wall!",
     ),
     gaps(
       "Complete with the modal passive. Use the words in brackets.",
@@ -167,6 +169,7 @@ export default lesson("b2-9.2", "Innocent until proven guilty", () => [
       "After the video: talk about it.",
       "- What is a “false memory”? Give an example from the talk.\n- Have you ever remembered something that turned out to be wrong? 🤔\n- After this, would you trust an eyewitness if you were on a jury?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *A memory of something that never happened — for example, people remembered being lost in a shopping mall as children after researchers suggested it.*\n- *Yes — I was sure my brother broke the vase, but it was me!* 🤔\n- *I'd be more careful — I'd look for other evidence.*"),
     tip("Loftus is the psychologist from the reading. Ask the student to use modal passives: *Memories can be changed… The witnesses might have been influenced…*"),
   ]),
 
@@ -195,6 +198,8 @@ export default lesson("b2-9.2", "Innocent until proven guilty", () => [
       "Complete the sentences from the conversation.",
       "1. You have been [selected] for jury service.\n2. So his memory might have been [influenced] by the photo.\n3. He should have been [shown] a proper line-up.\n4. We weren't [allowed] to discuss the case with anyone outside.\n5. Guilt must be [proved] beyond reasonable doubt.\n6. They must be [given] good information.",
     ),
+    text("Talk about the listening.", "- How are jurors chosen in England? How did Laura feel?\n- Why was the evidence weaker than it looked?\n- Would you like to be on a jury? Why (not)?"),
+    suggested("**Answers:** *At random from the list of voters; she was terrified. The video was dark and you couldn't see a face; the witness saw from across the street at 3 a.m. in the rain, and the police had shown him one photo of the defendant — his memory might have been influenced.*\n\n**Sample opinion:** *No — the responsibility is too big.*"),
   ]),
 
   section("Let's talk: What's fair?", [
@@ -202,6 +207,7 @@ export default lesson("b2-9.2", "Innocent until proven guilty", () => [
       "⚖️ Discuss",
       "- Should ordinary citizens decide verdicts, or only professional judges? Why?\n- Is prison the best punishment for most crimes? What are the alternatives?\n- “It is better that ten guilty people escape than that one innocent person suffers.” (William Blackstone, 18th century) — do you agree?\n- Should young offenders be punished in the same way as adults?\n\nUse modal passives: *Criminals should be… Prison shouldn't be used for… Many crimes could be prevented if…*",
     ),
+    suggested("**Sample answers:**\n- *Ordinary citizens — it makes justice closer to people. / Professionals — they know the law.*\n- *Not always. Community service or rehabilitation can work better for small crimes.*\n- *I agree — punishing an innocent person is the worst mistake a system can make.*\n- *They should be punished, but with more focus on education.*"),
     tip("This leads to the formal debate in 9.4 (the motion there is about prisons). Collect the student's arguments in a list — they'll be useful next time."),
   ]),
 
@@ -222,7 +228,7 @@ export default lesson("b2-9.2", "Innocent until proven guilty", () => [
     [
       choose(
         "Choose.",
-        "1. The thief [*was sentenced/sentenced] to three years.\n2. Mistakes like this [*could have been avoided/could have avoided].\n3. Phones must [*be switched/switch] off in court.\n4. The witness [*should have been asked/should have asked] fairer questions.\n5. The verdict [*will be announced/will announce] tomorrow.\n6. He [*might have been seen/might have seen] by the neighbors.",
+        "1. The thief [*was sentenced/sentenced/was sentence] to three years.\n2. Mistakes like this [*could have been avoided/could have avoided/could been avoided].\n3. Phones must [*be switched/switch/be switch] off in court.\n4. The witness [*should have been asked/should have asked/should been asked] fairer questions.\n5. The verdict [*will be announced/will announce/will be announce] tomorrow.\n6. He [*might have been seen/might have seen/might been seen] by the neighbors.",
       ),
       gaps(
         "Complete with one word.",

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -47,6 +48,7 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
       "Talk to your teacher.",
       "- Which place in the list surprised you most? Why might getting married or going on holiday be stressful?\n- The scale is from 1967. What would you add for today's world?\n- What do you usually do when you feel stressed?",
     ),
+    suggested("**Sample answers:**\n- *Holidays — planning, money, family expectations.*\n- *Social media, job insecurity, information overload.*\n- *I go for a walk or call a friend.*"),
     tip("The Holmes–Rahe scale (1967): divorce 73, injury or illness 53, marriage 50, losing your job 47, a different line of work 36, moving house 20, a holiday 13. The point: even happy changes cause stress. Students may suggest modern additions — social media, a phone breaking, exams."),
   ]),
 
@@ -95,7 +97,7 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
     table("concession"),
     choose(
       "Choose the correct option.",
-      "1. [*Whatever/However] you decide, I'll support you.\n2. [*However/Whatever] busy she is, she always calls her grandmother.\n3. [*Wherever/Whatever] you go in the city, you can see the mountains.\n4. [*No matter how/No matter what] hard I try, I can't remember his name.\n5. [*Much as/As much] I'd like to come, I have to work.\n6. [*Try as I might/Try as I may to], I couldn't open the jar.\n7. [*Strange as it may seem/As strange it may seem], I enjoy exams.\n8. The plan was risky. [*Even so/Even though], we decided to try.",
+      "1. [*Whatever/However/No matter] you decide, I'll support you.\n2. [*However/Whatever/Whenever] busy she is, she always calls her grandmother.\n3. [*Wherever/Whatever/Whoever] you go in the city, you can see the mountains.\n4. [*No matter how/No matter what/No matter] hard I try, I can't remember his name.\n5. [*Much as/As much/Much] I'd like to come, I have to work.\n6. [*Try as I might/Try as I may to/Try as might I], I couldn't open the jar.\n7. [*Strange as it may seem/As strange it may seem/Strange as may it seem], I enjoy exams.\n8. The plan was risky. [*Even so/Even though/Even], we decided to try.",
     ),
     gaps(
       "Rewrite the sentences. Start with the words given.",
@@ -176,6 +178,8 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
       "Complete the sentences from the conversation.",
       "1. [Whatever] happens, dumplings help.\n2. [Try] as I might, I couldn't get into the one my father had gone to.\n3. [Much] as I'd like to tell you it doesn't matter, I know it does.\n4. [However] dark the night, the morning comes anyway.\n5. [Strange] as it may sound, that's almost a compliment.\n6. [Wherever] you end up studying, we'll bring feijoada.",
     ),
+    text("Talk about the listening.", "- Why does Ji-woo feel stupid? What's the worst part for her?\n- How do Lucas and Daniyar support her?\n- What's the best thing someone has said to you after a failure?"),
+    suggested("**Answers:** *She'd prepared for two years and got a three-line rejection; she'd told everyone. Lucas: \"You didn't fail, you didn't get in\" — he was rejected by four universities, and that's why he's in Seoul. Daniyar admits it matters and that it's OK to be upset; they brought food.*\n\n**Sample opinion:** *\"Today you can feel terrible — tomorrow we'll make a plan.\"*"),
   ]),
 
   section("Let's talk: Be there for someone", [
@@ -183,6 +187,7 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
       "Support a friend 🤝",
       "Your teacher plays a friend in a difficult situation. Listen, show empathy, and offer support — **without** fixing everything immediately.\n\n1. A friend has just been made redundant.\n2. A friend's start-up has failed after two years.\n3. A friend didn't get into the national team.\n4. A friend feels completely overwhelmed by work and family.\n\nUseful: *Whatever happens, … / However hard it feels right now, … / Much as I'd like to help with…, … / No matter what, … / It's OK to… / When you're ready, maybe…*\n\nThen discuss: **Is it better to give advice or simply to listen?**",
     ),
+    suggested("**Your lines (the friend):** *I can't believe it — they just let me go after five years. I don't know what to do now.*\n\n**Sample student lines:** *That must be really hard. However you feel right now, it's completely normal. Much as I'd like to fix it, I just want to listen — what happened? Whatever you decide, I'm here. Do you want to talk about it or just go for a walk?*\n\n**Feedback:** empathy first, advice later."),
     tip("Model the difference between empathy (*That sounds really hard*) and advice (*You should…*). Encourage the student to ask before advising: *Do you want ideas, or do you just want to talk?* In a group: pairs role-play, then swap; one observer notes useful phrases."),
   ]),
 
@@ -204,7 +209,7 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
       video("Watch: Kelly McGonigal — How to make stress your friend (TED).", "RcGyVTAoXEU"),
       choose(
         "Choose.",
-        "1. [*Whoever/Whatever] calls, tell them I'm busy.\n2. [*However/Whatever] tired you are, finish your homework.\n3. You can sit [*wherever/whatever] you like.\n4. [*No matter what/No matter how] people think, I'm going.\n5. [*Much as/As much as] I love him, he can be annoying.\n6. [*Hard as/As hard] it was, we finished on time.\n7. It was expensive. [*All the same/Even if], it was worth it.\n8. [*Try as she might/Try as might she], she couldn't win.",
+        "1. [*Whoever/Whatever/However] calls, tell them I'm busy.\n2. [*However/Whatever/Whenever] tired you are, finish your homework.\n3. You can sit [*wherever/whatever/whoever] you like.\n4. [*No matter what/No matter how/No matter] people think, I'm going.\n5. [*Much as/As much as/Much] I love him, he can be annoying.\n6. [*Hard as/As hard/As hard as was] it was, we finished on time.\n7. It was expensive. [*All the same/Even if/All same], it was worth it.\n8. [*Try as she might/Try as might she/Try she as might], she couldn't win.",
       ),
       gaps(
         "Complete with one word.",

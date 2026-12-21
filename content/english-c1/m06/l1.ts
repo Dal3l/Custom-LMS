@@ -10,6 +10,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
       "Talk to your teacher.",
       "- Which environmental problem do you notice most where you live: air, water, waste, heat, something else?\n- What have you changed in your own life for environmental reasons — if anything?\n- Who should do the most: governments, companies or individuals?",
     ),
+    suggested("**Sample answers:**\n- *Air pollution in winter — the smog is terrible.*\n- *I've stopped buying bottled water and I take the metro.*\n- *Governments and companies — individuals can only do so much.*"),
     tip("The answers come from the reading and the video. Note how the student talks about the topic now — probably with verbs (*we should reduce…*). The grammar section shows how academic English uses nouns instead (*the reduction of…*)."),
   ]),
 
@@ -117,6 +119,7 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
       "After the video: talk about it.",
       "- What do the images show that the article can't?\n- Which details from the video match the article? Is anything different?\n- Retell the story of the Aral Sea in 1 minute — first in everyday English, then in academic style (*The diversion of water for irrigation led to…*).\n- Is there an environmental problem in your region that could be “partly reversed” like the North Aral?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Ships lying in the desert, the size of the dried sea, dust storms.*\n- *Both describe the diversion of rivers for cotton; numbers may differ slightly.*\n- *Everyday: \"They took the river water for cotton, and the sea dried up.\" Academic: \"The diversion of water for irrigation led to the gradual disappearance of the sea.\"*\n- *The air pollution in Almaty / the shrinking of Lake Balkhash.*"),
     tip("The two versions of the retelling are the point of the lesson. Note good nominalizations and help the student turn verbs into nouns: *the sea shrank → the shrinking of the sea; people left → the departure of the population*."),
   ]),
 
@@ -129,7 +132,7 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
     table("nominalization"),
     choose(
       "Choose the correct option.",
-      "1. The [*reduction/reducing of] emissions is a priority.\n2. There has been a significant [*increase in/increase of] temperatures.\n3. The [*destruction/destroyment] of forests threatens biodiversity.\n4. The government announced the [*introduction/introducing] of a new tax.\n5. A [*lack of/lack in] investment has slowed progress.\n6. This is a [*widely held/wide held] belief.\n7. We need a [*long-term/long-terms] solution.\n8. The [*failure/fail] of the first dam was a disappointment.",
+      "1. The [*reduction/reducing of/reduce] emissions is a priority.\n2. There has been a significant [*increase in/increase of/increasing] temperatures.\n3. The [*destruction/destroyment/destroying of] of forests threatens biodiversity.\n4. The government announced the [*introduction/introducing/introduce] of a new tax.\n5. A [*lack of/lack in/lack on] investment has slowed progress.\n6. This is a [*widely held/wide held/widely holding] belief.\n7. We need a [*long-term/long-terms/longly-term] solution.\n8. The [*failure/fail/failing of] of the first dam was a disappointment.",
     ),
     gaps(
       "Rewrite in academic style. Complete with a noun phrase.",
@@ -168,6 +171,8 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
       "Complete the phrases from the conversation.",
       "1. The project focuses on the [collection] of waste.\n2. Participants develop a greater [awareness] of environmental issues.\n3. The region faces increasing pressure owing to the continued [retreat] of mountain glaciers.\n4. … and a significant [rise] in the number of visitors.\n5. The requested funding will enable the [expansion] of the program.\n6. … and the [purchase] of essential safety equipment.",
     ),
+    text("Talk about the listening.", "- What's wrong with Ruslan's first paragraph?\n- How does Dana make it sound more professional?\n- Rewrite one sentence about your own work in academic style."),
+    suggested("**Answers:** *It sounds like a message to a friend, not a document for a committee. She turns verbs into nouns (\"the collection of over two tonnes of waste\") and asks for precise facts instead of \"they learn a lot\" — nouns sound objective.*\n\n**Sample:** *\"We help students\" → \"The program focuses on the support of students…\"*"),
   ]),
 
   section("Let's talk: Two styles", [
@@ -175,6 +180,7 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
       "Everyday ↔ academic 🔄",
       "**1. Make it academic.** Rewrite these sentences aloud, then compare with your teacher's version:\n\n- *People throw away too much plastic, so the sea is getting dirty.*\n- *The city built more bike lanes and now fewer people drive.*\n- *If we don't save water now, farmers will have big problems.*\n\n**2. Make it human.** Now do the opposite — explain to a 12-year-old:\n\n- *The implementation of stricter regulations resulted in a substantial reduction in emissions.*\n- *A lack of investment in public transport has contributed to the deterioration of air quality.*\n\n**3. Discuss:** Which environmental change in your region would you choose for a grant application? Describe it in 1 minute — in academic style.",
     ),
+    suggested("**Possible academic versions:**\n- *Excessive plastic consumption has led to the pollution of the oceans.*\n- *The expansion of cycle lanes has resulted in a reduction in car use.*\n- *A failure to conserve water now will lead to serious problems for agriculture.*\n\n**Check:** nominalization (*reduction, expansion, failure*) and formal linkers."),
     tip("Model one example first. The aim is flexibility: C1 speakers can move between registers. Point out the danger of too much nominalization — clear academic writing still needs verbs. In a group: pairs take turns translating “up” and “down”."),
   ]),
 
@@ -195,7 +201,7 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
     [
       choose(
         "Choose.",
-        "1. There has been a sharp [*decline in/decline of] the number of fish.\n2. The [*development/develop] of renewable energy is accelerating.\n3. The report highlights the [*importance/important] of education.\n4. A [*lack of/lack] rain has caused crop failures.\n5. The [*expansion/expanding of] the airport was canceled.\n6. We need a [*short-term/short-terms] plan as well.\n7. The [*disappearance/disappear] of the sea was a disaster.\n8. This is a [*well-documented/well-documenting] problem.",
+        "1. There has been a sharp [*decline in/decline of/declining] the number of fish.\n2. The [*development/develop/developing of] of renewable energy is accelerating.\n3. The report highlights the [*importance/important/importantly] of education.\n4. A [*lack of/lack/lacking] rain has caused crop failures.\n5. The [*expansion/expanding of/expand] the airport was canceled.\n6. We need a [*short-term/short-terms/shortly-term] plan as well.\n7. The [*disappearance/disappear/disappearing of] of the sea was a disaster.\n8. This is a [*well-documented/well-documenting/well-document] problem.",
       ),
       gaps(
         "Write the noun form.",

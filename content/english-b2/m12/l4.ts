@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,17 +40,18 @@ export default lesson("b2-12.4", "Final revision", () => [
       "Talk to your teacher.",
       "- Which character's story did you like most? Why?\n- Which lesson of the course do you remember best?\n- What can you do in English now that you couldn't do at the start? 🎉",
     ),
+    suggested("**Sample answers:**\n- *Juliane's story — I'll never forget it.*\n- *The debate lessons — they were challenging.*\n- *I can argue my opinion and give a short presentation.* 🎉"),
     tip("Celebrate! Look back at the entry test (lesson 0) if you have the results — the difference is usually impressive. Today is review plus the final project."),
   ]),
 
   section("Grammar review: the whole course", [
     choose(
       "Choose. (One sentence from each module!)",
-      "1. Do you know where [*the station is/is the station]? (1)\n2. We [*had been walking/have been walking] for hours when it started to snow. (2)\n3. She is said [*to have written/to write] the song in one night. (3)\n4. By 2050, the population [*will have reached/will reach] ten billion. (4)\n5. I [*needn't have bought/didn't need buy] so much food. (5)\n6. My car [*is being repaired/is repairing] at the moment. (6)\n7. He apologized [*for being/to be] late. (7)\n8. If I [*had slept/slept] more last night, I'd feel better now. (8)",
+      "1. Do you know where [*the station is/is the station/does the station is]? (1)\n2. We [*had been walking/have been walking/has been walking] for hours when it started to snow. (2)\n3. She is said [*to have written/to write/having written] the song in one night. (3)\n4. By 2050, the population [*will have reached/will reach/will reached] ten billion. (4)\n5. I [*needn't have bought/didn't need buy/needn't bought] so much food. (5)\n6. My car [*is being repaired/is repairing/is been repaired] at the moment. (6)\n7. He apologized [*for being/to be/of being] late. (7)\n8. If I [*had slept/slept/would sleep] more last night, I'd feel better now. (8)",
     ),
     choose(
       "Choose. (Modules 9–12)",
-      "1. She [*can't have seen/mustn't have seen] us — she didn't say hello. (9)\n2. This is the town [*in which/in that] I grew up. (10)\n3. [*Having lived/Lived] abroad, he speaks three languages. (10)\n4. [*What I need/That I need] is a long holiday. (11)\n5. Never [*have I seen/I have seen] such a crowd. (11)\n6. [*Despite/Although] the rain, we went out. (12)\n7. I left early [*so as not to/so not to] miss the bus. (12)\n8. The more you practice, the [*better/more better] you get. (12)",
+      "1. She [*can't have seen/mustn't have seen/can't saw] us — she didn't say hello. (9)\n2. This is the town [*in which/in that/in what] I grew up. (10)\n3. [*Having lived/Lived/Have lived] abroad, he speaks three languages. (10)\n4. [*What I need/That I need/Which I need] is a long holiday. (11)\n5. Never [*have I seen/I have seen/I seen] such a crowd. (11)\n6. [*Despite/Although/In spite] the rain, we went out. (12)\n7. I left early [*so as not to/so not to/in order not] miss the bus. (12)\n8. The more you practice, the [*better/more better/best] you get. (12)",
     ),
     gaps(
       "Say it differently. Use the word in capitals and 2–5 words.",
@@ -131,6 +133,8 @@ export default lesson("b2-12.4", "Final revision", () => [
       "Complete the sentences from the podcast.",
       "1. [What] this year taught me is that the sensible choice isn't always the right one.\n2. If someone had told me ten years ago, I [wouldn't] have believed them.\n3. Not [only] that, but some of our students now want to become rescuers.\n4. [Despite] everything that went wrong, it's been the best year ever.\n5. Every person has a story worth hearing, as [long] as you ask good questions.\n6. Be curious, be brave, and keep [talking].",
     ),
+    text("Talk about the listening.", "- What has the year taught Madina, Daniyar and Asel?\n- What are their next steps?\n- What has this course taught you? What's your next step? 🎉"),
+    suggested("**Answers:** *Madina: confusing clients become the best once you ask the right questions — she's hiring her first designer. Daniyar: the sensible choice isn't always right — he chose Kenji's company and will go back to Seoul in September. Asel: the bike deliveries reach 200+ homes and the street is car-free — next, a third bakery.*\n\n**Sample opinion:** *I've learned to argue my opinion. Next: C1!*"),
   ]),
 
   section("Final debate (optional)", [
@@ -177,6 +181,7 @@ export default lesson("b2-12.4", "Final revision", () => [
       "📝 Notes for “My next step”",
       "Write short notes (not full sentences!) for each part:\n\n- 🪝 **Hook:** …\n- 🔙 **Then and now:** When I started… / Now I can…\n- 🎯 **Next step:** …, because…\n- ⚖️ **A decision:** Although…, … / whereas…\n- 🔮 **The future:** By this time next year, I'll have… / I'll be…\n- 💥 **Final line:** What I've learned is… / Never have I…\n\nThen give your talk to your teacher. Look at your notes, not a script — and don't forget the pause before your final line! ⏸️",
     ),
+    suggested("**Sample notes:**\n- *Hook: \"Two years ago I couldn't order coffee in English.\"*\n- *Then and now: was shy → now present at work*\n- *Next step: C1, because I want to study abroad*\n- *A decision: although expensive, a course in Malta*\n- *Future: by this time next year I'll have taken IELTS*\n- *Final line: \"What I've learned is that mistakes are part of the journey.\"*\n\n**Tip:** key words only — practice the first minute together."),
   ]),
 
   section("Your B2 result", [
@@ -205,7 +210,7 @@ export default lesson("b2-12.4", "Final revision", () => [
     [
       choose(
         "Final review. Choose.",
-        "1. I wish I [*had started/started] learning English earlier.\n2. She [*must have been/must be] tired after the flight yesterday.\n3. The museum, [*which/that] opened in 1990, is free.\n4. Not only [*did he win/he won], but he also broke the record.\n5. [*Although/Despite] it was hard, I enjoyed the course.\n6. By next year, I [*will have passed/will pass] B2 First.",
+        "1. I wish I [*had started/started/will start] learning English earlier.\n2. She [*must have been/must be/must been] tired after the flight yesterday.\n3. The museum, [*which/that/what] opened in 1990, is free.\n4. Not only [*did he win/he won/he did win], but he also broke the record.\n5. [*Although/Despite/In spite] it was hard, I enjoyed the course.\n6. By next year, I [*will have passed/will pass/will passed] B2 First.",
       ),
       gaps(
         "Complete with one word.",

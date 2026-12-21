@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("b1-8.1", "If I won a million", () => [
       "Talk to your teacher.",
       "- If you could go back in time to ONE concert in history, which would you choose? Why? 🎤\n- If you could have dinner with any musician (alive or not), who would it be? What would you ask them?\n- If you could play any instrument perfectly tomorrow, which would you choose? 🎹🥁🎻",
     ),
+    suggested("**Sample answers:**\n- *Queen at Live Aid — I'd love to see Freddie Mercury live.* 🎤\n- *Michael Jackson. I'd ask how he created his dance moves.*\n- *The piano — I'd play film music.* 🎹"),
     tip("A small music easter egg for the course 🎸 — share your own dream concert first (Woodstock? Led Zeppelin? The Beatles on the roof?). Use the Second Conditional naturally (*If I could go back, I'd…*), but don't explain it yet."),
   ]),
 
@@ -100,6 +102,8 @@ export default lesson("b1-8.1", "If I won a million", () => [
       ["Zarina would invest part of the money.", true],
       ["Daniyar's grandma hasn't seen her sister in person for thirty years.", true],
     ]),
+    text("Talk about the listening.", "- What would Asel, Leo, Zarina and Daniyar do with a million?\n- Whose answer is the most sensible? The kindest?\n- What would you do if you won a million?"),
+    suggested("**Answers:** *Asel — open a second bakery and buy a new oven, but keep working. Leo — travel for a year (Kyoto first) and buy a good guitar. Zarina — tell nobody, buy her parents' house, donate to an animal shelter, invest the rest. Daniyar — pay for his studies in Korea and send Grandma to Canada.*\n\n**Sample opinion:** *Zarina's is the most sensible; Daniyar's is the kindest.*"),
   ]),
 
   section("Grammar: Second Conditional", [
@@ -111,7 +115,7 @@ export default lesson("b1-8.1", "If I won a million", () => [
     table("second-conditional"),
     choose(
       "Choose the right form.",
-      "1. If I [*had/have] more time, I'd learn to play the piano. 🎹\n2. If she lived closer, we [*would see/will see] each other more often.\n3. What would you do if you [*found/find] a wallet in the street?\n4. If I [*were/am] you, I'd apologize.\n5. I [*wouldn't buy/didn't buy] that car if I were you — it's too expensive.\n6. If we [*didn't have/wouldn't have] a dog, we could travel more.\n7. Would you move abroad if you [*got/would get] a job offer?\n8. If I could speak five languages, I [*would work/worked] as a translator.",
+      "1. If I [*had/have/would have] more time, I'd learn to play the piano. 🎹\n2. If she lived closer, we [*would see/will see/see] each other more often.\n3. What would you do if you [*found/find/would find] a wallet in the street?\n4. If I [*were/am/will be] you, I'd apologize.\n5. I [*wouldn't buy/didn't buy/won't buy] that car if I were you — it's too expensive.\n6. If we [*didn't have/wouldn't have/don't have] a dog, we could travel more.\n7. Would you move abroad if you [*got/would get/will get] a job offer?\n8. If I could speak five languages, I [*would work/worked/will worked] as a translator.",
     ),
     gaps(
       "Complete with the Second Conditional.",
@@ -150,10 +154,12 @@ export default lesson("b1-8.1", "If I won a million", () => [
       "Game: What would you do? 🤔",
       "Your teacher reads a dilemma. Answer with the Second Conditional — and explain! Then ask your teacher.\n\n1. 👛 You find a wallet with $500 and an ID card. Nobody is around.\n2. 🎁 Your best friend gives you a present you really hate.\n3. 💼 Your dream company offers you a job — but in a city 3,000 km away.\n4. 🛒 The cashier gives you 10,000 tenge too much change.\n5. 🤫 You see a colleague taking things from the office.\n6. 🍝 You're at a friend's house, and the food is terrible.\n\n*If I were in that situation, I'd… I wouldn't… It depends — if…*",
     ),
+    suggested("**Sample answers:**\n1. *I'd take it to the police — or try to find the owner online.*\n2. *I'd say \"Thank you!\" and maybe give it away later.*\n3. *If I didn't have a family, I'd go. Now I probably wouldn't.*\n4. *I'd give the money back — it's not mine.*\n\n**Your turn:** answer the same dilemmas; ask *Are you sure? What if nobody saw?*"),
     text(
       "Talk to your teacher.",
       "- If you could live in any country for one year, where would you go? Why? 🌍\n- If you didn't have to work or study, how would you spend your days?\n- If you could change one thing about your town, what would it be?\n- If you could have any superpower, which would you choose? 🦸",
     ),
+    suggested("**Sample answers:**\n- *Japan — I'd love to learn about the culture.* 🌍\n- *I'd read, travel and volunteer.*\n- *I'd make public transport better.*\n- *I'd choose teleportation — no more traffic!* 🦸"),
     tip("Push for honest answers and reasons, and argue a little (*Really? Wouldn't you keep the money if…?*). For the superpower question, ask: *What would you do with it on the first day?*"),
   ]),
 
@@ -175,7 +181,7 @@ export default lesson("b1-8.1", "If I won a million", () => [
       video("Watch: conditionals — zero, first and second.", "8nbxG6Ao3dY"),
       choose(
         "Choose.",
-        "1. If I [*had/would have] wings, I'd fly to work.\n2. She [*would be/will be] happier if she changed jobs.\n3. If I were you, I [*would take/took] the job.\n4. What would you do if you [*met/meet] your favorite singer?\n5. If he [*didn't/wouldn't] spend so much, he'd have more money.\n6. We [*wouldn't/didn't] go if it rained.\n7. If I [*could/can] fly, I'd visit every country.\n8. Would you be angry if I [*forgot/forget] your birthday?",
+        "1. If I [*had/would have/will have] wings, I'd fly to work.\n2. She [*would be/will be/is] happier if she changed jobs.\n3. If I were you, I [*would take/took/will took] the job.\n4. What would you do if you [*met/meet/would meet] your favorite singer?\n5. If he [*didn't/wouldn't/doesn't] spend so much, he'd have more money.\n6. We [*wouldn't/didn't/won't] go if it rained.\n7. If I [*could/can/will] fly, I'd visit every country.\n8. Would you be angry if I [*forgot/forget/would forget] your birthday?",
       ),
     ],
     "Homework: Grammar",

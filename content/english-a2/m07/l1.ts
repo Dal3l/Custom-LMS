@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,10 +30,12 @@ export default lesson("a2-7.1", "What's new?", () => [
       "Game: What happened? 🔔",
       "Your phone shows these notifications. What happened, do you think? Guess the story!\n\n- 💍 **Arman** changed his status: *engaged*\n- 🚗 **Dana** posted a photo with a car and a big “L” sign\n- 🎓 **Mia** posted a photo in a black hat and gown\n- 🐶 **Leo** has a new profile picture… with a puppy\n- 📦 **Aigerim** checked in at: *new flat, 7th floor*\n- 💼 **Daniyar** changed his job title: *Senior Manager*",
     ),
+    suggested("**Sample guesses:**\n- *Arman is going to get married!* 💍\n- *Dana has just passed her driving test — no, she's learning to drive!* 🚗\n- *Mia has graduated from university.* 🎓\n- *Leo has got a new puppy.* 🐶\n\n**Help:** use *has just… / has got… / is going to…*"),
     text(
       "Talk to your teacher.",
       "- What's the best news you've had this month? 🎉\n- Who do you tell good news first? Why that person?\n- Do you share your news online, or do you keep it private? 🔒\n- How do you react when a friend tells you big news by text and not in person? 🤔",
     ),
+    suggested("**Sample answers:**\n- *I've passed my exam!* 🎉\n- *My best friend — she's always happy for me.*\n- *I keep it private. / I post big news online.* 🔒\n- *It's a bit strange — big news should be in person.* 🤔"),
     tip("Guessing the stories is the fun part — accept any answer. The student will say *Dana passed her driving test* (Past Simple) — perfect. Later today: *She's just passed it!*"),
   ]),
 
@@ -107,7 +110,7 @@ export default lesson("a2-7.1", "What's new?", () => [
     table("just-already-yet"),
     choose(
       "Choose.",
-      "1. I've [*just/yet] seen Dana — she's in the kitchen.\n2. Have you finished your homework [*yet/already]?\n3. We haven't bought the tickets [*yet/already].\n4. She's [*already/yet] watched the whole series — in two days! 😱\n5. — Is Leo here? — Yes, he's [*just/yet] arrived.\n6. I haven't [*told/tell] my parents yet.\n7. Have they [*already/yet] left? It's only 8!\n8. He's [*just/yet] got a promotion. Let's celebrate!",
+      "1. I've [*just/yet/ever] seen Dana — she's in the kitchen.\n2. Have you finished your homework [*yet/already/ever]?\n3. We haven't bought the tickets [*yet/already/ever].\n4. She's [*already/yet/ever] watched the whole series — in two days! 😱\n5. — Is Leo here? — Yes, he's [*just/yet/ever] arrived.\n6. I haven't [*told/tell/telled] my parents yet.\n7. Have they [*already/yet/still] left? It's only 8!\n8. He's [*just/yet/ever] got a promotion. Let's celebrate!",
     ),
     gaps(
       "Write sentences with just, already or yet.",
@@ -160,6 +163,8 @@ export default lesson("a2-7.1", "What's new?", () => [
       ["Mia has sent her CV to three museums.", true],
       ["Two museums have already answered.", false],
     ]),
+    text("Talk about the listening.", "- What are Mia's two big news?\n- What hasn't happened yet with her job?\n- How do you tell friends your big news — call, text or in person?"),
+    suggested("**Answers:** *She's finished her exams, and she and Kenji have got engaged. She's sent her CV to three museums, but nobody has answered yet.*\n\n**Sample opinion:** *In person — I want to see their face!*"),
   ]),
 
   section("Let's talk: Life update", [
@@ -167,10 +172,12 @@ export default lesson("a2-7.1", "What's new?", () => [
       "Your to-do list ✅",
       "Here's a list. Tell your teacher what you've **already** done this week, what you **haven't done yet** — and what you've **just** done!\n\n- answer all my messages 💬\n- clean my room 🧹\n- call my parents / grandparents 📞\n- do some sport 🏃\n- finish a book or a series 📺\n- buy a present for someone 🎁\n- do my English homework 📚😉\n\n*I've already called my mom. I haven't cleaned my room yet… 😅*",
     ),
+    suggested("**Sample answer:** *I've already answered all my messages. I haven't cleaned my room yet! I've just called my grandma. I haven't done any sport this week. I've already finished my series.* ✅\n\n**Check:** *already / yet / just* — word order."),
     text(
       "Talk to your teacher.",
       "- What's new in your life? Tell your teacher 3 updates — big or small. 🔄\n- What's something you've wanted to do for a long time, but you haven't done yet?\n- What's the most surprising news a friend has told you? How did you react? 😲\n- Who in your life has had big news recently? What happened?",
     ),
+    suggested("**Sample answers:**\n- *I've started a new job. I've bought a bike. I've cut my hair!* 🔄\n- *I've wanted to learn guitar for years, but I haven't started yet.*\n- *My friend told me she's moving to Canada. I was shocked!* 😲\n- *My cousin has just had a baby.*"),
     tip("*If you have time:* “Fake news” 📰 — the student tells 3 pieces of personal news (*I've just bought a horse!*); one is true. You react (*No way! Congratulations!*) and ask questions to find the true one."),
   ]),
 
@@ -206,7 +213,7 @@ export default lesson("a2-7.1", "What's new?", () => [
       video("Watch: the Present Perfect with just, already and yet (BBC 6 Minute Grammar).", "8_nhtAwI0dA"),
       choose(
         "Choose.",
-        "1. I've [*just/yet] finished — give me a minute!\n2. Have you seen the new film [*yet/already]?\n3. She hasn't replied [*yet/already].\n4. We've [*already/yet] booked the hotel.\n5. Has he called you [*yet/just]?\n6. They've [*just/yet] got married!",
+        "1. I've [*just/yet/ever] finished — give me a minute!\n2. Have you seen the new film [*yet/already/still]?\n3. She hasn't replied [*yet/already/just].\n4. We've [*already/yet/ever] booked the hotel.\n5. Has he called you [*yet/just/still]?\n6. They've [*just/yet/ever] got married!",
       ),
       gaps(
         "Complete with just, already or yet.",

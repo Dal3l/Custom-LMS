@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("c1-11.4", "Practical: Oxford-style debate", () => [
       "Talk to your teacher.",
       "- The 1933 vote caused a scandal; Churchill called it “shameful”. Should a student debate be taken so seriously?\n- Does winning a debate mean you're right? What else could it mean?\n- What's the best argument you've ever heard — or the worst?",
     ),
+    suggested("**Sample answers:**\n- *It's only students — but debates show what young people think, so maybe.*\n- *Not necessarily — it might mean you argued better.*\n- *The best: \"If you can't explain it simply, you don't understand it well enough.\"*"),
     tip("The 1933 “King and Country” debate is a good reminder that a debate vote measures persuasion in the room, not truth. That's why today's judging looks at matter, manner and method — not only at who the audience agreed with."),
   ]),
 
@@ -140,7 +142,7 @@ export default lesson("c1-11.4", "Practical: Oxford-style debate", () => [
     }),
     choose(
       "Choose the best response.",
-      "1. You want to offer a POI: [*On that point — how does that apply to small towns?/Stop talking, you're wrong.]\n2. You decline a POI: [*Not at the moment, thank you./No. Sit down.]\n3. You start a reply speech: [*This debate came down to two questions…/Here is our new argument…]\n4. You spot a straw man: [*With respect, we never said that. What we said was…/You're lying.]\n5. You concede a point: [*Admittedly, chains create jobs — but…/OK, you win that.]\n6. You finish: [*For all these reasons, I'm proud to oppose./That's it, I guess.]",
+      "1. You want to offer a POI: [*On that point — how does that apply to small towns?/Stop talking, you're wrong./Wrong! Wrong! Wrong!]\n2. You decline a POI: [*Not at the moment, thank you./No. Sit down./Never. Be quiet.]\n3. You start a reply speech: [*This debate came down to two questions…/Here is our new argument…/I forgot my notes, but…]\n4. You spot a straw man: [*With respect, we never said that. What we said was…/You're lying./That's a stupid lie.]\n5. You concede a point: [*Admittedly, chains create jobs — but…/OK, you win that./Fine, we lose.]\n6. You finish: [*For all these reasons, I'm proud to oppose./That's it, I guess./Er… done?]",
     ),
     drag(
       "Complete the judge's feedback with the words.",
@@ -175,6 +177,8 @@ export default lesson("c1-11.4", "Practical: Oxford-style debate", () => [
       "Complete the phrases from the reply speeches.",
       "1. This debate came [down] to two clashes.\n2. They never answered our [central] point.\n3. So, on [balance], we showed you real losses.\n4. Those stories are real, but they were [anecdotal].\n5. That answer, I think, [tipped] the balance.\n6. We [concede] that some things are lost.",
     ),
+    text("Talk about the listening.", "- What were the two clashes, according to Lucas?\n- How does he turn the Opposition's Korean food example against them?\n- Who do you think won? Why?"),
+    suggested("**Answers:** *What happens to local businesses, and what happens to local identity. Korean food proves that big, successful cultures travel — it says nothing about small cultures and languages in danger.*\n\n**Sample opinion:** *Lucas — his reply speech was sharp and well structured.*"),
   ]),
 
   section("Debate preparation", [
@@ -203,6 +207,7 @@ export default lesson("c1-11.4", "Practical: Oxford-style debate", () => [
       "Debate: This house believes that globalization has done more harm than good to local cultures ⚖️",
       "1. **First vote** — for, against or undecided?\n2. **Prepare (8–10 min):** two or three arguments with evidence (Asel's bakery, Lucas and Ji-woo's cities, Rosling, Ghemawat, Dana's column), and two expected arguments from the other side.\n3. **Opening speeches (3 min each)** — offer and accept Points of Information.\n4. **Rebuttal preparation (1 min).**\n5. **Rebuttals (2 min each).**\n6. **Questions from the floor (2–3 min).**\n7. **Reply speeches (2 min each)** — two clashes, no new arguments.\n8. **Second vote** — who changed their mind? Judges' feedback.\n\nTry to use: *Having listened to…, · All things considered, · nowhere near as / every bit as · the vast majority of · With respect, that's a straw man · The crux of this debate is…*",
     ),
+    suggested("**Proposition (\"done more good than harm\") — sample:** *Global trade lifted millions out of poverty (Rosling); people can travel, study and work abroad like Lucas and Ji-woo.*\n\n**Opposition — sample:** *Local businesses like Asel's struggle against chains; inequality has widened; culture is becoming the same everywhere.*\n\n**Your role:** offer POIs: *On that point — how does that apply to small towns?*"),
     tip("Scoring sheet (1–5 each): MATTER — arguments and evidence · MANNER — delivery and language range (participles, comparison, debate vocabulary) · METHOD — structure, rebuttal, POIs, reply speech. Give one strength and one thing to improve per area. Compare the first and second votes: who moved, and why?"),
   ]),
 
@@ -211,6 +216,7 @@ export default lesson("c1-11.4", "Practical: Oxford-style debate", () => [
       "From debate to exam 🎓",
       "In C1 Advanced Speaking, Parts 3 and 4 are like a friendly mini-debate. Answer each question for about 1 minute, giving an opinion, a reason, an example and a qualification.\n\n1. Do you think debating should be taught in schools?\n2. Is it more important to win an argument or to understand the other side?\n3. Why do people find it so hard to change their minds?\n4. Has social media made public debate better or worse?\n5. Should leaders listen more to experts or to ordinary people?",
     ),
+    suggested("**Sample answers:**\n1. *Yes — it teaches you to listen and argue fairly. For instance, debate clubs improve critical thinking, though not every student enjoys public speaking.*\n2. *Understanding the other side — winning an argument rarely changes minds.*\n3. *(Further questions)* opinion → reason → example → qualification."),
     tip("Point out the difference: in the exam, there's no winner — examiners reward interaction, range and development of ideas. Encourage *That's an interesting point, but… · I'd go along with that up to a point… · It depends on…*"),
   ]),
 

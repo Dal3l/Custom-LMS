@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -121,12 +122,14 @@ export default lesson("b2-4.4", "Revision 3–4", () => [
       ["He thinks drone batteries will have improved in ten years.", true],
       ["You need special experience to join the team.", false],
     ]),
+    text("Talk about the listening.", "- How did the drone change the older rescuers' minds?\n- What three things can a drone do? What's its biggest problem?\n- Should drones be used more — in rescue, delivery, police work?"),
+    suggested("**Answers:** *One night it found an injured hiker in eleven minutes with a thermal camera. It's fast, goes where people can't, and can carry small things (a radio, a blanket, water). The battery — about thirty minutes.*\n\n**Sample opinion:** *In rescue, yes — for police work, I'm worried about privacy.*"),
   ]),
 
   section("Grammar check", [
     choose(
       "Choose the right answer.",
-      "1. It's no use [*crying/to cry] about it now.\n2. She seems [*to have forgotten/to forget] our meeting yesterday.\n3. They made us [*wait/to wait] for an hour.\n4. I saw her [*crossing/to cross] the street when I was in the café.\n5. By the time you arrive, we [*'ll have finished/'ll finish] dinner.\n6. Don't call at eight — I'll [*be having/have had] dinner then.\n7. I was [*about to/going] leave when the phone rang.\n8. He promised he [*would/will] call, but he didn't.",
+      "1. It's no use [*crying/to cry/cry] about it now.\n2. She seems [*to have forgotten/to forget/having forgotten] our meeting yesterday.\n3. They made us [*wait/to wait/waiting] for an hour.\n4. I saw her [*crossing/to cross/crossed] the street when I was in the café.\n5. By the time you arrive, we [*'ll have finished/'ll finish/'ll finishing] dinner.\n6. Don't call at eight — I'll [*be having/have had/having] dinner then.\n7. I was [*about to/going/about] leave when the phone rang.\n8. He promised he [*would/will/wills] call, but he didn't.",
     ),
     trueFalse("Correct or not?", [
       ["There's no point to worry about it.", false],
@@ -172,6 +175,7 @@ export default lesson("b2-4.4", "Revision 3–4", () => [
       "Discuss with your teacher 🗣️",
       "In B2 First Speaking Part 3, you and your partner discuss a question together for about two minutes, then decide.\n\n**Question:** *How might these technologies change our lives in the next 20 years?*\n\n- 🤖 artificial intelligence\n- 🚗 self-driving cars\n- 🚁 drones\n- ⌚ wearable technology\n- ☀️ renewable energy\n\nThen decide together: **Which will change our lives the most?**\n\nUseful: *What do you think about…? That's a good point, but… I'd say it's likely to… Shall we agree on…?*",
     ),
+    suggested("**Sample discussion:** *Let's start with AI. It's bound to change most jobs — it'll do routine tasks. — I agree, but it might also create new jobs. What about self-driving cars? — They could make roads safer, but people might lose jobs as drivers. — Renewable energy will probably have the biggest effect — cheaper and cleaner energy for everyone. — So shall we say renewable energy has the most impact?*\n\n**Useful:** *What do you think about…? I see what you mean, but… Shall we decide…?*"),
     tip("About 3 minutes. Don't dominate: let the student lead, ask *What about you?*, and check that they react to your ideas (*That's true, but…*) and use future forms and probability phrases."),
   ]),
 
@@ -209,7 +213,7 @@ export default lesson("b2-4.4", "Revision 3–4", () => [
     [
       choose(
         "Choose.",
-        "1. It's worth [*visiting/to visit] the old town.\n2. He is believed [*to have left/to leave] the country last year.\n3. My teacher persuaded me [*to try/try] again.\n4. By 2030, I [*'ll have graduated/'ll graduate] from university.\n5. We [*were going to/are going to] buy a house, but prices went up.\n6. She's [*unlikely/bound] to come — she's very busy.",
+        "1. It's worth [*visiting/to visit/visit] the old town.\n2. He is believed [*to have left/to leave/having left] the country last year.\n3. My teacher persuaded me [*to try/try/trying] again.\n4. By 2030, I [*'ll have graduated/'ll graduate/'ll graduating] from university.\n5. We [*were going to/are going to/will] buy a house, but prices went up.\n6. She's [*unlikely/bound/sure] to come — she's very busy.",
       ),
       gaps(
         "Word formation.",

@@ -12,6 +12,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -30,6 +31,7 @@ export default lesson("a2-11.1", "The person who…", () => [
       "Talk to your teacher.",
       "- Do you know any of these people? What did they do? 🤔\n- Who is a person you really admire — famous or from your life? Why? ✨\n- Who was your hero when you were a child? Is it the same person now?\n- What makes a person “inspiring” for you: talent, courage, kindness, hard work…?",
     ),
+    suggested("**Sample answers:**\n- *Yes — Malala fought for girls' education.* 🤔\n- *My mom — she works hard and she's always kind.* ✨\n- *Spider-Man! No, now it's my grandpa.*\n- *Courage and hard work.*"),
     tip("The third photo is the Rolling Stones at Schiphol Airport, 1964 — the second “music easter egg” of the course 🎸. Let the student guess all three before reading."),
   ]),
 
@@ -91,6 +93,7 @@ export default lesson("a2-11.1", "The person who…", () => [
       { q: "What was on Keith's tape after the riff?", options: ["*about 40 minutes of snoring", "a new song", "nothing"] },
     ]),
     text("Talk to your teacher.", "- Which story is the most inspiring for you? Why?\n- Which person was the bravest? The most determined? 🦁🎯\n- Have you ever had an idea in the middle of the night? What was it? 😄"),
+    suggested("**Sample answers:**\n- *Malala's story — she was so young and so brave.*\n- *Malala was the bravest. Marie Curie was the most determined — she moved to Paris to study.* 🦁🎯\n- *Yes — like Keith Richards! I woke up with an idea for a song… and forgot it in the morning.* 😄"),
   ]),
 
   section("Grammar: who, which, that, where", [
@@ -102,7 +105,7 @@ export default lesson("a2-11.1", "The person who…", () => [
     table("who-which"),
     choose(
       "Choose.",
-      "1. Marie Curie was a scientist [*who/which] won two Nobel Prizes.\n2. “Satisfaction” is the song [*which/who] made the Stones famous.\n3. Dartford is the town [*where/which] Mick and Keith met.\n4. Malala is the girl [*who/where] wanted to go to school.\n5. I have a friend [*who/which] speaks five languages.\n6. This is the café [*where/who] we first met.\n7. Is this the book [*that/who] you told me about?\n8. A cassette player is a machine [*which/who] plays tapes. 📼",
+      "1. Marie Curie was a scientist [*who/which/where] won two Nobel Prizes.\n2. “Satisfaction” is the song [*which/who/where] made the Stones famous.\n3. Dartford is the town [*where/which/who] Mick and Keith met.\n4. Malala is the girl [*who/where/which] wanted to go to school.\n5. I have a friend [*who/which/where] speaks five languages.\n6. This is the café [*where/who/which] we first met.\n7. Is this the book [*that/who/where] you told me about?\n8. A cassette player is a machine [*which/who/where] plays tapes. 📼",
     ),
     gaps(
       "Complete with who, which or where.",
@@ -162,6 +165,8 @@ export default lesson("a2-11.1", "The person who…", () => [
       ["The last person was born in France.", false],
       ["Arman guessed all the answers.", false],
     ]),
+    text("Talk about the listening.", "- What were the four answers in the game?\n- Who won?\n- Make a \"Who am I?\" riddle for your teacher with *who / which / where*."),
+    suggested("**Answers:** *John Lennon, Antarctica, a phone, Marie Curie. Dana — three points.*\n\n**Sample riddle:** *I'm thinking of a place where people watch films. → a cinema.*"),
   ]),
 
   section("Let's talk: A person who inspires me", [
@@ -169,10 +174,12 @@ export default lesson("a2-11.1", "The person who…", () => [
       "Talk to your teacher ✨",
       "Tell your teacher about a person who inspires you — famous or from your life (a parent, a teacher, a friend, a musician…):\n\n- Who is it? *It's my grandmother, who…*\n- What did they do? What are they like? (brave, determined, generous…)\n- What's something which they taught you?\n- Is there a place where you always think of them?\n\nYour teacher asks follow-up questions — then tells you about their hero!",
     ),
+    suggested("**Sample answer:** *It's my grandmother, who raised five children alone. She's very strong and generous. She taught me to never give up. There's a photo which I keep on my phone — she's laughing in her garden.* ✨\n\n**Ask more:** *Why is she your hero? What would you like to ask her?*\n\n**Check:** *who* for people, *which* for things."),
     text(
       "Game: Definitions ⏱️",
       "Explain a word without saying it — use *who, which, where*. Your teacher guesses!\n\n*It's a person who… · It's a thing which… · It's a place where…*\n\nIdeas: a chef · a passport · a stadium · a neighbor · a hotel · a guitar · a teacher · a beach",
     ),
+    suggested("**Sample definitions:** *a chef — It's a person who cooks in a restaurant. · a passport — It's a thing which you need when you travel abroad. · a stadium — It's a place where people watch football.*\n\n**Your words for the student:** *a doctor · an umbrella · a library · a pilot · a fridge · a museum.*"),
     tip("*If you have time:* “My playlist” 🎶 — the student describes 3 songs with *which / that*: *It's the song which I listen to when I'm sad… the song that reminds me of summer 2020…*"),
   ]),
 

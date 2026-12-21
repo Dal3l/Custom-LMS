@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -31,6 +32,7 @@ export default lesson("a2-12.1", "If it rains…", () => [
       "Talk to your teacher.",
       "- What do you do when it rains on your day off? ☔🛋️\n- Do you always check the weather forecast? Which app? 📱\n- Are you a “Plan A only” person or do you always have a Plan B? 🤔\n- What's your favorite weather — and the weather you hate? ☀️❄️🌧️",
     ),
+    suggested("**Sample answers:**\n- *I watch films and drink tea.* ☔🛋️\n- *Yes — the weather app on my phone.* 📱\n- *I always have a Plan B.* 🤔\n- *I love sunny spring days. I hate wet snow.* ☀️❄️"),
     tip("Keep the student's answers about the weekend — you'll use them for the Plan B game at the end. Notice if the student says *If it will rain…* — don't correct yet, it's today's grammar point!"),
   ]),
 
@@ -72,7 +74,7 @@ export default lesson("a2-12.1", "If it rains…", () => [
     table("first-conditional"),
     choose(
       "Choose.",
-      "1. If it [*rains/will rain] tomorrow, we'll go to the cinema.\n2. If you [*study/will study], you'll pass the test.\n3. We [*'ll miss/miss] the train if we don't hurry.\n4. If she [*doesn't/won't] call, I'll be worried.\n5. What will you do if the shop [*is/will be] closed?\n6. If it's sunny, we [*'ll have/have had] a picnic.\n7. I [*won't/don't] go if you don't come with me.\n8. If you [*eat/will eat] all that cake, you'll feel sick! 🍰",
+      "1. If it [*rains/will rain/rained] tomorrow, we'll go to the cinema.\n2. If you [*study/will study/studied], you'll pass the test.\n3. We [*'ll miss/miss/missed] the train if we don't hurry.\n4. If she [*doesn't/won't/didn't] call, I'll be worried.\n5. What will you do if the shop [*is/will be/was] closed?\n6. If it's sunny, we [*'ll have/have had/had] a picnic.\n7. I [*won't/don't/didn't] go if you don't come with me.\n8. If you [*eat/will eat/ate] all that cake, you'll feel sick! 🍰",
     ),
     gaps(
       "Complete with the right form.",
@@ -133,6 +135,8 @@ export default lesson("a2-12.1", "If it rains…", () => [
       ["Leo will go cycling on Sunday if it's windy.", false],
       ["Leo will make popcorn.", true],
     ]),
+    text("Talk about the listening.", "- What will the weather be like on Saturday and Sunday?\n- What's their Plan B for Saturday? And for Sunday?\n- What's your plan for this weekend? Have you got a Plan B?"),
+    suggested("**Answers:** *Saturday: sunny in the morning, showers and thunderstorms in the mountains in the afternoon. Sunday: cooler, cloudy and windy. Plan B: the climbing center; on Sunday — a film at home.*\n\n**Sample opinion:** *If it's sunny, I'll go to the park. If not, I'll stay home.*"),
   ]),
 
   section("Let's talk: Superstitions and Plan B", [
@@ -140,14 +144,17 @@ export default lesson("a2-12.1", "If it rains…", () => [
       "Superstitions 🐈‍⬛🪞",
       "Many cultures have superstitions with **if**. Do you know these? Are there similar ones in your family?\n\n- 🪞 *If you break a mirror, you'll have seven years of bad luck.*\n- 🎶 *If you whistle inside the house, you won't have money.* (a popular one in Kazakhstan and Russia!)\n- 🐈‍⬛ *If a black cat crosses your path, you'll have bad luck.*\n- 🍀 *If you find a four-leaf clover, you'll have good luck.*\n\nTell your teacher 2 superstitions from your family. Do you believe them? 🤔",
     ),
+    suggested("**Sample answers:**\n- *Yes — my grandma says: \"If you whistle at home, you won't have money.\"*\n- *If you sit at the corner of the table, you won't get married!*\n- *I don't believe them, but I don't whistle at home!* 😄\n\n**Check:** First Conditional: *If + Present, will*."),
     text(
       "Game: Plan B 🅱️",
       "Plan your real weekend — with a Plan B for everything!\n\n*If it's sunny, I'll… · If it rains, I'll… · If my friend can't come, I'll… · If I'm too tired, I'll…*\n\nYour teacher tries to ruin your plans: *But what if the shop is closed? What if your phone dies?* 😈 Find a Plan B every time!",
     ),
+    suggested("**Sample plan:** *If it's sunny, I'll go to the park. If it rains, I'll go to the cinema. If my friend can't come, I'll call my sister. If I'm too tired, I'll stay at home and order pizza.* 🅱️\n\n**Your \"ruins\":** *What if the cinema is full? What if your sister is busy? What if the pizza place is closed?* 😈"),
     text(
       "Talk to your teacher.",
       "- What will you do if you have a free day next week? 🗓️\n- If you have some extra money this month, what will you buy? 💰\n- What will you do if you finish this English course? 🎓\n- What happens if you don't sleep enough? 😴",
     ),
+    suggested("**Sample answers:**\n- *If I have a free day, I'll go to the mountains.* 🗓️\n- *If I have extra money, I'll buy new headphones.* 💰\n- *If I finish this course, I'll start B1!* 🎓\n- *If you don't sleep enough, you feel tired.* 😴"),
     tip("*If you have time:* “Consequences chain” ⛓️ — start: *If I go out tonight, I'll be tired tomorrow.* The student continues: *If I'm tired tomorrow, I'll…* Keep going as long as you can — the story gets crazy! 😄"),
   ]),
 
@@ -169,7 +176,7 @@ export default lesson("a2-12.1", "If it rains…", () => [
       ),
       choose(
         "Choose.",
-        "1. If it [*snows/will snow], we'll go skiing.\n2. I [*'ll help/help] you if you ask.\n3. If they [*don't/won't] hurry, they'll be late.\n4. What will you do if you [*miss/will miss] the bus?\n5. If he [*calls/called], I'll tell him.\n6. You'll be tired if you [*go/will go] to bed late.",
+        "1. If it [*snows/will snow/snowed], we'll go skiing.\n2. I [*'ll help/help/helped] you if you ask.\n3. If they [*don't/won't/didn't] hurry, they'll be late.\n4. What will you do if you [*miss/will miss/missed] the bus?\n5. If he [*calls/called/call], I'll tell him.\n6. You'll be tired if you [*go/will go/went] to bed late.",
       ),
     ],
     "Homework: Vocabulary and grammar",

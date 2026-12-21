@@ -10,6 +10,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -30,10 +31,12 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
       "Game: This or that? ⚡",
       "Answer fast — no thinking! Then your teacher guesses your personality. 🧩\n\n☕ coffee or 🍵 tea? · 🐦 early bird or 🦉 night owl? · 📞 call or 💬 text? · 🗺️ plan everything or 🎲 improvise? · 🎉 big party or 🍕 pizza with two friends? · 🏔️ mountains or 🏖️ beach? · 📚 book or 🎬 film? · 🐶 dogs or 🐱 cats?\n\nNow swap: ask your teacher the same questions — and describe THEIR personality!",
     ),
+    suggested("**Sample answers:** *Tea! Night owl. Text. Improvise. Pizza with two friends. Mountains. Book. Cats.*\n\n**Your guess (example):** *I think you're an introvert — you like quiet evenings and small groups. And you're spontaneous!* 🧩\n\n**Then swap:** the student asks you and guesses your personality."),
     text(
       "Talk to your teacher.",
       "- Describe yourself in three words. Would your best friend choose the same three? What about your mom? 🤔\n- In what ways are you like your parents — and in what ways are you completely different?\n- Has your personality changed in the last five years? What changed it — a person, a job, a difficult moment?",
     ),
+    suggested("**Sample answers:**\n- *Reliable, curious and stubborn. My best friend would say \"funny\" instead of \"reliable\"!* 🤔\n- *I'm hard-working like my dad, but I'm much more outgoing than my parents.*\n- *Yes — I've become more confident since I started working. My first job changed me.*"),
     tip("Help with words when the student is stuck, but write them down — they come back in the vocabulary below. Share your own three words and ask the student to guess what your friends would say about you."),
   ]),
 
@@ -113,6 +116,7 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
       "Talk to your teacher.",
       "- Which myth did you believe before? Which one is true for someone you know?\n- What gives you energy — and what takes it away? 🔋\n- Is it easier to be an introvert or an extrovert in your culture? At school? At work?",
     ),
+    suggested("**Sample answers:**\n- *I believed that introverts are shy. My sister is an introvert, but she's not shy at all.*\n- *Time alone and good books give me energy. Big parties take it away.* 🔋\n- *It's easier to be an extrovert — people expect you to be sociable at school and at work.*"),
   ]),
 
   section("Grammar: State verbs", [
@@ -125,7 +129,7 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
     table("state-verbs"),
     choose(
       "Choose the right form.",
-      "1. I [*don't understand/'m not understanding] this word. Can you explain?\n2. Look! The kids [*are playing/play] in the snow. ❄️\n3. This coffee [*tastes/is tasting] amazing. ☕\n4. Shh! I [*'m thinking/think] — give me a minute.\n5. Do you [*believe/are believing] in ghosts? 👻\n6. Kenji [*has/is having] a new car. — Really? What kind?\n7. We [*'re having/have] dinner at the moment — can I call you back?\n8. This bag [*belongs/is belonging] to Dana.",
+      "1. I [*don't understand/'m not understanding/not understand] this word. Can you explain?\n2. Look! The kids [*are playing/play/playing] in the snow. ❄️\n3. This coffee [*tastes/is tasting/taste] amazing. ☕\n4. Shh! I [*'m thinking/think/thinking] — give me a minute.\n5. Do you [*believe/are believing/believing] in ghosts? 👻\n6. Kenji [*has/is having/have] a new car. — Really? What kind?\n7. We [*'re having/have/having] dinner at the moment — can I call you back?\n8. This bag [*belongs/is belonging/belong] to Dana.",
     ),
     sort("State or action? Sort the sentences. 🧠🏃", {
       "🧠 state (no -ing)": ["I know the answer.", "She seems tired.", "This phone belongs to me.", "I prefer tea.", "They own a café."],
@@ -141,8 +145,8 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
     ]),
     table("pp-vs-ppc"),
     choose(
-      "Present Perfect or Present Perfect Continuous? Choose.",
-      "1. I [*'ve read/'ve been reading] three books this month. 📚\n2. I [*'ve been reading/'ve read] a lot lately — that's why I'm so tired.\n3. How many cups of coffee [*have you had/have you been having] today?\n4. She [*'s been cleaning/'s cleaned] all morning, but the house still isn't clean!\n5. They [*'ve known/'ve been knowing] each other since school.\n6. Look! I [*'ve painted/'ve been painting] the kitchen. Do you like it? ✅\n7. How long [*have you been learning/have you learned] to drive?\n8. He [*'s had/'s been having] that jacket for ten years.",
+      "Choose the right form.",
+      "1. I [*'ve read/'ve been reading/reading] three books this month. 📚\n2. I [*'ve been reading/'ve read/'m read] a lot lately — that's why I'm so tired.\n3. How many cups of coffee [*have you had/have you been having/you have] today?\n4. She [*'s been cleaning/'s cleaned/cleaning] all morning, but the house still isn't clean!\n5. They [*'ve known/'ve been knowing/'m knowing] each other since school.\n6. Look! I [*'ve painted/'ve been painting/painting] the kitchen. Do you like it? ✅\n7. How long [*have you been learning/have you learned/you learning] to drive?\n8. He [*'s had/'s been having/having] that jacket for ten years.",
     ),
     gaps(
       "Complete. Use the Present Perfect or the Present Perfect Continuous.",
@@ -177,10 +181,12 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
       "Describe a person 👥",
       "Think of a person you know very well (a friend, a relative, a colleague). Tell your teacher:\n\n- What are they like? Give **examples** — not just adjectives: *She's generous — she always…*\n- How long have you known them?\n- What have they been doing lately?\n- Do you think they've changed since you first met? How?\n\nYour teacher guesses: introvert or extrovert? 🔋",
     ),
+    suggested("**Sample answer:** *I'd like to talk about my best friend Aida. She's really generous — she always shares everything and never forgets birthdays. I've known her for twelve years. Lately she's been learning to drive. She's changed a lot since we met — she used to be shy, but now she's much more confident.*\n\n**Ask more:** *Can you give me an example? What's her worst quality? Would she agree with you?*"),
     text(
       "Talk to your teacher.",
       "- Which is more important in a friend: being reliable or being fun? Why?\n- Is it good to be stubborn sometimes? When?\n- Can you be ambitious and easy-going at the same time? 🚀😌\n- What personality do you need for your job or your dream job?",
     ),
+    suggested("**Sample answers:**\n- *Being reliable — fun friends are great, but you need someone you can call at 3 a.m.*\n- *Yes — when you're defending something important.*\n- *Yes, I think so — you can work hard but not stress about small things.* 🚀😌\n- *For a teacher you need to be patient and creative.*"),
   ]),
 
   section("Wrap-up", [
@@ -201,7 +207,7 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
       video("Watch: Present Perfect simple or continuous?", "pvoqkQHb3lo"),
       choose(
         "Choose.",
-        "1. I [*'ve been studying/'ve studied] for hours — I need a break.\n2. She [*'s visited/'s been visiting] Paris three times.\n3. We [*'ve had/'ve been having] this sofa since 2015.\n4. How long [*have you been waiting/have you waited]?\n5. They [*'ve finished/'ve been finishing] the project — finally! 🎉\n6. I [*'ve been thinking/'ve thought] about your idea all day.\n7. He [*'s lost/'s been losing] his phone again!\n8. You look hot. [*Have you been running/Have you run]?",
+        "1. I [*'ve been studying/'ve studied/studying] for hours — I need a break.\n2. She [*'s visited/'s been visiting/visiting] Paris three times.\n3. We [*'ve had/'ve been having/having] this sofa since 2015.\n4. How long [*have you been waiting/have you waited/you waiting]?\n5. They [*'ve finished/'ve been finishing/finishing] the project — finally! 🎉\n6. I [*'ve been thinking/'ve thought/thinking] about your idea all day.\n7. He [*'s lost/'s been losing/losing] his phone again!\n8. You look hot. [*Have you been running/Have you run/You running]?",
       ),
     ],
     "Homework: Grammar",
@@ -214,7 +220,7 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
       ),
       choose(
         "State verbs: choose.",
-        "1. This soup [*smells/is smelling] delicious.\n2. I [*'m seeing/see] my dentist tomorrow at 10.\n3. What [*do you think/are you thinking] of my new haircut?\n4. Be quiet — I [*'m thinking/think]!\n5. We [*need/are needing] more time.\n6. She [*doesn't remember/isn't remembering] his name.",
+        "1. This soup [*smells/is smelling/smelling] delicious.\n2. I [*'m seeing/see/seeing] my dentist tomorrow at 10.\n3. What [*do you think/are you thinking/you thinking] of my new haircut?\n4. Be quiet — I [*'m thinking/think/thinking]!\n5. We [*need/are needing/needing] more time.\n6. She [*doesn't remember/isn't remembering/not remembering] his name.",
       ),
     ],
     "Homework: Vocabulary and state verbs",

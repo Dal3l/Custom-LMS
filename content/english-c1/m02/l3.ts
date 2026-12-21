@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -50,6 +51,7 @@ export default lesson("c1-2.3", "Calculated risks", () => [
       "The first vote 🗳️",
       "**Motion: This house would ban dangerous extreme sports.**\n\nBefore we start: do you **agree**, **disagree**, or are you **undecided**? Write down your vote and one reason. At the end of the lesson, we'll vote again — and see if anyone has changed their mind.",
     ),
+    suggested("**Sample votes:**\n- *Agree — people risk not only themselves but also rescuers.*\n- *Disagree — adults should have the freedom to choose.*\n- *Undecided — it depends on the sport and the rules.*\n\n**Tip:** note the student's first vote and reason; compare at the end of the lesson."),
     tip("Record the student's first vote (or the group's numbers). In Oxford-style debates the winner is the side that changes more minds between the first and the second vote — not the side with more votes at the end."),
   ]),
 
@@ -127,6 +129,7 @@ export default lesson("c1-2.3", "Calculated risks", () => [
       "After the video: talk about it.",
       "- How does Honnold describe his preparation? What surprised you?\n- How does he talk about the first attempt that he abandoned?\n- After watching, do you see him as reckless, brave, or something else?\n- Which side of today's debate does the talk help more? How could **both** sides use it?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *He prepared for years — he rehearsed every move with a rope and memorized the route.*\n- *He describes turning back as the right decision — he didn't feel ready.*\n- *Brave and extremely disciplined, not reckless.*\n- *The Opposition can say risks are managed; the Proposition can say even experts can die.*"),
     tip("Point out that one piece of evidence can support both sides: Proposition (*even the best prepared climber accepts a risk of death*) and Opposition (*preparation turns a reckless risk into a calculated one*). That's useful in rebuttals."),
   ]),
 
@@ -149,7 +152,7 @@ export default lesson("c1-2.3", "Calculated risks", () => [
     table("poi-language"),
     choose(
       "Choose the best phrase for each moment.",
-      "1. You want to ask a short question during your opponent's speech: [*Point of Information!/Excuse me, I disagree with everything!]\n2. You're in the middle of an important point and don't want a question: [*Not at the moment, thank you./No. Sit down.]\n3. You accept a question: [*Briefly, please./Go on, take all the time you need.]\n4. You answer an argument: [*My opponent claims that… but this ignores…/My opponent is wrong because they are silly.]\n5. You agree with part of their argument: [*Admittedly… — however, …/You're right, I give up.]\n6. In your reply speech: [*The real question in this debate is…/And here's a completely new argument…]",
+      "1. You want to ask a short question during your opponent's speech: [*Point of Information!/Excuse me, I disagree with everything!/Shut up, I have a question!]\n2. You're in the middle of an important point and don't want a question: [*Not at the moment, thank you./No. Sit down./Never. Stop talking.]\n3. You accept a question: [*Briefly, please./Go on, take all the time you need./Whatever, say it.]\n4. You answer an argument: [*My opponent claims that… but this ignores…/My opponent is wrong because they are silly./My opponent knows nothing.]\n5. You agree with part of their argument: [*Admittedly… — however, …/You're right, I give up./Fine, you win the debate.]\n6. In your reply speech: [*The real question in this debate is…/And here's a completely new argument…/I forgot my notes, so…]",
     ),
     tip("TEACHER NOTES — running the debate. ONE-TO-ONE: toss a coin for sides; the student speaks for one side, the teacher for the other (or the student prepares both openings). Offer 1–2 Points of Information during each opening and let the student practice accepting and declining. IN A GROUP: two teams of 2–3; the others are the audience and vote; every student speaks at least once. TIMES today: preparation 8 min · openings 3 min each · rebuttal prep 1 min · rebuttals 2 min each · questions from the floor 2 min · reply speeches 2 min each · second vote and feedback 4 min. Use the lesson Timer. Ring a warning at 2:30 in the openings."),
   ]),
@@ -179,6 +182,8 @@ export default lesson("c1-2.3", "Calculated risks", () => [
       "Complete the phrases from the debate.",
       "1. Point of [Information]!\n2. Briefly, [please].\n3. Not at the moment, thank you, I'll come [to] that.\n4. [Admittedly], insurance pays for helicopters — but it doesn't pay rescuers' families.\n5. But even on her own [terms], a ban makes it worse, not better.\n6. The main [clash] tonight is simple.",
     ),
+    text("Talk about the listening.", "- What are Ji-woo's three arguments?\n- What's Lucas's Point of Information? How does Ji-woo answer?\n- Which side are you on? Has your vote changed?"),
+    suggested("**Answers:** *Other people risk their lives (rescuers), public money pays for rescues, and young people copy stunts from videos. Lucas: \"Should we also ban driving?\" Ji-woo: driving is a necessity for millions, wingsuit jumping isn't.*\n\n**Sample opinion:** *Still against a ban — but the rescuer argument is strong.*"),
   ]),
 
   section("Your debate", [
@@ -186,6 +191,7 @@ export default lesson("c1-2.3", "Calculated risks", () => [
       "Debate: This house would ban dangerous extreme sports ⚖️",
       "1. **Sides:** toss a coin — you may have to argue against your own opinion. That's good practice!\n2. **Prepare (8 min):** three arguments, each with an example or a fact (from the reading, the video or the lesson), and two arguments you expect from the other side.\n3. **Opening speeches (3 min each)** — offer and answer Points of Information.\n4. **Rebuttals (2 min each)** — *My opponent claims… but…*\n5. **Questions from the floor (2 min).**\n6. **Reply speeches (2 min each)** — the main clash, no new arguments.\n7. **The second vote:** has your opinion changed? Why?\n\nTry to use: *Had they…, / Were it not for…, / Suppose…, / It's high time…, / as if…*",
     ),
+    suggested("**Proposition (ban) — sample:** *Rescues put other lives at risk; young people copy extreme videos; the cost falls on society.*\n\n**Opposition — sample:** *Adults have the right to choose; bans push sports underground and make them more dangerous; regulation and training are better.*\n\n**Your role:** chair or opponent; use Points of Information: *On that point — …?*"),
     tip("Scoring (for feedback, 1–5 each): arguments and evidence · structure and signposting · rebuttal and POIs · language range (inversion, unreal past, vocabulary of the lesson) · delivery (pace, eye contact, time). Give one strength and one thing to improve. Then compare the first and second votes."),
   ]),
 

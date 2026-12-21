@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -30,10 +31,12 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
       "Game: Have you ever…? 🔍",
       "Ask your teacher — and answer yourself. For every *Yes*, ask one more question in the Past Simple!\n\nHave you ever…\n\n- … eaten something really strange? 🦗\n- … lost something important? 🔑\n- … been on TV or the radio? 📺\n- … slept outside under the stars? ⭐\n- … cooked for more than 10 people? 🍲\n- … forgotten someone's name the moment they told you? 😅\n\n*Yes, I have! — When did you…? What happened?*",
     ),
+    suggested("**Your answers (example):** *Yes, I have — I've eaten a grasshopper in Thailand. No, I've never been on TV. Yes, I've slept outside — in the mountains.*\n\n**Sample student answers:** *Yes, I have! I lost my passport. — When did it happen? — Last year at the airport.*\n\n**Check:** *Have you ever…?* → *When / Where did you…?*"),
     text(
       "Talk to your teacher.",
       "- What will you probably do this weekend? What might you do? 🤔\n- What's one thing you've never done but you will definitely do this year?",
     ),
+    suggested("**Sample answers:**\n- *I'll probably visit my friends. I might go to the cinema.* 🤔\n- *I've never tried yoga, but I'll definitely do it this year.*"),
   ]),
 
   section("Vocabulary", [
@@ -59,11 +62,11 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
   section("Grammar", [
     choose(
       "will, might, going to: choose.",
-      "1. I think people [*will/are will] live on Mars one day.\n2. Take an umbrella — it [*might/might to] rain.\n3. The bag is heavy? I [*'ll/'m going to] help you!\n4. We decided last week: we [*'re going to/'ll] move to Astana.\n5. I promise I [*won't/don't] be late.\n6. She [*might not/doesn't might] come — she's busy.\n7. AI [*will probably/probably will to] change many jobs.\n8. Shall we [*meet/meeting] at 6?",
+      "1. I think people [*will/are will/are] live on Mars one day.\n2. Take an umbrella — it [*might/might to/mights] rain.\n3. The bag is heavy? I [*'ll/'m going to/'m] help you!\n4. We decided last week: we [*'re going to/'ll/going] move to Astana.\n5. I promise I [*won't/don't/willn't] be late.\n6. She [*might not/doesn't might/might not to] come — she's busy.\n7. AI [*will probably/probably will to/will probable] change many jobs.\n8. Shall we [*meet/meeting/to meet] at 6?",
     ),
     choose(
-      "Present Perfect or Past Simple: choose.",
-      "1. I [*'ve been/went] to Georgia twice.\n2. We [*went/'ve gone] there in 2022.\n3. Have you ever [*tried/try] horse riding?\n4. When [*did you start/have you started] learning English?\n5. She [*'s gone/'s been] to the shop. She'll be back soon.\n6. He [*'s never seen/never saw] the sea in his life.\n7. They [*won/'ve won] the match yesterday.\n8. I [*haven't finished/didn't finish] my bucket list yet.",
+      "Choose the right form.",
+      "1. I [*'ve been/went/'ve went] to Georgia twice.\n2. We [*went/'ve gone/go] there in 2022.\n3. Have you ever [*tried/try/tries] horse riding?\n4. When [*did you start/have you started/you started] learning English?\n5. She [*'s gone/'s been/'s go] to the shop. She'll be back soon.\n6. He [*'s never seen/never saw/'s never saw] the sea in his life.\n7. They [*won/'ve won/win] the match yesterday.\n8. I [*haven't finished/didn't finish/don't finish] my bucket list yet.",
     ),
     gaps(
       "Write the 3rd form.",
@@ -112,6 +115,7 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
       ["Desert Night finishes the next morning.", true],
     ]),
     text("Talk to your teacher.", "- Which experience would you choose? Who would you take with you? 🎁\n- What's the best present you've ever got — a thing or an experience?"),
+    suggested("**Sample answers:**\n- *A cooking class — with my mom.* 🎁\n- *A trip to the mountains with my family — an experience!*"),
   ]),
 
   section("Listening", [
@@ -134,6 +138,8 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
       ["Arman tried Georgian wine.", false],
       ["Mia is sure she will go skiing with Arman.", false],
     ]),
+    text("Talk about the listening.", "- Where did Arman go in Georgia? What did he eat every day?\n- What went wrong on the last day? How did it end?\n- Would you like to go to Georgia? What would you do there?"),
+    suggested("**Answers:** *Tbilisi, then the mountains — Kazbegi. Khachapuri. He left his jacket in a taxi, but the driver brought it back to the hotel.*\n\n**Sample opinion:** *Yes — I'd go skiing in Gudauri!*"),
   ]),
 
   section("Writing", [
@@ -153,6 +159,7 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
       "Speaking: talk for 1 minute about each topic 🗣️",
       "1. Your life in 10 years: *I'll probably… I might… I definitely won't…*\n2. Your experiences: *I've been to… I've tried… I've never…* (and tell one story: *When I was…*)\n3. A promise or an offer: your friend is moving to a new flat. Offer 3 kinds of help: *I'll…*",
     ),
+    suggested("**Sample answers:**\n1. *In 10 years I'll probably live in Astana. I might have a family. I definitely won't live with my parents.*\n2. *I've been to Turkey and Georgia. I've tried paragliding. I've never been to Europe. When I was in Turkey, I went paragliding — it was amazing!*\n3. *I'll help you carry the boxes. I'll bring pizza. I'll clean the new flat with you.*\n\n**Check:** *will / might*, the Present Perfect vs the Past Simple, *I'll* for offers."),
     order("Make questions.", [
       "Have you ever been to Georgia?",
       "When did you go there?",
@@ -169,6 +176,7 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
       "Make your bucket list — a poster, a slide, a video or a page in your notebook:\n\n1. **Done! ✅** 3 experiences you've already had: *I've been to… I've tried…* + one detail for each: *I went there in…*\n2. **Next! 🎯** 5–10 things you want to do in your life: places, adventures, skills\n3. **Number one ⭐** — the most important dream: why? When will you do it? What might be difficult?\n\nAdd photos or drawings! Start now with your teacher — finish it at home.",
     ),
     text("Plan your project. Talk to your teacher.", "- What's number one on your list? Why? ⭐\n- Is there anything on your list that scares you? 😬\n- Poster, slide, video or notebook? 🎨📱"),
+    suggested("**Sample answers:**\n- *Seeing the northern lights — they're magical.* ⭐\n- *Skydiving — I'm scared of heights.* 😬\n- *A poster with photos.* 🎨📱"),
   ]),
 
   homework(
@@ -210,7 +218,7 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
       ),
       choose(
         "Choose.",
-        "1. She's [*been/gone] to Paris — she's there now.\n2. When [*did you see/have you seen] the film?\n3. I [*'ll/'m going to] answer it! (the phone is ringing)\n4. Have you ever [*flown/flew] in a helicopter?\n5. We [*might/will definitely] go — we're not sure.\n6. He [*'s won/won] three prizes in his life.",
+        "1. She's [*been/gone/went] to Paris — she's there now.\n2. When [*did you see/have you seen/you saw] the film?\n3. I [*'ll/'m going to/'m] answer it! (the phone is ringing)\n4. Have you ever [*flown/flew/fly] in a helicopter?\n5. We [*might/will definitely/definitely] go — we're not sure.\n6. He [*'s won/won/'s win] three prizes in his life.",
       ),
     ],
     "Homework: Review",

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,10 +30,12 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
       "Game: Choose 3 cards 🃏",
       "Which 3 cards are about you this year? Choose and explain — in any English you can!\n\n🏃 get fit · 💰 save money · 🚗 learn to drive · 📵 spend less time on my phone · 🎸 start a new hobby · ✈️ travel somewhere new · 📚 read more books · 😴 go to bed earlier · 🧑‍🍳 learn to cook · 💼 find a (better) job · 🎓 pass an important exam · 🗣️ speak English better\n\n*I chose “save money” because I want to buy…*",
     ),
+    suggested("**Sample answers:** *I chose 💰 save money — I'm going to buy a new laptop. 📵 spend less time on my phone — my screen time is 7 hours! 🚗 learn to drive — I'm 18 now.*\n\n**Ask more:** *How are you going to do it? When are you going to start?*"),
     text(
       "Talk to your teacher.",
       "- Do you make plans for the new year — or do you just live? 😄\n- What's a habit you are proud of? And one you want to stop? 🙈\n- Who in your family or among your friends always does what they plan? How do they do it?",
     ),
+    suggested("**Sample answers:**\n- *I make plans, but I forget them in February!* 😄\n- *I'm proud that I read every day. I want to stop eating sweets at night.* 🙈\n- *My sister. She writes everything in a planner.*"),
     tip("Choose your 3 cards too and tell the student about them — it makes the talk real. Don't teach *going to* yet: just listen. If the student says *I will…* or *I want…*, that's fine for now."),
   ]),
 
@@ -98,6 +101,7 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
       { q: "Where is Jake going to keep his phone at night?", options: ["*in the kitchen", "under his pillow", "in his bag"] },
     ]),
     text("Talk to your teacher.", "- Which goal is the most difficult, do you think? Why?\n- Do you have a goal like Timur's, Madina's or Jake's?\n- What's your screen time? Are you happy with it? 📱"),
+    suggested("**Sample answers:**\n- *Timur's — running 21 km is very difficult.*\n- *Yes, like Madina's — I'm saving money for a trip.*\n- *Six hours — like Jake! No, I'm not happy.* 📱"),
   ]),
 
   section("Grammar: be going to", [
@@ -109,7 +113,7 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
     table("going-to"),
     choose(
       "Choose.",
-      "1. I'm going to [*learn/learning] to drive this summer.\n2. She [*is/are] going to start a blog.\n3. We [*aren't/don't] going to move this year.\n4. [*Are/Do] you going to buy a new phone?\n5. What [*are you going/you are going] to do after school?\n6. He's going [*to take/take] up boxing.\n7. Look at those clouds! It's going to [*rain/raining]. 🌧️\n8. My parents [*are going to/is going to] visit us in May.",
+      "1. I'm going to [*learn/learning/learned] to drive this summer.\n2. She [*is/are/am] going to start a blog.\n3. We [*aren't/don't/isn't] going to move this year.\n4. [*Are/Do/Is] you going to buy a new phone?\n5. What [*are you going/you are going/do you going] to do after school?\n6. He's going [*to take/take/taking] up boxing.\n7. Look at those clouds! It's going to [*rain/raining/rains]. 🌧️\n8. My parents [*are going to/is going to/going to] visit us in May.",
     ),
     gaps(
       "Write sentences with going to.",
@@ -162,6 +166,8 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
       ["Arman is going to write down all the money he spends.", true],
       ["Kate and Arman are going to come back to the podcast in a week.", false],
     ]),
+    text("Talk about the listening.", "- What's Kate's challenge? What's she going to do with the extra time?\n- What's Arman's challenge? What's he going to do with the money?\n- Which challenge is more difficult? Which would you try?"),
+    suggested("**Answers:** *Waking up at six every day — yoga, a real breakfast and reading. Not buying anything he doesn't need for 30 days, to save 50,000 tenge for a concert ticket.*\n\n**Sample opinion:** *Kate's is more difficult — I love sleeping! I'd try Arman's.*"),
   ]),
 
   section("Let's talk: Goal coach", [
@@ -169,10 +175,12 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
       "Role-play: the goal coach 💪",
       "**1.** Tell your teacher 3 real goals for the next 3 months.\n\n**2.** Your teacher is your coach and asks: *How are you going to do it? When are you going to start? What's going to be difficult? Who's going to help you?*\n\n**3.** Change roles: now you are the coach! 🧑‍🏫",
     ),
+    suggested("**Your coach questions:** *How are you going to do it? When are you going to start? What's going to be difficult? Who's going to help you? How are you going to feel when you do it?*\n\n**Sample student goals:** *I'm going to run 5 km. I'm going to start on Monday. Getting up early is going to be difficult. My friend is going to run with me.*\n\n**Then change:** tell the student your 3 goals."),
     text(
       "Talk to your teacher.",
       "- What time do you go to bed and get up? Are you going to change anything? 😴\n- What's your screen time? How much is “too much” for you? 📱\n- Did you ever try a challenge (no sugar, 10,000 steps, a new word every day)? How did it go?\n- What are you going to do this weekend? Is it a plan or a dream? 😄",
     ),
+    suggested("**Sample answers:**\n- *I go to bed at 1 and get up at 7. I'm going to go to bed earlier.* 😴\n- *Five hours. More than three is too much.* 📱\n- *Yes — no sugar for a month. It was hard, but I did it!*\n- *I'm going to visit my grandma. It's a plan!*"),
     tip("*If you have time:* “Prediction time” 🔮 — look out of the window or at photos on your phone: *It's going to rain. That bus is going to be late. My cat is going to jump on the table!* Use *going to* for things you can see."),
   ]),
 
@@ -208,7 +216,7 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
       video("Watch the grammar video: the future with be going to.", "IpmmTWcjVbM"),
       choose(
         "Choose.",
-        "1. I'm going [*to visit/visit] my aunt.\n2. They [*aren't/isn't] going to come.\n3. [*Is/Are] he going to call you?\n4. We're going to [*have/having] a party!\n5. What [*is/are] she going to wear?\n6. Look! That glass is going to [*fall/falls]!",
+        "1. I'm going [*to visit/visit/visits] my aunt.\n2. They [*aren't/isn't/don't] going to come.\n3. [*Is/Are/Does] he going to call you?\n4. We're going to [*have/having/has] a party!\n5. What [*is/are/does] she going to wear?\n6. Look! That glass is going to [*fall/falls/fell]!",
       ),
       gaps(
         "Complete with going to and the verb.",

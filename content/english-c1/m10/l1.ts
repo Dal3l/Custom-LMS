@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -46,6 +47,7 @@ export default lesson("c1-10.1", "It was felt that…", () => [
       "Talk to your teacher.",
       "- Why do you think some fans felt betrayed when Dylan “went electric”?\n- Can you think of an artist, a brand or a politician who changed direction and faced anger from their fans?\n- Is a backlash a sign that a change is wrong — or that it matters?",
     ),
+    suggested("**Sample answers:**\n- *They felt folk music was pure and electric guitars meant selling out.*\n- *Taylor Swift moving from country to pop; brands changing their logos.*\n- *Often a sign that it matters — change makes people uncomfortable.*"),
     tip("Nobody agrees on exactly what happened. It's often said that the folk singer Pete Seeger wanted to cut the cables with an axe; he later said he was angry about the distorted sound, not the electric guitar. Some witnesses claim the booing was about the short set, not the style. Perfect material for today's grammar: *It has been claimed that… He is said to have…*"),
   ]),
 
@@ -128,7 +130,7 @@ export default lesson("c1-10.1", "It was felt that…", () => [
     table("advanced-passive"),
     choose(
       "Choose the correct option.",
-      "1. The minister is understood [*to have resigned/to resign] last night.\n2. It [*is believed/believes] that the talks will continue.\n3. [*Having been elected/Having elected] with a clear mandate, she acted quickly.\n4. Protesters [*were handed/handed] leaflets by the police.\n5. The protesters are reported [*to be marching/to march] towards the square right now.\n6. Nobody likes [*being ignored/to ignore] by those in power.\n7. Two journalists [*got arrested/got arrest] during the protest.\n8. The plan appears [*to have been dropped/to have dropped] quietly.",
+      "1. The minister is understood [*to have resigned/to resign/having resigned] last night.\n2. It [*is believed/believes/is believing] that the talks will continue.\n3. [*Having been elected/Having elected/Having been elect] with a clear mandate, she acted quickly.\n4. Protesters [*were handed/handed/were hand] leaflets by the police.\n5. The protesters are reported [*to be marching/to march/marching] towards the square right now.\n6. Nobody likes [*being ignored/to ignore/be ignored] by those in power.\n7. Two journalists [*got arrested/got arrest/got arresting] during the protest.\n8. The plan appears [*to have been dropped/to have dropped/having been dropped] quietly.",
     ),
     gaps(
       "Rewrite the news sentences more formally. Complete with two to five words.",
@@ -168,6 +170,7 @@ export default lesson("c1-10.1", "It was felt that…", () => [
       "After the video: talk about it.",
       "- How does the video connect to Dana's idea of a tipping point?\n- Have you ever been the “first follower” — or the person nobody followed at first?\n- Is it more important to be a leader or a first follower? Why?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The first follower turns a lone \"nut\" into a leader — after that, more people join and it reaches a tipping point.*\n- *Yes — I was the first to join a friend's running club.*\n- *The first follower — without one, a leader is just someone dancing alone.*"),
   ]),
 
   section("Listening: City Talk — the trees on Abay Street", [
@@ -195,6 +198,8 @@ export default lesson("c1-10.1", "It was felt that…", () => [
       "Complete the phrases from the program.",
       "1. Last spring, it was [announced] that Abay Street would be widened.\n2. By the morning, it had been [shared] thousands of times.\n3. It's been [claimed] that the decision was made without asking residents.\n4. A new design is being [prepared].\n5. You're going to be [given] a bus that's actually faster than your car.\n6. I've been [called] naive, selfish, a tool of the opposition.",
     ),
+    text("Talk about the listening.", "- How did Saltanat's campaign begin?\n- Was the consultation fair, according to Timur?\n- What would you campaign to protect in your city?"),
+    suggested("**Answers:** *She saw red paint on the trees, asked a worker, and posted a photo — it was shared thousands of times; for many it was about memory (a woman's grandfather planted the trees). The consultation was online, in winter, and few people knew — technically residents were asked, in practice they weren't.*\n\n**Sample opinion:** *An old park near my home.*"),
   ]),
 
   section("Let's talk: How minds change", [
@@ -202,6 +207,7 @@ export default lesson("c1-10.1", "It was felt that…", () => [
       "Discuss 🗣️",
       "1. Think of a change in your country or city that once seemed impossible and now seems normal. How did it happen?\n2. Which works better: a grassroots campaign or a decision from the top? Give examples.\n3. Is a backlash always a bad sign? Use Newport, Dana's column or Abay Street.\n4. Would you ever take part in civil disobedience? Where is your line?\n5. What change would you start a campaign for today — and who would be your first follower?\n\nUse: *It is often said that… · It was widely felt that… · X is thought to have… · Having been ignored for years, … · It could be argued that…*",
     ),
+    suggested("**Sample answers:**\n1. *No smoking in cafés — it seemed impossible, now it's normal. It started with a few places, then a law.*\n2. *Both — grassroots builds support, the top makes it official.*\n3. *Not always — the Abay Street protest stopped a bad plan.*\n4. *Yes — if it was about protecting a park.*"),
     tip("Push for reporting structures and hedging, not only “I think”. Note good uses of *It is said / is believed to have…*. If the topic is sensitive for the student, keep it local (a park, a school rule, a company decision) — the language is the same. In a group: each pair presents one campaign idea; the class votes."),
   ]),
 
@@ -223,7 +229,7 @@ export default lesson("c1-10.1", "It was felt that…", () => [
       video("Watch: BBC Learning English — Passive reporting structures (BBC English Class).", "dbpAP2Eeqs0"),
       choose(
         "Choose the correct option.",
-        "1. It [*is said/says] that the festival will move to a new city.\n2. The singer is thought [*to have written/to write] the song in one night.\n3. The talks are reported [*to be going/to go] well at the moment.\n4. [*Having been warned/Having warned] about the risks, they went ahead.\n5. I hate [*being kept/keeping] waiting.\n6. The mayor [*was sent/sent] hundreds of letters by residents.",
+        "1. It [*is said/says/is saying] that the festival will move to a new city.\n2. The singer is thought [*to have written/to write/having written] the song in one night.\n3. The talks are reported [*to be going/to go/going] well at the moment.\n4. [*Having been warned/Having warned/Having been warn] about the risks, they went ahead.\n5. I hate [*being kept/keeping/be kept] waiting.\n6. The mayor [*was sent/sent/was send] hundreds of letters by residents.",
       ),
       gaps(
         "Complete with one word.",

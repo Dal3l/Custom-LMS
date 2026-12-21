@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -38,6 +39,7 @@ export default lesson("c1-10.4", "Revision 9–10", () => [
       "Talk to your teacher.",
       "- Which lesson of modules 9–10 was most useful for your real life?\n- Which grammar is still tricky: ellipsis and substitution, register, the passive at C1 or causatives?\n- Have you changed how you speak or lead since these modules?",
     ),
+    suggested("**Sample answers:**\n- *The register lesson — I rewrite my emails now.*\n- *Ellipsis — I forget to use short answers.*\n- *Yes — I ask quieter colleagues for their opinion first.*"),
     tip("Every task gives points. Don't help during the tasks; check after each part and explain the exam tip. Score guide: 80%+ excellent; 65–80% good — review the weak topics in the next warm-ups; under 65% — go back to the grammar sections of modules 9–10."),
   ]),
 
@@ -98,12 +100,14 @@ export default lesson("c1-10.4", "Revision 9–10", () => [
       "Complete the phrases from the recording.",
       "1. She practiced what she [preached].\n2. I'll believe it when I [see] it.\n3. I'd [rather] write a different joke that works.\n4. She has us [send] her every email before it goes to a client.\n5. Maybe she just needs time. — I hope [so].\n6. …after I've had this email [checked], of course.",
     ),
+    text("Talk about the listening.", "- What surprised the woman about the leadership talk? What tool will she try?\n- What does the translator say can't be translated?\n- Which extract was the most difficult? Why?"),
+    suggested("**Answers:** *The speaker spent most of the hour asking the audience questions — leaders who talk all the time stop hearing others. Tool: \"Speak last in meetings.\" The translator: individual words for specific feelings or local foods — but not a whole book.*\n\n**Tip:** focus on opinions and attitudes, not just facts."),
   ]),
 
   section("Grammar check", [
     choose(
       "Choose the correct option.",
-      "1. Is it going to rain? — I'm afraid [*so/it].\n2. If you wish to leave early, you may [*do so/do it so].\n3. The leader is believed [*to have fled/to flee] the country last year.\n4. [*Having been chosen/Having chosen] as captain, she gave a short speech.\n5. We had the website [*redesigned/redesign] last month.\n6. I couldn't get him [*to listen/listen] to me.\n7. The manager had us [*stay/to stay] late.\n8. The protest is reported [*to be growing/to grow] as we speak.",
+      "1. Is it going to rain? — I'm afraid [*so/it/yes].\n2. If you wish to leave early, you may [*do so/do it so/do that so].\n3. The leader is believed [*to have fled/to flee/having fled] the country last year.\n4. [*Having been chosen/Having chosen/Having been choose] as captain, she gave a short speech.\n5. We had the website [*redesigned/redesign/redesigning] last month.\n6. I couldn't get him [*to listen/listen/listening] to me.\n7. The manager had us [*stay/to stay/staying] late.\n8. The protest is reported [*to be growing/to grow/growing] as we speak.",
     ),
     gaps(
       "Make the replies natural. Complete with one word.",
@@ -147,6 +151,7 @@ export default lesson("c1-10.4", "Revision 9–10", () => [
       "Discuss with your teacher 🗣️",
       "In the exam, you discuss a question with another candidate for **2 minutes**, using five prompts, then you have **1 minute** to reach a decision.\n\n**Question:** *What makes people trust a leader?*\n\n- 👂 listening to others\n- 🧭 making quick decisions\n- 🙇 admitting mistakes\n- 🎤 speaking confidently in public\n- 🤝 sharing responsibility\n\n**Decision (1 minute):** *Which is the most important — and why?*",
     ),
+    suggested("**Sample discussion:** *Listening to others is probably the foundation — people trust someone who hears them. — I'd go along with that up to a point, but admitting mistakes might matter even more; it shows honesty. — Quick decisions can backfire. — True. So shall we go for admitting mistakes as the most important?*\n\n**Useful:** *Building on that… I see where you're coming from, but… Shall we go for…?*"),
     tip("Model good Part 3 interaction: respond to the partner (*That's a good point, but…*, *Building on what you said…*), invite them in (*What do you think?*), and negotiate (*Shall we agree on…? I'd rather go for…*). Don't try to cover all five prompts — depth beats speed. Feedback on turn-taking and hedging."),
   ]),
 
@@ -164,8 +169,8 @@ export default lesson("c1-10.4", "Revision 9–10", () => [
       "lines",
     ),
     choose(
-      "Formal letter: choose the more appropriate phrase.",
-      "1. [*I am writing to express my concern about/I just wanted to tell you about] the new timetable.\n2. [*I would be grateful if you could/Can you please] look into this matter.\n3. The situation has become [*increasingly difficult/a total nightmare].\n4. [*I would therefore like to propose that/So my idea is that] buses run every ten minutes.\n5. [*I trust that/I'm sure] you will consider this suggestion.\n6. [*I look forward to your reply./Hope to hear from you soon!]",
+      "Formal letter: choose the most appropriate phrase.",
+      "1. [*I am writing to express my concern about/I just wanted to tell you about/Yo, about] the new timetable.\n2. [*I would be grateful if you could/Can you please/You must] look into this matter.\n3. The situation has become [*increasingly difficult/a total nightmare/super bad lol].\n4. [*I would therefore like to propose that/So my idea is that/Whatever, just make] buses run every ten minutes.\n5. [*I trust that/I'm sure/I order that] you will consider this suggestion.\n6. [*I look forward to your reply./Hope to hear from you soon!/Bye xx]",
     ),
     tip("Remind the student of register from 9.2: no contractions, no informal phrases (*Give me a shout*), polite firmness (*I would be grateful if…, I trust that…*). *Yours faithfully* if the name is unknown, *Yours sincerely* if you use a name. The passive helps sound objective: *It has been noticed that… The issue has been raised several times…*"),
   ]),
@@ -190,7 +195,7 @@ export default lesson("c1-10.4", "Revision 9–10", () => [
     [
       choose(
         "Choose.",
-        "1. Will the shop be open? — I [*expect so/expect it].\n2. The meeting [*has been postponed/postponed] until next week.\n3. The singer is thought [*to have written/to write] the song in 1965.\n4. I had my documents [*translated/translate] last week.\n5. She got the team [*to agree/agree] to the plan.\n6. [*Having been told/Having told] about the problem, they acted at once.",
+        "1. Will the shop be open? — I [*expect so/expect it/expect].\n2. The meeting [*has been postponed/postponed/has postponed] until next week.\n3. The singer is thought [*to have written/to write/having written] the song in 1965.\n4. I had my documents [*translated/translate/translating] last week.\n5. She got the team [*to agree/agree/agreeing] to the plan.\n6. [*Having been told/Having told/Having been tell] about the problem, they acted at once.",
       ),
       gaps(
         "Word formation. Complete with the right form of the word in brackets.",

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -30,10 +31,12 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
       "Game: Comparison ping-pong 🏓",
       "Your teacher says two things — you compare them fast! Then change roles.\n\n*summer / winter · cats / dogs · your city / Almaty · TikTok / YouTube · tea / coffee · mornings / evenings · your phone / your teacher's phone*\n\n*Summer is better than winter — it's warmer and longer!* ☀️\n\nNo comparison in 5 seconds = a point to the other player! 🏆",
     ),
+    suggested("**Sample answers:**\n- *Cats are quieter than dogs. Dogs are friendlier.* 🐱🐶\n- *Tea is healthier than coffee. Evenings are more relaxing than mornings.*\n\n**Your pairs to add:** *the sea / the mountains · trains / planes · books / films · Monday / Friday.*"),
     text(
       "Talk to your teacher.",
       "- What's the best holiday you ever had? Why was it the best? 🏖️\n- What are you doing after this lesson? And this evening? ⏰\n- What's one thing you are going to do differently next month?",
     ),
+    suggested("**Sample answers:**\n- *My best holiday was in Georgia — the food was amazing and the people were friendly.* 🏖️\n- *After this lesson I'm having lunch. This evening I'm meeting a friend.* ⏰\n- *I'm going to go to bed earlier.*"),
   ]),
 
   section("Vocabulary", [
@@ -59,15 +62,15 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
   section("Grammar", [
     choose(
       "Comparatives and superlatives: choose.",
-      "1. My new phone is [*lighter/more light] than my old one.\n2. This is [*the most expensive/the expensivest] shop in the mall.\n3. Today is [*worse/badder] than yesterday.\n4. Baikal is [*the deepest/the deeper] lake in the world.\n5. My brother isn't as tall [*as/than] me.\n6. Life in the country is [*quieter/more quiet] than in the city.\n7. It was [*the best/the better] day of my life!\n8. Is Astana [*colder/more cold] than Almaty?",
+      "1. My new phone is [*lighter/more light/lightest] than my old one.\n2. This is [*the most expensive/the expensivest/the more expensive] shop in the mall.\n3. Today is [*worse/badder/worst] than yesterday.\n4. Baikal is [*the deepest/the deeper/the most deep] lake in the world.\n5. My brother isn't as tall [*as/than/like] me.\n6. Life in the country is [*quieter/more quiet/quietest] than in the city.\n7. It was [*the best/the better/the goodest] day of my life!\n8. Is Astana [*colder/more cold/coldest] than Almaty?",
     ),
     gaps(
       "Write the right form.",
       "1. big → [bigger] → [the biggest]\n2. good → [better] → [the best]\n3. easy → [easier] → [the easiest]\n4. beautiful → [more beautiful] → [the most beautiful]",
     ),
     choose(
-      "going to or the Present Continuous? Choose.",
-      "1. I [*'m meeting/meet] Dana at 6 tonight.\n2. One day I'm [*going to/going] learn Chinese.\n3. What [*are you doing/do you do] on Saturday?\n4. Look at the sky! It's [*going to/going] snow.\n5. We [*'re flying/fly] to Antalya next Monday.\n6. She [*isn't going to/doesn't going to] buy a new phone.\n7. [*Are you coming/Do you come] to the party?\n8. They're going to [*save/saving] money for a car.",
+      "Choose the right form.",
+      "1. I [*'m meeting/meet/meets] Dana at 6 tonight.\n2. One day I'm [*going to/going/go to] learn Chinese.\n3. What [*are you doing/do you do/you are doing] on Saturday?\n4. Look at the sky! It's [*going to/going/go to] snow.\n5. We [*'re flying/fly/flies] to Antalya next Monday.\n6. She [*isn't going to/doesn't going to/not going to] buy a new phone.\n7. [*Are you coming/Do you come/Is you coming] to the party?\n8. They're going to [*save/saving/saved] money for a car.",
     ),
     drag(
       "Complete the message.",
@@ -112,6 +115,7 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
       ["At the end of the Coding Camp, you show your app to tech companies.", true],
     ]),
     text("Talk to your teacher.", "- Which course would you choose? Why? 🤔\n- Which is the most useful? The most fun? The best value for money?"),
+    suggested("**Sample answers:**\n- *Coding Camp — I want to make my own game.* 🤔\n- *Coding Camp is the most useful. Mountain Adventure is the most fun. Mountain Adventure is the best value — only $300!*"),
   ]),
 
   section("Listening", [
@@ -131,6 +135,8 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
       ["The nights in the mountains are cold.", true],
       ["You can use your phone every evening.", false],
     ]),
+    text("Talk about the listening.", "- When does the camp start and finish? How much is it?\n- What should you bring? What don't you need to bring?\n- Would you like a week without your phone? Why / why not? 📵"),
+    suggested("**Answers:** *From 15 to 22 July; $300 with food. Warm clothes and good walking boots; you don't need a tent.*\n\n**Sample opinion:** *Yes — in the mountains it would be relaxing.*"),
   ]),
 
   section("Writing", [
@@ -150,6 +156,7 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
       "Speaking: talk for 1 minute about each topic 🗣️",
       "1. Compare two places you know: your city and another city. *Which is bigger, more interesting, better for young people?*\n2. Your plans: *What are you doing this week? What are you going to do this summer?*\n3. The best… : the best film, trip or day of your life — and why.",
     ),
+    suggested("**Sample answers:**\n1. *Almaty is bigger and busier than my town. It's more interesting, but it's more expensive. I think it's better for young people — there are more jobs.*\n2. *This week I'm meeting my friends on Friday. This summer I'm going to work and save money.*\n3. *The best day of my life was my graduation. My family was there and we had a big party.*\n\n**Check:** comparatives, superlatives, *going to* vs the Present Continuous."),
     order("Make questions.", [
       "Which is better, a laptop or a tablet?",
       "What's the most beautiful place in your country?",
@@ -166,6 +173,7 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
       "Make a plan for your perfect (and real!) summer:\n\n1. **Goals:** 3 things you are going to do or learn this summer 🎯\n2. **Calendar:** your arrangements — trips, events, meetings, with dates 📅 (*On 10 June I'm flying to… On 20 July my cousin is getting married…*)\n3. **The best part:** what's going to be the best, the most exciting moment? Why? 🤩\n\nMake it a poster, a slide, a calendar or a video. Start now with your teacher — finish it at home!",
     ),
     text("Plan your project. Talk to your teacher.", "- What are you most excited about this summer? 🤩\n- What's going to be the most difficult part of your plan?\n- Poster, slide, calendar or video? 🎨📱"),
+    suggested("**Sample answers:**\n- *I'm most excited about our trip to the lake.* 🤩\n- *Saving money will be the most difficult part.*\n- *A calendar — it's easy to make.* 🎨📱"),
   ]),
 
   homework(
@@ -207,7 +215,7 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
       ),
       choose(
         "Choose.",
-        "1. My city isn't as [*big/bigger] as Almaty.\n2. What [*are you doing/do you do] tomorrow?\n3. It's the [*worst/baddest] film I know!\n4. We're [*going to/going] save money.\n5. Who is [*the funniest/the most funny] person in your class?\n6. They [*'re getting/get] married next month.",
+        "1. My city isn't as [*big/bigger/biggest] as Almaty.\n2. What [*are you doing/do you do/you are doing] tomorrow?\n3. It's the [*worst/baddest/worse] film I know!\n4. We're [*going to/going/go to] save money.\n5. Who is [*the funniest/the most funny/the funnier] person in your class?\n6. They [*'re getting/get/gets] married next month.",
       ),
     ],
     "Homework: Review",

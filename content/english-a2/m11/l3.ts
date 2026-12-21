@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -35,6 +36,7 @@ export default lesson("a2-11.3", "Amazing places", () => [
       "Talk to your teacher.",
       "- Which place would you like to visit first? Why? ✈️\n- What's the most amazing place you've ever seen with your own eyes?\n- Do you prefer nature or cities when you travel? 🏞️🏙️\n- Is there a place in your country that foreigners don't know about — but should? 🤫",
     ),
+    suggested("**Sample answers:**\n- *Iceland — I want to see the volcanoes.* ✈️\n- *The Charyn Canyon.*\n- *Nature — it's more relaxing.* 🏞️\n- *Yes — the Altyn-Emel park with the singing dune!* 🤫"),
     tip("Let the student guess the countries before checking. One is close to home — Charyn Canyon is about 200 km from Almaty. Ask: *Have you been there? Would you go?*"),
   ]),
 
@@ -119,11 +121,11 @@ export default lesson("a2-11.3", "Amazing places", () => [
     }),
     choose(
       "Choose.",
-      "1. [*The Amazon/Amazon] is in South America.\n2. I'd love to climb [*Mount Fuji/the Mount Fuji].\n3. [*The Alps/Alps] are in Europe.\n4. She lives in [*Almaty/the Almaty].\n5. We swam in [*the Caspian Sea/Caspian Sea].\n6. [*Lake Balkhash/The Lake Balkhash] is in Kazakhstan.\n7. Have you been to [*the UK/UK]?\n8. [*Asia/The Asia] is the biggest continent.",
+      "1. [*The Amazon/Amazon/An Amazon] is in South America.\n2. I'd love to climb [*Mount Fuji/the Mount Fuji/a Mount Fuji].\n3. [*The Alps/Alps/An Alps] are in Europe.\n4. She lives in [*Almaty/the Almaty/an Almaty].\n5. We swam in [*the Caspian Sea/Caspian Sea/a Caspian Sea].\n6. [*Lake Balkhash/The Lake Balkhash/A Lake Balkhash] is in Kazakhstan.\n7. Have you been to [*the UK/UK/a UK]?\n8. [*Asia/The Asia/An Asia] is the biggest continent.",
     ),
     choose(
-      "the or – (no article)? Choose.",
-      "1. [*The/–] Danube is a river in Europe. 🌊\n2. [*–/The] Paris is the capital of France. 🗼\n3. They crossed [*the/–] Atlantic by boat. ⛵\n4. [*–/The] Mount Elbrus is the highest mountain in Europe. 🏔️\n5. We went skiing in [*the/–] Alps. ⛷️\n6. [*–/The] Lake Kolsai is very beautiful. 🏞️",
+      "Choose the right article.",
+      "1. [*The/–/A] Danube is a river in Europe. 🌊\n2. [*–/The/A] Paris is the capital of France. 🗼\n3. They crossed [*the/–/an] Atlantic by boat. ⛵\n4. [*–/The/A] Mount Elbrus is the highest mountain in Europe. 🏔️\n5. We went skiing in [*the/–/an] Alps. ⛷️\n6. [*–/The/A] Lake Kolsai is very beautiful. 🏞️",
     ),
   ]),
 
@@ -145,12 +147,14 @@ export default lesson("a2-11.3", "Amazing places", () => [
       ["Ben says you don't need sunglasses.", false],
       ["Ben advises drinking a lot of water.", true],
     ]),
+    text("Talk about the listening.", "- When should you visit Charyn Canyon? Why?\n- What's special about Salar de Uyuni? What's Ben's advice?\n- Which place would you choose? Why?"),
+    suggested("**Answers:** *In spring or autumn — summer is too hot. In the rainy season it's like a mirror — the sky above and below. Drink a lot of water and bring sunglasses.*\n\n**Sample opinion:** *Salar de Uyuni — the photos would be amazing!*"),
   ]),
 
   section("Review: Module 11", [
     choose(
       "Choose.",
-      "1. Charyn is the canyon [*which/who] people call “the little brother”.\n2. Pamukkale is a place [*where/which] you walk barefoot.\n3. Ben is the traveler [*who/which] went to Bolivia.\n4. Is this camera [*yours/your]?\n5. [*Nobody/Anybody] lives on the salt flat.\n6. [*The Andes/Andes] are in South America.\n7. I didn't buy [*anything/something] in the shop.\n8. That bag isn't mine. It's [*hers/her].",
+      "1. Charyn is the canyon [*which/who/where] people call “the little brother”.\n2. Pamukkale is a place [*where/which/who] you walk barefoot.\n3. Ben is the traveler [*who/which/where] went to Bolivia.\n4. Is this camera [*yours/your/you]?\n5. [*Nobody/Anybody/Nowhere] lives on the salt flat.\n6. [*The Andes/Andes/An Andes] are in South America.\n7. I didn't buy [*anything/something/anywhere] in the shop.\n8. That bag isn't mine. It's [*hers/her/she].",
     ),
     gaps(
       "Complete.",
@@ -183,6 +187,7 @@ export default lesson("a2-11.3", "Amazing places", () => [
       "Talk to your teacher.",
       "- Describe a place which you love — your teacher guesses where it is. 🗺️\n- Should famous places limit the number of tourists? Why / why not? 🎟️\n- Would you visit a place only because it looks great on Instagram? 📸\n- What's one place in your country that every foreigner should see? Why?",
     ),
+    suggested("**Sample answers:**\n- *It's a place where there are mountains and a lake which is very blue.* → *Kolsai!* 🗺️\n- *Yes — too many tourists destroy nature.* 🎟️\n- *No — I want real experiences.* 📸\n- *Turkestan — it's very old and beautiful.*"),
     tip("*If you have time:* “Travel agent” role-play — the student sells a trip to Charyn Canyon (or another place) to you, a very difficult customer: *Is it safe? Is it expensive? Why not the Grand Canyon?* 😄"),
   ]),
 
@@ -204,7 +209,7 @@ export default lesson("a2-11.3", "Amazing places", () => [
       ),
       choose(
         "Choose.",
-        "1. [*The Volga/Volga] is the longest river in Europe.\n2. We visited [*Lake Kolsai/the Lake Kolsai].\n3. [*The Himalayas/Himalayas] are in Asia.\n4. My cousin lives in [*Astana/the Astana].\n5. Have you been to [*the Netherlands/Netherlands]?\n6. [*Mount Everest/The Mount Everest] is in Nepal and China.",
+        "1. [*The Volga/Volga/A Volga] is the longest river in Europe.\n2. We visited [*Lake Kolsai/the Lake Kolsai/a Lake Kolsai].\n3. [*The Himalayas/Himalayas/A Himalayas] are in Asia.\n4. My cousin lives in [*Astana/the Astana/an Astana].\n5. Have you been to [*the Netherlands/Netherlands/a Netherlands]?\n6. [*Mount Everest/The Mount Everest/A Mount Everest] is in Nepal and China.",
       ),
     ],
     "Homework: Vocabulary and grammar",

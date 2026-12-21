@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("c1-9.1", "I hope so — I'd rather not", () => [
       "Talk to your teacher.",
       "- Which fact surprised you most?\n- When you speak English, do you sometimes feel “too slow” to join a conversation? Why?\n- Do you think your English sounds natural, or more like a textbook? What makes the difference?",
     ),
+    suggested("**Sample answers:**\n- *That we wait only about 200 milliseconds before answering!*\n- *Yes — by the time I've built my sentence, the topic has changed.*\n- *More like a textbook — I don't use short replies like \"I'd love to\" or \"Hope not\".*"),
     tip("The 200-millisecond gap is why learners often feel they can't get into a conversation: by the time they've planned a full sentence, someone else has spoken. Ellipsis — short, natural answers — is one way to keep up."),
   ]),
 
@@ -123,7 +125,7 @@ export default lesson("c1-9.1", "I hope so — I'd rather not", () => [
     table("ellipsis"),
     choose(
       "Choose the most natural reply.",
-      "1. Will the shop be open on Sunday? — [*I don't think so./I don't think it.]\n2. Is the train late again? — [*I'm afraid so./I'm afraid it.]\n3. Would you like to join us? — [*I'd love to./I'd love.]\n4. Do you want the red cup or the green [*one/it]?\n5. She promised to call me, and she [*did/called me].\n6. Can you come to the meeting? — [*I'd rather not./I'd rather not to.]\n7. Will it snow tomorrow? — [*I hope not./I don't hope so.]\n8. If you wish to cancel, you may [*do so/do it so] online.",
+      "1. Will the shop be open on Sunday? — [*I don't think so./I don't think it./I don't think.]\n2. Is the train late again? — [*I'm afraid so./I'm afraid it./I'm afraid yes.]\n3. Would you like to join us? — [*I'd love to./I'd love./I'd love it to.]\n4. Do you want the red cup or the green [*one/it/ones]?\n5. She promised to call me, and she [*did/called me/done].\n6. Can you come to the meeting? — [*I'd rather not./I'd rather not to./I'd not rather.]\n7. Will it snow tomorrow? — [*I hope not./I don't hope so./I hope no.]\n8. If you wish to cancel, you may [*do so/do it so/do that so] online.",
     ),
     gaps(
       "Make the replies shorter and more natural. Complete with one or two words.",
@@ -166,6 +168,8 @@ export default lesson("c1-9.1", "I hope so — I'd rather not", () => [
       "Complete the short replies from the conversation.",
       "1. Your camera's pointing at the ceiling. — Better? — [Much].\n2. I thought we could book a restaurant. — I'd rather [not].\n3. Will they all fit? — They [did] last year.\n4. But I'm helping. — If you [must].\n5. Are you sure you can afford it? — I think [so].\n6. Should we tell everyone it's a surprise? — [Better] not.",
     ),
+    text("Talk about the listening.", "- What does Madina suggest? Why does Grandma say no?\n- What happened last year?\n- How do people celebrate birthdays in your family?"),
+    suggested("**Answers:** *A restaurant with a big table. Grandma likes cooking, restaurants are loud, and she'd rather have everyone at home. About twenty people came; half stood in the corridor and Uncle Marat couldn't eat — \"he's been eating since 1975\"!*\n\n**Sample opinion:** *At home — lots of food and relatives!*"),
   ]),
 
   section("Let's talk: Natural arguments", [
@@ -173,6 +177,7 @@ export default lesson("c1-9.1", "I hope so — I'd rather not", () => [
       "Argue — naturally 💬",
       "Your teacher plays a friend. Plan something together — and disagree! Use short, natural replies.\n\n**Situations:**\n- planning a weekend trip (mountains or the city?)\n- choosing a restaurant for a colleague's farewell\n- deciding what to give a friend for a birthday\n- organizing a family celebration\n\n**Try to use:** *I hope so / I'm afraid not / I'd rather not / I'd love to / If you must / Better not / Fair enough / Not really / The other one / I doubt it / Could do*\n\nAfter 3 minutes, swap roles. Then listen to your teacher's feedback: which full sentences could you have shortened?",
     ),
+    suggested("**Your lines (the friend):** *Mountains? Again? I'd rather go to the city. — The Georgian place? Not again. — A book? Bit boring.*\n\n**Sample student lines:** *Mountains, then? — I don't think so — it'll be freezing. — The city? I suppose so. — How about the new place on Abay? — I'd rather not. — A voucher? — Could do. — Better not — she's too picky!*\n\n**Check:** ellipsis and substitution: *I hope so / I'd rather not / I'd love to / one / do so*."),
     tip("Model natural speed and fragments. Gently interrupt long, perfect sentences and ask for a shorter version. Note substitutions (*one, so, do so*) and missing auxiliaries. In a group: pairs plan an event, then report the final plan to the class."),
   ]),
 
@@ -193,7 +198,7 @@ export default lesson("c1-9.1", "I hope so — I'd rather not", () => [
     [
       choose(
         "Choose the most natural reply.",
-        "1. Is the museum free? — [*I think so./I think it.]\n2. Will Leo be there? — [*I doubt it./I doubt so.]\n3. Have you finished? — [*Almost./I have almost finished my work.]\n4. Do you want to try? — [*I'd like to./I'd like.]\n5. Which bag is yours? — [*The black one./The black.]\n6. Did she apologize? — Yes, she [*did/apologized it].\n7. Can you help? — [*I'm afraid not./I'm afraid no.]\n8. Shall we tell him? — [*Better not./Better not to tell.]",
+        "1. Is the museum free? — [*I think so./I think it./I think yes.]\n2. Will Leo be there? — [*I doubt it./I doubt so./I doubt.]\n3. Have you finished? — [*Almost./I have almost finished my work./Almost I have.]\n4. Do you want to try? — [*I'd like to./I'd like./I'd like it to.]\n5. Which bag is yours? — [*The black one./The black./The black ones.]\n6. Did she apologize? — Yes, she [*did/apologized it/done].\n7. Can you help? — [*I'm afraid not./I'm afraid no./I'm afraid don't.]\n8. Shall we tell him? — [*Better not./Better not to tell./Not better.]",
       ),
       gaps(
         "Complete with one word.",

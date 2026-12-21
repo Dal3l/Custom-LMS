@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b2-10.2", "Having lived abroad…", () => [
       "Talk to your teacher.",
       "- Have you ever lived (or would you like to live) in another country? Where?\n- What would you miss most about home? 🏠\n- Do you know anyone who grew up between two cultures? What is it like for them?",
     ),
+    suggested("**Sample answers:**\n- *I'd like to live in Canada for a few years.*\n- *My family and the food — especially my mom's plov.* 🏠\n- *Yes — my cousin grew up in Germany and Kazakhstan. She says she feels at home in both, and in neither.*"),
     tip("The answers come from UN data (2020). Use the talk to introduce vocabulary: *settle in, fit in, homesick, adapt*."),
   ]),
 
@@ -116,7 +118,7 @@ export default lesson("b2-10.2", "Having lived abroad…", () => [
     table("participle-clauses"),
     choose(
       "Choose.",
-      "1. [*Having finished/Finishing] the exam, she went straight home.\n2. [*Feeling/Felt] homesick, he called his mother every day.\n3. [*Built/Building] in 1890, the house is the oldest on the street.\n4. Who's the woman [*standing/stood] next to the door?\n5. [*Having lived/Living] in Japan for ten years, he speaks perfect Japanese.\n6. The book, [*written/writing] in 1961, changed city planning forever.\n7. [*Not knowing/Not knew] the language, I used a translation app.\n8. Students [*wanting/wanted] to join the trip should register by Friday.",
+      "1. [*Having finished/Finishing/Have finished] the exam, she went straight home.\n2. [*Feeling/Felt/Feel] homesick, he called his mother every day.\n3. [*Built/Building/Build] in 1890, the house is the oldest on the street.\n4. Who's the woman [*standing/stood/stands] next to the door?\n5. [*Having lived/Living/Lived] in Japan for ten years, he speaks perfect Japanese.\n6. The book, [*written/writing/wrote] in 1961, changed city planning forever.\n7. [*Not knowing/Not knew/Not know] the language, I used a translation app.\n8. Students [*wanting/wanted/wants] to join the trip should register by Friday.",
     ),
     gaps(
       "Rewrite with a participle clause.",
@@ -154,6 +156,7 @@ export default lesson("b2-10.2", "Having lived abroad…", () => [
       "After the video: talk about it.",
       "- How does Pico Iyer describe himself?\n- What does he say home is, if not a place?\n- Do you agree? Where is home for you? 🏠",
     ),
+    suggested("**Help (answers depend on the video):**\n- *He calls himself a mix of cultures — born in England to Indian parents, living in Japan…*\n- *Home is where you feel you belong — the people and things you love, not a passport.*\n- *I agree — home for me is my family, wherever they are.* 🏠"),
     tip("Iyer is the writer from the reading. Ask the student to summarize his ideas with participle clauses: *Born in England, Iyer… Having lived in Japan for years, he…*"),
   ]),
 
@@ -182,6 +185,8 @@ export default lesson("b2-10.2", "Having lived abroad…", () => [
       "Complete the sentences from the podcast.",
       "1. [Having] grown up surrounded by family, I suddenly didn't know anyone.\n2. [Feeling] welcome for the first time, I decided to stay.\n3. [Arriving] at a Kazakh home, you think there will be one meal.\n4. [Coming] from a culture where everyone hugs, I tried to hug my professor.\n5. [Invited] to a classmate's birthday, I brought a huge pot of feijoada.\n6. [Living] between two places, you're never completely at home.",
     ),
+    text("Talk about the listening.", "- What was hardest for Laura at first? What changed everything?\n- What surprised Kenji in Kazakhstan? What does he still find difficult?\n- What would be hardest for you living abroad?"),
+    suggested("**Answers:** *Homesickness — a dark, cold first winter alone. Her elderly neighbor brought hot baursaks and they drank tea together. Kenji: people's directness (first rude, now refreshing); dinner invitations — three meals, then tea, then more food!*\n\n**Sample opinion:** *Being far from my family.*"),
   ]),
 
   section("Let's talk: Two countries", [
@@ -189,6 +194,7 @@ export default lesson("b2-10.2", "Having lived abroad…", () => [
       "🌍 Compare two countries",
       "Compare life in your country with life in another country you know (from travel, friends, films…). Talk about:\n\n- 👋 greetings and personal space\n- 🍽️ food and hospitality\n- 🗣️ how direct people are\n- ⏰ time and punctuality\n\nThen give advice to a newcomer to your country, using participle clauses: *Arriving in Almaty, you should… Having learned a few words of Kazakh, you'll… Invited to someone's home, never…*",
     ),
+    suggested("**Sample comparison (Kazakhstan / Germany):** *In Kazakhstan, people greet each other warmly and stand quite close, whereas Germans keep more personal space. Hospitality here is huge — guests get the best food. People in Germany are more direct, and being on time is very important.*\n\n**Sample advice:** *Arriving in Almaty, don't be surprised if you're invited home. Having been invited, bring a small gift. Not knowing the language, learn \"Rakhmet\" first!*"),
     tip("Encourage cultural observations without stereotypes (*many people*, *in my experience*). Check participle clauses for dangling mistakes."),
   ]),
 
@@ -210,7 +216,7 @@ export default lesson("b2-10.2", "Having lived abroad…", () => [
       video("Watch: BBC Learning English — Participle clauses.", "RuTSOQ9kIdY"),
       choose(
         "Choose.",
-        "1. [*Having missed/Missing] the last bus, we took a taxi.\n2. [*Not wanting/Not wanted] to be late, she left early.\n3. [*Painted/Painting] in 1503, the Mona Lisa is very famous.\n4. The people [*living/lived] next door are from Italy.\n5. [*Having spent/Spent] a year in Spain, he came back fluent.\n6. Anyone [*wanting/wants] a ticket should call this number.",
+        "1. [*Having missed/Missing/Have missed] the last bus, we took a taxi.\n2. [*Not wanting/Not wanted/Not want] to be late, she left early.\n3. [*Painted/Painting/Paint] in 1503, the Mona Lisa is very famous.\n4. The people [*living/lived/live] next door are from Italy.\n5. [*Having spent/Spent/Have spent] a year in Spain, he came back fluent.\n6. Anyone [*wanting/wants/wanted] a ticket should call this number.",
       ),
       gaps(
         "Rewrite with a participle clause.",

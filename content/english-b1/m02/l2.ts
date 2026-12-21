@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b1-2.2", "Breaking news", () => [
       "Talk to your teacher.",
       "- How do you usually get the news — TV, apps, Telegram, friends? Do you trust it? 📱\n- What's a news story you remember from this year? Why did it stay in your head?\n- Good news or bad news: which do people share more online? Why do you think so?",
     ),
+    suggested("**Sample answers:**\n- *Mostly Telegram channels. I don't always trust them.* 📱\n- *The story about the rescue in the mountains — it was so emotional.*\n- *Bad news — it makes people angry or scared, so they share it.*"),
     tip("Ask for details about the story the student remembers: *What exactly happened? What had happened before?* Note the tenses they use — you'll come back to them."),
   ]),
 
@@ -101,6 +103,8 @@ export default lesson("b1-2.2", "Breaking news", () => [
       ["Someone called the family about Rex after they put up posters.", false],
       ["The family knows exactly where Rex had been.", false],
     ]),
+    text("Talk about the listening.", "- What happened to Ruslan? How was he found?\n- How did social media help Dina?\n- Which story did you like most? Why do people love happy-ending news?"),
+    suggested("**Answers:** *He fell and hurt his leg in the mountains; his phone had died. A helicopter spotted him near a river on Sunday afternoon. Hundreds of people shared her post and a witness called the police — the thief was arrested and the coffee machine is back.*\n\n**Sample opinion:** *Rex the dog! Happy news makes us feel hopeful.*"),
   ]),
 
   section("Grammar: Telling a story", [
@@ -112,7 +116,7 @@ export default lesson("b1-2.2", "Breaking news", () => [
     table("narrative-tenses"),
     choose(
       "Choose the right tense.",
-      "1. It [*was snowing/had snowed] heavily when we left the house. ❄️\n2. While I [*was cooking/cooked], the lights suddenly went out.\n3. When I got to the party, Leo [*had already gone/was already going] home.\n4. She [*opened/was opening] the letter and started to cry.\n5. We [*were walking/had walked] along the beach when we saw a dolphin. 🐬\n6. He was tired because he [*had been/was being] awake all night.\n7. As soon as the alarm [*rang/had been ringing], everyone ran outside.\n8. The road was closed because there [*had been/was being] an accident.",
+      "1. It [*was snowing/had snowed/snowing] heavily when we left the house. ❄️\n2. While I [*was cooking/cooked/cooking], the lights suddenly went out.\n3. When I got to the party, Leo [*had already gone/was already going/had already go] home.\n4. She [*opened/was opening/opening] the letter and started to cry.\n5. We [*were walking/had walked/walking] along the beach when we saw a dolphin. 🐬\n6. He was tired because he [*had been/was being/has] awake all night.\n7. As soon as the alarm [*rang/had been ringing/ringing], everyone ran outside.\n8. The road was closed because there [*had been/was being/been] an accident.",
     ),
     sort("Background, main event or earlier? Sort the sentences from the news. 🎬", {
       "🌄 background (Past Continuous)": ["Dina was opening her café.", "The family was having dinner.", "Volunteers were searching all night."],
@@ -129,7 +133,7 @@ export default lesson("b1-2.2", "Breaking news", () => [
     table("time-linkers"),
     choose(
       "Choose the right linker.",
-      "1. [*As soon as/While] I heard the news, I called my mom.\n2. [*By the time/As soon as] we got to the cinema, the film had started.\n3. [*While/By the time] we were waiting for the bus, it started to rain.\n4. We looked for the hotel for hours and [*eventually/meanwhile] found it.\n5. I was in the kitchen. [*Meanwhile/Eventually], my brother was eating my cake in the living room! 🍰\n6. There were lots of problems, but [*in the end/as soon as] the trip was great.\n7. [*As soon as/Meanwhile] the plane landed, everyone turned on their phones.\n8. [*By the time/While] the firefighters arrived, the neighbors had put out the fire.",
+      "1. [*As soon as/While/During] I heard the news, I called my mom.\n2. [*By the time/As soon as/During] we got to the cinema, the film had started.\n3. [*While/By the time/During] we were waiting for the bus, it started to rain.\n4. We looked for the hotel for hours and [*eventually/meanwhile/during] found it.\n5. I was in the kitchen. [*Meanwhile/Eventually/Until], my brother was eating my cake in the living room! 🍰\n6. There were lots of problems, but [*in the end/as soon as/during] the trip was great.\n7. [*As soon as/Meanwhile/During] the plane landed, everyone turned on their phones.\n8. [*By the time/While/During] the firefighters arrived, the neighbors had put out the fire.",
     ),
     drag(
       "Complete the news story.",
@@ -152,10 +156,12 @@ export default lesson("b1-2.2", "Breaking news", () => [
       "Game: The news reporter 🎙️",
       "Your teacher gives you a headline. You have 1 minute to prepare, then tell the story like a reporter (1 minute). Use all three past tenses and two linkers!\n\n- 📰 *“Grandmother, 82, finishes marathon”*\n- 📰 *“Lost phone found in fish's stomach”*\n- 📰 *“Wedding guests rescue swimmer”*\n- 📰 *“Parrot calls the police”* 🦜\n\nYour teacher asks questions: *What had happened before? What was she doing when…?*",
     ),
+    suggested("**Sample report:** *Yesterday morning an 82-year-old grandmother finished the city marathon. She had been training for two years. While she was running the last kilometer, the crowd started cheering. As soon as she crossed the line, she said: \"Age is just a number!\"* 🎙️\n\n**Check:** the Past Simple, the Past Continuous, the Past Perfect and linkers (*as soon as, while, eventually*)."),
     text(
       "Talk to your teacher.",
       "- Tell a story you've heard recently — from the news, a friend or social media. Was it true? How do you know? 🤔\n- Do you think news today is too negative? Would you read a “good news only” app?\n- Have you ever been a witness to something unusual? What happened?",
     ),
+    suggested("**Sample answers:**\n- *I read that a dog had found its owner after five years. I checked other sites, and it was true.* 🤔\n- *Yes, too negative. I'd definitely read a good-news app.*\n- *Yes — I saw a man rescue a cat from a tree.*"),
     tip("In the reporter game, change roles too — you tell a story and make 3 tense mistakes on purpose; the student catches them. *If you have time:* the student invents their own crazy headline for you."),
   ]),
 
@@ -177,7 +183,7 @@ export default lesson("b1-2.2", "Breaking news", () => [
       video("Watch: narrative tenses — 6 Minute Grammar.", "3mi5OI23A6w"),
       choose(
         "Choose.",
-        "1. When I woke up, the sun [*was shining/had shined] and the birds were singing.\n2. I [*was having/had had] a shower when someone knocked on the door.\n3. She couldn't get in because she [*had forgotten/was forgetting] her key.\n4. They [*met/were meeting] in 2015 and got married a year later.\n5. By the time I found my phone, the call [*had ended/was ending].\n6. While we [*were driving/drove] to the airport, we realized we had no passports!\n7. He [*had never seen/was never seeing] the sea before that trip.\n8. As soon as the teacher [*left/had been leaving], the students started talking.",
+        "1. When I woke up, the sun [*was shining/had shined/shining] and the birds were singing.\n2. I [*was having/had had/having] a shower when someone knocked on the door.\n3. She couldn't get in because she [*had forgotten/was forgetting/had forget] her key.\n4. They [*met/were meeting/meeting] in 2015 and got married a year later.\n5. By the time I found my phone, the call [*had ended/was ending/ending].\n6. While we [*were driving/drove/driving] to the airport, we realized we had no passports!\n7. He [*had never seen/was never seeing/had never saw] the sea before that trip.\n8. As soon as the teacher [*left/had been leaving/leaving], the students started talking.",
       ),
     ],
     "Homework: Grammar",

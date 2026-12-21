@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -45,6 +46,7 @@ export default lesson("a2-8.school", "School subjects", () => [
     ]),
     tip("Play it like a TV quiz: read each question aloud, the student answers before you show the options. Count the points: 8–10 = top student 🏆. Ask: *Which question was the easiest? Which subject was it?*"),
     text("Talk to your teacher.", "- What was your favorite subject at school? Why? 📚\n- Which subject was the most difficult for you? 😩"),
+    suggested("**Sample answers:**\n- *History — the teacher told great stories.* 📚\n- *Maths — I never understood it!* 😩"),
   ]),
 
   section("Vocabulary: School subjects", [
@@ -90,15 +92,15 @@ export default lesson("a2-8.school", "School subjects", () => [
     table("good-at"),
     choose(
       "Choose.",
-      "1. I'm really good [*at/in] maths.\n2. My brother is interested [*in/at] robots. 🤖\n3. Are you afraid [*of/from] exams?\n4. She's bad at [*drawing/draw]. 🎨\n5. I'm bored [*with/at] this book.\n6. We're interested in [*learning/learn] Japanese.\n7. Daniyar was good at [*playing/to play] chess at school. ♟️\n8. What are you good [*at/on]?",
+      "1. I'm really good [*at/in/on] maths.\n2. My brother is interested [*in/at/on] robots. 🤖\n3. Are you afraid [*of/from/at] exams?\n4. She's bad at [*drawing/draw/drew]. 🎨\n5. I'm bored [*with/at/on] this book.\n6. We're interested in [*learning/learn/learned] Japanese.\n7. Daniyar was good at [*playing/to play/played] chess at school. ♟️\n8. What are you good [*at/on/in]?",
     ),
     gaps(
       "Complete with the right preposition and the -ing form.",
       "1. I'm good [at cooking] (cook). 🍳\n2. Aigerim is interested [in becoming] (become) a doctor. 🩺\n3. My dad is bad [at remembering] (remember) names. 😅\n4. Are you afraid [of speaking] (speak) in English?\n5. He's bored [with doing] (do) the same thing every day.\n6. They're good [at solving] (solve) problems.",
     ),
     choose(
-      "Remember 8.1? have to or don't have to?",
-      "1. At my school, we [*have to/don't have to] wear a uniform — a white shirt and a dark skirt or trousers. 👔\n2. On Saturday, students [*don't have to/have to] go to school. 🎉\n3. You [*have to/don't have to] pass this exam to go to university.\n4. In the library you [*have to/don't have to] be quiet. 🤫\n5. It's an online course, so you [*don't have to/have to] go anywhere. 💻\n6. Students [*have to/don't have to] switch off their phones in exams. 📵",
+      "Remember 8.1? Choose the right form.",
+      "1. At my school, we [*have to/don't have to/has to] wear a uniform — a white shirt and a dark skirt or trousers. 👔\n2. On Saturday, students [*don't have to/have to/doesn't have to] go to school. 🎉\n3. You [*have to/don't have to/has to] pass this exam to go to university.\n4. In the library you [*have to/don't have to/has to] be quiet. 🤫\n5. It's an online course, so you [*don't have to/have to/doesn't have to] go anywhere. 💻\n6. Students [*have to/don't have to/has to] switch off their phones in exams. 📵",
     ),
   ]),
 
@@ -151,6 +153,8 @@ export default lesson("a2-8.school", "School subjects", () => [
       ["Arman passed all his exams.", true],
       ["Mia read history books for fun.", true],
     ]),
+    text("Talk about the listening.", "- What was Arman good and bad at? Why didn't he like chemistry?\n- What did Mia have to wear?\n- What was your school like? Did you have a uniform?"),
+    suggested("**Answers:** *Good at PE, bad at chemistry — he was afraid of the experiments (he made a lot of smoke). A dark blue jacket.*\n\n**Sample opinion:** *Yes, a uniform — white shirt and black trousers.*"),
   ]),
 
   section("Let's talk: The perfect school", [
@@ -158,10 +162,12 @@ export default lesson("a2-8.school", "School subjects", () => [
       "Design the perfect timetable! 🗓️",
       "You are the head teacher. Make a timetable for one day: 5 lessons.\n\n- Which subjects are important? Which are not?\n- Do you want any new subjects? (cooking? money? social media? 😄)\n- Do students have to wear a uniform? Do they have to do homework?\n\nPresent it to your teacher: *First, students have… They don't have to… because…*",
     ),
+    suggested("**Sample timetable:** *First, students have English. Then they have maths. After that, they have cooking — it's useful for life! Then PE, and last, money skills.* 🗓️\n\n**Sample rules:** *Students don't have to wear a uniform. They have to do homework, but only 30 minutes a day.*\n\n**Your questions:** *Why is cooking important? Do they have to do exams?*"),
     text(
       "Talk to your teacher.",
       "- What are you good at? What are you bad at? 🤔\n- What are you interested in now — that you weren't interested in at school?\n- Were you afraid of any teacher or subject? 😨\n- Which subject is the most useful in real life? Why?",
     ),
+    suggested("**Sample answers:**\n- *I'm good at languages. I'm bad at physics.* 🤔\n- *I'm interested in history now — at school I wasn't.*\n- *Yes — I was afraid of my chemistry teacher!* 😨\n- *Maths — you need it for money.*"),
     tip("*If you have time:* make your own 5-question quiz from different subjects for the student — or the student makes one for you! Use the warm-up quiz as an example."),
   ]),
 
@@ -189,7 +195,7 @@ export default lesson("a2-8.school", "School subjects", () => [
     [
       choose(
         "Choose.",
-        "1. I'm not very good [*at/in] sports.\n2. Are you interested [*in/on] science?\n3. My sister is afraid [*of/at] dogs. 🐕\n4. He's good at [*making/make] videos. 🎥\n5. We're bored [*with/of at] this game.\n6. I'm interested in [*visiting/visit] Japan. 🇯🇵",
+        "1. I'm not very good [*at/in/on] sports.\n2. Are you interested [*in/on/at] science?\n3. My sister is afraid [*of/at/from] dogs. 🐕\n4. He's good at [*making/make/made] videos. 🎥\n5. We're bored [*with/of at/on] this game.\n6. I'm interested in [*visiting/visit/visited] Japan. 🇯🇵",
       ),
       order("Make sentences.", [
         "I am good at playing chess.",

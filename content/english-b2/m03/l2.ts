@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b2-3.2", "Worth trying", () => [
       "Talk to your teacher.",
       "- Which myth did you believe? Where did you hear it?\n- What's your best trick for remembering things — names, words, passwords?\n- Is there something you keep forgetting, however hard you try? 😅",
     ),
+    suggested("**Sample answers:**\n- *That we use only 10% of our brain — from a film.*\n- *I make a story with the words. / I connect names with something.*\n- *Where I put my keys!* 😅"),
     tip("Don't explain the myths — the reading does. Ask *Why do you think so?* for each answer to warm up discussion language."),
   ]),
 
@@ -115,6 +117,7 @@ export default lesson("b2-3.2", "Worth trying", () => [
       "After the video: talk about it.",
       "- Explain in your own words how a memory is formed.\n- Why do we forget things? What helps us keep them?\n- Which study tips from the reading does the video support?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Neurons connect; when we repeat something, the connections get stronger.*\n- *We forget when we don't use information. Sleep and repetition help.*\n- *Spaced repetition and testing yourself.*"),
     tip("Ask the student to retell the video in 4–5 sentences, using *It's worth…, There's no point…, It helps to…*."),
   ]),
 
@@ -127,7 +130,7 @@ export default lesson("b2-3.2", "Worth trying", () => [
     table("worth-no-point"),
     choose(
       "Choose.",
-      "1. It's worth [*visiting/to visit] the museum — it's amazing.\n2. There's no point [*arguing/to argue] with him. He never listens.\n3. I can't help [*laughing/to laugh] when I see that video. 😂\n4. I had trouble [*remembering/to remember] her name.\n5. She's really good at [*solving/solve] puzzles.\n6. It's no use [*crying/to cry] about it now.\n7. I'm tired of [*being/be] told what to do.\n8. We spent the whole evening [*playing/to play] board games. 🎲",
+      "1. It's worth [*visiting/to visit/visit] the museum — it's amazing.\n2. There's no point [*arguing/to argue/argue] with him. He never listens.\n3. I can't help [*laughing/to laugh/laugh] when I see that video. 😂\n4. I had trouble [*remembering/to remember/remember] her name.\n5. She's really good at [*solving/solve/solved] puzzles.\n6. It's no use [*crying/to cry/cry] about it now.\n7. I'm tired of [*being/be/been] told what to do.\n8. We spent the whole evening [*playing/to play/play] board games. 🎲",
     ),
     gaps(
       "Complete with the -ing form of the verb in brackets.",
@@ -139,7 +142,7 @@ export default lesson("b2-3.2", "Worth trying", () => [
     table("object-infinitive"),
     choose(
       "Choose.",
-      "1. My teacher encouraged me [*to read/reading] in English every day.\n2. The doctor advised him [*to sleep/sleep] more.\n3. My parents made me [*practice/to practice] the piano for an hour a day. 🎹\n4. Can you remind me [*to call/calling] my grandma?\n5. They didn't let us [*use/to use] our phones in the exam.\n6. She persuaded her brother [*to try/trying] the memory app.\n7. The guide warned us [*not to touch/to not touch] the plants.\n8. I finally got my dad [*to download/download] the app.",
+      "1. My teacher encouraged me [*to read/reading/read] in English every day.\n2. The doctor advised him [*to sleep/sleep/sleeping] more.\n3. My parents made me [*practice/to practice/practicing] the piano for an hour a day. 🎹\n4. Can you remind me [*to call/calling/call] my grandma?\n5. They didn't let us [*use/to use/using] our phones in the exam.\n6. She persuaded her brother [*to try/trying/try] the memory app.\n7. The guide warned us [*not to touch/to not touch/not touching] the plants.\n8. I finally got my dad [*to download/download/downloading] the app.",
     ),
     drag(
       "Complete Daniyar's post about his study habits.",
@@ -181,6 +184,8 @@ export default lesson("b2-3.2", "Worth trying", () => [
       "Complete what they said. Listen again if you need.",
       "1. Saule: Her name was on the [tip] of my tongue.\n2. Saule: Is it [worth] doing those brain-training games?\n3. Daniyar: Is there any [point] doing that?\n4. Gulnara: I'd [encourage] you to do the opposite.\n5. Daniyar: I'll try to [persuade] my friends to sleep too.\n6. Kenji: I'm proud of [being] good at multitasking.",
     ),
+    text("Talk about the listening.", "- Should Saule be worried about forgetting names? What does the doctor advise?\n- Are brain-training games worth it?\n- Which advice will you use?"),
+    suggested("**Answers:** *No — it's very common at every age; names are random. Stay active and social, walk, learn new things, say new names out loud. The games mostly make you better at the games themselves.*\n\n**Sample opinion:** *Saying names out loud — I always forget them.*"),
   ]),
 
   section("Let's talk: The best advice for learning", [
@@ -188,6 +193,7 @@ export default lesson("b2-3.2", "Worth trying", () => [
       "Give advice 🎓",
       "A friend is starting to learn a new language (or an instrument, or a sport). Give them advice for 2 minutes, then listen to your teacher's advice.\n\nUse:\n- *It's worth… / It's no use… / There's no point…*\n- *I'd encourage you to… / I'd advise you not to…*\n- *My teacher made me… / My parents never let me…*\n\nThen discuss:\n- Which piece of advice from today will you actually try?\n- What's the best advice a teacher ever gave you?",
     ),
+    suggested("**Sample advice:** *It's worth practicing every day, even for ten minutes. It's no use trying to learn everything at once. There's no point memorizing lists without using the words. I'd encourage you to find a speaking partner. My teacher made me record myself — it was painful but useful!*\n\n**Your advice for the student:** *I'd advise you not to compare yourself with others…*"),
     tip("In a group: students give advice in pairs and then share the most useful tip. Correct *It's worth to try* → *It's worth trying*, *advised me read* → *advised me to read*."),
   ]),
 
@@ -208,7 +214,7 @@ export default lesson("b2-3.2", "Worth trying", () => [
     [
       choose(
         "Choose.",
-        "1. It's worth [*checking/to check] the weather before you go.\n2. There's no point [*worrying/worry] about it.\n3. My teacher advised me [*to read/reading] more.\n4. They let us [*leave/to leave] early.\n5. I'm looking forward to [*seeing/see] you.\n6. Can you remind me [*to buy/buying] milk?\n7. I had difficulty [*finding/to find] the café.\n8. She warned me [*not to be/to not be] late.",
+        "1. It's worth [*checking/to check/check] the weather before you go.\n2. There's no point [*worrying/worry/to worry] about it.\n3. My teacher advised me [*to read/reading/read] more.\n4. They let us [*leave/to leave/leaving] early.\n5. I'm looking forward to [*seeing/see/saw] you.\n6. Can you remind me [*to buy/buying/buy] milk?\n7. I had difficulty [*finding/to find/find] the café.\n8. She warned me [*not to be/to not be/not being] late.",
       ),
       gaps(
         "Rewrite the sentences.",

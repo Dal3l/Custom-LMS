@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -30,6 +31,7 @@ export default lesson("a2-3.4", "Practical: Shopping for clothes", () => [
       "Quiz: What's your shopping style? 🛍️",
       "Answer and explain — there are no wrong answers!\n\n1. You need new jeans. Do you go to a shop or buy them online? 💻🏬\n2. In a shop, do you know what you want, or do you look at everything for hours? ⏳\n3. A T-shirt is 70% off. Do you buy it, or do you think: “Do I really need it?” 🤔\n4. Your friend asks: “Does it look good?” It doesn't. What do you say? 😅\n\nMostly the first answers? You're a fast shopper ⚡. Mostly the second? You're a slow, careful shopper 🐢.",
     ),
+    suggested("**Sample answers:**\n1. *Online — it's cheaper.* 💻\n2. *I look at everything for hours!* ⏳\n3. *I buy it — it's a bargain!* 🤔\n4. *I tell the truth, but nicely.*\n\n**Your turn:** answer too — compare your styles."),
     tip("Answer the questions too and compare: *I'm a slow shopper — I look at everything for hours!* Ask about the student's best bargain or worst buy."),
   ]),
 
@@ -77,7 +79,7 @@ export default lesson("a2-3.4", "Practical: Shopping for clothes", () => [
     }),
     choose(
       "Choose.",
-      "1. That jacket [*looks/looks like] great on you!\n2. You look [*like/as] a rock star in that jacket! 🎸\n3. These shoes feel very [*comfortable/comfortably].\n4. 70% off? That sounds [*amazing/amazingly]!\n5. The jeans are the right size. They [*fit/suit] perfectly.\n6. Red really [*suits/fits] you — it's your color!\n7. It's too [*tight/loose]. I need a bigger size.\n8. This perfume [*smells/sounds] nice.",
+      "1. That jacket [*looks/looks like/look] great on you!\n2. You look [*like/as/than] a rock star in that jacket! 🎸\n3. These shoes feel very [*comfortable/comfortably/comfort].\n4. 70% off? That sounds [*amazing/amazingly/amaze]!\n5. The jeans are the right size. They [*fit/suit/fits] perfectly.\n6. Red really [*suits/fits/suit] you — it's your color!\n7. It's too [*tight/loose/big]. I need a bigger size.\n8. This perfume [*smells/sounds/tastes] nice.",
     ),
     gaps(
       "Complete the phrases.",
@@ -135,11 +137,14 @@ export default lesson("a2-3.4", "Practical: Shopping for clothes", () => [
       "Listen again. Complete the phrases.",
       "1. I'd like to [return] these shoes, please.\n2. They don't feel [comfortable].\n3. Have you got the [receipt]?\n4. Would you like a [refund]?\n5. Have you got them [in] a 39?\n6. Do you want to [try] them on?",
     ),
+    text("Talk about the listening.", "- What was the problem with Dana's shoes?\n- Did she get a refund or exchange them? Why?\n- Do you often return things? Is it easy in your country?"),
+    suggested("**Answers:** *They were too tight — her feet hurt. She exchanged them for a bigger size (39) — they felt much better.*\n\n**Sample opinion:** *Not often. It's easy in big shops, but you need the receipt.*"),
   ]),
 
   section("Video: Shopping for clothes", [
     video("Watch an easy shopping conversation. What does the customer buy? What size?", "kdQYKdbAiFs"),
     text("Talk to your teacher.", "- What phrases from today's lesson do you hear? 👂\n- Is the shop assistant helpful? Why?"),
+    suggested("**Help (check with the video):**\n- *\"Can I try it on?\", \"Have you got it in a bigger size?\", \"It fits.\", \"It suits you.\"* 👂\n- *Yes — she helps find the right size.*"),
   ]),
 
   section("Let's talk: Shop role-play", [
@@ -147,7 +152,9 @@ export default lesson("a2-3.4", "Practical: Shopping for clothes", () => [
       "Role-play: the clothes shop 🎭",
       "**1. Buying.** The customer wants a hoodie, jeans or sneakers. Ask about the size, the color and the price; try it on; it's too tight / too loose; ask for another size; buy it.\n\n**2. Returning.** The customer comes back the next day: *I'd like to return this… It doesn't fit / I don't like the color…* The assistant asks for the receipt and offers a refund or an exchange.\n\nThen change roles! Use *It looks / feels… Can I…? Have you got…?* 🛍️",
     ),
+    suggested("**Your lines (the shop assistant):** *Hi! Can I help you? — What size are you? — The fitting rooms are over there. — How is it? — Here's a bigger size. — That's 15,000 tenge. — Have you got the receipt? — Would you like your money back or a different size?*\n\n**Sample student lines (the customer):** *Hi, I'm looking for a hoodie. Have you got it in black? Can I try it on? It's too tight — have you got a bigger size? It fits perfectly. I'll take it. — I'd like to return this hoodie. It doesn't fit. Here's the receipt.*"),
     text("Talk to your teacher.", "- Do you like shopping for clothes? Why / why not? 🛍️\n- What was your best bargain? 🤑\n- Do you return things to shops? What was the last thing?\n- Online or in a shop: where do you buy clothes? Why? 💻🏬"),
+    suggested("**Sample answers:**\n- *Yes, I love it! / No, it's boring.* 🛍️\n- *Sneakers for 70% off!* 🤑\n- *Yes — jeans. They were too big.*\n- *Online — it's easier. / In a shop — I can try things on.*"),
     tip("*If you have time:* “Fashion police” 🚓 — show 3 outfits (photos from a shop website); the student says what looks good, what doesn't and what suits the teacher! *That jacket would look great on you!*"),
   ]),
 
@@ -169,7 +176,7 @@ export default lesson("a2-3.4", "Practical: Shopping for clothes", () => [
       ),
       choose(
         "Choose.",
-        "1. These jeans [*fit/suit] well — the size is right.\n2. Green [*suits/fits] you!\n3. The cake tastes [*delicious/deliciously].\n4. You look [*like/as] your mom in that photo!\n5. Have you got it [*in/on] blue?\n6. I'd like to [*exchange/change for] it for a bigger size.",
+        "1. These jeans [*fit/suit/fits] well — the size is right.\n2. Green [*suits/fits/suit] you!\n3. The cake tastes [*delicious/deliciously/deliciousness].\n4. You look [*like/as/than] your mom in that photo!\n5. Have you got it [*in/on/at] blue?\n6. I'd like to [*exchange/change for/exchanging] it for a bigger size.",
       ),
     ],
     "Homework: Vocabulary",

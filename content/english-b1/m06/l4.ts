@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -35,6 +36,7 @@ export default lesson("b1-6.4", "Revision 5–6", () => [
       "Talk to your teacher.",
       "- Which job from these two modules would you most like to try for one day? 💼🎬\n- Has your attitude to the news changed after the fake news lesson? How?\n- What was the hardest grammar in these modules for you?",
     ),
+    suggested("**Sample answers:**\n- *A foley artist — making sounds for films sounds fun.* 💼🎬\n- *Yes — now I check the source before I share anything.*\n- *The passive — especially with modals.*"),
     tip("Every task gives points. Don't help during the tasks; check after each part. Score guide: 85%+ excellent; 70–85% good — review the weak topics in the next warm-ups; under 70% — repeat the grammar sections of the weak lessons. Listening Parts 2 and 3 are new for the student: give 30 seconds to read the questions first."),
   ]),
 
@@ -87,7 +89,7 @@ export default lesson("b1-6.4", "Revision 5–6", () => [
   section("Grammar check", [
     choose(
       "Choose the right answer.",
-      "1. You [*needn't/mustn't] bring anything — we have everything.\n2. Visitors [*aren't allowed to/don't need to] touch the paintings.\n3. The exam was hard, but I [*managed to/could] pass it.\n4. When I was a child, I [*could/managed to] swim really well.\n5. Coffee [*is grown/grows] in Brazil.\n6. The video [*has been shared/has shared] a million times.\n7. Facts [*should be checked/should checked] before you share them.\n8. I'm [*supposed to/allowed to] be at work at 9, but I'm always late!",
+      "1. You [*needn't/mustn't/needn't to] bring anything — we have everything.\n2. Visitors [*aren't allowed to/don't need to/don't allowed] touch the paintings.\n3. The exam was hard, but I [*managed to/could/could to] pass it.\n4. When I was a child, I [*could/managed to/managed] swim really well.\n5. Coffee [*is grown/grows/is grow] in Brazil.\n6. The video [*has been shared/has shared/has been share] a million times.\n7. Facts [*should be checked/should checked/should be check] before you share them.\n8. I'm [*supposed to/allowed to/suppose] be at work at 9, but I'm always late!",
     ),
     gaps(
       "Complete with the passive or a modal phrase.",
@@ -145,6 +147,8 @@ export default lesson("b1-6.4", "Revision 5–6", () => [
       { q: "5. Why does Laura prefer subtitles?", options: ["*The actor's real voice is important.", "Dubbing is too expensive.", "She can't hear well."] },
       { q: "6. Why doesn't the man buy the jacket?", options: ["*He's trying to buy fewer, better things.", "It's too expensive.", "It's the wrong size."] },
     ]),
+    text("Talk about the listening.", "- Which conversation was the most difficult for you? Why?\n- Dubbed or subtitles — who do you agree with, Laura or the dubbing fans?"),
+    suggested("**Answers:** *1 — the documentary was exciting (not boring). 2 — Leo has to work overtime almost every day. 3 — the snow leopard video was fake. 4 — Kenji's team managed to launch the app. 5 — Laura prefers subtitles. 6 — he didn't buy the jacket because of the plastic.*\n\n**Sample opinion:** *I agree with Laura — the voice is half of the performance.*"),
   ]),
 
   section("Listening Part 3: Complete the notes", [
@@ -157,6 +161,8 @@ export default lesson("b1-6.4", "Revision 5–6", () => [
       "Complete the notes.",
       "1. Dates: 10–[14] June\n2. Place: the Arman [Cinema]\n3. Number of films: more than [40/forty]\n4. Ticket price for students: $[8/eight]\n5. On the last evening: a free [concert] in the park\n6. Volunteers: send an [email] before 1 June",
     ),
+    text("Talk about the listening.", "- When and where is the festival? How much are the tickets?\n- What do volunteers get? What should they do before 1 June?\n- Would you volunteer at a festival? Which kind?"),
+    suggested("**Answers:** *10–14 June, the Arman Cinema in the city center. $15, students $8. A free T-shirt and free entry to all films; they're supposed to email the organizers.*\n\n**Sample opinion:** *Yes — a music festival would be fun!*"),
   ]),
 
   section("Writing Part 1: An email", [
@@ -174,10 +180,12 @@ export default lesson("b1-6.4", "Revision 5–6", () => [
       "Part 3: Choose together 🗣️",
       "Your town wants to make a short film to attract tourists. Talk with your teacher about these ideas. Which **two** would be best?\n\n- 🏔️ the mountains and nature\n- 🍲 local food and markets\n- 🎭 festivals and traditions\n- 🏙️ modern buildings and shopping\n- 👵 interviews with local people\n\n*Useful: I think … should be shown because… That's a good idea, but… What about…?*",
     ),
+    suggested("**Sample discussion:** *I think the mountains should be shown first — they're the most beautiful thing here. — That's true, but local food would also attract tourists. — Interviews with local people could be boring. — I agree. So let's choose nature and food and markets.*\n\n**Useful:** *I think … should be included because… What about…? Let's go for…*"),
     text(
       "Part 4: Your opinion",
       "- Do you think people believe too much of what they see online?\n- Would you like to work in TV or film? Why / why not?\n- Is it better to have a well-paid job or an interesting job? 💸❤️",
     ),
+    suggested("**Sample answers:**\n- *Yes — especially videos and photos, which can be edited easily.*\n- *Yes, behind the camera — it would be exciting. / No, the hours are too long.*\n- *An interesting job — you spend most of your life at work.* 💸❤️"),
     tip("Part 3: about 2–3 minutes, the student should suggest, agree / disagree and reach a decision. Part 4: about 2 minutes, ask *Why?* Give feedback on range, linking and turn-taking."),
   ]),
 
@@ -204,7 +212,7 @@ export default lesson("b1-6.4", "Revision 5–6", () => [
       ),
       choose(
         "Choose.",
-        "1. Our flight [*has been delayed/has delayed].\n2. You [*aren't allowed to/needn't] park here — it's for buses only.\n3. After hours of searching, they [*managed to/could] find the lost dog.\n4. Chocolate [*is made/makes] from cocoa beans.\n5. The new film [*will be released/will release] in May.\n6. I [*had to/could] work all weekend — there was a deadline.",
+        "1. Our flight [*has been delayed/has delayed/has been delay].\n2. You [*aren't allowed to/needn't/needn't to] park here — it's for buses only.\n3. After hours of searching, they [*managed to/could/could to] find the lost dog.\n4. Chocolate [*is made/makes/is make] from cocoa beans.\n5. The new film [*will be released/will release/will be release] in May.\n6. I [*had to/could/must] work all weekend — there was a deadline.",
       ),
       trueFalse("Correct or not?", [
         ["The film was shot in Iceland.", true],

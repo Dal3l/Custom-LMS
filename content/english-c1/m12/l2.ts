@@ -11,6 +11,7 @@ import {
   quiz,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -42,6 +43,7 @@ export default lesson("c1-12.2", "Writing at C1", () => [
       "Talk to your teacher.",
       "- Which text type do you find easiest to write? Which is hardest? Why?\n- What do you usually do before you start writing: plan, or just begin?\n- What's the best piece of writing advice you've ever received?",
     ),
+    suggested("**Sample answers:**\n- *Emails are easiest; essays are hardest because of the structure.*\n- *I make a quick plan with key words.*\n- *\"Write for your reader, not for the examiner.\"*"),
     tip("In the exam, Part 1 is always an essay (compulsory); in Part 2 the student chooses one of three tasks — email / letter, proposal, report or review. Encourage the student to pick a favorite Part 2 type now and practice it until it's automatic."),
   ]),
 
@@ -123,8 +125,8 @@ export default lesson("c1-12.2", "Writing at C1", () => [
   section("Language: The examiner's toolkit", [
     table("c1-writing"),
     choose(
-      "Upgrade the phrase. Choose the more C1 option.",
-      "1. [*Few would dispute that/Everybody knows that] exercise improves health.\n2. [*There are several reasons for this./This is because of many things.]\n3. [*It could be argued that/I think maybe] taxes are unfair.\n4. [*By contrast,/Also, but] sports facilities reward healthy choices.\n5. [*On balance, I would argue that/In conclusion, all methods are good and] education is key.\n6. [*This would enable residents to/This will make people can] exercise for free.",
+      "Upgrade the phrase. Choose the best C1 option.",
+      "1. [*Few would dispute that/Everybody knows that/Obviously everyone, like, knows] exercise improves health.\n2. [*There are several reasons for this./This is because of many things./Reasons are many and stuff.]\n3. [*It could be argued that/I think maybe/Honestly, like,] taxes are unfair.\n4. [*By contrast,/Also, but/Plus also,] sports facilities reward healthy choices.\n5. [*On balance, I would argue that/In conclusion, all methods are good and/To finish, whatever, I guess] education is key.\n6. [*This would enable residents to/This will make people can/This makes residents can to] exercise for free.",
     ),
     gaps(
       "Paraphrase the task. Complete with one word.",
@@ -155,6 +157,7 @@ export default lesson("c1-12.2", "Writing at C1", () => [
       "After the video: talk about it.",
       "- What structure does the video recommend? How many paragraphs?\n- Which tip was new for you? Which do you already use?\n- Compare the video's advice with Essay B. Does Essay B follow it?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Four or five paragraphs: introduction, two main paragraphs, conclusion.*\n- *Paraphrasing the question in the introduction was new for me.*\n- *Yes — Essay B develops each point with an example and a counterpoint.*"),
     tip("Ask the student to write a four-line plan for the task from the reading using the video's structure, before the listening. Use it later in the workshop."),
   ]),
 
@@ -183,6 +186,8 @@ export default lesson("c1-12.2", "Writing at C1", () => [
       "Complete the phrases from the podcast.",
       "1. Did you do everything the [task] asked?\n2. Read the task twice and [underline] every instruction.\n3. Weak writers link with numbers; strong writers link with [meaning].\n4. One natural inversion is worth more than five [decorative] ones.\n5. They're [padding]. They tell me the writer is filling space.\n6. Five minutes of [planning] saves fifteen minutes of confused writing.",
     ),
+    text("Talk about the listening.", "- What are the four scales for C1 writing?\n- Where do candidates lose most marks? Why?\n- What's Ms. Lee's tip number one? Will you use it?"),
+    suggested("**Answers:** *Content, Communicative Achievement, Organisation, Language — each 0–5. Content — good students write beautiful essays that don't answer the question (three methods instead of two, forgetting \"which is more effective\"). Read the task twice and underline every instruction, then check your essay against it.*"),
   ]),
 
   section("Workshop: Make it better", [
@@ -190,6 +195,7 @@ export default lesson("c1-12.2", "Writing at C1", () => [
       "Rewrite Essay A 🛠️",
       "Work with your teacher. Take **Essay A** and turn it into a 4–5 band essay:\n\n1. **Cut** one method — choose two.\n2. **Rewrite the introduction:** paraphrase the topic, no clichés, end with the question you'll answer.\n3. **Develop** each method: point → reason → example → counterpoint.\n4. **Replace** every *also* and *firstly / secondly* with linking by meaning.\n5. **Write a conclusion** that says which method is more effective — and why.\n6. **Check** against the four scales.",
     ),
+    suggested("**Sample rewrite (introduction):** *Encouraging people to lead healthier lives is a challenge for any government. This essay considers whether financial incentives or better public facilities would have the greater impact.*\n\n**Sample body sentence:** *Few would dispute that taxes on sugary drinks reduce consumption. By contrast, free sports facilities reward healthy choices rather than punishing unhealthy ones.*\n\n**Your role:** check the four criteria and suggest one more C1 structure."),
     tip("Do it on the board or in a shared document, paragraph by paragraph. Let the student write first, then improve together. Celebrate one excellent sentence per paragraph. Time limit: 25 minutes — exam conditions matter."),
   ]),
 

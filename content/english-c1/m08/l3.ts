@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
       "Talk to your teacher.",
       "- How do you listen to music, watch films and read books? Do you pay for them?\n- Have you ever downloaded something for free that you “shouldn't” have? (You needn't answer! 😄)\n- Should students pay to read scientific research that was funded by taxpayers?",
     ),
+    suggested("**Sample answers:**\n- *Streaming subscriptions mostly — I pay for music, not for films.*\n- *I'd rather not answer that!* 😄\n- *No — if taxpayers funded it, it should be free to read.*"),
     tip("All answers are “a”. Keep the discussion light — the point is to show that most people's habits are complicated. The reading covers both music (Metallica v Napster) and science (Sci-Hub, created by a programmer from Kazakhstan)."),
   ]),
 
@@ -119,6 +121,7 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
       "After the video: talk about it.",
       "- What is Lessig's main argument about copyright and the internet?\n- What examples of “remix culture” does he give? Are they creative or just copying?\n- Is the talk (from 2007) still relevant today, in the age of TikTok and AI?\n- Which side of today's debate does it support? How could the other side answer it?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Copyright laws made for the age of CDs criminalize ordinary creativity online.*\n- *Video remixes and mash-ups — creative, in my view.*\n- *Even more relevant — TikTok and AI are built on remixing.*\n- *It supports the Proposition; the Opposition could say artists still need to be paid.*"),
     tip("Help the student turn the talk into debate evidence: *Lessig argues that… However, an opponent could say that…* Remind them to hedge (module 3): *It would appear that…*"),
   ]),
 
@@ -147,6 +150,8 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
       "Complete the sentences from the discussion.",
       "1. Musicians [ought] to decide how their work is used.\n2. I wouldn't have [handed] over three hundred thousand fans' names.\n3. You [needn't] humiliate your audience to protect your rights.\n4. [Dare] I answer that on the radio?\n5. A paper being read and [cited] is what helps your career.\n6. … not waiting twenty years for the law to [catch] up with the technology.",
     ),
+    text("Talk about the listening.", "- Why is free music a problem for Leo?\n- What's unfair about academic journals, according to Ji-woo?\n- Should music and knowledge be free? Where is the line for you?"),
+    suggested("**Answers:** *Streaming pays a tiny fraction of a cent — they'd need millions of plays to pay for the van. Researchers aren't paid by journals; research is often publicly funded, but journals charge universities — up to $40 an article — so students in poorer countries can't read it.*\n\n**Sample opinion:** *Research — free. Music — fairly paid.*"),
   ]),
 
   section("Debate preparation", [
@@ -176,13 +181,14 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
       "Debate: This house believes that knowledge and music should be free ⚖️",
       "1. **First vote** — agree, disagree or undecided?\n2. **Prepare (8 min):** three arguments with evidence (Napster, Sci-Hub, streaming, open access, Lessig), and two expected arguments from the other side.\n3. **Opening speeches (3 min each)** — with Points of Information.\n4. **Rebuttals (2 min each).**\n5. **Questions from the floor (2 min).**\n6. **Reply speeches (2 min each)** — the main clash, no new arguments.\n7. **Second vote** — who changed their mind?\n\nTry to use: *They should have been asked… / Ought we to…? / Dare we…? / It can't have been intended that… / Admittedly…, but…*",
     ),
+    suggested("**Proposition (should be free) — sample:** *Publicly funded research should be open; Sci-Hub shows the demand; artists earn more from concerts than recordings anyway.*\n\n**Opposition — sample:** *Creators need income; Napster nearly destroyed the music industry; \"free\" usually means someone else profits — platforms and advertisers.*\n\n**Your role:** take the other side; ask for evidence through POIs."),
     tip("Scoring (1–5 each): arguments and evidence · structure · rebuttal and POIs · language range (past modals, need / dare / ought, hedging) · delivery. One strength and one thing to improve. Compare the first and second votes."),
   ]),
 
   section("Module review: modals", [
     choose(
       "Choose.",
-      "1. Napster [*must have been used/must have used] by millions of people.\n2. The band [*should have been asked/should have asked] for permission.\n3. The song [*can't have been released/can't have released] yet — it was unfinished.\n4. We [*needn't have bought/didn't need buy] the album — it's on the radio every day.\n5. [*Dare we/Do we dare to] ask how much artists really earn?\n6. [*Ought we to/Ought we] pay for research we have already funded?\n7. Students [*are supposed to/suppose to] cite their sources.\n8. You[*'d better not/'d not better] copy that essay.",
+      "1. Napster [*must have been used/must have used/must been used] by millions of people.\n2. The band [*should have been asked/should have asked/should been asked] for permission.\n3. The song [*can't have been released/can't have released/can't been released] yet — it was unfinished.\n4. We [*needn't have bought/didn't need buy/needn't bought] the album — it's on the radio every day.\n5. [*Dare we/Do we dare to/Dare we to] ask how much artists really earn?\n6. [*Ought we to/Ought we/Ought to we] pay for research we have already funded?\n7. Students [*are supposed to/suppose to/are suppose to] cite their sources.\n8. You[*'d better not/'d not better/'d better not to] copy that essay.",
     ),
     drag(
       "Complete the paragraph with the words.",

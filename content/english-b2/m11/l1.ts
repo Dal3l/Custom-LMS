@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b2-11.1", "What I love about it is…", () => [
       "Talk to your teacher.",
       "- Why do you think the tappers were so wrong? 🤔\n- Think of a teacher who explained things really well. What did they do?\n- What's the hardest thing about explaining something you know well?",
     ),
+    suggested("**Sample answers:**\n- *They could hear the song in their heads, so they thought it was obvious.* 🤔\n- *My physics teacher — she used everyday examples.*\n- *Remembering what it's like not to know it.*"),
     tip("The tapping experiment is the hook for the reading. Notice how you naturally answer: *What they forgot was… The problem is…* — today's grammar."),
   ]),
 
@@ -117,7 +119,7 @@ export default lesson("b2-11.1", "What I love about it is…", () => [
     table("cleft-sentences"),
     choose(
       "Choose.",
-      "1. [*What I need/That I need] is a long holiday. 🏖️\n2. It was Leo [*who/what] found the guitar. (not Madina)\n3. [*What happened was/It happened was] that the bus broke down.\n4. [*All I want/All what I want] is some peace and quiet.\n5. It's the colors [*that/what] I love about this painting.\n6. What she did [*was call/was called] the police immediately.\n7. [*The thing is/The thing it is], I don't have enough money.\n8. It [*was/were] my grandparents who taught me to cook.",
+      "1. [*What I need/That I need/Which I need] is a long holiday. 🏖️\n2. It was Leo [*who/what/whom] found the guitar. (not Madina)\n3. [*What happened was/It happened was/What happened it was] that the bus broke down.\n4. [*All I want/All what I want/All that what I want] is some peace and quiet.\n5. It's the colors [*that/what/who] I love about this painting.\n6. What she did [*was call/was called/was calling] the police immediately.\n7. [*The thing is/The thing it is/The thing what is], I don't have enough money.\n8. It [*was/were/is being] my grandparents who taught me to cook.",
     ),
     gaps(
       "Rewrite the sentences with emphasis. Use the words in brackets.",
@@ -180,6 +182,8 @@ export default lesson("b2-11.1", "What I love about it is…", () => [
       "Complete the sentences from the conversation.",
       "1. [What] he doesn't know is how to explain it.\n2. So what you [need] is a conversation, not another email.\n3. The [thing] is, every time I ask a question, he sends another paragraph.\n4. It's usually one small thing [that] matters to him.\n5. It's always the client [who] says, “I never said that.”\n6. [All] you need is twenty minutes of his time.",
     ),
+    text("Talk about the listening.", "- What's strange about the client's brief?\n- What's \"the curse of knowledge\"? How does it explain the problem?\n- Have you ever got the wrong end of the stick? What happened?"),
+    suggested("**Answers:** *It's full of contradictions: \"modern but traditional, simple but rich\", \"more vertical in spirit\". The director knows exactly what he wants but can't explain it to people outside his head — so they need a conversation, not another email.*\n\n**Sample opinion:** *Yes — I bought the wrong cake for my friend's party!*"),
   ]),
 
   section("Let's talk: Say it with emphasis", [
@@ -187,6 +191,7 @@ export default lesson("b2-11.1", "What I love about it is…", () => [
       "💥 Strong opinions",
       "Answer with emphasis — use a cleft sentence each time:\n\n- What do you love most about your city? → *What I love most is…*\n- Who taught you the most important lesson of your life? → *It was my… who…*\n- What annoys you most about modern technology? → *What really annoys me is…*\n- What would make you happy right now? → *All I want is…*\n- What's the problem with learning languages? → *The thing is,…*\n\nThen explain something you know well (a hobby, a game, your job) to your teacher in 1 minute — and avoid the curse of knowledge! 😄",
     ),
+    suggested("**Sample answers:**\n- *What I love most is the view of the mountains.*\n- *It was my grandmother who taught me to be patient.*\n- *What really annoys me is how often apps ask for updates.*\n- *All I need right now is a week by the sea.*\n\n**Check:** cleft sentences with *What… is / It was… who / All… is*."),
     tip("For the explanation task, play an absolute beginner: ask *What does that word mean?* every time the student uses jargon. Then discuss: was it hard to imagine not knowing?"),
   ]),
 
@@ -208,7 +213,7 @@ export default lesson("b2-11.1", "What I love about it is…", () => [
       video("Watch: BBC Learning English — Using 'what' to give emphasis.", "-80zSEMCrgw"),
       choose(
         "Choose.",
-        "1. [*What I hate/That I hate] is waiting.\n2. It was my sister [*who/which] told me the news.\n3. [*All I want/All what I want] is to go home.\n4. What he did [*was apologize/was apologized].\n5. It's the people [*that/what] make this city special.\n6. [*The problem is/The problem it is], we're late.",
+        "1. [*What I hate/That I hate/Which I hate] is waiting.\n2. It was my sister [*who/which/whom] told me the news.\n3. [*All I want/All what I want/All that what I want] is to go home.\n4. What he did [*was apologize/was apologized/was apologizing to].\n5. It's the people [*that/what/who] make this city special.\n6. [*The problem is/The problem it is/The problem what is], we're late.",
       ),
       gaps(
         "Rewrite with emphasis.",

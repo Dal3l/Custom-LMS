@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -51,6 +52,7 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
       "Talk to your teacher.",
       "- Think of the best and worst meeting, lesson or discussion you've been in. Who was leading it? What did they do?\n- Have you ever had to lead a discussion? How did it go?\n- In your culture, is it polite to interrupt? To disagree openly with a boss?",
     ),
+    suggested("**Sample answers:**\n- *The best meeting was short and had a clear goal; the worst was one person talking for an hour.*\n- *Yes, at university — it was hard to stop people going off topic.*\n- *Interrupting is rude; disagreeing openly with a boss is rare.*"),
     tip("If the student doesn't attend meetings, use any group situation: a class discussion, a family decision, a WhatsApp group planning a trip. Note how the student invites others and changes the topic now — the language section gives the chair's toolkit."),
   ]),
 
@@ -127,7 +129,7 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
     table("chairing"),
     choose(
       "Choose the best phrase for each moment.",
-      "1. To start: [*Shall we make a start?/OK, everybody be quiet now.]\n2. To invite someone quiet: [*Aliya, what's your take on this?/Aliya, why are you so quiet?]\n3. Someone has gone off topic: [*If I could just bring us back to the budget…/That's not interesting.]\n4. Someone keeps interrupting: [*Could we let Dana finish, please?/Stop talking, Leo.]\n5. A good idea at the wrong moment: [*Hold that thought — we'll come back to it./We're not talking about that.]\n6. To finish: [*So, to sum up where we've got to…/OK, that's it, bye.]",
+      "1. To start: [*Shall we make a start?/OK, everybody be quiet now./Silence! Start now.]\n2. To invite someone quiet: [*Aliya, what's your take on this?/Aliya, why are you so quiet?/Aliya, say something or leave.]\n3. Someone has gone off topic: [*If I could just bring us back to the budget…/That's not interesting./You're boring everyone.]\n4. Someone keeps interrupting: [*Could we let Dana finish, please?/Stop talking, Leo./Be quiet, Leo, nobody asked you.]\n5. A good idea at the wrong moment: [*Hold that thought — we'll come back to it./We're not talking about that./Bad timing — forget it.]\n6. To finish: [*So, to sum up where we've got to…/OK, that's it, bye./Right, I'm leaving.]",
     ),
     sort("Which move is it? Sort the phrases. 🧩", {
       "🧭 bring back on track": ["Let's get back to the main question.", "Perhaps we could park that for now.", "If I could just bring us back to…", "That's one for another meeting."],
@@ -176,6 +178,8 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
       "Complete the chair's phrases from the round table.",
       "1. Shall we make a [start]?\n2. Leo, hold that [thought].\n3. Leo, the [floor] is yours.\n4. Let's keep it about the ideas, not each [other].\n5. Could you [unpack] it a little?\n6. Let me sum up where we've [got] to.",
     ),
+    text("Talk about the listening.", "- What's the question for the round table?\n- How does Laura handle Leo's interruption?\n- Big hall or small venues — what would you choose for your city?"),
+    suggested("**Answers:** *Should the city invest in one big concert hall or support lots of small venues? She says \"Leo, hold that thought — I promise we'll come to you\" and lets Timur finish. Timur: a 2,000-seat hall would bring international tours and jobs; Leo: big halls stand empty while small clubs close.*\n\n**Sample opinion:** *Small venues — that's where musicians start.*"),
   ]),
 
   section("Role play: The round table", [
@@ -183,6 +187,7 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
       "Chair a round table 🎙️",
       "You are the chair. Your teacher plays **three participants**, one after another — and they're not easy:\n\n- 🗣️ **The dominator** — talks for too long and doesn't stop.\n- 🌀 **The digresser** — keeps changing the subject.\n- 🤐 **The silent expert** — knows the most but says nothing unless invited.\n\nChoose a topic:\n\n- **A.** Should our school / company switch to a four-day week?\n- **B.** Should the city ban cars from the center on weekends?\n- **C.** Should phones be banned in classrooms?\n\nYour job (8–10 minutes):\n1. 🚪 open and explain the aim and the time\n2. 🎤 give the floor fairly\n3. 🧭 bring the discussion back on track\n4. 🕊️ calm a conflict\n5. 🏁 sum up and agree on action points",
     ),
+    suggested("**Your three roles:**\n- *The dominator: talk on and on — \"And another thing…\"*\n- *The digresser: \"That reminds me of my holiday in Turkey…\"*\n- *The silent expert: answer only if invited.*\n\n**Sample student lines (the chair):** *Shall we make a start? Thanks, Leo — could we let Dana finish, please? Hold that thought — we'll come back to it. If I could just bring us back to the budget… Aliya, what's your take on this? So, to sum up where we've got to…*"),
     drag(
       "Complete the chair's script with the words.",
       "Good morning, everyone. Shall we make a [start]? The [aim] today is to decide on the new schedule. Kenji, would you like to take the [floor]? … Thank you. Dina, we haven't heard [from] you yet. … If I could just bring us [back] to the main question… So, to [sum] up where we've got to: we agree on Fridays.",
@@ -209,7 +214,7 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
       video("Watch: Julia Dhar — How to disagree productively and find common ground (TED).", "phgjouv0BUA"),
       choose(
         "Choose the most natural option.",
-        "1. Shall we [*make a start/do a start]?\n2. We haven't heard [*from/of] you yet, Aliya.\n3. If I could just bring us [*back/out] to the main point…\n4. Hold that [*thought/idea up] — we'll come back to it.\n5. Could we [*let/make] Dana finish, please?\n6. So, to [*sum up/sum over] where we've got to…\n7. Leo, the floor [*is yours/is your].\n8. Could you [*unpack/unfold] that a little?",
+        "1. Shall we [*make a start/do a start/have a starting]?\n2. We haven't heard [*from/of/about] you yet, Aliya.\n3. If I could just bring us [*back/out/off] to the main point…\n4. Hold that [*thought/idea up/thinking] — we'll come back to it.\n5. Could we [*let/make/letting] Dana finish, please?\n6. So, to [*sum up/sum over/sum] where we've got to…\n7. Leo, the floor [*is yours/is your/are yours].\n8. Could you [*unpack/unfold/unpacking] that a little?",
       ),
       match("Match the words and the meanings.", [
         ["facilitate", "help a process run smoothly"],

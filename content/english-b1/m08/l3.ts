@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -37,6 +38,7 @@ export default lesson("b1-8.3", "Robots and right or wrong", () => [
       "Talk to your teacher.",
       "- Do you think a computer could ever solve a riddle like a human — and understand the joke? 🤖😂\n- Would you trust an AI to choose your doctor, your job or your partner? Why / why not?\n- What decisions should ALWAYS be made by people?",
     ),
+    suggested("**Sample answers:**\n- *Maybe one day — but understanding the joke is harder.* 🤖😂\n- *My doctor — maybe. My partner — never!*\n- *Decisions about people's lives — in courts and hospitals.*"),
     tip("Let the student solve the riddles before checking — give hints if needed. Then connect: *Machines are great at some kinds of thinking and terrible at others. Today: who should decide what?*"),
   ]),
 
@@ -116,12 +118,13 @@ export default lesson("b1-8.3", "Robots and right or wrong", () => [
       "After the video: talk to your teacher.",
       "- What was the dilemma in the video? What would YOU program the car to do?\n- If you knew a car might decide to sacrifice its passenger, would you buy it? 🚗\n- Who should make these decisions — engineers, governments, or buyers?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The dilemma: should a self-driving car protect the passenger or the people on the road? I'd program it to save as many people as possible.*\n- *Probably not — I'd want it to protect me!* 🚗\n- *Governments, with experts — not only companies.*"),
   ]),
 
   section("Review: conditionals", [
     choose(
       "Choose the right form.",
-      "1. If an AI [*learns/would learn] from biased data, it repeats the bias.\n2. If the car [*can't/couldn't] stop, who should it protect?\n3. I wouldn't trust a robot doctor unless a human [*checked/would check] its advice.\n4. If we [*don't/didn't] protect our privacy, companies will know everything about us.\n5. If I [*were/am] a judge, I wouldn't let a computer decide.\n6. Let AI help, as long as people [*make/will make] the final decision.\n7. If you [*heat/heated] metal, it gets bigger.\n8. What would happen if robots [*did/do] all the jobs?",
+      "1. If an AI [*learns/would learn/learned] from biased data, it repeats the bias.\n2. If the car [*can't/couldn't/didn't can] stop, who should it protect?\n3. I wouldn't trust a robot doctor unless a human [*checked/would check/will check] its advice.\n4. If we [*don't/didn't/not] protect our privacy, companies will know everything about us.\n5. If I [*were/am/will be] a judge, I wouldn't let a computer decide.\n6. Let AI help, as long as people [*make/will make/making] the final decision.\n7. If you [*heat/heated/will heat] metal, it gets bigger.\n8. What would happen if robots [*did/do/will do] all the jobs?",
     ),
     drag(
       "Complete the opinion.",
@@ -152,6 +155,7 @@ export default lesson("b1-8.3", "Robots and right or wrong", () => [
       "Debate: “Machines should never make important decisions about people.” ⚖️",
       "Your teacher takes one side, you take the other. Then swap!\n\n**Agree** 👍: bias, privacy, nobody is responsible, machines don't understand feelings…\n**Disagree** 👎: faster, not tired, can find illnesses earlier, people also make mistakes and have biases…\n\n**Use:** *If machines decided…, … would… Unless we…, … will… As long as… In my opinion… On the other hand…*",
     ),
+    suggested("**Sample arguments:**\n- **Agree:** *If machines decided who got a loan, biased data would make it unfair. Unless we control them, nobody will be responsible.*\n- **Disagree:** *Machines don't get tired. If doctors used AI, they'd find illnesses earlier — as long as a human makes the final decision.*\n\n**Your side:** take the opposite view, then swap."),
     tip("Give 2 minutes to prepare. Push the student to use at least one zero, first and second conditional each. After the debate, ask: *Has your opinion changed today?*"),
   ]),
 

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b2-12.1", "Despite everything", () => [
       "Talk to your teacher.",
       "- What's the most difficult decision you've ever made? How did you decide?\n- Do you take a long time to choose things — a meal in a restaurant, a film, a phone? 😅\n- Do you go with your gut or make a list of pros and cons?",
     ),
+    suggested("**Sample answers:**\n- *Moving to another city for work. I made a list and talked to my parents.*\n- *Yes — choosing from a menu takes me ages!* 😅\n- *I make a list, but in the end I go with my gut.*"),
     tip("The answers come from the reading. Listen for contrast and purpose: *Although it was a good job, I… I made a list so that…* — today's grammar."),
   ]),
 
@@ -116,7 +118,7 @@ export default lesson("b2-12.1", "Despite everything", () => [
     table("contrast-purpose"),
     choose(
       "Choose.",
-      "1. [*Although/Despite] it was raining, we went for a walk. 🌧️\n2. [*Despite/Although] the rain, we went for a walk.\n3. She took a taxi [*so as not to/so not to] be late.\n4. I love the city, [*whereas/despite] my sister prefers the countryside.\n5. In spite of [*feeling/felt] tired, he finished the report.\n6. I'm saving money [*so that/in order] I can travel next year.\n7. The job is well paid. [*However/Although], the hours are long.\n8. Despite [*the fact that/that] she was ill, she came to work.",
+      "1. [*Although/Despite/In spite] it was raining, we went for a walk. 🌧️\n2. [*Despite/Although/Even] the rain, we went for a walk.\n3. She took a taxi [*so as not to/so not to/in order not] be late.\n4. I love the city, [*whereas/despite/despite of] my sister prefers the countryside.\n5. In spite of [*feeling/felt/feel] tired, he finished the report.\n6. I'm saving money [*so that/in order/in order to that] I can travel next year.\n7. The job is well paid. [*However/Although/Despite], the hours are long.\n8. Despite [*the fact that/that/of that] she was ill, she came to work.",
     ),
     gaps(
       "Join the sentences. Use the word in brackets.",
@@ -168,6 +170,7 @@ export default lesson("b2-12.1", "Despite everything", () => [
       "After the video: talk about it.",
       "- What examples of “too much choice” does Schwartz give?\n- Why does he say that more choice can make us feel worse, even when we choose well?\n- Are you a maximizer or a satisficer? Give an example. 😄",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Hundreds of salad dressings, jeans, phone plans…*\n- *Because we imagine the options we didn't choose and expect too much.*\n- *A satisficer — I buy the first jeans that fit.* 😄"),
     tip("Schwartz is the psychologist from the reading. Ask the student to summarize with linkers: *Although we have more choice than ever, … Despite…, … whereas…*"),
   ]),
 
@@ -196,6 +199,8 @@ export default lesson("b2-12.1", "Despite everything", () => [
       "Complete the sentences from the conversation.",
       "1. I'd work on real problems from the first day, [whereas] in Seoul I'd spend the summer in meetings.\n2. The [bigger] the company, the better the opportunities.\n3. [Although] she'd miss me, she thinks I'd be happier at home.\n4. Kenji's company pays [far] less.\n5. In [spite] of all that, you sound tired.\n6. In [order] to make up for two years of dormitory food.",
     ),
+    text("Talk about the listening.", "- What are Daniyar's two offers? What are the pros and cons?\n- What does Lucas think?\n- Which internship would you choose? Why?"),
+    suggested("**Answers:** *Seoul: a huge electronics company — good pay, great for the CV, but mostly meetings. Almaty: Kenji's company — an app for mountain rescue, real problems from day one, but far less money. Lucas says the bigger the company, the better the opportunities.*\n\n**Sample opinion:** *Almaty — it's what he's passionate about.*"),
   ]),
 
   section("Let's talk: Weigh it up", [
@@ -203,6 +208,7 @@ export default lesson("b2-12.1", "Despite everything", () => [
       "⚖️ A real decision",
       "Choose a real decision (yours or a friend's) — or one of these:\n\n- 🎓 study abroad or at home?\n- 💼 a well-paid job you don't love, or a lower-paid job you do?\n- 🏙️ a flat in the center or a house outside the city?\n\nWeigh up the pros and cons with your teacher using Franklin's method: two columns, cross out equal reasons. Then decide! Use: *Although… , Despite… , whereas… , so that… , The more… the more…*",
     ),
+    suggested("**Sample answer (study abroad):** *Pros: a better degree, a new language, independence. Cons: it's expensive, I'd miss my family. Although studying abroad is expensive, it would open more doors. Whereas at home I'd save money, abroad I'd grow more as a person. Weighing it up, I'd go — provided that I got a scholarship.*\n\n**Your questions:** *What's the biggest risk? How would you feel in five years if you didn't go?*"),
     tip("Draw the two columns on the Board tool. Push for contrast linkers in every sentence. Finally ask: *Are you a maximizer or a satisficer in this decision?*"),
   ]),
 
@@ -224,7 +230,7 @@ export default lesson("b2-12.1", "Despite everything", () => [
       video("Watch: BBC Learning English — Linking words of contrast.", "M_2N2Ts8DxQ"),
       choose(
         "Choose.",
-        "1. [*Although/Despite] he was tired, he kept running.\n2. [*In spite of/Although] the noise, I slept well.\n3. She studies hard [*so that/so as] she can get a scholarship.\n4. I like coffee, [*whereas/despite] my husband prefers tea.\n5. The more I learn, the [*more/most] I realize I don't know.\n6. This test was [*far/very] easier than the last one.",
+        "1. [*Although/Despite/In spite] he was tired, he kept running.\n2. [*In spite of/Although/Even] the noise, I slept well.\n3. She studies hard [*so that/so as/in order] she can get a scholarship.\n4. I like coffee, [*whereas/despite/despite of] my husband prefers tea.\n5. The more I learn, the [*more/most/much] I realize I don't know.\n6. This test was [*far/very/too] easier than the last one.",
       ),
       gaps(
         "Complete with one word.",

@@ -9,6 +9,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -31,6 +32,7 @@ export default lesson("a2-12.3", "A2 Key practice", () => [
       "Talk to your teacher.",
       "- Have you ever taken an English exam? How did you feel? 😰\n- What's easier for you: reading, writing, listening or speaking? What's the most difficult?\n- What do you do the night before an exam? 📚😴",
     ),
+    suggested("**Sample answers:**\n- *Yes, at school. I was nervous.* 😰\n- *Reading is easier. Listening is the most difficult.*\n- *I review my notes and sleep early.* 📚😴"),
     tip("This lesson is a full exam rehearsal. Time the reading parts (about 8–10 minutes each) so the student feels the real pace. Don't help during the tasks — go through the answers and the tips after each part."),
   ]),
 
@@ -128,6 +130,8 @@ export default lesson("a2-12.3", "A2 Key practice", () => [
       { q: "4. When is the party?", options: ["*on Friday", "on Saturday", "on Sunday"] },
       { q: "5. What did the man have for lunch?", options: ["*a salad and cake", "soup", "only cake"] },
     ]),
+    text("Talk about the listening.", "- Which conversation was the most difficult for you? Why?\n- What helps you in this exam task: the first word you hear or the end of the conversation?"),
+    suggested("**Answers:** *1 — at eight; 2 — the black jacket; 3 — by train; 4 — on Friday; 5 — a salad and cake.*\n\n**Tip:** the first answer is often a trap — wait for the end!"),
   ]),
 
   section("Listening Part 2: Notes", [
@@ -140,6 +144,8 @@ export default lesson("a2-12.3", "A2 Key practice", () => [
       "Listen and complete the notes.",
       "🔬 Trip to the science museum\n\n1. Day: [Wednesday]\n2. Date: 12 [May]\n3. Be at the school gate at: [8:15/8.15/eight fifteen]\n4. Price: $[12/twelve] (lunch included)\n5. Bring: a notebook and a [pen]\n6. Guide's name: Ms. [Price]",
     ),
+    text("Talk about the listening.", "- What do students need to bring? How much is the ticket?\n- Have you ever been on a school trip to a museum? What was it like?"),
+    suggested("**Answers:** *A notebook and a pen; $12 (with lunch). Leaves at 8:30 from the school gate, back at about four. The guide is Ms. Price.*\n\n**Sample opinion:** *Yes — to the history museum. It was boring, but the lunch was fun!*"),
   ]),
 
   section("Listening Part 4: A famous crossing", [
@@ -163,6 +169,8 @@ export default lesson("a2-12.3", "A2 Key practice", () => [
       ["You can watch the crossing on a webcam.", true],
       ["The guide says you can write on the cars.", false],
     ]),
+    text("Talk about the listening.", "- When did the Beatles take the famous photo? How many photos did the photographer take?\n- What's strange about Paul McCartney on the cover?\n- Is there a famous photo place in your city? Would you take this photo? 📸"),
+    suggested("**Answers:** *On 8 August 1969, at about 11:30. Six — the fifth became the cover. He isn't wearing any shoes.*\n\n**Sample opinion:** *Yes — the Baiterek tower in Astana!*"),
   ]),
 
   section("Speaking: The real test", [
@@ -171,10 +179,12 @@ export default lesson("a2-12.3", "A2 Key practice", () => [
       "Speaking Part 1: Questions about you 🗣️",
       "Your teacher is the examiner. Answer in full sentences — not just “yes” or “no”!\n\n- What's your name? Where do you live?\n- Do you work or are you a student?\n- What do you like doing in your free time? Why?\n- Tell me about your best friend.\n- What did you do last weekend?\n- What are you going to do next summer?",
     ),
+    suggested("**Your examiner questions (extra):** *What's your favorite food? Why? · Tell me about your hometown. · What are you going to do next summer?*\n\n**Sample student answers:** *My name is Dana. I live in Almaty. I'm a student at university. In my free time I like reading, because it's relaxing. My best friend is Aigerim — she's funny and kind. Last weekend I went to the mountains with my family.*\n\n**Tip:** every answer = 2–3 sentences + a reason."),
     text(
       "Speaking Part 2: Talk together 💬",
       "Look at these 5 weekend activities: 🎬 a film · 🏔️ a hike · 🛍️ shopping · 🎳 bowling · 🎤 karaoke\n\n1. Talk with your teacher: *Do you like…? Why / why not? Which is better: … or …?*\n2. Then the examiner asks: *Which is the best for a birthday? Why?*\n\nTip: ask your partner questions too — *What about you? Do you agree?* 🤝",
     ),
+    suggested("**Sample dialogue:** *I like hiking — it's healthy. What about you? — I prefer karaoke, it's more fun. — Bowling is better than shopping — you can do it with friends.*\n\n**Sample answer for the examiner:** *I think karaoke is the best for a birthday, because everyone can sing and have fun together.*\n\n**Your role:** ask the student questions too: *Do you like…? Why not?*"),
     tip("Give feedback like an examiner: grammar and vocabulary, pronunciation, interaction (did the student ask *you* questions too?). Most students forget to ask the partner — that's an easy point to win! ⭐"),
   ]),
 

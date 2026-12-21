@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("c1-2.2", "It's high time we…", () => [
       "Talk to your teacher.",
       "- Which fact surprised you most? Would you ever try any of these things?\n- What's the most adventurous thing you've ever done?\n- Why do you think some people need danger to feel alive?",
     ),
+    suggested("**Sample answers:**\n- *That people free-dive more than 200 meters on one breath!*\n- *Paragliding in the mountains.*\n- *Maybe because everyday life feels too safe and predictable.*"),
     tip("Statement 4: Matthew Webb swam the Channel in **1875**, not 1975. Keep the discussion short; the reading looks at why people seek thrills. Alex Honnold comes back in the next lesson."),
   ]),
 
@@ -83,7 +85,7 @@ export default lesson("c1-2.2", "It's high time we…", () => [
     table("unreal-past"),
     choose(
       "Choose the correct option.",
-      "1. It's high time you [*started/start] taking this seriously.\n2. I'd rather you [*didn't tell/don't tell] anyone about this.\n3. I'd rather [*stay/stayed] at home tonight, if you don't mind.\n4. He behaves as if he [*owned/owns] the place — but he only works here.\n5. If only I [*had/would have] more free time!\n6. Suppose you [*won/would win] a million dollars — what would you do?\n7. It's time [*to leave/we leave], everyone. The taxi's here.\n8. She looked as though she [*had seen/saw] a ghost.",
+      "1. It's high time you [*started/start/will start] taking this seriously.\n2. I'd rather you [*didn't tell/don't tell/won't tell] anyone about this.\n3. I'd rather [*stay/stayed/staying] at home tonight, if you don't mind.\n4. He behaves as if he [*owned/owns/will own] the place — but he only works here.\n5. If only I [*had/would have/will have] more free time!\n6. Suppose you [*won/would win/will win] a million dollars — what would you do?\n7. It's time [*to leave/we leave/leaving], everyone. The taxi's here.\n8. She looked as though she [*had seen/saw/has seen] a ghost.",
     ),
     gaps(
       "Complete with the right form of the verb in brackets.",
@@ -167,6 +169,8 @@ export default lesson("c1-2.2", "It's high time we…", () => [
       "Complete the sentences from the conversation.",
       "1. You're looking at me as [if/though] I'd told you I was jumping off a cliff.\n2. I'd just rather you [didn't] do it two days before we present the new design.\n3. [Suppose/Supposing] you twisted your ankle on landing.\n4. It's high time she [did] something for herself.\n5. If [only] I could do that, just once.\n6. It's about time someone [worried] about you.",
     ),
+    text("Talk about the listening.", "- Why is Kenji worried about Aliya's paragliding flight?\n- What does Laura think? What's her own story?\n- Would you try a tandem flight? Who would you take with you?"),
+    suggested("**Answers:** *It's two days before the client presentation — suppose she twisted her ankle. Laura says it's high time Aliya did something for herself (she's been working weekends); Laura is terrified of heights — at Blackpool Tower she had to sit on the floor.*\n\n**Sample opinion:** *Yes — I'd love to! / Never!*"),
   ]),
 
   section("Let's talk: In their shoes", [
@@ -174,6 +178,7 @@ export default lesson("c1-2.2", "It's high time we…", () => [
       "Give advice as if you were in their shoes 👟",
       "Read the situations. Give advice using the unreal past — and say what you'd do yourself.\n\n1. Your friend, who has never skied, wants to go off-piste with a group of strangers.\n2. Your 70-year-old grandfather wants to try a tandem skydive for his birthday.\n3. Your colleague keeps posting videos of himself climbing buildings at night.\n4. Your cousin wants to quit university to become a professional surfer.\n\nUseful: *It's high time you… / I'd rather you… / Suppose you… / If I were in your shoes… / You're acting as if…*\n\nThen discuss: **Should adults be free to take any risk they want, as long as it only affects them?**",
     ),
+    suggested("**Sample answers:**\n1. *If I were you, I'd take a lesson first. It's high time you learned the basics before going off-piste.*\n2. *I'd rather he went with an experienced instructor. Suppose he got scared — he'd need someone calm.*\n3. *It's about time someone told him the videos are dangerous. I'd rather he stopped before something happened.*\n\n**Check:** *If I were you, It's (high) time…, I'd rather + past, Suppose…*"),
     tip("Take turns: the teacher plays the person who wants to take the risk and argues back; the student advises. Then swap. Note the unreal past and the idioms; correct *It's time we go → we went*, *I'd rather you don't → didn't*. The last question prepares the debate in 2.3."),
   ]),
 
@@ -195,7 +200,7 @@ export default lesson("c1-2.2", "It's high time we…", () => [
       video("Watch: BBC Learning English — When is the past not the past? (English Masterclass).", "xdodZEttvSY"),
       choose(
         "Choose.",
-        "1. It's time you [*went/go] to bed.\n2. I'd rather you [*didn't smoke/not smoke] in the car.\n3. She looked at me as if I [*were/am] crazy.\n4. If only we [*had left/left] earlier yesterday!\n5. I'd rather [*walk/walked], thanks — it's a lovely evening.\n6. Supposing you [*lost/would lose] your passport abroad — what would you do?\n7. It looks as if the meeting [*has finished/had finished] — the room is empty.\n8. It's high time somebody [*told/tells] him the truth.",
+        "1. It's time you [*went/go/will go] to bed.\n2. I'd rather you [*didn't smoke/not smoke/won't smoke] in the car.\n3. She looked at me as if I [*were/am/will be] crazy.\n4. If only we [*had left/left/have left] earlier yesterday!\n5. I'd rather [*walk/walked/walking], thanks — it's a lovely evening.\n6. Supposing you [*lost/would lose/will lose] your passport abroad — what would you do?\n7. It looks as if the meeting [*has finished/had finished/will finish] — the room is empty.\n8. It's high time somebody [*told/tells/will tell] him the truth.",
       ),
       gaps(
         "Rewrite the sentences. Use the word in brackets.",

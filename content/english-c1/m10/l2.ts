@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       "Talk to your teacher.",
       "- Which fact surprised you most? Why might better teams report more mistakes?\n- Think of the best boss or teacher you've ever had. What did they actually do?\n- Would you rather be a leader or a valued member of a team? Why?",
     ),
+    suggested("**Sample answers:**\n- *That better teams report more mistakes — because people feel safe to admit them.*\n- *She listened, gave us responsibility and took the blame when things went wrong.*\n- *A valued team member — I like supporting more than leading.*"),
     tip("Edmondson first expected the best units to make fewer mistakes. The data showed the opposite — until she realized people in those units simply felt safe to admit errors. It's a good way into today's topic: leadership is less about control and more about what people feel able to say."),
   ]),
 
@@ -122,7 +124,7 @@ export default lesson("c1-10.2", "We had them redo it", () => [
     table("causative-c1"),
     choose(
       "Choose the correct option.",
-      "1. The director had us [*rewrite/to rewrite] the whole plan.\n2. It took weeks, but I finally got my boss [*to agree/agree] to the change.\n3. We're having the office [*painted/paint] next week.\n4. He had his car [*stolen/steal] outside the station.\n5. Within a month, she had the whole team [*working/work] on weekends — happily.\n6. As children, we were made [*to practice/practice] every day.\n7. Our manager lets us [*choose/to choose] our own projects.\n8. You should get that contract [*checked/check] by a lawyer.",
+      "1. The director had us [*rewrite/to rewrite/rewriting] the whole plan.\n2. It took weeks, but I finally got my boss [*to agree/agree/agreeing] to the change.\n3. We're having the office [*painted/paint/painting] next week.\n4. He had his car [*stolen/steal/stealing] outside the station.\n5. Within a month, she had the whole team [*working/work/worked] on weekends — happily.\n6. As children, we were made [*to practice/practice/practicing] every day.\n7. Our manager lets us [*choose/to choose/choosing] our own projects.\n8. You should get that contract [*checked/check/checking] by a lawyer.",
     ),
     gaps(
       "Rewrite the sentences with a causative. Use two to four words.",
@@ -162,6 +164,7 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       "After the video: talk about it.",
       "- Do you agree that leaders must sacrifice something for their people? What exactly?\n- Have you ever been in a team where you didn't feel safe to speak? What happened?\n- What could a teacher do to make a class feel safe?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Yes — they should put their people's safety and growth before their own interests.*\n- *Yes — in my first job nobody questioned the boss, and a big mistake happened.*\n- *Praise effort, react calmly to mistakes, ask quiet students first.*"),
     tip("The talk is about 12 minutes. If time is short, watch the first 6 minutes in class and the rest at home. The talk has a quick pace and US military vocabulary — pre-teach *Medal of Honor, a convoy, layoffs*."),
   ]),
 
@@ -190,6 +193,8 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       "Complete the phrases from the conversation.",
       "1. The structure was wrong, so I had him [redo] it.\n2. I had him [change] every design he made.\n3. Get him [to] write down the three things the client must understand.\n4. Have Dias [lead] the next one.\n5. Your job is to have the team [doing] their best work.\n6. I'm going to have Dias [present] on Thursday.",
     ),
+    text("Talk about the listening.", "- Why is Aliya exhausted after two weeks as team lead?\n- What mistake did Kenji make with Haruto?\n- What should Aliya do differently?"),
+    suggested("**Answers:** *She works until nine, fixing things — she had Dias redo a presentation three or four times, then rewrote it herself; he's gone quiet. Kenji had Haruto change every design until he stopped suggesting ideas and left — \"I felt like your hands, not like a designer.\"*\n\n**Sample opinion:** *Give clear feedback once, then let Dias own the work.*"),
   ]),
 
   section("Let's talk: Your leadership style", [
@@ -197,6 +202,7 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       "Describe a leadership style 🧭",
       "1. Describe the best and the worst leader you've worked or studied with. What did they have people do — and how did it feel?\n2. Are you more hands-on or hands-off? Give a real example.\n3. What would you have your team do differently if you were in charge tomorrow?\n4. When is it right to call the shots alone, and when do you need buy-in?\n5. Role play: your teacher is a team member who keeps making the same mistake. Give feedback without micromanaging.\n\nUse: *I'd have everyone… · I'd get people to… · I had my work checked… · We were made to… · She let us… · lead by example · take ownership*",
     ),
+    suggested("**Sample answers:**\n1. *The best boss had us present our own ideas to clients — scary but empowering. The worst had us redo everything his way.*\n2. *Hands-off — I trust people, though sometimes I should check more.*\n3. *I'd have the team set their own deadlines.*\n4. *When people's safety is at risk — then someone must decide quickly.*\n\n**Check:** causatives: *have someone do / get someone to do / have something done*."),
     tip("Encourage real examples (work, university, sport, family). Listen for causatives and correct *~~have someone to do~~*. In the role play, reward clear, specific feedback that keeps the team member in control. In a group: a quick survey — who's hands-on, who's hands-off — then debate which is better for a new team."),
   ]),
 
@@ -218,7 +224,7 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       video("Watch: BBC Learning English — Have something done: the causative (BBC English Class).", "tY8ch2SdTw8"),
       choose(
         "Choose the correct option.",
-        "1. We need to get the heating [*fixed/fix] before winter.\n2. She had the interns [*prepare/to prepare] the coffee — and the reports.\n3. I couldn't get the printer [*to work/work].\n4. He had his salary [*reduced/reduce] without warning.\n5. The coach made us [*run/to run] ten kilometers.\n6. We were made [*to wait/wait] for two hours.",
+        "1. We need to get the heating [*fixed/fix/fixing] before winter.\n2. She had the interns [*prepare/to prepare/prepared] the coffee — and the reports.\n3. I couldn't get the printer [*to work/work/worked].\n4. He had his salary [*reduced/reduce/reducing] without warning.\n5. The coach made us [*run/to run/running] ten kilometers.\n6. We were made [*to wait/wait/waiting] for two hours.",
       ),
       gaps(
         "Complete with one word.",

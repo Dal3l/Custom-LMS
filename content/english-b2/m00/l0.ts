@@ -4,14 +4,15 @@ import {
   drag,
   gaps,
   homework,
-  listening,
   lesson,
+  listening,
   match,
   order,
   quiz,
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -30,6 +31,7 @@ export default lesson("b2-0.1", "Entry test: B1 check", () => [
       "Two truths and a lie 🕵️",
       "Your teacher tells you three things about their life. Two are true, one is a lie. Ask up to five questions, then guess the lie!\n\nNow your turn: say three sentences about yourself — use different tenses:\n\n- *I've been… for… years.*\n- *When I was a child, I used to…*\n- *By the time I…, I had already…*\n\nThen talk:\n- What's the most surprising thing you've learned about someone recently?\n- Which is harder for you in English: understanding people or speaking? Why?",
     ),
+    suggested("**Your three facts (example):** *I've been teaching for twelve years. When I was a child, I used to keep snakes. By the time I was twenty, I had already lived in three countries.* (the lie: the snakes)\n\n**Sample student facts:** *I've been playing the piano for ten years. When I was a child, I used to be afraid of dogs. By the time I finished school, I had already visited fifteen countries.*\n\n**Your questions:** *What kind of…? When exactly? Who with? Prove it!* 😄"),
     tip(
       "Start with your own three facts to model the tenses. Then the test — don't help during the tasks; mistakes are OK. Score guide: 80%+ → ready for B2; 60–80% → start B2 and review the weak topics in the warm-ups; under 60% → review modules of English B1 first.",
     ),
@@ -37,23 +39,23 @@ export default lesson("b2-0.1", "Entry test: B1 check", () => [
 
   section("Grammar: tenses", [
     choose(
-      "Present Perfect Simple or Continuous? Choose.",
-      "1. I [*'ve been waiting/'ve waited] for you for forty minutes! Where were you?\n2. She [*'s written/'s been writing] three emails this morning.\n3. How long [*have you known/have you been knowing] Madina?\n4. You look hot. [*Have you been running/Have you run]?\n5. They [*'ve finished/'ve been finishing] the project — here's the report.\n6. We [*'ve been living/'re living] in this flat since 2021.\n7. I [*'ve read/'ve been reading] this book for weeks, and I'm only on page 50.\n8. He [*'s lost/'s been losing] his keys. Can you help him find them?",
+      "Choose the right form.",
+      "1. I [*'ve been waiting/'ve waited/'m waiting since] for you for forty minutes! Where were you?\n2. She [*'s written/'s been writing/'s been wrote] three emails this morning.\n3. How long [*have you known/have you been knowing/do you know since] Madina?\n4. You look hot. [*Have you been running/Have you run/Did you been running]?\n5. They [*'ve finished/'ve been finishing/'ve been finished] the project — here's the report.\n6. We [*'ve been living/'re living/live] in this flat since 2021.\n7. I [*'ve read/'ve been reading/read] this book for weeks, and I'm only on page 50.\n8. He [*'s lost/'s been losing/has losing] his keys. Can you help him find them?",
     ),
     choose(
       "Narrative tenses. Choose.",
-      "1. When we got to the cinema, the film [*had already started/already started].\n2. I [*was driving/drove] home when I heard the news on the radio.\n3. She was upset because she [*had failed/was failing] her driving test.\n4. While the guide [*was talking/had talked], a bird flew into the room.\n5. By the time the police arrived, the thief [*had escaped/escaped].\n6. I didn't recognize him — he [*had grown/was growing] a beard.\n7. We [*were sitting/had sat] in the garden when it started to rain.\n8. As soon as she [*opened/was opening] the door, the dog ran out.",
+      "1. When we got to the cinema, the film [*had already started/already started/has already starting].\n2. I [*was driving/drove/had driven] home when I heard the news on the radio.\n3. She was upset because she [*had failed/was failing/has failing] her driving test.\n4. While the guide [*was talking/had talked/talks], a bird flew into the room.\n5. By the time the police arrived, the thief [*had escaped/escaped/has escaping].\n6. I didn't recognize him — he [*had grown/was growing/grows] a beard.\n7. We [*were sitting/had sat/sit] in the garden when it started to rain.\n8. As soon as she [*opened/was opening/had opening] the door, the dog ran out.",
     ),
     choose(
       "used to, be used to or get used to? Choose.",
-      "1. I [*used to/am used to] have long hair when I was a student.\n2. Kenji [*is used to/used to] cold winters now — he's lived in Almaty for years.\n3. It took me months to [*get used to/use to] driving on the left.\n4. [*Did you use to/Were you used to] play an instrument as a child?\n5. I'm not [*used to/use to] getting up so early. I'm exhausted!\n6. My grandfather [*would/was used to] tell us stories every evening.",
+      "1. I [*used to/am used to/use to] have long hair when I was a student.\n2. Kenji [*is used to/used to/is use to] cold winters now — he's lived in Almaty for years.\n3. It took me months to [*get used to/use to/used] driving on the left.\n4. [*Did you use to/Were you used to/Used you to] play an instrument as a child?\n5. I'm not [*used to/use to/using to] getting up so early. I'm exhausted!\n6. My grandfather [*would/was used to/use] tell us stories every evening.",
     ),
   ]),
 
   section("Grammar: the future and the passive", [
     choose(
       "Future forms. Choose the best answer.",
-      "1. This time tomorrow, I [*'ll be lying/'ll lie] on a beach. 🏖️\n2. The train [*leaves/will be leaving] at 6:45 — it's on the timetable.\n3. Look at that sky! It [*'s going to/will] snow.\n4. I [*'m meeting/meet] Dana for lunch on Friday — we booked a table.\n5. A: The phone's ringing. B: [*I'll get/I'm getting] it.\n6. I'll call you as soon as I [*arrive/will arrive].\n7. Don't call at eight — we [*'ll be having/'ll have had] dinner.\n8. She's [*likely to/likely] win — she's the best player in the team.",
+      "1. This time tomorrow, I [*'ll be lying/'ll lie/'ll lying] on a beach. 🏖️\n2. The train [*leaves/will be leaving/leaving] at 6:45 — it's on the timetable.\n3. Look at that sky! It [*'s going to/will/going] snow.\n4. I [*'m meeting/meet/'m meet] Dana for lunch on Friday — we booked a table.\n5. A: The phone's ringing. B: [*I'll get/I'm getting/I getting] it.\n6. I'll call you as soon as I [*arrive/will arrive/arriving].\n7. Don't call at eight — we [*'ll be having/'ll have had/'ll having] dinner.\n8. She's [*likely to/likely/likely to winning] win — she's the best player in the team.",
     ),
     gaps(
       "Complete with the passive form of the verb in brackets.",
@@ -64,11 +66,11 @@ export default lesson("b2-0.1", "Entry test: B1 check", () => [
   section("Grammar: modals, conditionals and wishes", [
     choose(
       "Modal verbs. Choose.",
-      "1. The lights are off. They [*must/can't] be out.\n2. She [*can't/must] be tired — she's just slept for ten hours!\n3. I'm not sure where Leo is. He [*might/must] be at the gym.\n4. The ground is wet. It [*must have rained/must rain] in the night.\n5. He [*can't have seen/mustn't have seen] me — he didn't say hello.\n6. You [*should have told/should tell] me earlier! Now it's too late.\n7. We [*didn't have to/mustn't] pay — the museum was free.\n8. [*Were you able to/Could you] finish the race yesterday, in the end?",
+      "1. The lights are off. They [*must/can't/must to] be out.\n2. She [*can't/must/can't to] be tired — she's just slept for ten hours!\n3. I'm not sure where Leo is. He [*might/must/might to] be at the gym.\n4. The ground is wet. It [*must have rained/must rain/must rained] in the night.\n5. He [*can't have seen/mustn't have seen/can't saw] me — he didn't say hello.\n6. You [*should have told/should tell/should told] me earlier! Now it's too late.\n7. We [*didn't have to/mustn't/don't must] pay — the museum was free.\n8. [*Were you able to/Could you/Did you able to] finish the race yesterday, in the end?",
     ),
     choose(
       "Conditionals and wishes. Choose.",
-      "1. If you heat ice, it [*melts/would melt].\n2. If it [*rains/will rain] tomorrow, we'll stay at home.\n3. If I [*had/have] more time, I'd learn to play the piano.\n4. If I were you, I [*'d apply/'ll apply] for that job.\n5. If we had left earlier, we [*wouldn't have missed/didn't miss] the train.\n6. I wish I [*could/can] speak Korean like Daniyar.\n7. I'm late again! I [*should have/should] set an alarm.\n8. You won't pass [*unless/if] you study.",
+      "1. If you heat ice, it [*melts/would melt/melted].\n2. If it [*rains/will rain/would rain] tomorrow, we'll stay at home.\n3. If I [*had/have/will have] more time, I'd learn to play the piano.\n4. If I were you, I [*'d apply/'ll apply/'ll applied] for that job.\n5. If we had left earlier, we [*wouldn't have missed/didn't miss/won't miss] the train.\n6. I wish I [*could/can/will] speak Korean like Daniyar.\n7. I'm late again! I [*should have/should/should had] set an alarm.\n8. You won't pass [*unless/if/as] you study.",
     ),
   ]),
 
@@ -79,11 +81,11 @@ export default lesson("b2-0.1", "Entry test: B1 check", () => [
     ),
     choose(
       "Relative clauses. Choose.",
-      "1. That's the woman [*who/which] helped me at the station.\n2. This is the café [*where/which] we first met.\n3. I have a friend [*whose/who's] father is a pilot.\n4. Almaty, [*which/that] is in the south, is famous for apples.\n5. The film [*that/who] we saw last night was brilliant.\n6. My sister, [*who/that] lives in Seoul, is coming home in May.",
+      "1. That's the woman [*who/which/what] helped me at the station.\n2. This is the café [*where/which/what] we first met.\n3. I have a friend [*whose/who's/whom] father is a pilot.\n4. Almaty, [*which/that/what] is in the south, is famous for apples.\n5. The film [*that/who/what] we saw last night was brilliant.\n6. My sister, [*who/that/what] lives in Seoul, is coming home in May.",
     ),
     choose(
-      "-ing or to? Choose.",
-      "1. I enjoy [*cooking/to cook] for my friends.\n2. We decided [*to move/moving] to a bigger flat.\n3. Remember [*to lock/locking] the door when you leave!\n4. I'll never forget [*seeing/to see] the sea for the first time.\n5. She stopped [*smoking/to smoke] ten years ago — she feels great.\n6. My parents didn't let me [*stay/to stay] out late.\n7. I'm looking forward to [*meeting/meet] you.\n8. He promised [*to help/helping] us on Saturday.",
+      "Choose the right form.",
+      "1. I enjoy [*cooking/to cook/cook] for my friends.\n2. We decided [*to move/moving/move] to a bigger flat.\n3. Remember [*to lock/locking/lock] the door when you leave!\n4. I'll never forget [*seeing/to see/see] the sea for the first time.\n5. She stopped [*smoking/to smoke/smoke] ten years ago — she feels great.\n6. My parents didn't let me [*stay/to stay/staying] out late.\n7. I'm looking forward to [*meeting/meet/met] you.\n8. He promised [*to help/helping/help] us on Saturday.",
     ),
   ]),
 
@@ -131,6 +133,8 @@ export default lesson("b2-0.1", "Entry test: B1 check", () => [
       ["Her first big client paid on time.", false],
       ["Madina works alone in her studio.", false],
     ]),
+    text("Talk about the listening.", "- How did Madina's design work become a real job?\n- Why did she turn down the agency's offer? What helped her decide?\n- Would you choose a safe job or your own business at 22? Why?"),
+    suggested("**Answers:** *Asel, a bakery owner, asked her to design a menu and a sign, then recommended her — by graduation she'd worked for 30+ clients. She'd been dreaming about her own studio and didn't want to regret not trying; her grandmother's regret (not travelling while waiting for the perfect moment) helped.*\n\n**Sample opinion:** *A safe job first — I'd need savings. / My own business — when else would I try?*"),
   ]),
 
   section("Reading", [
@@ -182,6 +186,7 @@ export default lesson("b2-0.1", "Entry test: B1 check", () => [
       "Speaking: talk to your teacher for 3–4 minutes 🗣️",
       "- A decision that changed your life. What would have happened if you had decided differently?\n- Something you've been doing recently and how long you've been doing it.\n- Your town ten years ago and now: *It used to be… Now it's… A new … has been built.*\n- A short opinion: *Should everyone learn a foreign language at school? Why / why not?*\n\nYour teacher listens and makes notes. 📝",
     ),
+    suggested("**Sample answers:**\n- *Moving to Almaty for university changed my life. If I had stayed in my hometown, I wouldn't have met my best friends.*\n- *I've been learning to cook Korean food for about six months — I've been watching videos every weekend.*\n- *My town used to be quiet. Now it's much busier — a new shopping center has been built and the roads have been widened.*\n- *Yes, I think so — it opens your mind, even if you never become fluent.*\n\n**Notes for you:** check perfect continuous forms, the Third Conditional, *used to*, passives — the B1 grammar B2 builds on."),
     tip("Speaking: listen for range (different tenses, conditionals, linking words), not only for mistakes. Note 2–3 strong points and 2–3 things to work on."),
   ]),
 
@@ -203,7 +208,7 @@ export default lesson("b2-0.1", "Entry test: B1 check", () => [
       ),
       choose(
         "Choose.",
-        "1. He [*must have/can't have] forgotten — he's never late!\n2. I [*'ve been reading/'m reading] this book since Monday.\n3. If it [*doesn't rain/won't rain], we'll have a picnic.\n4. The man [*who/which] called you is my uncle.\n5. We [*didn't need to/mustn't] hurry — we had lots of time.\n6. She asked me [*where I lived/where did I live].\n7. I [*haven't seen/didn't see] him since Monday.\n8. By the time we got there, the shop [*had closed/closed].",
+        "1. He [*must have/can't have/must has] forgotten — he's never late!\n2. I [*'ve been reading/'m reading/read] this book since Monday.\n3. If it [*doesn't rain/won't rain/didn't rain], we'll have a picnic.\n4. The man [*who/which/what] called you is my uncle.\n5. We [*didn't need to/mustn't/not needed to] hurry — we had lots of time.\n6. She asked me [*where I lived/where did I live/where I did live].\n7. I [*haven't seen/didn't see/don't see] him since Monday.\n8. By the time we got there, the shop [*had closed/closed/has closed].",
       ),
       drag(
         "Complete the email with the words.",

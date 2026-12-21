@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
       "Talk to your teacher.",
       "- Do people in your culture say exactly what they mean, or do they prefer to hint?\n- Have you ever misunderstood someone because they were too polite — or too direct?\n- Is it more important to be honest or to be kind? Can you always be both?",
     ),
+    suggested("**Sample answers:**\n- *We prefer to hint — saying \"no\" directly can seem rude.*\n- *Yes — a British colleague said \"quite good\", and I thought it was praise. It wasn't!*\n- *You can usually be both — honest about the facts, kind in how you say them.*"),
     tip("This is a well-known joke about British understatement — and it's only partly a joke. Laura, our teacher from Manchester, says that in the north of England “not bad” can be high praise. Ask the student for similar phrases in their own language."),
   ]),
 
@@ -84,7 +86,7 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
     table("comment-adverbs"),
     choose(
       "Choose the correct option.",
-      "1. I was [*absolutely/very] furious when I saw the bill.\n2. It's [*highly/utterly] unlikely that they'll finish on time.\n3. The film was [*utterly/extremely] ridiculous.\n4. We're [*deeply/highly] grateful for your help.\n5. She was [*bitterly/strongly] disappointed with the result.\n6. The new design is [*somewhat/utterly] better than the old one.\n7. The soup is [*a tad/a lot of] salty, but it's still delicious.\n8. He's [*a bit of a/a bit] perfectionist.",
+      "1. I was [*absolutely/very/quite much] furious when I saw the bill.\n2. It's [*highly/utterly/absolutely] unlikely that they'll finish on time.\n3. The film was [*utterly/extremely/a lot] ridiculous.\n4. We're [*deeply/highly/bitterly] grateful for your help.\n5. She was [*bitterly/strongly/much] disappointed with the result.\n6. The new design is [*somewhat/utterly/absolutely] better than the old one.\n7. The soup is [*a tad/a lot of/a much] salty, but it's still delicious.\n8. He's [*a bit of a/a bit/a little bit] perfectionist.",
     ),
     sort("Gradable or extreme? Sort the adjectives — then decide: very or absolutely? 🧩", {
       "📈 gradable (very, extremely)": ["tired", "angry", "cold", "good", "surprised"],
@@ -168,6 +170,8 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
       "Complete the sentences from the conversation.",
       "1. [Frankly], the cream is amazing. Absolutely brilliant.\n2. Slightly dry. A [tad]. You asked for honest!\n3. To be perfectly [honest], the cardamom is a little strong.\n4. [Admittedly], I'm not a huge fan of cardamom in general.\n5. It's [somewhat] dry at the edges, though the middle is perfect.\n6. Kenji, you're [utterly] wasted in tech.",
     ),
+    text("Talk about the listening.", "- What feedback do Leo and Laura give about the cake?\n- What's \"the English thing\"?\n- Do you give honest feedback to friends? How?"),
+    suggested("**Answers:** *Leo: the cream is brilliant, the cake is a tad dry. Laura first says \"interesting\" and \"memorable\", then admits the cardamom is a little strong. \"Interesting\" can mean \"terrible\" — polite hints instead of direct criticism.*\n\n**Sample opinion:** *I start with something positive, then say what could be better.*"),
   ]),
 
   section("Let's talk: Is it ever OK to lie?", [
@@ -175,6 +179,7 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
       "What would you do? 🤥",
       "Discuss each situation. Would you tell the truth, a white lie, or say nothing? Why?\n\n1. Your best friend asks if you like their new partner. You don't.\n2. A colleague's presentation, which you saw, was boring. They ask how it went.\n3. Your grandmother has cooked a dish you hate and asks if it's good.\n4. A child asks if their pet hamster went to “live on a farm”.\n5. Your boss asks if you're happy in your job. You're looking for a new one.\n\nUse: *Frankly… / To be fair… / Admittedly…, but… / It would be somewhat… / to put it mildly…* — and Laura's test: **Who is the lie really for?**",
     ),
+    suggested("**Sample answers:**\n1. *I'd say nothing at first — unless they're really bad for my friend.*\n2. *Admittedly, it wasn't the most exciting talk, but I'd mention one good point and one tip.*\n3. *A white lie — Grandma's feelings matter more than my taste.*\n\n**Check:** comment adverbs and intensifiers: *frankly, admittedly, to say the least, a tad…*"),
     tip("Push for nuance, not yes / no answers. Ask follow-ups: *And if they found out later? Would your answer be different in your culture / your family?* Note comment adverbs and intensifier + adjective collocations; correct *very exhausted* → *utterly exhausted / very tired*."),
   ]),
 
@@ -196,7 +201,7 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
       video("Watch: BBC Learning English — Should parents ever lie to children? (6 Minute English).", "Cn0oOdwryPo"),
       choose(
         "Choose.",
-        "1. I was [*absolutely/extremely] starving after the hike.\n2. We're [*deeply/utterly] grateful for your support.\n3. It's [*highly/totally] likely that prices will rise.\n4. [*Frankly/Frank], I've had enough of this job.\n5. The hotel was disappointing, [*to say the least/to say at least].\n6. The room was [*a tad/a few] small for four people.\n7. She was [*bitterly/badly] disappointed not to be chosen.\n8. [*Admittedly/Admitted], I didn't read the instructions.",
+        "1. I was [*absolutely/extremely/very] starving after the hike.\n2. We're [*deeply/utterly/bitterly] grateful for your support.\n3. It's [*highly/totally/absolutely] likely that prices will rise.\n4. [*Frankly/Frank/Frankness], I've had enough of this job.\n5. The hotel was disappointing, [*to say the least/to say at least/to saying the least].\n6. The room was [*a tad/a few/a many] small for four people.\n7. She was [*bitterly/badly/much] disappointed not to be chosen.\n8. [*Admittedly/Admitted/Admit], I didn't read the instructions.",
       ),
       gaps(
         "Make the criticism softer. Use the word in brackets.",

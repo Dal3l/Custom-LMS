@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,6 +30,7 @@ export default lesson("a2-7.4", "Practical: At the doctor's", () => [
       "Talk to your teacher.",
       "- What do you do when you catch a cold: go to the doctor, go to the pharmacy or wait? 🤧\n- What does your grandma or mom say you should do when you're sick? 🍯🍋 (honey and lemon? hot tea? wrap up warm?)\n- Do you believe in home remedies? Which ones really work, for you?\n- When did you last see a doctor? Was it a good experience?",
     ),
+    suggested("**Sample answers:**\n- *I usually wait. / I go to the pharmacy.* 🤧\n- *My grandma says: \"Drink hot tea with honey and lemon.\"* 🍯🍋\n- *Yes — honey really works for me.*\n- *Last month — I had a sore throat.*"),
     tip("Home remedies are a great topic — every family has its own! Share yours first. Write the student's remedies on the board in English: *drink hot tea with honey, eat garlic, stay in bed…*"),
   ]),
 
@@ -74,7 +76,7 @@ export default lesson("a2-7.4", "Practical: At the doctor's", () => [
     }),
     choose(
       "Choose.",
-      "1. You [*should/should to] drink more water.\n2. You [*shouldn't/don't should] go to work today.\n3. I've had a cough [*since/for] Monday.\n4. I've [*had/have] a headache for three days.\n5. — What's the [*matter/matters]? — I feel dizzy.\n6. [*How long/How much] have you had this pain?\n7. My leg [*hurts/hurt] when I walk.\n8. She's [*got/get] a sore throat.",
+      "1. You [*should/should to/shoulds] drink more water.\n2. You [*shouldn't/don't should/not should] go to work today.\n3. I've had a cough [*since/for/during] Monday.\n4. I've [*had/have/has] a headache for three days.\n5. — What's the [*matter/matters/wrong]? — I feel dizzy.\n6. [*How long/How much/How many] have you had this pain?\n7. My leg [*hurts/hurt/hurting] when I walk.\n8. She's [*got/get/gets] a sore throat.",
     ),
     gaps(
       "Complete the doctor's advice.",
@@ -133,11 +135,14 @@ export default lesson("a2-7.4", "Practical: At the doctor's", () => [
       "Listen again. Complete the phrases.",
       "1. How can I [help] you?\n2. How long have you [had] these symptoms?\n3. Have you [ever] had a cat allergy before?\n4. You don't need a [prescription].\n5. You [shouldn't/should not] drive after you take them.\n6. If it doesn't get better in a week, you should [see] a doctor.",
     ),
+    text("Talk about the listening.", "- What's wrong with Dana? Since when? Why?\n- How should she take the tablets and the eye drops?\n- Do you have any allergies? What do you do? 🤧"),
+    suggested("**Answers:** *Red eyes and sneezing since Saturday — her friend has two cats. One tablet a day in the morning (don't drive after); two drops in each eye three times a day.*\n\n**Sample opinion:** *Yes, to dust. I take tablets in spring.*"),
   ]),
 
   section("Video: A doctor's appointment", [
     video("Watch an easy conversation at the doctor's. What's the problem? What's the advice?", "5jP6qM3Kakc"),
     text("Talk to your teacher.", "- What's wrong with the patient? What does the doctor say?\n- Which phrases from today's lesson do you hear? 👂"),
+    suggested("**Help (check with the video):**\n- *The patient has a sore throat and a headache. The doctor says: \"You should rest and drink a lot of water.\"*\n- *\"What's the matter?\", \"I've got a…\", \"You should…\"* 👂"),
   ]),
 
   section("Let's talk: Role-play", [
@@ -145,10 +150,12 @@ export default lesson("a2-7.4", "Practical: At the doctor's", () => [
       "Role-play: the doctor and the pharmacy 🎭",
       "**1. At the doctor's.** Choose a problem card: 🤧 a cold · 🤕 a headache after 10 hours on the computer · 🤢 a stomachache after a party · 🦶 your foot hurts after a run · 😴 you can't sleep.\n\nThe patient explains: *I've got… I've had it since… / for…* The doctor asks questions and gives advice: *You should… You shouldn't…*\n\n**2. At the pharmacy.** The patient asks for medicine. The pharmacist asks: *Are you allergic to anything?* and explains how to take it.\n\nThen change roles! 🔁",
     ),
+    suggested("**Your lines (the doctor):** *Hello, come in. What's the matter? — How long have you had it? — Do you have a temperature? — Let me have a look. — You should stay in bed and drink a lot of water. You shouldn't go to work for two days. Take this medicine three times a day.*\n\n**Your lines (the pharmacist):** *Hi, can I help you? — Take one tablet after meals. — That's 2,500 tenge.*\n\n**Sample student lines (the patient):** *I've got a terrible headache. I've had it since Monday. I work on the computer for 10 hours a day. — Thank you, doctor.*"),
     text(
       "Talk to your teacher.",
       "- How do you get a doctor's appointment in your city: an app, a phone call, a queue? 📱\n- Is it easy to see a doctor in your country? Is it expensive? 💸\n- What do you do to stay healthy? What should you do more? 🥗🏃\n- Have you ever been sick on holiday abroad? What happened? ✈️🤒",
     ),
+    suggested("**Sample answers:**\n- *Through an app. / I call the clinic.* 📱\n- *It's easy in private clinics, but expensive.* 💸\n- *I walk a lot. I should sleep more and eat less sugar.* 🥗🏃\n- *Yes — I got food poisoning in Egypt.* ✈️🤒"),
     tip("*If you have time:* “Dr. Google” 💻 — the student describes funny “symptoms” (*I've laughed for three days and I can't stop!*), you give silly but grammatically correct advice: *You should watch a sad film!* 😄"),
   ]),
 
@@ -170,7 +177,7 @@ export default lesson("a2-7.4", "Practical: At the doctor's", () => [
       ),
       choose(
         "Choose.",
-        "1. You [*should/should to] see a doctor.\n2. I've had a cold [*for/since] a week.\n3. You [*shouldn't/don't should] eat so much sugar.\n4. My eyes [*hurt/hurts].\n5. How long [*have you had/do you have] this cough?\n6. Take one tablet three [*times/time] a day.",
+        "1. You [*should/should to/shoulds] see a doctor.\n2. I've had a cold [*for/since/during] a week.\n3. You [*shouldn't/don't should/not should] eat so much sugar.\n4. My eyes [*hurt/hurts/hurting].\n5. How long [*have you had/do you have/you have had] this cough?\n6. Take one tablet three [*times/time/timing] a day.",
       ),
     ],
     "Homework: Vocabulary and phrases",

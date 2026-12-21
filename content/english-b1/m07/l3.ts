@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -39,6 +40,7 @@ export default lesson("b1-7.3", "Friends online", () => [
       "Talk to your teacher.",
       "- Which emoji do you use most? Which one do your parents use in a strange way? 😄\n- Have you ever had a misunderstanding because of a message or an emoji?\n- How many of your friends have you met online first?",
     ),
+    suggested("**Sample answers:**\n- *😂 — I use it all the time. My mom uses 🙂, and it looks passive-aggressive!* 😄\n- *Yes — I sent 👍 and my friend thought I was angry.*\n- *About three — we met in a game.*"),
     tip("Emoji meanings change between generations and countries — ask the student how THEY use each one. 💀 for laughing is very common with young people and very confusing for older ones!"),
   ]),
 
@@ -123,6 +125,7 @@ export default lesson("b1-7.3", "Friends online", () => [
       "After the video: talk to your teacher.",
       "- What did the video say about online friendships? Did anything surprise you?\n- Does the video agree more with Tom, with Marina or with Jin?\n- Which new words did you notice? Write down three. ✍️",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The video said online friendships can be real and supportive. I was surprised that…*\n- *It agrees most with Tom / Jin — online can be where it starts.*\n- *New words: to ghost, genuine, to bond…* ✍️"),
   ]),
 
   section("Listening: Two opinions", [
@@ -144,12 +147,14 @@ export default lesson("b1-7.3", "Friends online", () => [
       ["Kenji says online friends can bring you soup.", false],
       ["Madina thinks effort is more important than distance.", true],
     ]),
+    text("Talk about the listening.", "- How did Madina's online friend help her?\n- Why did online chatting stop Kenji from making friends? What changed?\n- Who do you agree with more? Why?"),
+    suggested("**Answers:** *A friend in Brazil stayed up all night to help her finish a project. He was always on his phone instead of saying yes to invitations; a colleague made him join a hiking club, where he met Laura.*\n\n**Sample opinion:** *Kenji — online friends are great, but you need people nearby too.*"),
   ]),
 
   section("Review: verb patterns", [
     choose(
       "Choose the right form.",
-      "1. Jin avoids [*talking/to talk] to new people in person.\n2. Tom and Jin are planning [*to travel/travelling] together.\n3. DadOfThree doesn't let his younger kids [*chat/to chat] with strangers.\n4. A colleague made Kenji [*join/to join] a hiking club.\n5. Madina's friend stayed up all night [*to help/helping] her.\n6. Don't refuse [*to make/making] friends because they're far away.\n7. I enjoy [*sending/to send] voice messages to my grandma.\n8. My oldest daughter is allowed [*to use/use] social media.",
+      "1. Jin avoids [*talking/to talk/talk] to new people in person.\n2. Tom and Jin are planning [*to travel/travelling/travel] together.\n3. DadOfThree doesn't let his younger kids [*chat/to chat/chatting] with strangers.\n4. A colleague made Kenji [*join/to join/joining] a hiking club.\n5. Madina's friend stayed up all night [*to help/helping/help] her.\n6. Don't refuse [*to make/making/make] friends because they're far away.\n7. I enjoy [*sending/to send/send] voice messages to my grandma.\n8. My oldest daughter is allowed [*to use/use/using] social media.",
     ),
     drag(
       "Complete Tom's message to Jin.",
@@ -163,6 +168,7 @@ export default lesson("b1-7.3", "Friends online", () => [
       "Debate: Online friends can be just as real as offline friends. 🗣️⚖️",
       "Your teacher takes one side, you take the other. Then swap!\n\n**Agree** 👍: trust and support matter, not distance; easier for shy people; you can find people with the same interests…\n**Disagree** 👎: you can't really know someone online; people can lie; they can't help you in person; it can stop you from making local friends…\n\n**Use:** *I strongly believe… That's true, but… For example… What about…? I see your point, however…*",
     ),
+    suggested("**Sample arguments:**\n- **Agree:** *Trust and support matter, not distance. Tom's friend Jin helped him when his dad was ill — that's real friendship.*\n- **Disagree:** *Online people only show what they want. As Marina says, a real friend notices when something is wrong with your face, not just your messages.*\n\n**Your side:** take the opposite view, then swap."),
     tip("Give 2 minutes to prepare, then 1 minute per side, then free discussion. Push for examples from the reading, the video and the listening (*Like Tom said… Kenji's story shows that…*). After swapping, ask what the student really thinks."),
   ]),
 
@@ -202,7 +208,7 @@ export default lesson("b1-7.3", "Friends online", () => [
       ),
       choose(
         "Choose.",
-        "1. I can't stand [*waiting/to wait] for replies.\n2. She promised [*to call/calling] me back.\n3. My parents didn't let me [*have/to have] a phone until I was 14.\n4. Remember [*to reply/replying] to your grandma's message!\n5. He's good at [*making/to make] people laugh.\n6. The app makes you [*watch/to watch] adverts every five minutes. 😠",
+        "1. I can't stand [*waiting/to wait/wait] for replies.\n2. She promised [*to call/calling/call] me back.\n3. My parents didn't let me [*have/to have/having] a phone until I was 14.\n4. Remember [*to reply/replying/reply] to your grandma's message!\n5. He's good at [*making/to make/make] people laugh.\n6. The app makes you [*watch/to watch/watching] adverts every five minutes. 😠",
       ),
       match("Match the words and the meanings.", [
         ["ghost", "suddenly stop answering"],

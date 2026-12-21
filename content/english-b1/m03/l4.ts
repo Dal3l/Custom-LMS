@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -31,10 +32,12 @@ export default lesson("b1-3.4", "Practical: Complaining politely", () => [
       "Game: The 60-second drama 😤🎭",
       "Choose a tiny, silly problem and complain about it as DRAMATICALLY as you can for 30 seconds. Your teacher reacts.\n\n- ☕ My coffee is 2 degrees too hot.\n- 🧦 My new socks are slightly different colors.\n- 📶 The Wi-Fi was slow for 3 seconds.\n- 🍕 There are only 7 olives on my pizza, not 8.\n\nThen your teacher complains — and YOU calm them down. 😄 Was it polite? We'll learn how to do it properly today!",
     ),
+    suggested("**Sample drama:** *Excuse me, I'm afraid there's a serious problem. My coffee is 2 degrees too hot! I've been waiting for it to cool down for AGES. Would you mind bringing me another one? I'd like to speak to the manager!* 😤\n\n**Your turn:** complain about the socks or the olives — the student reacts politely."),
     text(
       "Talk to your teacher.",
       "- When did you last complain about something — in a shop, a café, online? Did it work?\n- Some people never complain; others complain about everything. Which are you? 😅\n- Is it easier to complain face to face, on the phone or in writing? Why?",
     ),
+    suggested("**Sample answers:**\n- *Last week in a café — my food was cold. They brought a new one.*\n- *I never complain — I just don't go back!* 😅\n- *In writing — I can choose my words calmly.*"),
     tip("Share your own story of a complaint (successful or not). Note any phrases the student already uses — some will be too direct (*Give me my money back!*); you'll come back to them."),
   ]),
 
@@ -66,6 +69,7 @@ export default lesson("b1-3.4", "Practical: Complaining politely", () => [
       "After the video: talk to your teacher.",
       "- Was the complaint polite or rude? Which phrases did you notice?\n- How did the other person react? Did the complaint work?\n- What would you do differently?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *It was polite but firm. I noticed \"I'm afraid…\" and \"Would you mind…?\"*\n- *The assistant apologized and offered a replacement.*\n- *I'd stay calmer / I'd ask for the manager earlier.*"),
   ]),
 
   section("Phrases: Complaining politely", [
@@ -76,7 +80,7 @@ export default lesson("b1-3.4", "Practical: Complaining politely", () => [
     }),
     choose(
       "Choose the best phrase.",
-      "1. [*Excuse me, I'm afraid/Hey, listen,] there's a problem with my soup — it's cold.\n2. [*Would you mind/Do you mind to] changing it, please?\n3. [*I'd like/I want now] a replacement, please.\n4. [*Unfortunately/Fortunately], the jacket was damaged when it arrived.\n5. I ordered a large pizza, [*but I got/and I got] a small one.\n6. [*Could I speak/Can I speaking] to the manager, please?\n7. We've been waiting [*for/since] half an hour.\n8. [*I'm not happy with/I'm not happy for] this answer.",
+      "1. [*Excuse me, I'm afraid/Hey, listen,/Give me attention,] there's a problem with my soup — it's cold.\n2. [*Would you mind/Do you mind to/Would you mind to] changing it, please?\n3. [*I'd like/I want now/Give me] a replacement, please.\n4. [*Unfortunately/Fortunately/Luckily], the jacket was damaged when it arrived.\n5. I ordered a large pizza, [*but I got/and I got/so I got] a small one.\n6. [*Could I speak/Can I speaking/Could I speaking] to the manager, please?\n7. We've been waiting [*for/since/during] half an hour.\n8. [*I'm not happy with/I'm not happy for/I'm not happy to] this answer.",
     ),
     drag(
       "Complete the conversation in a shop.",
@@ -133,6 +137,8 @@ export default lesson("b1-3.4", "Practical: Complaining politely", () => [
       ["Leo still has the receipt.", false],
       ["In the end, Leo gets all his money back.", true],
     ]),
+    text("Talk about the listening.", "- What are the three problems? How is each one solved?\n- How does Leo get a refund without a receipt?\n- Which customer is the most polite? Which phrases did you notice?"),
+    suggested("**Answers:** *1 — a 40-minute wait and a cold steak: a new steak and free drinks. 2 — a laptop with a cracked screen: a courier brings a replacement. 3 — a broken zip: no receipt, but the card payment is found, so Leo gets a full refund.*\n\n**Sample opinion:** *Kate — \"I'm sorry to bother you, but…\", \"I'm afraid…\"*"),
   ]),
 
   section("Role-play: Make a complaint", [
@@ -147,6 +153,7 @@ export default lesson("b1-3.4", "Practical: Complaining politely", () => [
       "Role-play cards 🎭",
       "Choose a card. You're the customer; your teacher is the assistant / waiter / support person. Be polite but firm — and get what you want!\n\n🍝 **Restaurant**: your pasta has a hair in it, and you've been waiting for the bill for 20 minutes.\n\n👟 **Shop**: your new running shoes are falling apart after one week. You have the receipt.\n\n📦 **Online order (phone)**: you ordered a blue sofa; a green one arrived, and one leg is broken.\n\n🏨 **Hotel**: your room is next to the lift, the air conditioning doesn't work, and you paid for a sea view — but you can see the car park.\n\n**Remember the 4 steps:** start politely → explain → ask for a solution → if nothing happens, ask for the manager.",
     ),
+    suggested("**Your lines (staff):** *I'm so sorry about that. Let me bring you a new one right away. — Do you have the receipt? — I'm afraid we can't give you a refund, but we can exchange them. — I'll speak to my manager.*\n\n**Sample student lines (customer):** *Excuse me, I'm afraid there's a hair in my pasta. And we've been waiting for the bill for twenty minutes. — I bought these shoes last week and they're already falling apart. Here's the receipt. I'd like a refund, please. — I'm not happy with this answer. Could I speak to the manager?*"),
     tip("Play the assistant a bit difficult at first (*I'm afraid we can't do that…*) so the student has to insist politely and use step 4. Then swap roles: the student is the assistant and must apologize and offer solutions (*I do apologize… Let me… Would you like…?*). Give feedback on politeness and on whether they clearly said what they wanted."),
   ]),
 
@@ -170,8 +177,8 @@ export default lesson("b1-3.4", "Practical: Complaining politely", () => [
         "1. I'm [afraid] there's a problem with my order.\n2. Would you [mind] checking again?\n3. I'd like a [refund], please.\n4. Could I [speak] to the manager?\n5. Unfortunately, the box was [damaged].\n6. I ordered a blue one, but I [got] a red one.",
       ),
       choose(
-        "Choose the more polite option.",
-        "1. [*I'm afraid/I'm angry because] the order is late.\n2. [*Could you/You must] send a new one?\n3. [*I'd like/I want] my money back.\n4. [*Unfortunately/Of course], it doesn't work.\n5. [*Would you mind/Do it] checking again?\n6. [*I look forward to hearing/Answer me] from you.",
+        "Choose the most polite option.",
+        "1. [*I'm afraid/I'm angry because/Hurry up,] the order is late.\n2. [*Could you/You must/You will] send a new one?\n3. [*I'd like/I want/Give me] my money back.\n4. [*Unfortunately/Of course/Luckily], it doesn't work.\n5. [*Would you mind/Do it/Check it] checking again?\n6. [*I look forward to hearing/Answer me/I don't care about hearing] from you.",
       ),
       order("Put the complaint email in order.", [[
         "Dear Sir or Madam,",

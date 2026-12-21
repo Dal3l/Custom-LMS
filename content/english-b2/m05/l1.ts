@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -37,6 +38,7 @@ export default lesson("b2-5.1", "I needn't have bought it", () => [
       "Talk to your teacher.",
       "- Which idiom describes you best? 😄\n- Are you a spender or a saver? Has it always been like that?\n- What's the best bargain you've ever found — and the worst buy you've ever made?",
     ),
+    suggested("**Sample answers:**\n- *\"Money burns a hole in my pocket\" — that's me!* 😄\n- *A spender. I've been trying to save, but it's hard.*\n- *Best — a coat at 70% off. Worst — an expensive juicer I used twice.*"),
     tip("Let the student guess first; give hints with gestures. Keep the questions light — today's grammar (*I shouldn't have bought it!*) will come naturally later."),
   ]),
 
@@ -114,7 +116,7 @@ export default lesson("b2-5.1", "I needn't have bought it", () => [
     table("past-modals"),
     choose(
       "Choose.",
-      "1. I [*needn't have cooked/didn't need to cook] so much — only three people came. 🍲\n2. The train was late, so we [*didn't need to hurry/needn't hurry] after all.\n3. You [*should have told/should tell] me it was your birthday yesterday!\n4. We [*could have won/could win] the match — we just needed one more goal. ⚽\n5. I [*shouldn't have eaten/mustn't have eaten] that last piece of cake. 😩\n6. She [*ought to have asked/ought to ask] for a receipt.\n7. You [*could have hurt/should have hurt] yourself! Be careful!\n8. He [*didn't need to/needn't have] pay — his ticket was free, so he didn't.",
+      "1. I [*needn't have cooked/didn't need to cook/needn't cooked] so much — only three people came. 🍲\n2. The train was late, so we [*didn't need to hurry/needn't hurry/needn't to hurry] after all.\n3. You [*should have told/should tell/should told] me it was your birthday yesterday!\n4. We [*could have won/could win/could won] the match — we just needed one more goal. ⚽\n5. I [*shouldn't have eaten/mustn't have eaten/shouldn't ate] that last piece of cake. 😩\n6. She [*ought to have asked/ought to ask/ought have asked] for a receipt.\n7. You [*could have hurt/should have hurt/could hurt to] yourself! Be careful!\n8. He [*didn't need to/needn't have/didn't needed to] pay — his ticket was free, so he didn't.",
     ),
     gaps(
       "Complete with should have / shouldn't have / needn't have / could have + the verb.",
@@ -158,6 +160,7 @@ export default lesson("b2-5.1", "I needn't have bought it", () => [
       "After the video: talk about it.",
       "- Which trick from the video works on you? Be honest! 😄\n- Have you ever bought something and thought later, “I needn't have bought that”? What made you buy it?\n- What could shops do to help customers spend wisely?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The \"only 2 left\" trick works on me! / Music and smells.* 😄\n- *Yes — I needn't have bought that gym membership; the January offer made me do it.*\n- *Show the real price per kilo clearly, no fake \"sales\".*"),
     tip("Ask the student to use today's grammar about the video: *I should have noticed… I needn't have… The shop could have…* Connect with the reading: shops vs what happens in our heads."),
   ]),
 
@@ -186,6 +189,8 @@ export default lesson("b2-5.1", "I needn't have bought it", () => [
       "Complete the sentences from the phone-in.",
       "1. So I really [needn't] have bought it.\n2. I [should] have waited a month and seen what I really needed.\n3. I [could] have used that money for a trip to Busan.\n4. I [ought] to have taken it.\n5. I didn't [need] to save that money.\n6. I [shouldn't] have sold it.",
     ),
+    text("Talk about the listening.", "- Why does Daniyar regret buying the chair?\n- What's Dana's regret? Why is it the opposite of Daniyar's?\n- What's your money regret — something you bought or didn't buy?"),
+    suggested("**Answers:** *It's too big for his room and the university gave out free chairs two weeks later — he needn't have bought it; he could have gone to Busan instead. Dana regrets not paying for a design course in Barcelona — it would have taught her the skills she needed.*\n\n**Sample opinion:** *I should have bought bitcoin!* 😄"),
   ]),
 
   section("Let's talk: Bargains and bad buys", [
@@ -193,6 +198,7 @@ export default lesson("b2-5.1", "I needn't have bought it", () => [
       "Your money story 💸",
       "Tell your teacher about **one bad buy** and **one great bargain** (or a time you didn't buy something and regret it).\n\n- What was it? How much did it cost?\n- Why did you buy it (or not)?\n- What should you have done? What could you have done instead?\n\nThen your teacher gives you advice — and you decide: **was it really a mistake?** 🤔\n\n*Useful:* I needn't have… · I didn't need to… · I should(n't) have… · I could have… · In the end…",
     ),
+    suggested("**Sample answer:** *My bad buy was an expensive smartwatch — 150,000 tenge. I bought it because everyone had one. I should have waited for a sale, and I could have bought a cheaper one. My best bargain was a second-hand bike for 20,000 — I use it every day.*\n\n**Your advice:** *You needn't have paid so much. Next time you should compare prices. Was it really a bad buy, though?*"),
     tip("Model first with your own short story. Correct forms gently: *I should buy it* → *I should have bought it*; *I didn't need to buy it* (but I bought it) → *I needn't have bought it*. Push for 1–2 minutes of continuous speaking."),
   ]),
 
@@ -214,7 +220,7 @@ export default lesson("b2-5.1", "I needn't have bought it", () => [
       video("Watch: BBC Learning English — ‘Didn't need to’ and ‘needn't have’.", "MT8_5vC54Xo"),
       choose(
         "Choose.",
-        "1. I [*needn't have bought/didn't need to buy] milk — there were two bottles in the fridge.\n2. It was a holiday, so I [*didn't need to get up/needn't have got up] early. I slept till ten!\n3. You [*should have asked/should ask] me before you took my car yesterday.\n4. We [*could have taken/could take] the bus — it would have been cheaper.\n5. I [*shouldn't have said/didn't need to say] that. I'm sorry.\n6. They [*ought to have/ought] checked the price.",
+        "1. I [*needn't have bought/didn't need to buy/needn't bought] milk — there were two bottles in the fridge.\n2. It was a holiday, so I [*didn't need to get up/needn't have got up/needn't got up] early. I slept till ten!\n3. You [*should have asked/should ask/should asked] me before you took my car yesterday.\n4. We [*could have taken/could take/could took] the bus — it would have been cheaper.\n5. I [*shouldn't have said/didn't need to say/shouldn't said] that. I'm sorry.\n6. They [*ought to have/ought/ought have] checked the price.",
       ),
       gaps(
         "Complete with the right form of the verb.",

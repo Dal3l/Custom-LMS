@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -32,6 +33,7 @@ export default lesson("a2-12.2", "Choices", () => [
       "Talk to your teacher.",
       "- What's the biggest decision you've made in your life so far? Are you happy with it? 🤔\n- Are you good at making decisions — or does it take you hours to choose a pizza? 🍕😅\n- Who do you ask for advice before a big decision?\n- Do you decide with your head 🧠 or with your heart ❤️?",
     ),
+    suggested("**Sample answers:**\n- *Moving to another city to study. Yes, I'm happy.* 🤔\n- *It takes me hours to choose!* 🍕😅\n- *My parents.*\n- *With my heart!* ❤️"),
     tip("The sort has no single right answer for everyone — what's “small” for one person is “big” for another (choosing a phone case can be a big decision! 😄). Use it to start the conversation."),
   ]),
 
@@ -104,6 +106,7 @@ export default lesson("a2-12.2", "Choices", () => [
       ["She might apply to Seoul in two years.", "Path C"],
     ]),
     text("Talk to your teacher.", "- Which path should Aliya choose? Why? 🗳️\n- What are the pros and cons of each path? 👍👎\n- Should parents decide what their children study? Why / why not?"),
+    suggested("**Sample answers:**\n- *She should go to art school — she loves drawing.* 🗳️\n- *Medicine: good money, but long study. Art: she'll be happy, but it's risky.* 👍👎\n- *No — children should choose, but parents can give advice.*"),
   ]),
 
   section("Grammar review: all the futures", [
@@ -115,7 +118,7 @@ export default lesson("a2-12.2", "Choices", () => [
     table("future-review"),
     choose(
       "Choose the best form.",
-      "1. I've decided: I [*'m going to study/'ll study] design. (a plan)\n2. — The phone's ringing! — I [*'ll answer/'m going to answer] it! (a decision now)\n3. We [*'re flying/fly] to Seoul on 5 June — I have the tickets. (an arrangement)\n4. I'm not sure. I [*might/will definitely] change my mind.\n5. If you [*work/'ll work] hard, you'll get into a good university.\n6. I think AI [*will/is going to] change all jobs one day. (an opinion)\n7. Don't worry, I [*'ll help/help] you with your CV! (a promise)\n8. Look at those dark clouds — it [*'s going to/might to] rain.",
+      "1. I've decided: I [*'m going to study/'ll study/study] design. (a plan)\n2. — The phone's ringing! — I [*'ll answer/'m going to answer/answer] it! (a decision now)\n3. We [*'re flying/fly/flies] to Seoul on 5 June — I have the tickets. (an arrangement)\n4. I'm not sure. I [*might/will definitely/definitely] change my mind.\n5. If you [*work/'ll work/worked] hard, you'll get into a good university.\n6. I think AI [*will/is going to/does] change all jobs one day. (an opinion)\n7. Don't worry, I [*'ll help/help/helped] you with your CV! (a promise)\n8. Look at those dark clouds — it [*'s going to/might to/will to] rain.",
     ),
     gaps(
       "Complete with the right future form.",
@@ -169,6 +172,8 @@ export default lesson("a2-12.2", "Choices", () => [
       ["Kate might go to New York in the future.", true],
       ["Ruslan studies English for twenty minutes every day.", true],
     ]),
+    text("Talk about the listening.", "- What did Daniyar, Kate and Ruslan decide?\n- Do they regret their decisions?\n- Whose decision was the bravest? Why?"),
+    suggested("**Answers:** *Daniyar left the bank to become a mountain guide; Kate stayed in London for her mum; Ruslan started learning English 20 minutes a day. No — they're all happy with them.*\n\n**Sample opinion:** *Daniyar's — he left a good job!*"),
   ]),
 
   section("Let's talk: Your choices", [
@@ -176,10 +181,12 @@ export default lesson("a2-12.2", "Choices", () => [
       "Talk to your teacher.",
       "- What was a turning point in your life? What happened? ↪️\n- Is there a decision you regret — or something you didn't do and regret? 😔\n- What decision are you thinking about now? What are the pros and cons? 👍👎\n- What advice do you have for Aliya? 💬",
     ),
+    suggested("**Sample answers:**\n- *When I moved to Almaty — everything changed.* ↪️\n- *I regret not learning English earlier.* 😔\n- *Should I change my job? More money, but more stress.* 👍👎\n- *Follow your heart, Aliya!* 💬"),
     text(
       "Game: Decision coach 🧑‍🏫",
       "Think of a real decision you need to make (big or small). Tell your teacher the options.\n\nYour teacher asks: *What will happen if you choose A? What might go wrong? What are you going to do if…?*\n\nAt the end, make your decision out loud: *OK, I've decided: I'm going to…* 🎯",
     ),
+    suggested("**Sample student decision:** *Should I buy a new phone or save money?*\n\n**Your questions:** *What will happen if you buy it? What might go wrong? What are you going to do if you need money later?*\n\n**Sample ending:** *OK, I've decided: I'm going to save money and buy it in summer.* 🎯"),
     tip("Be a real coach — ask open questions, don't decide for the student. If the student doesn't want to share a real decision, use an invented one (buy a car or travel for a year?)."),
   ]),
 
@@ -201,7 +208,7 @@ export default lesson("a2-12.2", "Choices", () => [
       ),
       choose(
         "Choose.",
-        "1. I [*'m going to/will to] travel next year — I've started saving.\n2. If it [*rains/will rain], we'll stay in.\n3. She [*might/might to] come later.\n4. We [*'re having/have] a party on Saturday. Come!\n5. — I'm hungry. — I [*'ll make/'m making] you a sandwich!\n6. What [*will/do] you do if you lose your job?",
+        "1. I [*'m going to/will to/going to] travel next year — I've started saving.\n2. If it [*rains/will rain/rained], we'll stay in.\n3. She [*might/might to/mights] come later.\n4. We [*'re having/have/has] a party on Saturday. Come!\n5. — I'm hungry. — I [*'ll make/'m making/make] you a sandwich!\n6. What [*will/do/did] you do if you lose your job?",
       ),
     ],
     "Homework: Vocabulary and grammar",

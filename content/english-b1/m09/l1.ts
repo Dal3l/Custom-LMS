@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -32,10 +33,12 @@ export default lesson("b1-9.1", "She said she was…", () => [
       "Game: Broken telephone 📞",
       "Your teacher whispers (or writes in the chat for 5 seconds) a long sentence. Repeat it as exactly as you can!\n\n*“My neighbor's cousin has bought a purple car and is driving it to Turkey next Tuesday with three cats.”*\n\nThen tell your teacher what they said, starting with: **You said that…** — what changed? 😄\n\nNow swap: you invent a crazy sentence for your teacher!",
     ),
+    suggested("**Sample answer:** *You said that your neighbor's cousin had bought a purple car and was driving it to Turkey the next Tuesday with three cats.* 😄\n\n**Your sentence for the swap:** *\"My sister has just found a job in a zoo and she's feeding the penguins tomorrow morning.\"*\n\n**Check:** tense backshift: *has bought → had bought, is driving → was driving, next Tuesday → the next Tuesday*."),
     text(
       "Talk to your teacher.",
       "- Have you ever heard a rumor about yourself? Was it true? How did it start? 🤫\n- Who is the person in your family or group of friends who always knows all the news?\n- Is gossip always bad? Can it ever be useful?",
     ),
+    suggested("**Sample answers:**\n- *Yes — someone said I was moving abroad. It wasn't true! It started from a joke.* 🤫\n- *My aunt — she knows everything about everyone.*\n- *Not always — sometimes it warns you about a problem.*"),
     tip("When the student reports your sentence, model the back-shift naturally (*Yes — I said my neighbor's cousin HAD bought…*). Don't explain the rule yet."),
   ]),
 
@@ -120,7 +123,7 @@ export default lesson("b1-9.1", "She said she was…", () => [
     table("reported-statements"),
     choose(
       "Choose the right form.",
-      "1. “I'm tired.” → She said she [*was/is being] tired.\n2. “I work from home.” → He said he [*worked/works yesterday] from home.\n3. “I'll call you later.” → She said she [*would/will] call me later.\n4. “I can't swim.” → He said he [*couldn't/can't not] swim.\n5. “We're moving to Almaty.” → They said they [*were moving/moved tomorrow] to Almaty.\n6. “I've lost my keys.” → She said she [*had lost/has losing] her keys.\n7. He [*told/said] me he was busy.\n8. She [*said/told] that she loved the film.",
+      "1. “I'm tired.” → She said she [*was/is being/were] tired.\n2. “I work from home.” → He said he [*worked/works yesterday/working] from home.\n3. “I'll call you later.” → She said she [*would/will/wills] call me later.\n4. “I can't swim.” → He said he [*couldn't/can't not/can't to] swim.\n5. “We're moving to Almaty.” → They said they [*were moving/moved tomorrow/moving] to Almaty.\n6. “I've lost my keys.” → She said she [*had lost/has losing/had losed] her keys.\n7. He [*told/said/talked] me he was busy.\n8. She [*said/told/spoke me] that she loved the film.",
     ),
     gaps(
       "Report the sentences.",
@@ -167,6 +170,8 @@ export default lesson("b1-9.1", "She said she was…", () => [
       "Complete what Dana reported. Listen again if you need.",
       "1. He said he [had] seen my portfolio.\n2. He told me I [would] work on a book cover project first.\n3. He said I [could] choose my own desk.\n4. Ali said Mr. Park [was] strict but fair.\n5. He told me [not] to worry.\n6. I [told] him I had a work dinner.",
     ),
+    text("Talk about the listening.", "- What did Mr. Park tell Dana? What did Ali say?\n- What was the \"important\" thing at lunch?\n- What's the secret Laura and Dana are keeping, do you think? 🤫"),
+    suggested("**Answers:** *He said he liked her illustrations, she'd work on a book cover first and could choose her desk. Ali said he'd been there five years, Mr. Park was strict but fair, and not to worry about mistakes. Mr. Park said the coffee was terrible!*\n\n**Sample guess:** *A surprise party for Kenji — on Saturday!*"),
   ]),
 
   section("Say it right: She said that…", [
@@ -187,6 +192,7 @@ export default lesson("b1-9.1", "She said she was…", () => [
       "Game: The reporter 🎙️",
       "1. Your teacher tells you 5 sentences about their week (*I've started a new book. I'm going to the dentist tomorrow…*).\n2. Then report them as if telling a friend: *My teacher said she had started… She told me she was going…*\n3. Swap roles!\n\n**Then talk:**\n- What's the best piece of advice anyone has ever told you?\n- Did your parents tell you anything as a child that turned out not to be true? 😄\n- What did you say to your best friend the last time you talked?",
     ),
+    suggested("**Your 5 sentences (example):** *I've started a new book. I'm going to the dentist tomorrow. I can't find my umbrella. I'll visit my parents on Sunday. I went to a concert on Tuesday.*\n\n**Sample student report:** *My teacher said she had started a new book. She told me she was going to the dentist the next day. She said she couldn't find her umbrella and that she would visit her parents on Sunday. She said she had been to a concert on Tuesday.*\n\n**Then talk (sample):** *My grandma told me that I should never give up.*\n\n**Check:** backshift and time words: *tomorrow → the next day*."),
     tip("Correct the back-shift and *say / tell* gently. Point out that if something is still true, we don't always need to change the tense: *She said she's from Almaty* is fine if she still is."),
   ]),
 
@@ -208,7 +214,7 @@ export default lesson("b1-9.1", "She said she was…", () => [
       video("Watch: how to use reported speech — 6 Minute Grammar.", "L-wTVCByxzk"),
       choose(
         "Choose.",
-        "1. “I like jazz.” → She said she [*liked/likes yesterday] jazz.\n2. “We're tired.” → They said they [*were/are being] tired.\n3. “I'll be late.” → He said he [*would/will] be late.\n4. “I can drive.” → She said she [*could/can't] drive.\n5. She [*told/said] us a funny story.\n6. He [*said/told] that he was hungry.\n7. “I've seen it.” → She said she [*had seen/has see] it.\n8. “I don't know.” → He said he [*didn't know/doesn't knew].",
+        "1. “I like jazz.” → She said she [*liked/likes yesterday/liking] jazz.\n2. “We're tired.” → They said they [*were/are being/was] tired.\n3. “I'll be late.” → He said he [*would/will/wills] be late.\n4. “I can drive.” → She said she [*could/can't/could to] drive.\n5. She [*told/said/spoke] us a funny story.\n6. He [*said/told/talked me] that he was hungry.\n7. “I've seen it.” → She said she [*had seen/has see/had saw] it.\n8. “I don't know.” → He said he [*didn't know/doesn't knew/didn't knew].",
       ),
     ],
     "Homework: Grammar",

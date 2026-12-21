@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -39,6 +40,7 @@ export default lesson("b1-9.3", "Famous words", () => [
       "Talk to your teacher.",
       "- Which film line do you and your friends often repeat? 😄\n- Is there a sentence someone said to you that you still remember years later? Who said it?\n- What famous words from your country's history does every child know?",
     ),
+    suggested("**Sample answers:**\n- *\"May the Force be with you!\" — we say it before exams.* 😄\n- *My coach once said: \"You're stronger than you think.\" I still remember it.*\n- *Gagarin's \"Поехали!\" — \"Let's go!\"*"),
     tip("Make it fast and fun — say the lines dramatically! Then ask the student to report one: *Arnold Schwarzenegger said he would be back.* 😄"),
   ]),
 
@@ -119,6 +121,7 @@ export default lesson("b1-9.3", "Famous words", () => [
       "After the video: talk to your teacher.",
       "- Could you hear “for a man” or “for man”? 🎧\n- How do you think people felt watching it live in 1969?\n- If you could travel into space, would you go? What would YOU say first? 🚀",
     ),
+    suggested("**Help (answers depend on the video):**\n- *I heard \"for man\" — the \"a\" is very hard to hear.* 🎧\n- *They must have been amazed and nervous.*\n- *Yes! I'd say: \"The Earth is so beautiful from here.\"* 🚀"),
   ]),
 
   section("Listening: They never said it!", [
@@ -140,12 +143,14 @@ export default lesson("b1-9.3", "Famous words", () => [
       ["Mr. Hall compares misquotes to fake news.", true],
       ["Mr. Hall's advice is to never share quotes.", false],
     ]),
+    text("Talk about the listening.", "- Which three famous quotes are misquotes? What was really said?\n- Why do misquotes spread, according to Mr. Hall?\n- Do you know a quote that people always get wrong?"),
+    suggested("**Answers:** *\"Let them eat cake\" — no evidence Marie Antoinette said it. \"Elementary, my dear Watson\" — not in the books. \"Play it again, Sam\" — really \"Play it, Sam\". The wrong version is shorter or sounds better, and repeating it makes it feel true.*\n\n**Sample opinion:** *Many \"Einstein\" quotes online are fake!*"),
   ]),
 
   section("Review: reported speech", [
     choose(
       "Choose the right form.",
-      "1. Gagarin said that he [*felt/feels] fine during the flight.\n2. Armstrong said he [*had meant/means] to say “a man”.\n3. Mahalia Jackson told King [*to tell/tell] them about the dream.\n4. Malala said that education [*could/can't] change the world.\n5. The host asked Mr. Hall [*if/that] the quotes were fake.\n6. Mr. Hall told us [*to check/check] where quotes come from.\n7. People often ask me what my favorite quote [*is/was is].\n8. She [*told/said] me that the speech was amazing.",
+      "1. Gagarin said that he [*felt/feels/feeling] fine during the flight.\n2. Armstrong said he [*had meant/means/meaning] to say “a man”.\n3. Mahalia Jackson told King [*to tell/tell/telling] them about the dream.\n4. Malala said that education [*could/can't/could to] change the world.\n5. The host asked Mr. Hall [*if/that/what] the quotes were fake.\n6. Mr. Hall told us [*to check/check/checking] where quotes come from.\n7. People often ask me what my favorite quote [*is/was is/are].\n8. She [*told/said/spoke] me that the speech was amazing.",
     ),
     drag(
       "Complete the summary.",
@@ -163,6 +168,7 @@ export default lesson("b1-9.3", "Famous words", () => [
       "Talk to your teacher ✨",
       "- Which of the four stories inspires you most? Why?\n- Do you have a favorite quote — from a book, a song, a film or a person you know? What does it mean to you?\n- Should schools teach famous speeches? Which one would you choose?\n- If you gave a speech to the whole world for one minute, what would you say? 🌍\n\nAt the end, report one thing your teacher said: *My teacher told me that…*",
     ),
+    suggested("**Sample answers:**\n- *Malala's story — she said education could change the world, and she was so young.*\n- *\"Be the change you wish to see in the world.\" It means start with yourself.*\n- *Yes — I'd choose Martin Luther King's \"I have a dream\".*\n- *I'd say: \"Be kind — it costs nothing.\"* 🌍\n\n**Check:** reporting: *She said that… He told us to…*"),
     tip("Help the student explain WHY a quote matters to them — personal examples make the best conversation. Then do a 1-minute “speech to the world” — the student stands up if possible! 🎤"),
   ]),
 
@@ -202,7 +208,7 @@ export default lesson("b1-9.3", "Famous words", () => [
       ),
       choose(
         "Choose.",
-        "1. She said she [*was/is been] proud of her students.\n2. He asked me [*if I knew/did I know] the quote.\n3. The teacher told us [*to learn/learn] the speech.\n4. They said they [*would/will] watch the launch.\n5. She asked me where I [*had heard/did hear] it.\n6. My grandpa told me he [*had seen/sees] the Moon landing on TV.",
+        "1. She said she [*was/is been/were] proud of her students.\n2. He asked me [*if I knew/did I know/do I know] the quote.\n3. The teacher told us [*to learn/learn/learning] the speech.\n4. They said they [*would/will/wills] watch the launch.\n5. She asked me where I [*had heard/did hear/have heard] it.\n6. My grandpa told me he [*had seen/sees/had saw] the Moon landing on TV.",
       ),
       match("Match the people and their famous words.", [
         ["Yuri Gagarin", "“Poyekhali!” — “Let's go!”"],

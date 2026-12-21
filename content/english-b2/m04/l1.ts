@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b2-4.1", "By 2050, we'll have…", () => [
       "Talk to your teacher.",
       "- Which number surprised you most?\n- How old will you be in 2050? What do you think you'll be doing? 😄\n- Name one thing that is bound to change by then — and one thing that won't change at all.",
     ),
+    suggested("**Sample answers:**\n- *That half the jobs might be automated!*\n- *I'll be 50. I'll probably be working from home — or from a beach!* 😄\n- *Transport is bound to change. People will still fall in love and argue about football.*"),
     tip("Let the student guess first, then react. Encourage *I'll be… / I'll have…* naturally — that's today's grammar."),
   ]),
 
@@ -119,8 +121,8 @@ export default lesson("b2-4.1", "By 2050, we'll have…", () => [
     ]),
     table("future-perfect"),
     choose(
-      "Future Perfect or Future Continuous? Choose.",
-      "1. By the end of this year, I [*'ll have finished/'ll be finishing] my degree. 🎓\n2. This time tomorrow, we [*'ll be flying/'ll have flown] to Seoul. ✈️\n3. By 2030, they [*will have built/will be building] the new metro line.\n4. Don't call at nine — I [*'ll be having/'ll have had] dinner.\n5. By the time you arrive, the film [*will have started/will start].\n6. In June, I [*'ll have been working/'ll be working] here for ten years.\n7. Will you [*have finished/be finishing] the report by Friday?\n8. Next week I [*'ll be lying/'ll have lain] on a beach. 🏖️",
+      "Choose the right form.",
+      "1. By the end of this year, I [*'ll have finished/'ll be finishing/'ll finished] my degree. 🎓\n2. This time tomorrow, we [*'ll be flying/'ll have flown/'ll fly] to Seoul. ✈️\n3. By 2030, they [*will have built/will be building/will build] the new metro line.\n4. Don't call at nine — I [*'ll be having/'ll have had/'ll have] dinner.\n5. By the time you arrive, the film [*will have started/will start/will be start].\n6. In June, I [*'ll have been working/'ll be working/'ll work] here for ten years.\n7. Will you [*have finished/be finishing/finished] the report by Friday?\n8. Next week I [*'ll be lying/'ll have lain/'ll lie] on a beach. 🏖️",
     ),
     gaps(
       "Complete with the Future Perfect (will have + 3rd form).",
@@ -132,7 +134,7 @@ export default lesson("b2-4.1", "By 2050, we'll have…", () => [
     table("probability"),
     choose(
       "Choose the best phrase.",
-      "1. Look at those clouds. It's [*bound to/unlikely to] rain. ☔ (almost certain)\n2. Robots are [*unlikely to/bound to] replace all teachers. (probably not)\n3. There's [*a good chance/no chance] that prices will go up. (probably yes)\n4. I [*doubt/bet] he'll come — he's always late. (I don't think so)\n5. The new law is [*set to/doubt to] come into force next year. (planned)\n6. It's [*highly unlikely/bound] that people will live on Mars by 2030.",
+      "1. Look at those clouds. It's [*bound to/unlikely to/bound] rain. ☔ (almost certain)\n2. Robots are [*unlikely to/bound to/unlikely] replace all teachers. (probably not)\n3. There's [*a good chance/no chance/a good chances] that prices will go up. (probably yes)\n4. I [*doubt/bet/sure] he'll come — he's always late. (I don't think so)\n5. The new law is [*set to/doubt to/set] come into force next year. (planned)\n6. It's [*highly unlikely/bound/highly bound] that people will live on Mars by 2030.",
     ),
     sort("How likely is it? Sort the sentences. 🎲", {
       "✅ almost certain": ["Cities are bound to grow.", "Prices will definitely rise.", "There's no doubt that AI will change work.", "It's certain to happen."],
@@ -178,6 +180,8 @@ export default lesson("b2-4.1", "By 2050, we'll have…", () => [
       "Complete what they said. Listen again if you need.",
       "1. Madina: I'll [be] running a bigger studio.\n2. Madina: By then, I'll have [moved] to a flat with a big window.\n3. Daniyar: I'll have been [working] as an engineer for about five years.\n4. Daniyar: Traffic is [bound] to be a problem for a long time.\n5. Saule: I [doubt] that very much.\n6. Leo: A computer is [unlikely] to replace that.",
     ),
+    text("Talk about the listening.", "- What will Madina be doing in 2035? What does she think about AI?\n- What does Daniyar hope to be doing? What worries him?\n- Where will you be in 2035?"),
+    suggested("**Answers:** *Running a bigger studio (maybe 15 people) and living in a flat with a mountain view. AI is bound to change design and do the boring parts, but clients will still want a human. Daniyar: an engineer designing electric transport, ideally in Kazakhstan; he worries whether he'll have learned to cook!*\n\n**Sample opinion:** *By 2035 I'll have bought a flat and I'll be working abroad.*"),
   ]),
 
   section("Let's talk: My 2035", [
@@ -185,6 +189,7 @@ export default lesson("b2-4.1", "By 2050, we'll have…", () => [
       "You in 2035 🔮",
       "Talk for 2 minutes about your life in ten years. Then interview your teacher.\n\n- **finished by then**: *By 2035, I'll have… (finished, moved, learned…)*\n- **in progress**: *I'll be living / working / studying…*\n- **how likely**: *I'm bound to… / There's a good chance… / I doubt…*\n- **the world**: one thing that's likely to change, one thing that's unlikely to change\n\nFinally, write ONE prediction about the world in 2035 on the board. Check it in ten years! 😄",
     ),
+    suggested("**Sample answer:** *By 2035, I'll have finished my master's degree and I'll have moved to Astana. I'll be working as an architect. I'm bound to have a dog! There's a good chance I'll have my own small studio. I doubt I'll have a car — I hope public transport will be better. In the world, cities are likely to become greener.*\n\n**Your questions:** *What will you have achieved? What will you be doing on a typical day?*"),
     tip("Push for a mix of future perfect, future continuous and probability phrases. Typical mistakes: *By 2035 I will finish* → *will have finished*; *I'm bound to will…* → *I'm bound to…*."),
   ]),
 
@@ -206,7 +211,7 @@ export default lesson("b2-4.1", "By 2050, we'll have…", () => [
       video("Watch: BBC Learning English — Future perfect or future perfect continuous?", "iISY9FgeYpU"),
       choose(
         "Choose.",
-        "1. By 2040, scientists [*will have found/will be finding] a cure.\n2. At 8 p.m. I [*'ll be watching/'ll have watched] the match.\n3. By the time you read this, I [*'ll have left/'ll leave].\n4. Prices are [*bound/likely] to go up — it's certain.\n5. I [*doubt/bet] it'll snow in May.\n6. In 2030, she [*'ll have been teaching/'ll teach] for twenty years.\n7. The concert is [*set/due to] start at seven.\n8. [*There's a good chance/It's bound] that we'll win.",
+        "1. By 2040, scientists [*will have found/will be finding/will find] a cure.\n2. At 8 p.m. I [*'ll be watching/'ll have watched/'ll watch] the match.\n3. By the time you read this, I [*'ll have left/'ll leave/'ll leaving].\n4. Prices are [*bound/likely/doubt] to go up — it's certain.\n5. I [*doubt/bet/sure] it'll snow in May.\n6. In 2030, she [*'ll have been teaching/'ll teach/'ll have teached] for twenty years.\n7. The concert is [*set/due to/likely] start at seven.\n8. [*There's a good chance/It's bound/There's a bound] that we'll win.",
       ),
       gaps(
         "Complete with the Future Perfect or the Future Continuous.",

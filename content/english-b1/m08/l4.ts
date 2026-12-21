@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -38,6 +39,7 @@ export default lesson("b1-8.4", "Revision 7–8", () => [
       "Talk to your teacher.",
       "- Which character's story do you like most? Why?\n- If you could give one piece of advice to one of the characters, what would it be?\n- Which grammar from modules 7–8 do you find the most useful in real life?",
     ),
+    suggested("**Sample answers:**\n- *Asel's story — she followed her dream, but carefully.*\n- *I'd tell Tom: keep your online friends, but meet people offline too.*\n- *Conditionals — I use them every day to give advice.*"),
     tip("Every task gives points. Don't help during the tasks; check after each part. Score guide: 85%+ excellent; 70–85% good — review weak topics in the warm-ups; under 70% — repeat the grammar sections of the weak lessons."),
   ]),
 
@@ -77,7 +79,7 @@ export default lesson("b1-8.4", "Revision 7–8", () => [
   section("Grammar check", [
     choose(
       "Choose the right answer.",
-      "1. I enjoy [*cooking/to cook] for my friends.\n2. She decided [*to leave/leaving] her job.\n3. Remember [*to lock/locking] the door!\n4. My parents made me [*study/to study] every evening.\n5. We weren't allowed [*to use/use] our phones.\n6. If it [*rains/will rain] tomorrow, we'll stay home.\n7. If I [*had/have] more time, I'd learn Japanese.\n8. Take an umbrella [*in case/unless] it rains.",
+      "1. I enjoy [*cooking/to cook/cook] for my friends.\n2. She decided [*to leave/leaving/leave] her job.\n3. Remember [*to lock/locking/lock] the door!\n4. My parents made me [*study/to study/studying] every evening.\n5. We weren't allowed [*to use/use/using] our phones.\n6. If it [*rains/will rain/rained] tomorrow, we'll stay home.\n7. If I [*had/have/would have] more time, I'd learn Japanese.\n8. Take an umbrella [*in case/unless/in case of] it rains.",
     ),
     gaps(
       "Complete with the right form of the verb in brackets.",
@@ -129,6 +131,8 @@ export default lesson("b1-8.4", "Revision 7–8", () => [
       { q: "4. What would Kenji do with lottery money?", options: ["*pay for his parents to visit him", "buy a house in Japan", "stop working"] },
       { q: "5. What has Laura changed?", options: ["*She doesn't drink coffee after 6 p.m.", "She stopped drinking coffee completely.", "She drinks more coffee."] },
     ]),
+    text("Talk about the listening.", "- Which conversation was the most difficult? Why?\n- What are the answers?"),
+    suggested("**Answers:** *1 — he didn't buy it: still too expensive. 2 — Dana is helping her mum move; she might come later. 3 — Dad let her go, but she has to call every day. 4 — Kenji would pay for his parents to visit. 5 — Laura stopped drinking coffee after 6 p.m.*"),
   ]),
 
   section("Listening Part 4: An interview", [
@@ -145,6 +149,8 @@ export default lesson("b1-8.4", "Revision 7–8", () => [
       { q: "What is NOT allowed in the community?", options: ["*selling things without permission", "giving honest feedback", "sharing work"] },
       { q: "What is Madina planning?", options: ["*a festival in Almaty next summer", "to close the community", "to move to Istanbul"] },
     ]),
+    text("Talk about the listening.", "- How did Madina's community start? How big is it now?\n- What are the rules?\n- Would you join an online community like this? Which one?"),
+    suggested("**Answers:** *She felt alone as a freelancer and created a group chat — ten people at first; now over 2,000 members from 40 countries. Be kind, give honest feedback, never copy someone's work; no selling without permission.*\n\n**Sample opinion:** *Yes — a community for photographers.*"),
   ]),
 
   section("Writing Part 2: A story", [
@@ -157,10 +163,12 @@ export default lesson("b1-8.4", "Revision 7–8", () => [
       "Part 2: Talk about the photo for 1 minute 📸",
       "Describe the photo: **where** the people are, **what** they're doing, **how** they feel, the **atmosphere**. Then say: *Would you like to be there? Why / why not?*",
     ),
+    suggested("**Sample answer:** *In this photo I can see a group of friends at a picnic in a park. They're sitting on the grass, eating and laughing. They look relaxed and happy. It's a sunny day and the atmosphere is really friendly. I'd love to be there — I miss picnics with my friends!* 📸"),
     text(
       "Part 3: Choose together 🗣️",
       "A friend wants to make new friends in a new city. Talk with your teacher about these ideas. Which **two** are best?\n\n- 💻 join an online community\n- 🏃 join a sports club\n- 🎨 take an evening class\n- 🐶 get a dog and walk in the park\n- 🤝 volunteer for a charity\n\n*Useful: I'd suggest… because… If she joined…, she'd… That's a good idea, but…*",
     ),
+    suggested("**Sample discussion:** *I'd suggest a sports club, because you meet the same people every week. — If she joined an online community, she'd find people with the same interests, but she might not meet them in person. — Getting a dog is a big responsibility just to make friends! — True. So the best two are a sports club and volunteering.*\n\n**Useful:** *I'd suggest… If she…, she'd… That's a good point, but…*"),
   ]),
 
   section("Your result and the project", [
@@ -186,7 +194,7 @@ export default lesson("b1-8.4", "Revision 7–8", () => [
       ),
       choose(
         "Choose.",
-        "1. She avoids [*talking/to talk] about her problems.\n2. They promised [*to come/coming] early.\n3. My boss made me [*work/to work] on Sunday.\n4. If I [*knew/know] his number, I'd call him.\n5. If you [*don't/won't] hurry, you'll be late.\n6. You can borrow it [*as long as/in case] you give it back.",
+        "1. She avoids [*talking/to talk/talk] about her problems.\n2. They promised [*to come/coming/come] early.\n3. My boss made me [*work/to work/working] on Sunday.\n4. If I [*knew/know/will know] his number, I'd call him.\n5. If you [*don't/won't/didn't] hurry, you'll be late.\n6. You can borrow it [*as long as/in case/in case of] you give it back.",
       ),
       trueFalse("Correct or not?", [
         ["I enjoy to read before bed.", false],

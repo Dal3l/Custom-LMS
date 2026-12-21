@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -36,6 +37,7 @@ export default lesson("b1-7.2", "Let me decide", () => [
       "Talk to your teacher.",
       "- Which of these did you hear (or say) most often at home? 😄\n- What was the strictest rule in your family when you were a teenager? Did you always follow it?\n- What rule from your childhood do you think was actually right?",
     ),
+    suggested("**Sample answers:**\n- *\"Put on a hat!\" and \"Have you eaten?\"* 😄\n- *I had to be home by 10 p.m. No, not always!*\n- *No phones at dinner — it was right.*"),
     tip("Read some phrases dramatically, in a parent's and a teenager's voice — the student will laugh and remember them. Share a rule from your own childhood."),
   ]),
 
@@ -99,6 +101,8 @@ export default lesson("b1-7.2", "Let me decide", () => [
       ["Daniyar has to call his parents every evening on the trip.", true],
       ["Madina thinks the new chore is unfair.", false],
     ]),
+    text("Talk about the listening.", "- What three things does Daniyar ask for? What does his dad decide?\n- What does Daniyar have to do in return?\n- Is the deal fair? What would your parents say?"),
+    suggested("**Answers:** *A later curfew — 10:30 on Saturdays (not 11). His phone in his room at night — no (buy an alarm clock). A three-day hike — yes, with Ruslan's group and a guide, and he must call every evening. He has to cook dinner twice a week.*\n\n**Sample opinion:** *Fair — he got two out of three! My parents would say no to the hike.*"),
   ]),
 
   section("Grammar: make, let, allow", [
@@ -110,7 +114,7 @@ export default lesson("b1-7.2", "Let me decide", () => [
     table("make-let-allow"),
     choose(
       "Choose the right form.",
-      "1. My parents let me [*stay/to stay] up late on Fridays.\n2. Our teacher made us [*rewrite/to rewrite] the essay. ✍️\n3. We weren't allowed [*to use/use] our phones at school.\n4. Mom wants me [*to study/study] medicine.\n5. Will you let me [*borrow/to borrow] your car? 🚗\n6. The boss made everyone [*work/to work] on Saturday.\n7. Are children allowed [*to swim/swim] here without an adult?\n8. My dad told me [*to be/be] careful.",
+      "1. My parents let me [*stay/to stay/staying] up late on Fridays.\n2. Our teacher made us [*rewrite/to rewrite/rewriting] the essay. ✍️\n3. We weren't allowed [*to use/use/using] our phones at school.\n4. Mom wants me [*to study/study/studying] medicine.\n5. Will you let me [*borrow/to borrow/borrowing] your car? 🚗\n6. The boss made everyone [*work/to work/working] on Saturday.\n7. Are children allowed [*to swim/swim/swimming] here without an adult?\n8. My dad told me [*to be/be/being] careful.",
     ),
     gaps(
       "Rewrite the sentences. Use the word in brackets.",
@@ -162,10 +166,12 @@ export default lesson("b1-7.2", "Let me decide", () => [
       "Discuss: Strict or easy-going? ⚖️",
       "- Which parent from the reading is most similar to your parents? Which would you like to be like?\n- At what age should parents let children…\n  🚶 walk to school alone? · 📱 have their own phone? · 🌙 stay out until midnight? · ✈️ travel without adults?\n- Should parents make children do chores? Should they pay them for it? 💵\n- Was Arman fair in the family meeting? What would you decide?",
     ),
+    suggested("**Sample answers:**\n- *My parents are like Carlos — family dinners are very late! I'd like to be like Sophie — rules agreed together.*\n- *Walk to school alone at about 9, have a phone at 12, stay out until midnight at 17, travel without adults at 18.*\n- *Yes, chores are important. No pay — they're part of family life.* 💵"),
     text(
       "Role-play: The family meeting 🏠",
       "You're a 16-year-old; your teacher is your parent (or swap!). Ask for ONE thing: a later curfew, a trip with friends, a pet, more pocket money…\n\nUse: *Could you let me…? Would you allow me to…? All my friends are allowed to… What if I…?*\n\nThe parent can say yes, no — or make a deal: *I'll let you…, but you have to…* 🤝",
     ),
+    suggested("**Your lines (the parent):** *A trip with friends? Who's going? Where will you stay? I'm not sure… All your friends are allowed to? Well, I'll let you go, but you have to call me every evening — and you have to clean your room before you go.* 🤝\n\n**Sample student lines:** *Could you let me go to Almaty with my friends for the weekend? All my friends are allowed to go. What if I call you every evening? I promise I'll be careful!*\n\n**Check:** *let + infinitive without to*, *allow / be allowed to*, *make + infinitive without to*."),
     tip("In the role-play, be a tough but fair parent: say no first and make the student give reasons. Then swap roles — the student is the parent. Note phrases with make / let / allow."),
   ]),
 
@@ -187,7 +193,7 @@ export default lesson("b1-7.2", "Let me decide", () => [
       video("Watch: let and make — how to use them.", "rDPXB_D72s8"),
       choose(
         "Choose.",
-        "1. My mom never let me [*watch/to watch] horror films.\n2. The coach made us [*run/to run] ten laps.\n3. Are we allowed [*to take/take] photos in the museum?\n4. I want you [*to tell/tell] me the truth.\n5. They don't let their kids [*eat/eating] sweets before dinner.\n6. The doctor told him [*to rest/rest] for a week.\n7. Please let me [*help/to help] you!\n8. My boss made me [*stay/to stay] late again. 😩",
+        "1. My mom never let me [*watch/to watch/watching] horror films.\n2. The coach made us [*run/to run/running] ten laps.\n3. Are we allowed [*to take/take/taking] photos in the museum?\n4. I want you [*to tell/tell/telling] me the truth.\n5. They don't let their kids [*eat/eating/to eat] sweets before dinner.\n6. The doctor told him [*to rest/rest/resting] for a week.\n7. Please let me [*help/to help/helping] you!\n8. My boss made me [*stay/to stay/staying] late again. 😩",
       ),
     ],
     "Homework: Grammar",

@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -28,10 +29,12 @@ export default lesson("a2-11.2", "Whose is it?", () => [
       "Look in the lost property box 📦",
       "At a big train station, the lost property office found these things last month. What do you think: which thing do people lose the most? Which is the strangest?\n\n🌂 47 umbrellas · 🎧 31 pairs of headphones · 🧤 28 gloves (just one!) · 💻 5 laptops · 🦷 2 false teeth · 🎻 1 violin · 🐢 1 small turtle (alive!) · 💍 1 wedding ring",
     ),
+    suggested("**Sample answers:**\n- *Umbrellas — people forget them when the rain stops.* 🌂\n- *The turtle is the strangest! / The false teeth!* 😄\n\n**Ask more:** *How do you lose a violin? Who lost the turtle, do you think?*"),
     text(
       "Talk to your teacher.",
       "- What's the most valuable thing you've ever lost? Did you find it? 😩\n- Where do you usually lose things — at home, on the bus, at school / work? 🚌\n- Have you ever found something important? What did you do with it? 🤔\n- Are you an organized person, or do you always ask “Where is my…?” 😅",
     ),
+    suggested("**Sample answers:**\n- *My phone — I didn't find it.* 😩\n- *On the bus — I always lose gloves.* 🚌\n- *Yes — a wallet. I took it to the police.* 🤔\n- *I always ask \"Where are my keys?\"* 😅"),
     tip("The list is invented, but these are typical lost-property items in big stations. Ask the student which item has the best story — and invent the story together! 🐢"),
   ]),
 
@@ -75,7 +78,7 @@ export default lesson("a2-11.2", "Whose is it?", () => [
     table("mine-yours"),
     choose(
       "Choose.",
-      "1. This isn't my phone. [*Mine/My] is black.\n2. Is this [*your/yours] jacket?\n3. Is this jacket [*yours/your]?\n4. Those aren't their keys. [*Theirs/Their] are on the table.\n5. — Whose bag is this? — It's [*hers/her].\n6. Our flat is small, but [*theirs/their] is huge!\n7. This laptop is [*ours/our's] — we share it.\n8. [*Whose/Who's] umbrella is this?",
+      "1. This isn't my phone. [*Mine/My/Me] is black.\n2. Is this [*your/yours/you] jacket?\n3. Is this jacket [*yours/your/you]?\n4. Those aren't their keys. [*Theirs/Their/Them] are on the table.\n5. — Whose bag is this? — It's [*hers/her/she].\n6. Our flat is small, but [*theirs/their/them] is huge!\n7. This laptop is [*ours/our's/us] — we share it.\n8. [*Whose/Who's/Who] umbrella is this?",
     ),
     gaps(
       "Complete with mine, yours, his, hers, ours or theirs.",
@@ -109,12 +112,13 @@ export default lesson("a2-11.2", "Whose is it?", () => [
       },
     ),
     text("Talk to your teacher.", "- Which clue was the most helpful? 🔍\n- What do people always forget at parties? What have you forgotten somewhere? 😅"),
+    suggested("**Sample answers:**\n- *The clue about the color pink — it's easy, it's Dana's!* 🔍\n- *Scarves, chargers and umbrellas. I've forgotten my headphones at a friend's house.* 😅"),
   ]),
 
   section("Grammar: something, anyone, nobody", [
     choose(
       "Choose.",
-      "1. I found [*something/anything] under the sofa — a ring! 💍\n2. Is there [*anyone/someone] here? — No, the room is empty.\n3. [*Nobody/Anybody] knows whose scarf it is.\n4. I can't find my keys [*anywhere/somewhere]! 😩\n5. Did you see [*anything/something] strange?\n6. I looked [*everywhere/anywhere] — under the bed, in the car, in my bag…\n7. [*Everybody/Nobody] at the party was happy. 🎉\n8. There's [*nothing/anything] in the box. It's empty.",
+      "1. I found [*something/anything/anywhere] under the sofa — a ring! 💍\n2. Is there [*anyone/someone/anywhere] here? — No, the room is empty.\n3. [*Nobody/Anybody/Nowhere] knows whose scarf it is.\n4. I can't find my keys [*anywhere/somewhere/anyone]! 😩\n5. Did you see [*anything/something/anywhere] strange?\n6. I looked [*everywhere/anywhere/everything] — under the bed, in the car, in my bag…\n7. [*Everybody/Nobody/Everywhere] at the party was happy. 🎉\n8. There's [*nothing/anything/nowhere] in the box. It's empty.",
     ),
     drag(
       "Complete the chat.",
@@ -160,6 +164,8 @@ export default lesson("a2-11.2", "Whose is it?", () => [
       ["Arman wears glasses.", false],
       ["The pizza was Leo and Arman's idea.", true],
     ]),
+    text("Talk about the listening.", "- Whose are the socks, the charger and the guitar?\n- Whose are the glasses? Whose idea was the pizza?\n- Who cleans at your home? Are you tidy or messy? 🧹"),
+    suggested("**Answers:** *The socks are Leo's, the charger is Arman's, the guitar is Dana's. The glasses are Leo's grandma's. The pizza was their idea — \"ours\".*\n\n**Sample opinion:** *My mom! I'm a bit messy.*"),
   ]),
 
   section("Let's talk: Things that matter", [
@@ -167,10 +173,12 @@ export default lesson("a2-11.2", "Whose is it?", () => [
       "Talk to your teacher.",
       "- What's something you own that's very important to you — not because it's expensive? Why? ❤️\n- Do you share things with your family or flatmates? What's ours, what's mine? 🏠\n- Do you lend your things to friends? What would you never lend? 🙅\n- Have you ever kept something that wasn't yours? 😇😈",
     ),
+    suggested("**Sample answers:**\n- *My grandpa's watch — it reminds me of him.* ❤️\n- *Yes — the TV is ours, the phone is mine!* 🏠\n- *Yes. I'd never lend my laptop.* 🙅\n- *Yes — my friend's book. It's still mine now!* 😇😈\n\n**Check:** *mine / yours / ours / theirs*."),
     text(
       "Game: Whose is it? 🕵️",
       "Your teacher describes a thing in their home: *It's made of wood. It's old. It was my grandfather's…* — you guess what it is.\n\nThen describe 3 things in your room. Your teacher guesses — and asks: *Whose was it before? Is it yours or your family's?*",
     ),
+    suggested("**Your thing (example):** *It's made of wood. It's old. It was my grandfather's. It makes music.* → *a guitar*\n\n**Sample student description:** *It's made of glass. It's mine. I use it every morning.* → *a mirror*\n\n**Your questions:** *Whose was it before? Is it yours or your family's?*"),
     tip("*If you have time:* “Lost property office” role-play — the student lost something on a train; you are the officer: *What does it look like? What is it made of? Is this yours?* Show silly wrong items first! 😄"),
   ]),
 
@@ -192,7 +200,7 @@ export default lesson("a2-11.2", "Whose is it?", () => [
       ),
       choose(
         "Choose.",
-        "1. Is this book [*yours/your]?\n2. That's not [*his/him] car.\n3. — Whose keys? — They're [*ours/our].\n4. I can't find it [*anywhere/somewhere].\n5. [*Somebody/Anybody] left a bag here.\n6. [*Whose/Who's] laptop is this?",
+        "1. Is this book [*yours/your/you]?\n2. That's not [*his/him/he] car.\n3. — Whose keys? — They're [*ours/our/us].\n4. I can't find it [*anywhere/somewhere/anyone].\n5. [*Somebody/Anybody/Somewhere] left a bag here.\n6. [*Whose/Who's/Who] laptop is this?",
       ),
     ],
     "Homework: Vocabulary and grammar",

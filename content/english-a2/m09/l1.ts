@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -35,6 +36,7 @@ export default lesson("a2-9.1", "How much sugar?", () => [
       "Talk to your teacher.",
       "- Do you have a sweet tooth? What's your favorite sweet thing? 🍫🍰\n- What did you eat and drink yesterday? Was it healthy?\n- Is it easy or difficult to eat healthily where you live? Why? 🥗",
     ),
+    suggested("**Sample answers:**\n- *Yes! Chocolate and cake.* 🍫🍰\n- *Porridge, a sandwich and soup. Tea with sugar. Quite healthy!*\n- *It's difficult — fast food is everywhere and it's cheap.* 🥗"),
   ]),
 
   section("Reading: Hidden sugar", [
@@ -112,7 +114,7 @@ export default lesson("a2-9.1", "How much sugar?", () => [
     table("quantifiers"),
     choose(
       "Choose.",
-      "1. I drink [*a lot of/many] water every day.\n2. There's only [*a little/a few] milk left. 🥛\n3. I ate [*a few/a little] cookies with my tea. 🍪\n4. We don't have [*much/many] time.\n5. She doesn't eat [*many/much] vegetables.\n6. Can I have [*a little/a few] salt, please? 🧂\n7. I know [*a few/a little] good recipes.\n8. There isn't [*much/many] juice in the fridge.",
+      "1. I drink [*a lot of/many/a few] water every day.\n2. There's only [*a little/a few/many] milk left. 🥛\n3. I ate [*a few/a little/much] cookies with my tea. 🍪\n4. We don't have [*much/many/a few] time.\n5. She doesn't eat [*many/much/a little] vegetables.\n6. Can I have [*a little/a few/many] salt, please? 🧂\n7. I know [*a few/a little/much] good recipes.\n8. There isn't [*much/many/a few] juice in the fridge.",
     ),
     gaps(
       "Complete with much, many, a few or a little.",
@@ -154,6 +156,7 @@ export default lesson("a2-9.1", "How much sugar?", () => [
       ["Ruslan never eats cake.", false],
     ]),
     text("Talk to your teacher.", "- Who has the healthiest day? Who has the most hidden sugar? Why?\n- Give one piece of advice to Leo, Madina and Ruslan. *You should… You shouldn't…* 💡\n- Whose day is the most like yours? 😅"),
+    suggested("**Sample answers:**\n- *Ruslan has the healthiest day — home food, vegetables and water. Madina has the most hidden sugar — in her juice, fruit yogurt and granola bar.*\n- *Leo, you shouldn't skip breakfast. Madina, you should drink water, not juice. Ruslan, you shouldn't eat all of the cake!* 💡\n- *Leo's — I skip breakfast too!* 😅"),
   ]),
 
   section("Say it right: vegetable", [
@@ -175,10 +178,12 @@ export default lesson("a2-9.1", "How much sugar?", () => [
       "Talk to your teacher.",
       "- How many meals do you have a day? Do you ever skip meals? Why? ⏭️\n- How much water do you drink? How many cups of tea or coffee? ☕\n- What's your favorite snack? Is it healthy? 🥜🍫\n- What's a typical family dinner in your home? Who cooks? 🍲\n- Have you ever been on a diet? Did it work? 😅",
     ),
+    suggested("**Sample answers:**\n- *Three. Sometimes I skip breakfast — I don't have time.* ⏭️\n- *About a liter of water and four cups of tea.* ☕\n- *Nuts — they're healthy. / Chocolate — it isn't.* 🥜🍫\n- *Soup and meat. My mom cooks.* 🍲\n- *Yes — it worked for a month!* 😅"),
     text(
       "Game: Fridge check 🧊",
       "Imagine your fridge right now. Your teacher asks: *Is there any milk? How much? How many eggs are there? Are there any vegetables?*\n\nAnswer with *a lot of, a few, a little, not much, not many, no…*\n\nThen ask about your teacher's fridge! Whose fridge is healthier? 🏆",
     ),
+    suggested("**Sample answers:** *There's a little milk. There are a lot of eggs — about ten. There aren't many vegetables — just two tomatoes. There's no cheese. There's a lot of chocolate!* 🧊\n\n**Your fridge (example):** *There's a lot of fruit, a few yogurts, not much meat and no cola.*\n\n**Check:** *much / a little* + uncountable, *many / a few* + countable."),
     tip("*If you have time:* “Hidden sugar detective” 🔍 — if the student has any packaged food at home, look at the label together on camera and find the sugar."),
   ]),
 
@@ -200,7 +205,7 @@ export default lesson("a2-9.1", "How much sugar?", () => [
       ),
       choose(
         "Choose.",
-        "1. I bought [*a few/a little] bananas.\n2. There's [*a little/a few] coffee left.\n3. I don't drink [*much/many] juice.\n4. She has [*a few/a little] good friends.\n5. We ate [*a lot of/many] pizza!\n6. There aren't [*many/much] eggs in the fridge.",
+        "1. I bought [*a few/a little/much] bananas.\n2. There's [*a little/a few/many] coffee left.\n3. I don't drink [*much/many/a few] juice.\n4. She has [*a few/a little/much] good friends.\n5. We ate [*a lot of/many/a few] pizza!\n6. There aren't [*many/much/a little] eggs in the fridge.",
       ),
     ],
     "Homework: Vocabulary and grammar",

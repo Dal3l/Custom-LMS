@@ -12,6 +12,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -28,6 +29,7 @@ export default lesson("a2-9.3", "Blue zones", () => [
       "Talk to your teacher.",
       "- Who's the oldest person you know or knew? How old? What were they like? 👵\n- What's the secret of a long life, do you think? Guess 3 things!\n- Would you like to live to 100? Why / why not? 🎂\n- What did your grandparents eat and do every day that people don't do now?",
     ),
+    suggested("**Sample answers:**\n- *My great-grandma — she was 96. She was very funny.* 👵\n- *Good food, a lot of walking and no stress.*\n- *Yes — if I'm healthy! / No — it's too long.* 🎂\n- *They ate home food and walked everywhere.*"),
     tip("Write the student's 3 guesses about the secrets of a long life on the board — after the reading, check how many were right! 🏆"),
   ]),
 
@@ -101,6 +103,7 @@ export default lesson("a2-9.3", "Blue zones", () => [
       ["a centenarian", "a person aged 100+"],
     ]),
     text("Talk to your teacher.", "- How many of your warm-up guesses were right? 🏆\n- Which habit is the easiest for you? Which is the most difficult? 🤔\n- Is your city a “blue zone” or a “red zone”? Why? 😄"),
+    suggested("**Sample answers:**\n- *Two of my guesses were right!* 🏆\n- *Walking is easy. Eating less meat is difficult for me.* 🤔\n- *A \"red zone\" — too much traffic and fast food!* 😄"),
   ]),
 
   section("Reading: A day in Okinawa", [
@@ -138,12 +141,13 @@ export default lesson("a2-9.3", "Blue zones", () => [
   section("Video: What are the secrets?", [
     video("Watch a short news report about the blue zones (under 4 minutes). Write down 2 habits you hear.", "xC893QsGWAs"),
     text("Talk to your teacher.", "- What habits from the video are the same as in the article? What's new?\n- Which habit would you like to start this week?"),
+    suggested("**Sample answers:**\n- *The same: walking, family, eating vegetables. New: gardening and naps.*\n- *I'd like to walk more — 30 minutes every day.*"),
   ]),
 
   section("Review: Module 9", [
     choose(
       "Choose.",
-      "1. People in blue zones don't eat [*much/many] meat.\n2. They eat [*a lot of/many] vegetables.\n3. How [*many/much] centenarians live in Sardinia?\n4. I don't get [*enough sleep/sleep enough].\n5. Most people today sit [*too much/too many].\n6. They eat [*a few/a little] nuts every day.\n7. I'm [*too/enough] busy to cook at home.\n8. Is your diet healthy [*enough/too]?",
+      "1. People in blue zones don't eat [*much/many/a few] meat.\n2. They eat [*a lot of/many/much] vegetables.\n3. How [*many/much/lot] centenarians live in Sardinia?\n4. I don't get [*enough sleep/sleep enough/enough of sleep].\n5. Most people today sit [*too much/too many/too lot].\n6. They eat [*a few/a little/much] nuts every day.\n7. I'm [*too/enough/so much] busy to cook at home.\n8. Is your diet healthy [*enough/too/very]?",
     ),
     gaps(
       "Complete with much, many, a few, a little, too, too much or enough.",
@@ -176,6 +180,7 @@ export default lesson("a2-9.3", "Blue zones", () => [
       "Talk to your teacher.",
       "- How many of the blue zone habits do you have already? Count them! 🔢\n- Do you have a “moai” — friends who will support you all your life? 👫\n- What's your ikigai — your reason to get up in the morning? 🎯\n- Would you like to live in a blue zone? What would you miss from your life now? 🏝️",
     ),
+    suggested("**Sample answers:**\n- *Three — I walk, I have a big family and I don't smoke.* 🔢\n- *Yes — my school friends.* 👫\n- *My family. / Music.* 🎯\n- *Maybe! I'd miss my city and my friends.* 🏝️"),
     tip("*If you have time:* “Blue zone in Kazakhstan” 🇰🇿 — the student designs a healthy town in their country: *There's a lot of… There isn't much… People don't… Everyone has…*"),
   ]),
 

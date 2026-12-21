@@ -12,6 +12,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -36,6 +37,7 @@ export default lesson("a2-6.2", "Bucket list", () => [
       "Talk to your teacher.",
       "- A **bucket list** = a list of things you want to do in your life. Do you have one — on paper or in your head? 📝\n- Which of these places would you choose first? Why?\n- What's the most beautiful place you've seen with your own eyes? 👀\n- Is there a place everyone loves, but you don't understand why? 😄",
     ),
+    suggested("**Sample answers:**\n- *Yes — in my head! / No, I don't.* 📝\n- *Iceland — I want to see the northern lights.*\n- *The Kolsai Lakes — I've been there and they're beautiful.* 👀\n- *Paris — it's crowded and expensive!*"),
     tip("Share one thing from your own bucket list — and one thing you've already done. Students love to hear that their teacher has dreams too."),
   ]),
 
@@ -111,7 +113,7 @@ export default lesson("a2-6.2", "Bucket list", () => [
     table("pp-ps"),
     choose(
       "Choose.",
-      "1. I [*'ve been/went] to Turkey three times.\n2. I [*went/'ve been] there last summer.\n3. Have you ever [*tried/try] Georgian food?\n4. — Yes, I have. I [*tried/'ve tried] it in Tbilisi in 2021.\n5. She [*'s never seen/never saw] snow in her life.\n6. When [*did you go/have you gone] to Japan?\n7. We [*visited/'ve visited] Baikal two years ago.\n8. He [*'s been/was] to Almaty, but he hasn't been to Astana.",
+      "1. I [*'ve been/went/'ve went] to Turkey three times.\n2. I [*went/'ve been/go] there last summer.\n3. Have you ever [*tried/try/tries] Georgian food?\n4. — Yes, I have. I [*tried/'ve tried/try] it in Tbilisi in 2021.\n5. She [*'s never seen/never saw/'s never saw] snow in her life.\n6. When [*did you go/have you gone/you went] to Japan?\n7. We [*visited/'ve visited/visit] Baikal two years ago.\n8. He [*'s been/was/'s went] to Almaty, but he hasn't been to Astana.",
     ),
     gaps(
       "Present Perfect or Past Simple? Complete the conversation.",
@@ -164,6 +166,8 @@ export default lesson("a2-6.2", "Bucket list", () => [
       ["Leo went to Uzbekistan last spring.", true],
       ["Kenji has been to Uzbekistan.", false],
     ]),
+    text("Talk about the listening.", "- Where has Kenji been in Kazakhstan? What hasn't he tried yet?\n- What was Kenji's favorite country? Where has Leo been?\n- Which place in your country would you show Kenji? Why?"),
+    suggested("**Answers:** *Big Almaty Lake; he hasn't tried kumys. Iceland — he saw a volcano. Leo has been to Turkey and Uzbekistan.*\n\n**Sample opinion:** *Charyn Canyon — it's breathtaking.*"),
   ]),
 
   section("Let's talk: My bucket list", [
@@ -171,10 +175,12 @@ export default lesson("a2-6.2", "Bucket list", () => [
       "Make your bucket list 📝",
       "Write 5 things you want to do in your life — places, adventures, experiences.\n\nThen ask your teacher: *Have you ever…?* If the answer is “Yes”, ask 3 more questions in the Past Simple: *When did you…? Where…? What was it like?*\n\nYour teacher asks you about your list: *Why is it on your list? When are you going to do it?*",
     ),
+    suggested("**Sample list:** *see the northern lights · swim with dolphins · visit Japan · run a marathon · learn to surf.* 📝\n\n**Your answers (example):** *Have you ever swum with dolphins? — Yes, I have. — When did you do it? — In Egypt, five years ago. — What was it like? — Amazing!*\n\n**Your questions:** *Why is it on your list? When are you going to do it? Who will you go with?*"),
     text(
       "Talk to your teacher.",
       "- What's the best trip you've ever had? Where, when, who with? ✈️\n- Have you ever been somewhere and felt disappointed? Why? 😕\n- What's the most interesting place in your country for a foreign tourist? Have you been there? 🇰🇿\n- What souvenirs do you buy? Have you ever bought something you never used? 😄",
     ),
+    suggested("**Sample answers:**\n- *My trip to Turkey last summer with my friends.* ✈️\n- *Yes — the Eiffel Tower. It was smaller than I thought.* 😕\n- *Charyn Canyon. Yes, I've been there twice.* 🇰🇿\n- *Magnets. Yes — a big hat I never wore!*"),
     tip("*If you have time:* “Travel liar” 🤥 — the student tells about 3 trips; one never happened. You ask *When did you go? Where did you stay? What did you eat?* and find the invented one."),
   ]),
 
@@ -210,7 +216,7 @@ export default lesson("a2-6.2", "Bucket list", () => [
       video("Watch a funny story: the Present Perfect vs the Past Simple (Tom's story).", "q1LKzp2ozVM"),
       choose(
         "Choose.",
-        "1. I [*'ve never eaten/never ate] sushi in my life.\n2. We [*went/'ve been] to the cinema yesterday.\n3. [*Have you ever met/Did you ever meet] a famous person?\n4. She [*bought/'s bought] this dress two weeks ago.\n5. When [*did they arrive/have they arrived]?\n6. I [*'ve been/went] to Astana five times.",
+        "1. I [*'ve never eaten/never ate/'ve never ate] sushi in my life.\n2. We [*went/'ve been/go] to the cinema yesterday.\n3. [*Have you ever met/Did you ever meet/Have you ever meet] a famous person?\n4. She [*bought/'s bought/buy] this dress two weeks ago.\n5. When [*did they arrive/have they arrived/they arrived]?\n6. I [*'ve been/went/'ve went] to Astana five times.",
       ),
       gaps(
         "Complete with the Present Perfect or the Past Simple.",

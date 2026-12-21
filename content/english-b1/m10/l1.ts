@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b1-10.1", "It must be…", () => [
       "Talk to your teacher.",
       "- Before you matched them, what did you think each photo was? Were you right? 😄\n- Which photo was the hardest? Why?\n- Take a very close photo of something in your room now — can your teacher guess it?",
     ),
+    suggested("**Sample answers:**\n- *I thought the first photo was a planet — it was an orange!* 😄\n- *The third one — it looked like a desert, but it was bread.*\n- *Close photos of a towel, a sponge or a keyboard work well.*"),
     tip("Before the student matches, ask them to guess aloud: *What do you think it is?* Model the language: *It might be… It could be… It can't be a… because…* Then the photo challenge with the student's phone is always fun."),
   ]),
 
@@ -114,7 +116,7 @@ export default lesson("b1-10.1", "It must be…", () => [
     table("deduction"),
     choose(
       "Choose the best modal.",
-      "1. He's wearing a uniform and carrying letters. He [*must/can't] be a postman. 📬\n2. She's only 15. She [*can't/must] be a doctor!\n3. I'm not sure where Leo is. He [*might/must] be at the gym.\n4. The restaurant is always full. The food [*must/can't] be really good. 🍝\n5. That [*can't/must] be Asel — she works at her bakery all day on Saturdays!\n6. Take an umbrella. It [*could/must] rain later — the sky looks grey.\n7. They're not answering. They [*must be sleeping/must sleep] — it's 3 a.m.\n8. You've worked 12 hours! You [*must be/can't be] exhausted.",
+      "1. He's wearing a uniform and carrying letters. He [*must/can't/must to] be a postman. 📬\n2. She's only 15. She [*can't/must/must to] be a doctor!\n3. I'm not sure where Leo is. He [*might/must/can't to] be at the gym.\n4. The restaurant is always full. The food [*must/can't/must to] be really good. 🍝\n5. That [*can't/must/can't to] be Asel — she works at her bakery all day on Saturdays!\n6. Take an umbrella. It [*could/must/must to] rain later — the sky looks grey.\n7. They're not answering. They [*must be sleeping/must sleep/must sleeping] — it's 3 a.m.\n8. You've worked 12 hours! You [*must be/can't be/must being] exhausted.",
     ),
     gaps(
       "Complete with must, might or can't.",
@@ -158,6 +160,8 @@ export default lesson("b1-10.1", "It must be…", () => [
       ["Kenji and Laura were in the café in the morning.", true],
       ["They decide to call Laura's mother.", false],
     ]),
+    text("Talk about the listening.", "- Why did they think it was Kenji's phone at first?\n- How did they find out whose it was?\n- Have you ever lost or found a phone? What happened?"),
+    suggested("**Answers:** *A message came in Japanese and he was there in the morning. The lock screen photo is Laura's cat — it must be Laura's.*\n\n**Sample opinion:** *Yes — I left it in a taxi. The driver brought it back!*"),
   ]),
 
   section("Say it right: must be, can't be", [
@@ -178,10 +182,12 @@ export default lesson("b1-10.1", "It must be…", () => [
       "Game: Whose things? 🕵️",
       "Your teacher describes what's in a stranger's bag or pocket. Deduce: who is the person? What's their job? What did they do today?\n\n🎒 **Bag 1:** a stethoscope, chocolate, a train ticket, a photo of two kids\n🎒 **Bag 2:** a passport, sunglasses, a Spanish phrasebook, sun cream\n🎒 **Bag 3:** a dog lead, a tennis ball, a key, a newspaper\n\n*He must be… She might be… They can't be… because…*\n\nThen describe your own bag — your teacher deduces who you are! 😄",
     ),
+    suggested("**Sample deductions:**\n- *Bag 1: She must be a doctor — there's a stethoscope. She might be a mother of two. She must have come to work by train.*\n- *Bag 2: He must be going on holiday to Spain. He can't be Spanish — he needs a phrasebook!*\n- *Bag 3: She must have a dog. She might have been walking in the park and reading the newspaper.*\n\n**Your bag (example):** *a laptop, headphones, an English book, a coffee card* → *You must be a teacher!*"),
     text(
       "Talk to your teacher.",
       "- Look at the person next to you on the bus (or in a photo) — what can you deduce about them? 🚌\n- What would a detective say about you from your phone's home screen?\n- Do you like detective stories or crime series? Which ones?",
     ),
+    suggested("**Sample answers:**\n- *She's wearing a uniform — she must be a nurse going to work.* 🚌\n- *\"You must love music — there are four music apps!\"*\n- *Yes — I love Sherlock.*"),
     tip("Push for reasons with *because*: *She must be a doctor because…* and for all three levels of certainty. Make one bag tricky so the student has to use *might / could*."),
   ]),
 
@@ -203,7 +209,7 @@ export default lesson("b1-10.1", "It must be…", () => [
       video("Watch: how to use modal verbs of deduction — English in a Minute.", "u6hEQdGGMuc"),
       choose(
         "Choose.",
-        "1. She's been running for an hour. She [*must/can't] be tired.\n2. He [*can't/must] be the boss — he's the newest employee!\n3. I don't know where my keys are. They [*might/must] be in the car.\n4. That [*must/can't] be expensive — it's a designer bag.\n5. You've only been here a day. You [*can't/must] know everyone yet!\n6. Somebody's knocking. It [*could/can't] be the neighbor.\n7. They're shouting. They [*must be arguing/must argue].\n8. It [*can't/mustn't] be lunchtime already — it's only 10!",
+        "1. She's been running for an hour. She [*must/can't/must to] be tired.\n2. He [*can't/must/must to] be the boss — he's the newest employee!\n3. I don't know where my keys are. They [*might/must/might to] be in the car.\n4. That [*must/can't/must to] be expensive — it's a designer bag.\n5. You've only been here a day. You [*can't/must/can't to] know everyone yet!\n6. Somebody's knocking. It [*could/can't/could to] be the neighbor.\n7. They're shouting. They [*must be arguing/must argue/must arguing].\n8. It [*can't/mustn't/can't to] be lunchtime already — it's only 10!",
       ),
     ],
     "Homework: Grammar",

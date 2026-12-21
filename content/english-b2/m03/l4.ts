@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("b2-3.4", "Practical: Brainstorming", () => [
       "Talk to your teacher.",
       "- Have you ever been in a meeting where good ideas were “killed”? What happened?\n- Are you the person with lots of ideas, the critic or the organizer?\n- 60-second game ⏱️: how many uses can you think of for a paperclip? Go!",
     ),
+    suggested("**Sample answers:**\n- *Yes — my boss said \"We tried that before\" to every idea.*\n- *I'm the person with lots of ideas!*\n- *A paperclip: a phone stand, a bookmark, a key to open a SIM tray, a hook, an earring…* ⏱️"),
     tip("The paperclip game is a classic creativity test (the “alternative uses” task). Time it with the Timer tool. Then do it the other way: the teacher plays an idea killer, and the student must answer with a better reply."),
   ]),
 
@@ -129,7 +131,7 @@ export default lesson("b2-3.4", "Practical: Brainstorming", () => [
     }),
     choose(
       "Choose the most helpful phrase.",
-      "1. [*What if we/You must] tried selling coffee in the mornings?\n2. That's interesting. [*Building on that/No], we could add music.\n3. [*That might work, but/That's stupid,] we'd need more staff.\n4. That's a good idea, but it's off-topic. [*Let's park it for now./Stop talking about it.]\n5. We've got twelve ideas. [*Shall we vote?/Who cares?]\n6. [*To sum up/Anyway], we're going to try the first three ideas.",
+      "1. [*What if we/You must/Why we not] tried selling coffee in the mornings?\n2. That's interesting. [*Building on that/No/Whatever], we could add music.\n3. [*That might work, but/That's stupid,/Forget it,] we'd need more staff.\n4. That's a good idea, but it's off-topic. [*Let's park it for now./Stop talking about it./Nobody cares.]\n5. We've got twelve ideas. [*Shall we vote?/Who cares?/I decide alone.]\n6. [*To sum up/Anyway/By the way], we're going to try the first three ideas.",
     ),
     drag(
       "Complete the meeting.",
@@ -170,6 +172,8 @@ export default lesson("b2-3.4", "Practical: Brainstorming", () => [
       "Complete the phrases from the meeting.",
       "1. Madina: [What] if we brought a small oven?\n2. Leo: [Building] on that, we could let kids decorate their own cookies.\n3. Madina: We could [always] bake the cookies here.\n4. Madina: That [gives] me an idea.\n5. Asel: Let's [park] that for now.\n6. Asel: Then let's sum [up].",
     ),
+    text("Talk about the listening.", "- What's Asel's problem with last year's stand?\n- Which ideas do they have? Which are parked or changed?\n- Which idea would attract you to the stand?"),
+    suggested("**Answers:** *Nobody remembered them. A live baking show; kids decorating cookies; an acoustic stage with Leo's band; a music-themed menu. A real oven may break safety rules — bake at the bakery, decorate at the festival; the smoke cake is parked.*\n\n**Sample opinion:** *Decorating cookies — and live music!*"),
   ]),
 
   section("Role play: Your brainstorm", [
@@ -177,6 +181,7 @@ export default lesson("b2-3.4", "Practical: Brainstorming", () => [
       "Run a brainstorm 🧠⚡",
       "**Choose a question:**\n- How can our town get more young people to visit the library?\n- How can a small café attract customers in winter?\n- How can we make English lessons at school more fun?\n\n**Steps:**\n1. **Silent writing** — 3 minutes, as many ideas as possible (you and your teacher separately). ⏱️\n2. **Share** — take turns reading ideas out. Others build on them: *Building on that… That gives me an idea…*\n3. **React** — polite comments only: *That might work if… I like it, although…* Park off-topic ideas.\n4. **Vote** — each person chooses their top three.\n5. **Sum up** — *To sum up, we've decided to… I'll… / Could you…?*",
     ),
+    suggested("**Sample ideas (library):** *a board-games night, a gaming zone, free Wi-Fi and coffee, author meetings, a TikTok book club, exam-study evenings.*\n\n**Useful during the discussion:** *What if we…? Building on that, we could… That might work, but… Let's park it for now. Shall we vote? To sum up…*\n\n**Your role:** add your ideas, build on the student's, then vote together on the top three."),
     tip("Use the Timer tool for each step. In a group: one student is the facilitator (keeps time, parks ideas, runs the vote), others suggest and build. Feedback: did everyone build on others' ideas? Were any “idea killers” used?"),
   ]),
 
@@ -200,9 +205,10 @@ export default lesson("b2-3.4", "Practical: Brainstorming", () => [
         "After the video: think and answer in the next lesson.",
         "- How can limits (time, money, materials) make us more creative?\n- Think of a limit that once helped you come up with an idea.",
       ),
+      suggested("**Help (answers depend on the video):**\n- *Limits force us to find new ways — you can't just repeat old solutions.*\n- *With no money for a party, we organized a picnic — everyone loved it.*"),
       choose(
         "Choose.",
-        "1. [*How about/What if] a picnic in the park?\n2. [*What if/How about] we started earlier?\n3. Building [*on/up] your idea, we could invite parents.\n4. That might work, [*but/so] it's expensive.\n5. Let's [*park/stop] that idea for now.\n6. To sum [*up/out], we'll try the first two ideas.",
+        "1. [*How about/What if/Why not we] a picnic in the park?\n2. [*What if/How about/How if] we started earlier?\n3. Building [*on/up/at] your idea, we could invite parents.\n4. That might work, [*but/so/because] it's expensive.\n5. Let's [*park/stop/parking] that idea for now.\n6. To sum [*up/out/off], we'll try the first two ideas.",
       ),
     ],
     "Homework: Video and language",

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b2-2.1", "I'd been walking for hours", () => [
       "Talk to your teacher.",
       "- Which of these disasters has happened to you (or someone you know)? What happened next?\n- Who's the best person to travel with when things go wrong? And the worst? 😄\n- Why do we often remember bad trips better than perfect ones?",
     ),
+    suggested("**Sample answers:**\n- *My suitcase went to another city — I got it after three days.*\n- *My dad — he stays calm. The worst — my sister, she panics!* 😄\n- *Because they make better stories — and we laugh about them later.*"),
     tip("Let the student tell a short story — don't correct yet. Note any sentences where the Past Perfect Continuous would be natural (*I'd been waiting for…*) and come back to them in the grammar section."),
   ]),
 
@@ -117,8 +119,8 @@ export default lesson("b2-2.1", "I'd been walking for hours", () => [
     ]),
     table("ppc-past"),
     choose(
-      "Past Perfect Simple or Continuous? Choose.",
-      "1. Her eyes were red — she [*had been crying/had cried] all morning.\n2. By the time we arrived, they [*had eaten/had been eating] all the cake. 🎂\n3. We [*had been waiting/had waited] for two hours when the bus finally came.\n4. He was tired because he [*had been working/had worked] since 6 a.m.\n5. I [*had visited/had been visiting] Rome three times before I moved there.\n6. The ground was wet. It [*had been raining/had rained] all night.\n7. She [*had known/had been knowing] him for years before they got married.\n8. When I found my keys, I [*had been looking/had looked] for them for an hour!",
+      "Choose the right form.",
+      "1. Her eyes were red — she [*had been crying/had cried/has been crying] all morning.\n2. By the time we arrived, they [*had eaten/had been eating/has been ate] all the cake. 🎂\n3. We [*had been waiting/had waited/have been waited] for two hours when the bus finally came.\n4. He was tired because he [*had been working/had worked/has worked] since 6 a.m.\n5. I [*had visited/had been visiting/has been visited] Rome three times before I moved there.\n6. The ground was wet. It [*had been raining/had rained/has rain] all night.\n7. She [*had known/had been knowing/had been knew] him for years before they got married.\n8. When I found my keys, I [*had been looking/had looked/has looked] for them for an hour!",
     ),
     gaps(
       "Complete with the Past Perfect Continuous.",
@@ -164,6 +166,8 @@ export default lesson("b2-2.1", "I'd been walking for hours", () => [
       "Complete what Leo said. Listen again if you need.",
       "1. We'd been [planning] this trip for months.\n2. We'd been [driving] for about three hours when the car started making this horrible noise.\n3. We'd been [streaming] music all the way, so all our phones were almost dead.\n4. We'd run [out] of water by eleven.\n5. He'd been [driving] all night, but he still gave us water.\n6. He'd been [listening] to the festival on the radio.",
     ),
+    text("Talk about the listening.", "- What went wrong on the road trip? Why couldn't they call for help?\n- How dangerous was the situation?\n- What would you have done differently?"),
+    suggested("**Answers:** *The car made a horrible noise, then smoke came out of the engine in the middle of the steppe. They'd been streaming music, so their phones were almost dead. They waited four hours at 35 degrees and had run out of water by eleven.*\n\n**Sample opinion:** *I'd have checked the car and taken more water and a power bank.*"),
   ]),
 
   section("Let's talk: My worst journey", [
@@ -171,6 +175,7 @@ export default lesson("b2-2.1", "I'd been walking for hours", () => [
       "Tell a travel story 🗺️",
       "Tell your teacher about a journey that went wrong (real — or invented, your teacher must guess!). 2–3 minutes.\n\n- **Background:** *We'd been planning… / We'd been traveling for… when…*\n- **The problem:** *Suddenly… / The next thing we knew…*\n- **What you did:** *We had to… / Luckily…*\n- **The ending:** *In the end… / Looking back, …*\n\nUse at least three verbs from the travel-trouble list. Your teacher asks two questions — then tells their own story. 🎒",
     ),
+    suggested("**Sample story:** *We'd been planning a trip to Georgia for months. We'd been driving for six hours when suddenly the car broke down in the middle of nowhere. The next thing we knew, it was dark and there was no signal. Luckily, a farmer stopped and towed us to the next village. In the end, we stayed with his family for two days — it was the best part of the trip!*\n\n**Your questions:** *How did you feel? What would you do differently? Is it true?* 🗺️"),
     tip("Real or invented? The teacher guesses at the end — this keeps both people listening. In a group: story chain — each student adds one sentence with *had been + -ing* or a travel phrase."),
   ]),
 
@@ -192,7 +197,7 @@ export default lesson("b2-2.1", "I'd been walking for hours", () => [
       video("Watch: mmmEnglish — Past Continuous and Past Perfect Continuous.", "S70AtMUUAns"),
       choose(
         "Choose.",
-        "1. I was out of breath because I [*had been running/had run]. 🏃\n2. She [*had finished/had been finishing] her report by six.\n3. We [*had been living/had lived] in Almaty for five years when we decided to move.\n4. How many countries [*had you visited/had you been visiting] before you were 20?\n5. His hands were dirty — he [*had been repairing/had repaired] the bike.\n6. When the police arrived, the thieves [*had already escaped/had already been escaping].\n7. They [*had been dating/had dated] for three years before they got engaged.\n8. I didn't recognize her — she [*had cut/had been cutting] her hair very short.",
+        "1. I was out of breath because I [*had been running/had run/had been ran]. 🏃\n2. She [*had finished/had been finishing/had been finish] her report by six.\n3. We [*had been living/had lived/has been lived] in Almaty for five years when we decided to move.\n4. How many countries [*had you visited/had you been visiting/had you been visit] before you were 20?\n5. His hands were dirty — he [*had been repairing/had repaired/has repaired] the bike.\n6. When the police arrived, the thieves [*had already escaped/had already been escaping/has already escape].\n7. They [*had been dating/had dated/has dated] for three years before they got engaged.\n8. I didn't recognize her — she [*had cut/had been cutting/has been cut] her hair very short.",
       ),
       gaps(
         "Complete with the Past Perfect Simple or Continuous.",

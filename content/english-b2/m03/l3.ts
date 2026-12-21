@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -47,6 +48,7 @@ export default lesson("b2-3.3", "Genius or hard work?", () => [
       "Talk to your teacher.",
       "- What's something you're good at? Is it talent, practice — or both?\n- Think of a famous musician, athlete or scientist. What made them great?\n- In lesson 3.1 you said whether creativity is a talent or a habit. Have you changed your mind? 🤔",
     ),
+    suggested("**Sample answers:**\n- *Drawing — I've always liked it, but I got good through practice.*\n- *Messi — talent, but also thousands of hours of training.*\n- *Yes — now I think creativity is more of a habit.* 🤔"),
     tip("The sort has a “correct” side for each argument, but discuss any disagreement — that's debate practice already. Keep the arguments: the student can use them later."),
   ]),
 
@@ -121,6 +123,7 @@ export default lesson("b2-3.3", "Genius or hard work?", () => [
       "After the video: talk about it.",
       "- What happens in the brain when we practice, according to the video?\n- Which practice tips from the video do you already use? Which will you try?\n- Does the video support the “hard work” side of the debate? How could you use it as **evidence**?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Practice builds myelin around the nerve pathways, so signals travel faster.*\n- *Focus, slow practice, short sessions without distractions — I'll try slow practice.*\n- *Yes — it shows the brain changes with practice: good evidence for \"hard work\".*"),
     tip("Point out: a video or study is *evidence* — the E in PEEL (next section). Ask the student to note one fact from the video for the debate."),
   ]),
 
@@ -173,6 +176,8 @@ export default lesson("b2-3.3", "Genius or hard work?", () => [
       "Complete the debate phrases from the recording.",
       "1. Tonight I'll [argue] that hard work matters more than talent.\n2. My [opponent] claims that practice explains only a fifth of the differences.\n3. With all due [respect], my opponent's own story shows talent too.\n4. To sum [up], practice is important, but it can't explain everything.\n5. I [urge] you to oppose the motion.\n6. In [conclusion], talent may give you a head start.",
     ),
+    text("Talk about the listening.", "- What are Daniyar's arguments? What evidence does he use?\n- How does Ji-woo answer him?\n- Who was more persuasive? Why?"),
+    suggested("**Answers:** *Skills are built, not born — the Berlin violin study (~10,000 hours); hard work is something we can control — his own Korean. Ji-woo says practice doesn't explain everything: a 2014 review found it explains only about a fifth of the differences in music.*\n\n**Sample opinion:** *Ji-woo — she used stronger evidence.*"),
   ]),
 
   section("Your debate", [
@@ -180,6 +185,7 @@ export default lesson("b2-3.3", "Genius or hard work?", () => [
       "⚖️ This house believes that hard work matters more than talent",
       "**1. Sides** (1 min): toss a coin — Proposition (for) or Opposition (against).\n\n**2. Preparation** (5 min): find **2 arguments**. For each, write a short PEEL plan: Point → Evidence / Example (the reading, the video, your life) → Explain → Link. Guess one argument the other side will use.\n\n**3. Opening speeches** (1.5 min each): *Tonight I'll argue that… My first argument is… My second argument is…*\n\n**4. Rebuttal prep** (1 min) → **Rebuttals** (1 min each): *My opponent claims that…, but… That may be true, however…*\n\n**5. Questions** (2 min, answers up to 20 seconds): *If…, then why…? Can you give an example of…?*\n\n**6. Closing speeches** (1 min each, no new arguments): *To sum up… For these reasons, I urge you to support / oppose the motion.*\n\n**7. Verdict**: the judges (or the teacher) score each speaker 1–5 for: arguments · evidence · rebuttal · language · delivery.",
     ),
+    suggested("**Proposition (for) — sample:** *Point: talent is useless without practice. Evidence: the video — the brain changes with practice. Explain: even \"geniuses\" practiced for years. Link: so hard work matters more.*\n\n**Opposition (against) — sample:** *Point: some people start with natural advantages — height, perfect pitch. Example: you can't train to be 2 meters tall for basketball. Link: talent decides who reaches the top.*\n\n**Your role:** take the other side, ask challenging questions, then give feedback on PEEL."),
     tip("Use the Timer tool for each stage — strict timing is half the fun. Afterwards give feedback in this order: 1) the strongest argument, 2) one rebuttal that worked, 3) two language points (debate phrases, -ing / infinitive forms). One-to-one: the teacher plays the other side but keeps the level reasonable — the aim is for the student to practice, not to lose badly!"),
   ]),
 

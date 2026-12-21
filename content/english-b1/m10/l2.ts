@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -33,10 +34,12 @@ export default lesson("b1-10.2", "What must have happened?", () => [
       "Puzzles: What happened? 🧩",
       "Your teacher reads a strange situation. Ask Yes / No questions to find out what happened!\n\n1. 🏢 A man lives on the 10th floor. Every morning he takes the lift down. In the evening, he takes the lift to the 7th floor and walks up — except on rainy days, when he goes straight to the 10th. Why?\n\n2. 🍹 A man walks into a café and asks for a glass of water. The waiter suddenly shouts “BOO!” very loudly. The man says “Thank you!” and leaves happily. Why?\n\n3. 🐠 Romeo and Juliet are found on the floor. There's water and broken glass around them. Nobody is arrested. What happened?",
     ),
+    suggested("**Answers:**\n1. *The man is very short — he can't reach the button for the 10th floor. On rainy days he has an umbrella and presses the button with it.*\n2. *He had hiccups. The water was to stop them — the waiter scared them away instead.*\n3. *Romeo and Juliet are fish! Their bowl fell and broke — maybe the cat did it.* 🐠\n\n**Tip:** let the student ask many Yes / No questions before you give hints."),
     text(
       "Talk to your teacher.",
       "- Do you like puzzles and mysteries? Which kind — riddles, detective films, escape rooms? 🔐\n- Have you ever come home and found something strange — and had to work out what had happened?",
     ),
+    suggested("**Sample answers:**\n- *I love escape rooms!* 🔐\n- *Yes — the kitchen was full of flour. My little brother must have tried to bake a cake!*"),
     tip("Answers: 1) He's short — he can only reach the button for floor 7, but on rainy days he has an umbrella to press 10. 2) He had hiccups; the shock stopped them. 3) Romeo and Juliet are goldfish — the bowl fell and broke. 🐠 While the student guesses, model past deduction: *He must have… They can't have…*"),
   ]),
 
@@ -81,6 +84,7 @@ export default lesson("b1-10.2", "What must have happened?", () => [
       "After the video: talk to your teacher.",
       "- What do you think happened to Ötzi? Use *He must have… He might have… He can't have…*\n- Why do you think people are so interested in mysteries from the past?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *He must have been attacked — there was an arrow in his shoulder. He might have been running away. He can't have died of old age.*\n- *Because we want to know how people lived — and we love a good story.*"),
   ]),
 
   section("Grammar: must have, might have, can't have", [
@@ -92,7 +96,7 @@ export default lesson("b1-10.2", "What must have happened?", () => [
     table("past-deduction"),
     choose(
       "Choose the right form.",
-      "1. The streets are wet. It [*must have rained/must rain] last night. 🌧️\n2. She didn't answer. She [*might have been/might be yesterday] asleep.\n3. He [*can't have stolen/must have stolen] it — he was with me all evening!\n4. I can't find my keys. I [*must have left/must leave] them at work. 🔑\n5. They [*might have missed/can't have missed] the bus — they're very late.\n6. You [*can't have finished/must have finish] already! You started five minutes ago.\n7. Dana looks so happy. She [*must have got/must get] the job!\n8. The window is broken. Someone [*must have broken/can't have broken] in.",
+      "1. The streets are wet. It [*must have rained/must rain/must have rain] last night. 🌧️\n2. She didn't answer. She [*might have been/might be yesterday/might have be] asleep.\n3. He [*can't have stolen/must have stolen/can't have stole] it — he was with me all evening!\n4. I can't find my keys. I [*must have left/must leave/must have leave] them at work. 🔑\n5. They [*might have missed/can't have missed/might have miss] the bus — they're very late.\n6. You [*can't have finished/must have finish/can't have finishing] already! You started five minutes ago.\n7. Dana looks so happy. She [*must have got/must get/must have get] the job!\n8. The window is broken. Someone [*must have broken/can't have broken/must have broke] in.",
     ),
     gaps(
       "Complete with must have, might have or can't have + the verb in brackets.",
@@ -139,6 +143,8 @@ export default lesson("b1-10.2", "What must have happened?", () => [
       "Complete what they said. Listen again if you need.",
       "1. Asel: Someone must have [taken] it.\n2. Laura: So it can't have [been] Leo.\n3. Leo: They must have been [made] by an animal!\n4. Asel: She can't have [eaten] a whole cake.\n5. Leo: She must have [pulled] the box off the table.\n6. Laura: Mochi might have eaten too [much].",
     ),
+    text("Talk about the listening.", "- Why can't it have been Leo?\n- What happened to the cake, in the end?\n- What's the funniest \"mystery\" in your home? Who was guilty?"),
+    suggested("**Answers:** *He was outside blowing up balloons all afternoon. Laura's cat Mochi must have pulled the box off the table and dragged it to the balcony; half the cake was under a chair.*\n\n**Sample opinion:** *My dog ate my homework — really!*"),
   ]),
 
   section("Let's talk: The detective agency", [
@@ -146,10 +152,12 @@ export default lesson("b1-10.2", "What must have happened?", () => [
       "Game: Solve the case 🕵️",
       "Your teacher describes a scene. Explain what must / might / can't have happened — with reasons!\n\n🏠 **Case 1:** You come home. The door is open, the TV is on, there's a half-eaten sandwich on the table, and your neighbor's dog is sitting on the sofa.\n\n🏢 **Case 2:** Your colleague arrives at work at 11. Her hair is wet, she's wearing one black shoe and one brown shoe, and she's holding flowers.\n\n🚗 **Case 3:** A car is in the middle of a field. There are no roads near it, no tracks, and nobody inside.\n\nThen invent a case for your teacher! 😄",
     ),
+    suggested("**Sample deductions:**\n- *Case 1: The neighbor's dog must have got in. Someone must have been eating — maybe my flatmate left in a hurry. A thief can't have come — the TV is still here!*\n- *Case 2: She must have overslept and dressed in the dark. Her hair is wet — she might have been caught in the rain. The flowers — it might be her birthday!*\n- *Case 3: It can't have been driven there. It must have been lifted by a helicopter — or a tornado. Or it might be an art project!*"),
     text(
       "Talk to your teacher.",
       "- What's the strangest thing that has ever happened to you? Explain it — or let your teacher guess!\n- Do you know any famous unsolved mysteries? What do you think happened?\n- Would you like to be a detective? What would be the best and worst parts? 🕵️",
     ),
+    suggested("**Sample answers:**\n- *Once my keys disappeared and appeared a week later in the fridge!*\n- *The Mary Celeste — the crew must have left in the lifeboat because of a storm.*\n- *Yes — solving puzzles would be fun, but the danger would be the worst part.* 🕵️"),
     tip("For Case 3 there's no fixed answer — accept creative ideas (*It might have been dropped by a helicopter! It must have been there before the field was planted…*). Correct *must have + 3rd form* and the weak *have* /əv/."),
   ]),
 
@@ -171,7 +179,7 @@ export default lesson("b1-10.2", "What must have happened?", () => [
       video("Watch: past modals of deduction — could have, must have, can't have, might have.", "2aaMn_5tkUA"),
       choose(
         "Choose.",
-        "1. The grass is wet. It [*must have rained/can't have rained] last night.\n2. She [*can't have written/must have write] this — she doesn't speak French.\n3. He's not here. He [*might have gone/might go yesterday] home.\n4. The cake is gone. The kids [*must have eaten/must eat] it.\n5. You [*can't have been/must be] at the party — I didn't see you there.\n6. They [*might have taken/might taken] the wrong train.",
+        "1. The grass is wet. It [*must have rained/can't have rained/must have rain] last night.\n2. She [*can't have written/must have write/can't have wrote] this — she doesn't speak French.\n3. He's not here. He [*might have gone/might go yesterday/might have went] home.\n4. The cake is gone. The kids [*must have eaten/must eat/must have ate] it.\n5. You [*can't have been/must be/can't have be] at the party — I didn't see you there.\n6. They [*might have taken/might taken/might have took] the wrong train.",
       ),
     ],
     "Homework: Grammar",

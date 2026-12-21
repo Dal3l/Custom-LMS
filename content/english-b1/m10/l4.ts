@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -37,6 +38,7 @@ export default lesson("b1-10.4", "Revision 9–10", () => [
       "Talk to your teacher.",
       "- What's the most useful thing you've learned in modules 9 and 10?\n- Report one thing your teacher told you in the last few lessons. 😄\n- What do you think must have been the hardest part of these modules for you?",
     ),
+    suggested("**Sample answers:**\n- *How to report what people say — I use it every day.*\n- *You told me that I should read more in English!* 😄\n- *Deduction about the past — must have / can't have.*"),
     tip("Every task gives points. Don't help during the tasks; check after each part. Score guide: 85%+ excellent; 70–85% good — review weak topics in the warm-ups; under 70% — repeat the grammar sections of the weak lessons."),
   ]),
 
@@ -89,7 +91,7 @@ export default lesson("b1-10.4", "Revision 9–10", () => [
   section("Grammar check", [
     choose(
       "Choose the right answer.",
-      "1. “I'm busy.” → She said she [*was/is been] busy.\n2. He [*told/said] me he would call.\n3. “Where do you live?” → She asked me where [*I lived/did I live].\n4. “Don't be late!” → He told us [*not to be/don't be] late.\n5. “I'll help you.” → She [*offered/refused] to help me.\n6. The lights are on. They [*must/can't] be at home.\n7. He [*can't have/must have] eaten it — he hates fish!\n8. The ground is wet. It [*must have/might] rained.",
+      "1. “I'm busy.” → She said she [*was/is been/were] busy.\n2. He [*told/said/spoke] me he would call.\n3. “Where do you live?” → She asked me where [*I lived/did I live/do I live].\n4. “Don't be late!” → He told us [*not to be/don't be/no being] late.\n5. “I'll help you.” → She [*offered/refused/said] to help me.\n6. The lights are on. They [*must/can't/must to] be at home.\n7. He [*can't have/must have/can't have to] eaten it — he hates fish!\n8. The ground is wet. It [*must have/might/must to] rained.",
     ),
     gaps(
       "Complete with the right form.",
@@ -147,6 +149,8 @@ export default lesson("b1-10.4", "Revision 9–10", () => [
       { q: "5. Why is Daniyar happy?", options: ["*He's been shortlisted by the university.", "He passed his driving test.", "He's going on holiday."] },
       { q: "6. What was the problem at the museum?", options: ["*It was too crowded.", "The objects were boring.", "It was closed."] },
     ]),
+    text("Talk about the listening.", "- Which conversation was the most difficult for you? Why?\n- What are the answers?"),
+    suggested("**Answers:** *1 — the ending was disappointing (he guessed the thief). 2 — Leo loved the podcast and wants to read more. 3 — Dana is worried: her first presentation to a client. 4 — Kenji doesn't believe the rumor. 5 — Daniyar has been shortlisted. 6 — the museum was too crowded.*"),
   ]),
 
   section("Listening Part 3: Complete the notes", [
@@ -159,6 +163,8 @@ export default lesson("b1-10.4", "Revision 9–10", () => [
       "Complete the notes.",
       "1. Length of the tour: about [90/ninety] minutes\n2. Objects in the Ancient Hall: more than [3,000/3000/three thousand] years old\n3. Photos: only without [flash]\n4. In the second room: a copy of the Voynich [manuscript]\n5. The detective show starts at [11:30/eleven thirty]\n6. Lost something? Go to the information [desk]",
     ),
+    text("Talk about the listening.", "- How long is the tour? What aren't visitors allowed to do?\n- What happens at 11:30?\n- Would you go to a \"Mystery Museum\"? Which room would you visit first?"),
+    suggested("**Answers:** *About 90 minutes. They aren't allowed to touch anything, and photos only without flash. The \"Be a Detective\" show — solve a crime with real clues. The café is on the ground floor; lost things — the information desk.*\n\n**Sample opinion:** *Yes! The detective show first.*"),
   ]),
 
   section("Writing Part 1: An email", [
@@ -176,10 +182,12 @@ export default lesson("b1-10.4", "Revision 9–10", () => [
       "Part 1: Questions about you 🗣️",
       "Answer your teacher's questions with 2–3 sentences:\n\n- Who do you usually tell your news to first? What did you tell them last?\n- What's the best advice someone has given you?\n- Do you like mysteries — in books, films or real life?\n- What do you think your best friend must be doing right now?",
     ),
+    suggested("**Sample answers:**\n- *My sister. Yesterday I told her I'd got a new job.*\n- *My dad told me to save 10% of my salary. It's great advice.*\n- *Yes — I love detective series, especially British ones.*\n- *It's Saturday morning, so she must be sleeping!*"),
     text(
       "Part 4: Your opinion",
       "- Why do people love gossip so much? Is it always bad?\n- Should we believe everything famous people say? Why / why not?\n- Will technology solve all the world's mysteries one day? 🔍",
     ),
+    suggested("**Sample answers:**\n- *Because it's exciting and makes people feel close. It isn't always bad — but it can hurt people.*\n- *No — they often say things for publicity.*\n- *Some of them — but new mysteries will appear.* 🔍"),
     tip("Part 1: about 2 minutes. Part 4: about 2–3 minutes; ask *Why?* and *Can you give an example?* Give feedback on reported speech and modals of deduction."),
   ]),
 
@@ -206,7 +214,7 @@ export default lesson("b1-10.4", "Revision 9–10", () => [
       ),
       choose(
         "Choose.",
-        "1. “I'm hungry.” → He said he [*was/is being] hungry.\n2. “Can you help?” → She asked if I [*could/can] help.\n3. “Please sit down.” → He asked us [*to sit/sit] down.\n4. The door is open. Someone [*must have/can't have] left it open.\n5. He [*might/must] be at home — I'm not sure.\n6. She [*can't have/must have] written it — she was in hospital!",
+        "1. “I'm hungry.” → He said he [*was/is being/were] hungry.\n2. “Can you help?” → She asked if I [*could/can/could to] help.\n3. “Please sit down.” → He asked us [*to sit/sit/sitting] down.\n4. The door is open. Someone [*must have/can't have/must has] left it open.\n5. He [*might/must/might to] be at home — I'm not sure.\n6. She [*can't have/must have/can't has] written it — she was in hospital!",
       ),
       trueFalse("Correct or not?", [
         ["She said me she was tired.", false],

@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -35,6 +36,7 @@ export default lesson("a2-6.1", "Have you ever…?", () => [
       "Talk to your teacher.",
       "- Which of these would you try tomorrow? Which one never? Why? 😬\n- What's the most adventurous thing you did in your life? How did you feel?\n- Are you a person who loves risk or a person who loves comfort? 🛋️🪂\n- Who's the most adventurous person in your family? What do they do?",
     ),
+    suggested("**Sample answers:**\n- *Scuba diving — yes! Skydiving — never, I'm scared of heights.* 😬\n- *I went paragliding in Turkey. I was scared but happy.*\n- *Comfort — I love my sofa!* 🛋️\n- *My uncle — he climbs mountains.*"),
     tip("Tell your own story first — the scariest or most exciting thing you did. The student will naturally say *I went… I tried…*; later today you'll show them how to talk about experiences without a time: *I've tried it!*"),
   ]),
 
@@ -104,6 +106,7 @@ export default lesson("a2-6.1", "Have you ever…?", () => [
       { q: "What hasn't she seen yet?", options: ["*the northern lights", "sharks", "the Sahara"] },
     ]),
     text("Talk to your teacher.", "- What do you think about Rosa? Is she brave or crazy? 😄\n- What do your grandparents like doing? Have they ever surprised you?"),
+    suggested("**Sample answers:**\n- *She's brave! She's 80 and she's done a lot of amazing things.* 😄\n- *My grandma likes gardening. Yes — she started using Instagram last year!*"),
   ]),
 
   section("Grammar: Have you ever…?", [
@@ -116,7 +119,7 @@ export default lesson("a2-6.1", "Have you ever…?", () => [
     table("participles"),
     choose(
       "Choose.",
-      "1. I've [*been/went] to London twice.\n2. She [*has/have] never tried sushi.\n3. [*Have/Did] you ever ridden a horse?\n4. We've never [*seen/saw] snow!\n5. Has he ever [*won/winned] a prize?\n6. They [*haven't/hasn't] been to Turkey.\n7. I've [*eaten/ate] horse meat. It's popular in Kazakhstan!\n8. Have you ever [*met/meet] a famous person?",
+      "1. I've [*been/went/go] to London twice.\n2. She [*has/have/is] never tried sushi.\n3. [*Have/Did/Has] you ever ridden a horse?\n4. We've never [*seen/saw/see] snow!\n5. Has he ever [*won/winned/win] a prize?\n6. They [*haven't/hasn't/didn't] been to Turkey.\n7. I've [*eaten/ate/eat] horse meat. It's popular in Kazakhstan!\n8. Have you ever [*met/meet/meeted] a famous person?",
     ),
     gaps(
       "Write the 3rd form.",
@@ -169,6 +172,8 @@ export default lesson("a2-6.1", "Have you ever…?", () => [
       ["Mia has sung karaoke in public.", true],
       ["The next question is about famous people.", true],
     ]),
+    text("Talk about the listening.", "- Who has been on TV? Who has eaten insects?\n- Who has never sung in front of people?\n- Answer the same questions about you!"),
+    suggested("**Answers:** *Arman — he won a chess competition when he was ten. Kate — in Thailand, fried like chips. Kate (and Arman hasn't either).*\n\n**Sample opinion:** *I've never been on TV, but I've sung karaoke!*"),
   ]),
 
   section("Let's talk: Never have I ever", [
@@ -176,11 +181,13 @@ export default lesson("a2-6.1", "Have you ever…?", () => [
       "Game: Never have I ever 🙈",
       "Take turns. Say something you've **never** done: *Never have I ever…*\n\nIf the other person **has** done it, they get a point — and they must answer 2 questions (in the Past Simple!): *When did you do it? Where were you? How did you feel? Who were you with?*\n\nIdeas: *been on TV · eaten something strange · fallen asleep in class · lost my phone · cried at a film · met a famous person · forgotten a friend's birthday · stayed up all night* 🌙",
     ),
+    suggested("**Your sentences (examples):** *Never have I ever been on TV. · Never have I ever eaten sushi. · Never have I ever slept in a tent.*\n\n**Sample student answers:** *I have! I was on TV when I was 10. — When did you do it? — In 2015. — How did you feel? — I was really nervous!*\n\n**Check:** *Have you ever…?* (Present Perfect) → *When did you…?* (Past Simple)."),
     tip("This is the key moment: *Have you ever…?* (Present Perfect) → *When did you…?* (Past Simple). Model it a few times. Don't explain the full rule yet — that's the next lesson."),
     text(
       "Talk to your teacher.",
       "- What's something you've never done — but really want to do? Why haven't you done it yet? 🤔\n- What's the strangest food you've ever eaten? 🦗🐙\n- Have you ever been really lost? What happened? 🗺️\n- What's the best thing you've ever won? 🏆",
     ),
+    suggested("**Sample answers:**\n- *I've never been abroad. I haven't had enough money yet.* 🤔\n- *Horse meat — it's normal here! / Frog legs in France.* 🦗🐙\n- *Yes, in Istanbul. I asked a police officer for help.* 🗺️\n- *I've won a chess competition.* 🏆"),
   ]),
 
   section("Wrap-up", [
@@ -211,7 +218,7 @@ export default lesson("a2-6.1", "Have you ever…?", () => [
       video("Watch the grammar video: the Present Perfect.", "553eeL1Dvho"),
       choose(
         "Choose.",
-        "1. I've never [*been/was] to Asia.\n2. [*Has/Have] your brother ever flown in a plane?\n3. We've [*seen/saw] that film three times!\n4. She [*hasn't/haven't] met my parents.\n5. Have you ever [*eaten/ate] snails?\n6. They've [*won/win] the competition twice.",
+        "1. I've never [*been/was/go] to Asia.\n2. [*Has/Have/Did] your brother ever flown in a plane?\n3. We've [*seen/saw/see] that film three times!\n4. She [*hasn't/haven't/didn't] met my parents.\n5. Have you ever [*eaten/ate/eat] snails?\n6. They've [*won/win/winned] the competition twice.",
       ),
       gaps(
         "Write sentences in the Present Perfect.",

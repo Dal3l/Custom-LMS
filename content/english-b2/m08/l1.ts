@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("b2-8.1", "If I'd slept more, I'd feel better", () => [
       "Talk to your teacher.",
       "- How many hours do you usually sleep? Is it enough? 🛏️\n- Are you a morning person or a night owl? 🦉\n- What do you do when you can't fall asleep?",
     ),
+    suggested("**Sample answers:**\n- *About six hours — not enough.* 🛏️\n- *A night owl — I'm most creative after midnight.* 🦉\n- *I read a paper book or listen to a boring podcast.*"),
     tip("Check the answers together after the reading. Note sentences like *If I slept more, I'd be less tired* — perfect bridge to mixed conditionals."),
   ]),
 
@@ -118,7 +120,7 @@ export default lesson("b2-8.1", "If I'd slept more, I'd feel better", () => [
     table("mixed-conditionals"),
     choose(
       "Choose.",
-      "1. If I [*had gone/went] to bed earlier, I wouldn't be so tired now. 🥱\n2. If she [*weren't/hadn't been] so shy, she would have spoken at the meeting.\n3. If I had studied medicine, I [*would be/would have been] a doctor now.\n4. If he [*were/had been] more careful in general, he wouldn't have lost his phone.\n5. We [*would be/would have been] in Paris now if we hadn't missed the flight. ✈️\n6. If I [*didn't have/hadn't had] so much work, I would have come to the party.\n7. If you had listened to me, we [*wouldn't be/wouldn't have been] lost now!\n8. If I [*spoke/had spoken] Korean, I would have understood the film.",
+      "1. If I [*had gone/went/would go] to bed earlier, I wouldn't be so tired now. 🥱\n2. If she [*weren't/hadn't been/wouldn't be] so shy, she would have spoken at the meeting.\n3. If I had studied medicine, I [*would be/would have been/will be] a doctor now.\n4. If he [*were/had been/would be] more careful in general, he wouldn't have lost his phone.\n5. We [*would be/would have been/will be] in Paris now if we hadn't missed the flight. ✈️\n6. If I [*didn't have/hadn't had/wouldn't have] so much work, I would have come to the party.\n7. If you had listened to me, we [*wouldn't be/wouldn't have been/won't be] lost now!\n8. If I [*spoke/had spoken/would speak] Korean, I would have understood the film.",
     ),
     gaps(
       "Complete the mixed conditionals.",
@@ -167,6 +169,7 @@ export default lesson("b2-8.1", "If I'd slept more, I'd feel better", () => [
       "After the video: talk about it.",
       "- Which fact from the video surprised you most?\n- What happens in the brain while we sleep?\n- Is there anything you'd change about your sleep after this lesson? 🛏️",
     ),
+    suggested("**Help (answers depend on the video):**\n- *That even one bad night affects memory and mood.*\n- *The brain cleans itself and moves memories into long-term storage.*\n- *I'd stop using my phone in bed.* 🛏️"),
     tip("Ask the student to use mixed conditionals and wishes about their own sleep: *If I had slept more last night, I'd… I wish I could…*"),
   ]),
 
@@ -195,6 +198,8 @@ export default lesson("b2-8.1", "If I'd slept more, I'd feel better", () => [
       "Complete the sentences from the conversation.",
       "1. If I'd started revising earlier, I [wouldn't] be in this situation now.\n2. I wish I [had] listened to you in September.\n3. If your grandfather were alive, he'd [be] shouting at you right now.\n4. If I hadn't had that drink, I'd probably have [fallen] asleep straight away.\n5. I wish he [would] stop drilling the walls at seven in the morning.\n6. If I were as organized as you, I would [have] finished my revision last week.",
     ),
+    text("Talk about the listening.", "- Why does Daniyar look so tired? What does he wish?\n- What does Saule say about energy drinks?\n- What's your best advice for exam week?"),
+    suggested("**Answers:** *Four hours of sleep a night, three exams in four days; he wishes he had listened to her in September (\"study a little every day\"). They keep you awake when you should be sleeping — then you can't sleep later.*\n\n**Sample opinion:** *Sleep well, revise a little every day, and drink water, not energy drinks.*"),
   ]),
 
   section("Let's talk: Habits and results", [
@@ -202,6 +207,7 @@ export default lesson("b2-8.1", "If I'd slept more, I'd feel better", () => [
       "🔁 Your habits",
       "Talk about your habits and their results — past and present:\n\n- One past decision that affects your life **now**: *If I hadn't…, I wouldn't… now.*\n- One thing about your personality that changed a past event: *If I were more…, I would have…*\n- Two regrets: *I wish I had… / If only I hadn't…*\n- One annoying habit of someone else: *I wish my… would…* 😄\n- One healthy habit you'd like to take up — and what stops you.",
     ),
+    suggested("**Sample answers:**\n- *If I hadn't moved to Almaty, I wouldn't have this job now.*\n- *If I were more confident, I would have spoken at the meeting yesterday.*\n- *I wish I had learned to swim as a child. If only I hadn't sold my old guitar!*\n- *I wish my brother would stop leaving his socks everywhere!*\n\n**Check:** mixed conditionals, *wish / if only*."),
     tip("Model with your own examples first. Correct gently: *If I would have…* → *If I had…*. Push for a mix of both types of mixed conditional — the second type (present → past) is harder and rarer."),
   ]),
 
@@ -223,7 +229,7 @@ export default lesson("b2-8.1", "If I'd slept more, I'd feel better", () => [
       video("Watch: BBC Learning English — Using mixed conditionals.", "LBvXjZmpraU"),
       choose(
         "Choose.",
-        "1. If I [*hadn't missed/didn't miss] the bus, I would be at work now.\n2. If he [*were/had been] taller, he would have joined the basketball team.\n3. I wish I [*had saved/saved] money last year.\n4. I wish my sister [*would stop/stopped] borrowing my clothes!\n5. If we had left earlier, we [*would be/would have been] there by now.\n6. If only I [*hadn't forgotten/didn't forget] her birthday yesterday.",
+        "1. If I [*hadn't missed/didn't miss/wouldn't miss] the bus, I would be at work now.\n2. If he [*were/had been/would be] taller, he would have joined the basketball team.\n3. I wish I [*had saved/saved/will save] money last year.\n4. I wish my sister [*would stop/stopped/will stop] borrowing my clothes!\n5. If we had left earlier, we [*would be/would have been/will be] there by now.\n6. If only I [*hadn't forgotten/didn't forget/won't forget] her birthday yesterday.",
       ),
       gaps(
         "Complete with the right form of the verb.",

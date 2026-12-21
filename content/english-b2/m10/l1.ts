@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b2-10.1", "The city in which I live", () => [
       "Talk to your teacher.",
       "- Describe the street on which you live. What can you see from your window? 🪟\n- What do you like most about your neighborhood — and what would you change?\n- Would you rather live in the center of a big city or in a quiet suburb? Why?",
     ),
+    suggested("**Sample answers:**\n- *I live on a quiet street, from which I can see the mountains.* 🪟\n- *I love the parks; I'd change the parking — cars are everywhere.*\n- *The center — I love being close to everything.*"),
     tip("Model the target language naturally: *the street on which I live / the street I live on*, *a neighbor whose dog barks all night*. Don't explain yet — just let the student hear it."),
   ]),
 
@@ -115,7 +117,7 @@ export default lesson("b2-10.1", "The city in which I live", () => [
     table("relative-advanced"),
     choose(
       "Choose.",
-      "1. This is the café [*in which/which] we first met. ☕\n2. She's the neighbor [*whose/who's] dog barks all night.\n3. The man [*to whom/to who] I spoke was very helpful.\n4. I have three neighbors, [*all of whom/all of them] are retired.\n5. The bus was late again, [*which/what] made me late for work.\n6. The flat [*that I live in/in that I live] is tiny.\n7. There are two parks, [*neither of which/neither of them] has a playground.\n8. The landlord, [*whom/which] I've never met, lives in Dubai.",
+      "1. This is the café [*in which/which/in what] we first met. ☕\n2. She's the neighbor [*whose/who's/who] dog barks all night.\n3. The man [*to whom/to who/to which] I spoke was very helpful.\n4. I have three neighbors, [*all of whom/all of them/all of who] are retired.\n5. The bus was late again, [*which/what/that] made me late for work.\n6. The flat [*that I live in/in that I live/which I live in it] is tiny.\n7. There are two parks, [*neither of which/neither of them/neither of who] has a playground.\n8. The landlord, [*whom/which/what] I've never met, lives in Dubai.",
     ),
     gaps(
       "Join the sentences. Use the words in brackets.",
@@ -178,6 +180,8 @@ export default lesson("b2-10.1", "The city in which I live", () => [
       "Complete the sentences from the conversation.",
       "1. A balcony from [which] you can see the mountains.\n2. I had a neighbor [whose] son practiced the drums every evening.\n3. Twelve flats, most of [which] belong to families.\n4. A retired couple, both of [whom] are very quiet.\n5. He's the person to [whom] you'd send the rent.\n6. Another person is interested, [which] means it might go quickly.",
     ),
+    text("Talk about the listening.", "- What's good about the flat for Dana?\n- What does she ask about storage and neighbors? Why?\n- What matters most to you when you choose a flat?"),
+    suggested("**Answers:** *Renovated, two bedrooms, a balcony with a mountain view, a quiet second bedroom for an office, a modern kitchen with a new oven. She has about 200 books; her last neighbor's son practiced drums every evening — here most flats belong to quiet families.*\n\n**Sample opinion:** *Light, quiet neighbors and a short commute.*"),
   ]),
 
   section("Let's talk: Your ideal neighborhood", [
@@ -185,6 +189,7 @@ export default lesson("b2-10.1", "The city in which I live", () => [
       "🗺️ Design your neighborhood",
       "Describe your ideal neighborhood (1–2 minutes). Think about:\n\n- 🏠 the kind of building in which you'd live\n- 🛒 the places you'd need within 15 minutes\n- 🌳 green spaces, streets, transport\n- 👥 the neighbors with whom you'd like to live (and the ones you wouldn't! 😄)\n\nUse at least **five** relative clauses: *in which, whose, most of which, …, which means…*\n\nThen your teacher asks: *Could you afford to live there? Who might not like it?*",
     ),
+    suggested("**Sample answer:** *My ideal neighborhood is a place in which everything is within 15 minutes' walk. I'd live in a small building whose roof is a garden. There'd be a bakery, a gym and a library, all of which would be open late. The streets, which would have no cars, would be full of trees. I'd like neighbors with whom I could share tools and cook dinner sometimes — but not ones who play drums at midnight!* 😄\n\n**Check:** *in which, whose, all of which, with whom*."),
     tip("Draw a quick map with the student on the Board tool while they speak. Collect ideas for the project in 10.4 (a report on improving your neighborhood)."),
   ]),
 
@@ -206,7 +211,7 @@ export default lesson("b2-10.1", "The city in which I live", () => [
       video("Watch: BBC Learning English — ‘Who’, ‘whom’ or ‘whose’?", "mbS7-T4Z-kQ"),
       choose(
         "Choose.",
-        "1. That's the restaurant [*at which/which] we had our first date.\n2. I know a man [*whose/who's] brother is an astronaut. 🚀\n3. She has five cousins, [*none of whom/none of them] I've met.\n4. It rained all week, [*which/that] ruined our holiday.\n5. The colleague [*with whom/with who] I work is from Japan.\n6. We saw three flats, [*one of which/one of them] had a garden.",
+        "1. That's the restaurant [*at which/which/at what] we had our first date.\n2. I know a man [*whose/who's/who] brother is an astronaut. 🚀\n3. She has five cousins, [*none of whom/none of them/none of who] I've met.\n4. It rained all week, [*which/that/what] ruined our holiday.\n5. The colleague [*with whom/with who/with which] I work is from Japan.\n6. We saw three flats, [*one of which/one of them/one of who] had a garden.",
       ),
       gaps(
         "Join the sentences with a relative clause.",

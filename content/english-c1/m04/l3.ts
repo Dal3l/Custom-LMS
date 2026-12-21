@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -39,6 +40,7 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
       "Talk to your teacher.",
       "- Which fact surprised you most?\n- If you won enough money never to work again, would you stop working? What would you do instead?\n- What do you like most about your work or studies — apart from the money or the grades?",
     ),
+    suggested("**Sample answers:**\n- *That most people would keep working even if they won the lottery.*\n- *No — I'd work part-time on something I love, maybe teaching.*\n- *The people and the feeling that I'm learning.*"),
     tip("“Robot” comes from the Czech *robota* — forced labor — and was first used in Karel Čapek's play *R.U.R.* (1920). Gallup's 2023 report found only about 23% of employees worldwide engaged. Keep the “would you stop working?” question for the reading."),
   ]),
 
@@ -128,6 +130,7 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
       "After the video: talk about it.",
       "- What is the “candle problem”, and what happened when people were offered money?\n- According to Pink, what three things motivate people in creative work?\n- How does the talk connect with the reading — Jahoda's latent functions, or Graeber's pointless jobs?\n- Think of your own work or studies: what motivates you more — rewards or something else?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *People must fix a candle to a wall with a box of tacks; those offered money solved it more slowly.*\n- *Autonomy, mastery and purpose.*\n- *Work gives structure and purpose — not just money — like Jahoda's latent functions.*\n- *I'd like more autonomy over my time.*"),
     tip("Pink's three elements — autonomy, mastery and purpose — map well onto the vocabulary of the lesson. Ask the student to give one example of each from their own life. Note: Pink's talk is from 2009; some of the studies he mentions have been discussed and debated since — a good point for critical thinking."),
   ]),
 
@@ -156,12 +159,14 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
       "Complete the sentences from the podcast.",
       "1. By then, I'll have [been] baking for more than a quarter of a century.\n2. Some countries and companies are already on the [verge] of it.\n3. The technology is [bound] to make routine work faster.\n4. The four-day week is [likely] to happen only where people actively choose it.\n5. Everyone has two days a month when they are not [to] be called.\n6. It was to [have] been a temporary system, but we've kept it.",
     ),
+    text("Talk about the listening.", "- How does each guest see work in 20 years?\n- What question does Kenji ask about the time technology saves?\n- What would your ideal working week look like?"),
+    suggested("**Answers:** *Asel will be working differently — but can't imagine not working. Kenji thinks most office workers will work four days a week. Will we use the time to rest or just to do more?*\n\n**Sample opinion:** *Four days, flexible hours, one day from home.*"),
   ]),
 
   section("Module review: the future and be to", [
     choose(
       "Choose.",
-      "1. We're on the verge of [*launching/launch] a new product.\n2. The new rules are [*to come/coming to] into force in January.\n3. The meeting was [*to have taken/to take] place yesterday, but it was postponed.\n4. With all this rain, the match is [*bound to/due to] be canceled.\n5. By 2040, she [*will have been running/will run] the company for twenty years.\n6. Employees [*are not to/are not] smoke inside the building.\n7. The minister is [*due to/bound for] arrive at noon.\n8. If we [*are to/will be to] succeed, we must work together.",
+      "1. We're on the verge of [*launching/launch/launched] a new product.\n2. The new rules are [*to come/coming to/to coming] into force in January.\n3. The meeting was [*to have taken/to take/having taken] place yesterday, but it was postponed.\n4. With all this rain, the match is [*bound to/due to/bound for] be canceled.\n5. By 2040, she [*will have been running/will run/will be run] the company for twenty years.\n6. Employees [*are not to/are not/are not to be] smoke inside the building.\n7. The minister is [*due to/bound for/due for] arrive at noon.\n8. If we [*are to/will be to/are being] succeed, we must work together.",
     ),
     drag(
       "Complete the announcement with the words.",
@@ -175,6 +180,7 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
       "Design the future 🔮",
       "Work alone or with your teacher. Design **the ideal working week in 20 years** for one job (yours, a job you'd like, or one from the lesson).\n\n- How many hours and days? When? Where?\n- Which tasks will machines do? Which will humans keep?\n- How will people find structure, purpose and connection — Jahoda's “hidden benefits”?\n- What rules will there be? *Employees are to… / Nobody is to…*\n\nPresent your plan in **2–3 minutes**. Use: *By 2045, … will have… / … is bound to… / … is likely to… / We're on the verge of…*\n\nThen discuss: **Would you prefer more free time or more meaningful work — if you could only have one?**",
     ),
+    suggested("**Sample design (a nurse):** *A four-day week, three twelve-hour shifts, flexible start times. Machines will do paperwork and monitoring; humans will keep care and conversation. Structure will come from a fixed weekly team meeting, purpose from patient feedback, connection from shared lunches.*\n\n**Your questions:** *Who pays for it? What might go wrong?*"),
     tip("Encourage the student to use evidence from the reading, the video and the podcast. Ask challenging follow-ups: *But what about people whose jobs disappear? Who pays?* In a group: teams design weeks for different jobs, then vote for the most realistic and the most attractive."),
   ]),
 

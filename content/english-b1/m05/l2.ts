@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -32,10 +33,12 @@ export default lesson("b1-5.2", "I managed to…", () => [
       "Rank it! 🧗 From easiest to hardest — for YOU",
       "Put these challenges in order from 1 (easiest) to 6 (hardest). Then compare with your teacher — and explain!\n\n🏃 run 10 km · 🎤 sing in front of 100 people · 🗣️ speak English for a whole day · 📵 live without your phone for a week · 🥦 eat only vegetables for a month · 🧊 swim in icy water\n\nWhich one have you already managed to do? 💪",
     ),
+    suggested("**Sample ranking:** *1 — speak English for a day, 2 — eat only vegetables, 3 — run 10 km, 4 — live without my phone, 5 — swim in icy water, 6 — sing in front of 100 people!* 🧗\n\n**Sample answer:** *I've already managed to run 10 km — last year in the city marathon.*\n\n**Ask more:** *Why is that the hardest for you? Which would you like to try?*"),
     text(
       "Talk to your teacher.",
       "- What's something you're really proud of — something that was difficult at the time? 🏆\n- What could you do as a child that you can't do now? (do the splits, draw, speak another language…) 🤸\n- When things get really hard, do you usually carry on or give up? Give an example.",
     ),
+    suggested("**Sample answers:**\n- *I'm proud that I managed to pass my driving test — I failed it twice first.* 🏆\n- *As a child I could do the splits! Now I can't even touch my toes.* 🤸\n- *I usually carry on. When I was learning to swim, I wanted to give up, but I kept going.*"),
     tip("Tell your own short success story first, using *managed to* naturally. Listen for the student's mistakes like “I could pass the exam” (one success) — don't correct yet; they're the point of today's grammar."),
   ]),
 
@@ -103,6 +106,8 @@ export default lesson("b1-5.2", "I managed to…", () => [
       ["Kenji's group had to turn back.", false],
       ["Last year Kenji couldn't run five kilometers.", true],
     ]),
+    text("Talk about the listening.", "- What happened to Dana at 32 km? What helped her carry on?\n- What happened on Kenji's climb?\n- What's the hardest physical challenge you've ever managed?"),
+    suggested("**Answers:** *She hit the wall and had to walk; Leo's funny sign made her laugh, and she managed to run again (4:52). It started to snow near the top and they couldn't see the path; the guide found a safer way and they reached the top at eleven.*\n\n**Sample opinion:** *I managed to climb to Big Almaty Lake on foot!*"),
   ]),
 
   section("Grammar: could, was able to, managed to", [
@@ -114,7 +119,7 @@ export default lesson("b1-5.2", "I managed to…", () => [
     table("past-ability"),
     choose(
       "Choose the right form.",
-      "1. When I was six, I [*could/managed to] read quite well.\n2. The door was locked, but we [*managed to/could] get in through the window.\n3. I [*couldn't/didn't manage] find my keys anywhere this morning. 🔑\n4. The exam was really hard, but she [*was able to/could] pass it.\n5. My grandma [*could/managed to] speak three languages.\n6. After two hours, the firefighters [*were able to/could] put out the fire. 🚒\n7. We [*had to/could] wait two hours because the flight was delayed.\n8. I [*didn't have to/couldn't] pay — my friend bought my ticket. 🎟️",
+      "1. When I was six, I [*could/managed to/can] read quite well.\n2. The door was locked, but we [*managed to/could/could to] get in through the window.\n3. I [*couldn't/didn't manage/can't] find my keys anywhere this morning. 🔑\n4. The exam was really hard, but she [*was able to/could/could to] pass it.\n5. My grandma [*could/managed to/managed] speak three languages.\n6. After two hours, the firefighters [*were able to/could/can] put out the fire. 🚒\n7. We [*had to/could/could to] wait two hours because the flight was delayed.\n8. I [*didn't have to/couldn't/mustn't] pay — my friend bought my ticket. 🎟️",
     ),
     gaps(
       "Complete with could / couldn't / managed to / had to / didn't have to.",
@@ -157,10 +162,12 @@ export default lesson("b1-5.2", "I managed to…", () => [
       "Tell your story 🧗",
       "Tell your teacher about a challenge you managed to overcome — in sport, study, work, health, a trip, a language…\n\n1. What was the challenge? Why was it hard?\n2. What setbacks did you have? *I couldn't… I had to…*\n3. Did you want to give in? What helped you carry on?\n4. How did you manage it in the end? *Finally, I managed to…*\n5. How did you feel? What did you learn?",
     ),
+    suggested("**Sample story:** *Two years ago I decided to run a half marathon. It was hard because I'd never run more than 5 km. I had a knee injury in the second month and couldn't run for three weeks. I wanted to give in, but my friend kept training with me. Finally, I managed to finish in 2 hours 20 minutes — and I cried at the finish line!* 🧗\n\n**Your questions:** *What was the worst moment? Who helped you? Would you do it again?*\n\n**Check:** *could / couldn't, managed to, had to, was able to*."),
     text(
       "Talk to your teacher.",
       "- What could you do five years ago that you can't do now? And the other way round? 🔄\n- Who has helped you most when you wanted to give in? How?\n- Is it better to push yourself hard or to be kind to yourself? When?\n- What's the next big challenge you want to try? 🎯",
     ),
+    suggested("**Sample answers:**\n- *Five years ago I could stay up all night; now I can't! But now I can cook.* 🔄\n- *My mom — she always said, \"Just one more day.\"*\n- *Push yourself at work, but be kind to yourself when you're ill.*\n- *Climbing a real mountain — maybe Big Almaty Peak.* 🎯"),
     tip("Give 2 minutes to plan with the five questions. While the student tells the story, ask follow-ups: *How did you manage that? Could you… before?* Note 3 good phrases and 2–3 mistakes with could / managed to."),
   ]),
 
@@ -182,7 +189,7 @@ export default lesson("b1-5.2", "I managed to…", () => [
       video("Watch: could, was able to and managed to.", "agnbL_BJsRM"),
       choose(
         "Choose.",
-        "1. I [*managed to/could] book the last two tickets — lucky!\n2. My grandpa [*could/managed to] make furniture with his hands.\n3. We [*couldn't/didn't manage] find a taxi, so we walked.\n4. After three tries, he [*was able to/could] pass his driving test.\n5. I [*had to/could] work late yesterday — there was a deadline.\n6. She [*didn't have to/couldn't] cook — her husband made dinner.\n7. The fire was big, but everyone [*managed to/could] get out safely.\n8. As a child, I [*couldn't/didn't manage] stand vegetables! 🥦",
+        "1. I [*managed to/could/could to] book the last two tickets — lucky!\n2. My grandpa [*could/managed to/managed] make furniture with his hands.\n3. We [*couldn't/didn't manage/can't] find a taxi, so we walked.\n4. After three tries, he [*was able to/could/could to] pass his driving test.\n5. I [*had to/could/must] work late yesterday — there was a deadline.\n6. She [*didn't have to/couldn't/mustn't] cook — her husband made dinner.\n7. The fire was big, but everyone [*managed to/could/could to] get out safely.\n8. As a child, I [*couldn't/didn't manage/can't] stand vegetables! 🥦",
       ),
     ],
     "Homework: Grammar",

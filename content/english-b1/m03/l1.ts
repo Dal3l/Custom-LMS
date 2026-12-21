@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b1-3.1", "I used to…", () => [
       "Talk to your teacher.",
       "- Have you ever used any of these objects? Which ones did your parents use? What for? 📼\n- What object from your childhood do you miss? Why?\n- Which thing that you use every day will look funny in a museum in 30 years? 🏛️",
     ),
+    suggested("**Sample answers:**\n- *Yes, I used to listen to cassettes. My parents used a fax machine at work.* 📼\n- *My old Nokia — the battery lasted a week!*\n- *Chargers with cables! / Plastic bank cards.* 🏛️"),
     tip("Let the student guess what each object was for. If they don't know, explain with *used to*: *People used to listen to music on these. You had to wind the tape with a pencil!* Don't explain the grammar yet."),
   ]),
 
@@ -114,6 +116,7 @@ export default lesson("b1-3.1", "I used to…", () => [
       "Talk to your teacher.",
       "- Which part of Arman's childhood sounds better than today? Which sounds worse?\n- Do you agree that boredom makes people creative? Have you ever experienced it?\n- Would a \"no-screen afternoon\" work in your family? Why / why not? 📵",
     ),
+    suggested("**Sample answers:**\n- *Playing outside all day sounds better. Not having the internet for homework sounds worse.*\n- *Yes — when I was bored as a kid, I used to draw comics.*\n- *It would work on Sundays. My little brother would complain at first!* 📵"),
   ]),
 
   section("Grammar: used to and would", [
@@ -125,7 +128,7 @@ export default lesson("b1-3.1", "I used to…", () => [
     table("used-to"),
     choose(
       "Choose the right form.",
-      "1. I [*used to/use to] have very long hair when I was a student.\n2. We [*didn't use to/didn't used to] have a car.\n3. [*Did you use to/Did you used to] play computer games as a child?\n4. My dad [*would/used] always read us a story before bed. 📖\n5. She [*used to/would] live in London. Now she lives in Paris.\n6. I [*went/used to go] to Japan in 2019 — it was my first trip abroad.\n7. There [*used to/would] be a cinema here. Now it's a supermarket.\n8. Every summer, we [*would/were] stay with our grandparents in the village.",
+      "1. I [*used to/use to/using to] have very long hair when I was a student.\n2. We [*didn't use to/didn't used to/not used to] have a car.\n3. [*Did you use to/Did you used to/Used you to] play computer games as a child?\n4. My dad [*would/used/use] always read us a story before bed. 📖\n5. She [*used to/would/using to] live in London. Now she lives in Paris.\n6. I [*went/used to go/use to go] to Japan in 2019 — it was my first trip abroad.\n7. There [*used to/would/use to] be a cinema here. Now it's a supermarket.\n8. Every summer, we [*would/were/used] stay with our grandparents in the village.",
     ),
     gaps(
       "Complete with used to / didn't use to / Did … use to + the verb in brackets.",
@@ -168,10 +171,12 @@ export default lesson("b1-3.1", "I used to…", () => [
       "Then and now 🔄",
       "Tell your teacher about your life **ten years ago** and **now**. Talk about:\n\n- 🏠 where you used to live\n- 👕 how you used to look (hair, clothes)\n- 🎮 what you used to do in your free time\n- 🍔 food you used to love or hate\n- 🎵 music you used to listen to\n- 😅 a habit you used to have\n\nYour teacher asks: *Did you use to…? Do you still…?*",
     ),
+    suggested("**Sample answer:** *Ten years ago I used to live in a small town with my parents. I used to have really long hair and I wore only black. I would spend hours playing football in the yard. I used to hate fish — now I love it! I used to listen to K-pop all the time. And I used to bite my nails.* 🔄\n\n**Your questions:** *Did you use to…? Do you still…? Why did you stop?*"),
     text(
       "Talk to your teacher.",
       "- What did your parents use to say to you all the time when you were a child? Do you say the same things now? 😄\n- Is there something you didn't use to like, but love now? How did it change?\n- In what ways is your childhood different from your parents' childhood?",
     ),
+    suggested("**Sample answers:**\n- *\"Put on a hat!\" — and yes, now I say it to my nephew!* 😄\n- *I didn't use to like reading, but now I love it — a good teacher changed it.*\n- *My parents didn't use to have phones or the internet; they would play outside until dark.*"),
     tip("*If you have time:* “Two truths and a lie” — the student says three sentences with *used to* about their childhood; you guess the lie. Then swap."),
   ]),
 
@@ -193,7 +198,7 @@ export default lesson("b1-3.1", "I used to…", () => [
       video("Watch: used to and would — 6 Minute Grammar.", "V2quIYo41Ig"),
       choose(
         "Choose.",
-        "1. I [*used to/would] be afraid of the dark.\n2. My mom [*would/used] make pancakes every Saturday.\n3. [*Did/Do] you use to have a nickname?\n4. We [*didn't use to/didn't used to] go abroad much.\n5. He [*used to/would] have a beard, but he shaved it off.\n6. When I was a kid, I [*would/was] spend hours drawing.\n7. I [*met/used to meet] my wife in 2015.\n8. There [*used to/would] be a bakery on this corner.",
+        "1. I [*used to/would/use to] be afraid of the dark.\n2. My mom [*would/used/use to] make pancakes every Saturday.\n3. [*Did/Do/Were] you use to have a nickname?\n4. We [*didn't use to/didn't used to/not use to] go abroad much.\n5. He [*used to/would/use to] have a beard, but he shaved it off.\n6. When I was a kid, I [*would/was/used] spend hours drawing.\n7. I [*met/used to meet/would meet] my wife in 2015.\n8. There [*used to/would/use to] be a bakery on this corner.",
       ),
     ],
     "Homework: Grammar",

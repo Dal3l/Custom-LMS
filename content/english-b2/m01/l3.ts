@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -38,6 +39,7 @@ export default lesson("b2-1.3", "What's in a name?", () => [
       "Talk to your teacher.",
       "- Do you know what your name means? Who chose it — and why?\n- Do you like your name? Would you ever change it?\n- Have you ever had a nickname? Where did it come from? 😄",
     ),
+    suggested("**Sample answers:**\n- *Aigerim means \"moon princess\". My grandmother chose it.*\n- *Yes, I like it — but foreigners can't pronounce it!*\n- *My nickname was \"Professor\" because I wore big glasses.* 😄"),
     tip("If the student doesn't know their name's meaning, look it up together — it makes a great start for the speaking task at the end of the lesson."),
   ]),
 
@@ -64,7 +66,7 @@ export default lesson("b2-1.3", "What's in a name?", () => [
     ]),
     choose(
       "Choose the right word.",
-      "1. Her [*maiden/first] name was Ivanova — now she's Petrova.\n2. He was named [*after/by] his uncle.\n3. My [*nickname/surname] at school was “Professor” because I always read books.\n4. In Iceland, many people have a [*patronymic/middle name] instead of a family surname.\n5. I'd like to [*change/exchange] my name — I've never liked it.\n6. Everyone's fingerprints are [*unique/common].",
+      "1. Her [*maiden/first/nick] name was Ivanova — now she's Petrova.\n2. He was named [*after/by/for] his uncle.\n3. My [*nickname/surname/first name] at school was “Professor” because I always read books.\n4. In Iceland, many people have a [*patronymic/middle name/nickname] instead of a family surname.\n5. I'd like to [*change/exchange/charge] my name — I've never liked it.\n6. Everyone's fingerprints are [*unique/common/usual].",
     ),
     gaps(
       "Word formation: complete with the noun form.",
@@ -125,6 +127,7 @@ export default lesson("b2-1.3", "What's in a name?", () => [
       "After the video: talk about it.",
       "- What surprised you about how English nicknames were born?\n- How are nicknames made in your language? Give three examples.\n- Is it OK to give someone a nickname they don't like? Where's the line between a joke and bullying?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *That many nicknames come from changes in sounds over centuries — not from logic.*\n- *In Russian: Alexander → Sasha, Ekaterina → Katya, Dmitry → Dima.*\n- *Only if the person is happy with it. When it hurts someone, it becomes bullying.*"),
     tip("Ask the student to retell one example from the video in their own words before the discussion."),
   ]),
 
@@ -152,8 +155,10 @@ export default lesson("b2-1.3", "What's in a name?", () => [
     ]),
     choose(
       "Review: questions and auxiliaries from the podcast. Choose.",
-      "1. Is that your first name [*or/and] your family name?\n2. [*Did you/Do you] correct them?\n3. [*Who chose/Who did choose] your name?\n4. [*Didn't/Don't] anyone ever tease you?\n5. A: I gave up. B: [*Did you?/Do you?] Why?\n6. A: I didn't like my middle name. B: Neither [*did/do] I!",
+      "1. Is that your first name [*or/and/but] your family name?\n2. [*Did you/Do you/Have you correct] correct them?\n3. [*Who chose/Who did choose/Who did chose] your name?\n4. [*Didn't/Don't/Doesn't ever] anyone ever tease you?\n5. A: I gave up. B: [*Did you?/Do you?/Have you?] Why?\n6. A: I didn't like my middle name. B: Neither [*did/do/was] I!",
     ),
+    text("Talk about the listening.", "- What does Zarina's name mean? Why did her mother choose it?\n- What's funny about \"Mr. Kenji\"? What does his name mean?\n- Why was Laura called by her surname at school? What's the story of your name?"),
+    suggested("**Answers:** *\"Golden\" — she was born in autumn when the trees were gold. It's like calling someone \"Mr. John\" — Kenji is his first name; it means \"healthy\" and \"second son\". There were three Lauras in her class.*\n\n**Sample opinion:** *My name means \"light\" — my grandmother chose it.*"),
   ]),
 
   section("Module review: questions and auxiliaries", [
@@ -173,6 +178,7 @@ export default lesson("b2-1.3", "What's in a name?", () => [
       "The story of my name 🏷️",
       "Tell your teacher the story of your name in 2 minutes:\n\n- what it means and where it comes from\n- who chose it and why (were you named after someone?)\n- nicknames you've had — and how you felt about them\n- would you change it? Why / why not?\n\nThen discuss:\n- Should governments decide which baby names are allowed, like in Iceland?\n- Is it better to keep your own name abroad or to use an easier one?\n- Should women (and men!) change their surname when they marry?",
     ),
+    suggested("**Sample story:** *My name is Timur. It's an old Turkic name which means \"iron\". I was named after my great-grandfather, who was a blacksmith. At school my nickname was \"Tima\", which I didn't mind, but in university someone called me \"Terminator\" — I quite liked that! I wouldn't change it — it connects me to my family.*\n\n**Discussion (sample):** *Governments should only ban names that could hurt a child.*"),
     tip("In a group: students ask each other follow-up questions using every question type from the module. Encourage reactions: *Were you? Really? So was I!*"),
   ]),
 
@@ -197,7 +203,7 @@ export default lesson("b2-1.3", "What's in a name?", () => [
       ),
       choose(
         "Choose.",
-        "1. [*Who gave/Who did give] you that nickname?\n2. What [*does your name mean/means your name]?\n3. Do you know where [*your name comes/does your name come] from?\n4. A: I've never had a nickname. B: [*Haven't you?/Didn't you?]\n5. A: I love my name. B: So [*do/am] I!\n6. I [*do/am] like your name — it's really unusual!",
+        "1. [*Who gave/Who did give/Who did gave] you that nickname?\n2. What [*does your name mean/means your name/does mean your name]?\n3. Do you know where [*your name comes/does your name come/does your name comes] from?\n4. A: I've never had a nickname. B: [*Haven't you?/Didn't you?/Hadn't you?]\n5. A: I love my name. B: So [*do/am/have] I!\n6. I [*do/am/does] like your name — it's really unusual!",
       ),
       trueFalse("Correct or not?", [
         ["She was named after her grandmother.", true],

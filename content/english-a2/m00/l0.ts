@@ -4,14 +4,15 @@ import {
   drag,
   gaps,
   homework,
-  listening,
   lesson,
+  listening,
   match,
   order,
   quiz,
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -27,6 +28,7 @@ export default lesson("a2-0.1", "Entry test: A1 check", () => [
     ),
     tip("Tell the student: it's OK to make mistakes — the test shows what to review. Don't help during the tasks. Score guide: 80%+ → ready for A2; 60–80% → start A2 and review the weak topics in the warm-ups; under 60% → review modules of English A1 first."),
     text("Talk to your teacher.", "- Why do you learn English? 🎯\n- What's easy in English for you? What's difficult?\n- What do you want to do in English this year? (travel, watch series without subtitles, work…)"),
+    suggested("**Sample answers:**\n- *I learn English for work. / I want to travel and talk to people.* 🎯\n- *Reading is easy. Speaking and listening are difficult — people speak fast!*\n- *I want to watch series without subtitles and talk to tourists.*\n\n**Ask more:** *What was the first English word you learned? What's your favorite English song?*"),
   ]),
 
   section("Grammar: present", [
@@ -39,8 +41,8 @@ export default lesson("a2-0.1", "Entry test: A1 check", () => [
       "1. He [*works/work/working] in a bank.\n2. We [*don't/doesn't/not] eat meat.\n3. [*Does/Do/Is] your brother play football?\n4. I [*always get/get always/always gets] up at 7.\n5. My mom [*watches/watchs/watch] the news every evening.\n6. Where [*do/does/are] your parents live?",
     ),
     choose(
-      "Present Simple or Present Continuous? Choose.",
-      "1. Look! It [*'s raining/rains].\n2. I usually [*wear/'m wearing] jeans.\n3. What [*are you doing/do you do] right now?\n4. She [*plays/is playing] tennis every Saturday.\n5. Shh! The baby [*is sleeping/sleeps].\n6. We [*don't usually go/aren't usually going] out on Mondays.",
+      "Choose the right form.",
+      "1. Look! It [*'s raining/rains/raining].\n2. I usually [*wear/'m wearing/wears] jeans.\n3. What [*are you doing/do you do/you are doing] right now?\n4. She [*plays/is playing/play] tennis every Saturday.\n5. Shh! The baby [*is sleeping/sleeps/sleeping].\n6. We [*don't usually go/aren't usually going/doesn't usually go] out on Mondays.",
     ),
     choose(
       "in, on or at? Choose.",
@@ -51,8 +53,8 @@ export default lesson("a2-0.1", "Entry test: A1 check", () => [
 
   section("Grammar: past", [
     choose(
-      "was / were: choose.",
-      "1. I [*was/were] at home yesterday.\n2. We [*were/was] at the cinema last night.\n3. [*Were/Was] you tired?\n4. The film [*wasn't/weren't] good.\n5. My grandparents [*were/was] born in 1960.\n6. Where [*was/were] your phone? — In my bag.",
+      "Choose the right form.",
+      "1. I [*was/were/am] at home yesterday.\n2. We [*were/was/are] at the cinema last night.\n3. [*Were/Was/Did] you tired?\n4. The film [*wasn't/weren't/didn't] good.\n5. My grandparents [*were/was/are] born in 1960.\n6. Where [*was/were/did] your phone? — In my bag.",
     ),
     gaps("Write the past.", "1. play → [played]\n2. go → [went]\n3. have → [had]\n4. watch → [watched]\n5. see → [saw]\n6. study → [studied]\n7. eat → [ate]\n8. buy → [bought]"),
     drag(
@@ -73,6 +75,8 @@ export default lesson("a2-0.1", "Entry test: A1 check", () => [
       { q: "Where do they meet?", options: ["*at the bus stop", "in the park", "at Leo's house"] },
       { q: "Who can drive them?", options: ["*Leo's brother", "Dana's mom", "Leo"] },
     ]),
+    text("Talk about the listening.", "- Where is the festival and what time does it start?\n- Why should Dana bring money?\n- Do you like food festivals? What would you eat there? 🍔"),
+    suggested("**Answers:** *In the park, at 12. Because the food isn't free.*\n\n**Sample opinion:** *Yes! I'd try street food from different countries.*"),
   ]),
 
   section("Vocabulary", [
@@ -134,6 +138,7 @@ export default lesson("a2-0.1", "Entry test: A1 check", () => [
       "Speaking: talk to your teacher for 2 minutes 🗣️",
       "- Tell about yourself: name, age, city, job or study\n- Your usual day: *I usually… I never…*\n- Right now: *I'm wearing… I'm feeling…*\n- Your last holiday: *I was in… It was…*\n\nYour teacher listens and makes notes. 📝",
     ),
+    suggested("**Sample answer:** *My name is Aliya. I'm 17. I live in Almaty. I'm a student. I usually get up at 7 and go to school. I never eat breakfast! Right now I'm wearing a grey hoodie. I'm feeling a bit nervous. My last holiday was in Turkey. It was hot and fantastic.*\n\n**Notes for you:** check *was / were*, Past Simple of irregular verbs and the Present Continuous — these are the A1 basics the course builds on."),
   ]),
 
   section("Your result", [
@@ -144,7 +149,7 @@ export default lesson("a2-0.1", "Entry test: A1 check", () => [
   homework(
     [
       gaps("Review: complete.", "1. She [is] my best friend.\n2. He [has] two brothers.\n3. I [don't/do not] like mornings.\n4. Look! They [are] dancing!\n5. We [were] at the park yesterday.\n6. [Did] you go out last night?"),
-      choose("Choose.", "1. How [*much/many] money do you have?\n2. There [*aren't/isn't] any eggs.\n3. I can [*swim/to swim].\n4. How [*many/much] friends do you have?\n5. She [*doesn't/don't] eat meat.\n6. We [*went/goed] to the park on Sunday."),
+      choose("Choose.", "1. How [*much/many/lot] money do you have?\n2. There [*aren't/isn't/not] any eggs.\n3. I can [*swim/to swim/swimming].\n4. How [*many/much/lot] friends do you have?\n5. She [*doesn't/don't/isn't] eat meat.\n6. We [*went/goed/gone] to the park on Sunday."),
       write("Write 3 things you want to learn in English this year and why. (25+ words)", 25),
       record("Record a 1-minute introduction: who you are and why you learn English. 🎤", 60),
     ],

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("b2-9.4", "Practical: A formal debate", () => [
       "Talk to your teacher.",
       "- Have you heard arguments like these on TV, online or at home? 😄\n- Which trick is the most common in advertising? In politics?\n- What makes an argument really strong?",
     ),
+    suggested("**Sample answers:**\n- *Yes — \"Everybody's buying it, so it must be good!\"* 😄\n- *Advertising: \"everyone does it\". Politics: attacking the person, not the idea.*\n- *Clear evidence, logic and respect for the other side.*"),
     tip("These are classic fallacies. Teach the student to name them in the debate politely: *With respect, that's not what we said.* / *That's a false choice — there are other options.*"),
   ]),
 
@@ -123,7 +125,7 @@ export default lesson("b2-9.4", "Practical: A formal debate", () => [
     tip("TEACHER NOTES — the FULL format of the course. ONE-TO-ONE: toss a coin for sides; the student can also give BOTH openings (one for each side) as preparation. IN A GROUP: two teams of 2–3; speakers: first speaker — opening, second — rebuttal, third (or first again) — closing; everyone asks at least one cross-examination question. JUDGES (the other students or the teacher) use the scoring sheet: arguments, evidence, rebuttal, cross-examination, language, delivery — 1–5 each, total /30. Use the Timer tool for every stage and be strict: half a minute over = −1 point. Feedback (3–5 min): 1) the main clash, 2) the strongest argument on each side, 3) the best rebuttal or question, 4) two language points, 5) one thing to try next time. Remind everyone: argue with the idea, not the person."),
     choose(
       "Choose the best phrase for each stage.",
-      "1. (Opening) [*Tonight I'll argue that/Listen to me, because] prisons should focus on rehabilitation.\n2. (Evidence) [*Research suggests that/Everyone knows that] education reduces reoffending.\n3. (Rebuttal) [*My opponent claims that…, but/My opponent is stupid because] the numbers show the opposite.\n4. (Conceding) [*I'm happy to concede that point, but/You're completely wrong, and] it doesn't change our case.\n5. (Cross-examination) [*Can you give one example?/Why don't you just admit you've lost?]\n6. (Closing) [*To sum up, the main clash was/And another new argument is]…",
+      "1. (Opening) [*Tonight I'll argue that/Listen to me, because/Whatever you think,] prisons should focus on rehabilitation.\n2. (Evidence) [*Research suggests that/Everyone knows that/I feel like maybe] education reduces reoffending.\n3. (Rebuttal) [*My opponent claims that…, but/My opponent is stupid because/My opponent is lying, and] the numbers show the opposite.\n4. (Conceding) [*I'm happy to concede that point, but/You're completely wrong, and/OK, you win, and] it doesn't change our case.\n5. (Cross-examination) [*Can you give one example?/Why don't you just admit you've lost?/You have no idea, do you?]\n6. (Closing) [*To sum up, the main clash was/And another new argument is/Anyway, I forgot what I wanted to say]…",
     ),
     drag(
       "Complete the rebuttal.",
@@ -157,6 +159,8 @@ export default lesson("b2-9.4", "Practical: A formal debate", () => [
       "Complete the debate phrases from the recording.",
       "1. My opponent makes a fair [point]: we all want fewer crimes.\n2. My opponent [claims] that prison must feel like a punishment.\n3. I'm happy to [concede] that education in prison is useful.\n4. To sum up, the main [clash] tonight is about justice.\n5. I [urge] you to oppose the motion.\n6. The motion is [carried].",
     ),
+    text("Talk about the listening.", "- What are Daniyar's two arguments? What evidence does he use?\n- What are Lucas's two arguments?\n- Which side do you agree with? Who debated better?"),
+    suggested("**Answers:** *Daniyar: rehabilitation works better (most prisoners are released; Norway has some of the lowest reoffending rates) and it protects future victims. Lucas: justice for victims, and deterrence — people obey the law partly because they don't want to go to prison.*\n\n**Sample opinion:** *Daniyar — he had evidence; Lucas's points were more emotional.*"),
   ]),
 
   section("Your formal debate", [
@@ -164,6 +168,7 @@ export default lesson("b2-9.4", "Practical: A formal debate", () => [
       "⚖️ The full debate",
       "**Choose a motion** (or your teacher chooses):\n\n- *This house believes that prisons should focus on rehabilitation rather than punishment.*\n- *This house would lower the voting age to 16.*\n- *This house believes that social media does more harm than good.*\n\n**1. Sides** (1 min) — coin toss.\n**2. Preparation** (5–7 min) — 2–3 arguments with PEEL; steelman the other side; plan 2 questions.\n**3. Opening speeches** (2 min each).\n**4. Rebuttal prep** (1 min) → **Rebuttals** (1.5 min each).\n**5. Cross-examination** (2–3 min; answers up to 20 seconds).\n**6. Closing speeches** (1 min each) — the main clash, no new arguments.\n**7. Verdict and feedback** (3–5 min) — scoring sheet: arguments · evidence · rebuttal · cross-examination · language · delivery (1–5 each, /30).",
     ),
+    suggested("**Proposition (rehabilitation) — sample:** *Tonight I'll argue that prisons should focus on rehabilitation. Research suggests that education reduces reoffending. Most prisoners will return to society — so we should prepare them.*\n\n**Opposition — sample:** *Prison must also punish — victims need justice. My opponent claims that education works, but some crimes are too serious.*\n\n**Your role:** chair or opponent; use *I'm happy to concede that point, but… Can you give one example?*"),
     tip("Before starting, agree on the scoring sheet together so the student knows how they'll be judged. Record the debate (with permission) if you can — listening back is a powerful way to improve. Compare with 3.3, 5.3 and 8.3: what has improved most?"),
   ]),
 
@@ -172,6 +177,7 @@ export default lesson("b2-9.4", "Practical: A formal debate", () => [
       "🎓 From debate to exam",
       "Debate skills help a lot in **B2 First Speaking Parts 3 and 4**:\n\n- **Part 3** (discussion with a partner): give a reason and an example, react to your partner (*That's a good point, but…*), and reach a decision together.\n- **Part 4** (opinion questions): give an opinion, back it up, consider the other side (*Some people would say…, however…*).\n\n**Practice:** your teacher asks two Part 4 questions:\n1. *Do you think prison is the best way to deal with young people who commit crimes?*\n2. *Should schools teach students how to debate?*\n\nAnswer each in about 45 seconds — with an opinion, a reason, an example and the other side.",
     ),
+    suggested("**Sample Part 4 answer:** *In my opinion, social media does more harm than good for teenagers, because it affects their sleep and self-esteem. For example, many of my friends compare themselves with influencers. Some people would say it helps them stay in touch, and that's true — but I think the negatives are stronger.*\n\n**Tip:** opinion → reason → example → the other side."),
     sort("Is it good for the exam or not? Sort. 🧩", {
       "✅ good in Parts 3–4": [
         "giving a reason and an example",

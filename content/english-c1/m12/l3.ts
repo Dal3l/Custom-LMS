@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -37,6 +38,7 @@ export default lesson("c1-12.3", "C1 Advanced practice", () => [
       "Talk to your teacher.",
       "- Are you planning to take C1 Advanced or another exam (IELTS, TOEFL)? When?\n- Which paper do you expect to find hardest? Why?\n- How do you usually deal with exam stress?",
     ),
+    suggested("**Sample answers:**\n- *C1 Advanced next spring.*\n- *Use of English — the tricky word formation.*\n- *I go for a run and remind myself I've prepared.*"),
     tip("Score guide: 180–199 = C1 (grade C or B); 200–210 = grade A, and the certificate states C2 level. Today is a mini mock — short versions of each part. Give points for each task and note the weakest part for the final plan."),
   ]),
 
@@ -118,6 +120,8 @@ export default lesson("c1-12.3", "C1 Advanced practice", () => [
       ["Laura estimates her level at around A2–B1.", true],
       ["Gulsim enjoys arguing about politics more than Laura does.", true],
     ]),
+    text("Talk about the listening.", "- What did the 2018 study really show?\n- What advantages do adult learners have?\n- Why is Laura learning Kazakh? Why are you learning English?"),
+    suggested("**Answers:** *The ability to reach fully native-like grammar declines from about 17–18 — not that adults can't learn. Adults know how languages work, use dictionaries, notice patterns and know why they're learning. Her neighbor Gulsim kept inviting her for tea, and they could only talk about the weather.*\n\n**Sample opinion:** *For my career — and to travel.*"),
   ]),
 
   section("Speaking: Watch and practice", [
@@ -139,13 +143,14 @@ export default lesson("c1-12.3", "C1 Advanced practice", () => [
       ],
     }),
     choose(
-      "Speaking language. Choose the better option for C1.",
-      "1. Part 2: [*They might have been training for months./They are training. They are happy.]\n2. Part 2: [*It looks as if he's completely absorbed in the music./He is playing music.]\n3. Part 3: [*That's a good point — and building on that, …/Yes. Next one.]\n4. Part 3: [*Shall we go for financial security, then?/I choose money.]\n5. Part 4: [*I'd go along with that up to a point, but…/No, you're wrong.]\n6. Part 4: [*It depends to some extent on the person's age./It depends.]",
+      "Speaking language. Choose the best option for C1.",
+      "1. Part 2: [*They might have been training for months./They are training. They are happy./Training. Happy. People.]\n2. Part 2: [*It looks as if he's completely absorbed in the music./He is playing music./Man. Music. Yes.]\n3. Part 3: [*That's a good point — and building on that, …/Yes. Next one./Whatever you say.]\n4. Part 3: [*Shall we go for financial security, then?/I choose money./Money. Done.]\n5. Part 4: [*I'd go along with that up to a point, but…/No, you're wrong./Totally wrong, sorry.]\n6. Part 4: [*It depends to some extent on the person's age./It depends./Depends on stuff.]",
     ),
     text(
       "🗣️ Speaking practice (about 15 minutes)",
       "**Part 1 (2 min):** *What do you enjoy most about the place where you live? How do you think English will be useful to you in the future? If you could learn any new skill, what would it be?*\n\n**Part 2 (1 min + 30 sec):** Imagine three photos: **A** — a team celebrating at work; **B** — a musician practicing alone at night; **C** — an old man teaching a child to fish. *Choose two. Why might the people be doing these things? How might they be feeling?* Then your teacher asks a question about the photos.\n\n**Part 3 (2 min + 1 min):** *How important are these things for a happy life?* — 💼 a fulfilling job · 👨‍👩‍👧 family · 🌍 travel · 💰 financial security · 🎨 a creative hobby. Then decide: *Which ONE should young people focus on first?*\n\n**Part 4 (5 min):** *Is it better to have one career for life or several? Why do some people find it hard to make decisions? Does success always require sacrifice? Should schools teach students how to fail?*",
     ),
+    suggested("**Sample answers:**\n- *Part 1: What I enjoy most about Almaty is the mountains — you can be hiking within an hour.*\n- *Part 2: The team celebrating must have just finished a big project — they look relieved; the musician seems completely absorbed in the music.*\n- *Part 3: That's a good point — and building on that… Shall we go for…?*\n- *Part 4: I'd go along with that up to a point, but it depends to some extent on the person's age.*"),
     tip("Time each part exactly. Play the partner in Part 3 and interrupt once politely. Feedback with the four Speaking criteria: Grammatical Resource, Lexical Resource, Discourse Management, Pronunciation, Interactive Communication — and a holistic Global Achievement mark from the interlocutor."),
   ]),
 
@@ -178,7 +183,7 @@ export default lesson("c1-12.3", "C1 Advanced practice", () => [
     ]),
     choose(
       "Grammar of the whole course. Choose.",
-      "1. By next June, I [*will have been studying/will study] English for ten years.\n2. [*Had I known/If I knew] about the exam earlier, I'd have prepared more.\n3. Not until the results came [*did I relax/I relaxed].\n4. What surprised me most [*was/were] the listening.\n5. She is thought [*to have passed/to pass] with a grade A.\n6. [*Having finished/Finished] the exam, we celebrated.\n7. I had my essay [*checked/check] by a friend.\n8. The result was good, [*albeit/although] not perfect.",
+      "1. By next June, I [*will have been studying/will study/will be study] English for ten years.\n2. [*Had I known/If I knew/If had I known] about the exam earlier, I'd have prepared more.\n3. Not until the results came [*did I relax/I relaxed/I did relax].\n4. What surprised me most [*was/were/being] the listening.\n5. She is thought [*to have passed/to pass/having passed] with a grade A.\n6. [*Having finished/Finished/Have finished] the exam, we celebrated.\n7. I had my essay [*checked/check/checking] by a friend.\n8. The result was good, [*albeit/although/despite] not perfect.",
     ),
     trueFalse("Check yourself. Can you do it? True or false? ✅", [
       ["I know what happens in each part of the four papers.", true],
@@ -202,7 +207,7 @@ export default lesson("c1-12.3", "C1 Advanced practice", () => [
     [
       choose(
         "Use of English Part 1 practice. Choose.",
-        "1. The campaign aims to [*raise/rise] awareness of the problem.\n2. We worked all night to [*meet/reach up] the deadline.\n3. Her speech [*struck/hit up] a chord with the audience.\n4. The decision [*came/went] as a complete surprise.\n5. He [*paid/gave] tribute to his teachers.\n6. Let's [*bear/carry] in mind that time is limited.",
+        "1. The campaign aims to [*raise/rise/arise] awareness of the problem.\n2. We worked all night to [*meet/reach up/do] the deadline.\n3. Her speech [*struck/hit up/made] a chord with the audience.\n4. The decision [*came/went/arrived] as a complete surprise.\n5. He [*paid/gave/made] tribute to his teachers.\n6. Let's [*bear/carry/take] in mind that time is limited.",
       ),
       gaps(
         "Use of English Part 4 practice.",

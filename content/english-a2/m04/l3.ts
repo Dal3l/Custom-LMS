@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -35,6 +36,7 @@ export default lesson("a2-4.3", "Gap year", () => [
       "Talk to your teacher.",
       "- A **gap year** = a year between school and university (or a break from work) to travel, work or volunteer. Is it popular in your country? 🤔\n- Did you or someone you know ever take a long break from study or work? What did they do?\n- What do your parents think about gap years, do you think? Would they say yes? 😅\n- Which activity from the photos is the most interesting for you? Why?",
     ),
+    suggested("**Sample answers:**\n- *No, not really. Most people go to university right after school.* 🤔\n- *Yes — my cousin worked in a café for a year.*\n- *My parents would say \"No way!\" I'd like to take a gap year, but I'm not sure.*"),
     tip("The idea of a gap year is new for many students — explain it with an example from your life or a friend's. Expect strong opinions: *It's a waste of time! / It's the best idea!* — great, that's the topic of the lesson."),
   ]),
 
@@ -107,17 +109,19 @@ export default lesson("a2-4.3", "Gap year", () => [
       ["“I spent most of the year at home.”", "Sam"],
     ]),
     text("Talk to your teacher.", "- Whose gap year was the best? Whose was the worst? Why?\n- Which country would you choose for a year abroad? Why? 🌍\n- Is it better to start university at 18, or after a year of real life? 🤔"),
+    suggested("**Sample answers:**\n- *Lucas's — he worked, traveled and now he knows what he wants. Sam's was the worst — he had no plan and stayed at home.*\n- *Japan, like Aruzhan — I'm interested in the culture.* 🌍\n- *After a year of real life — you know what you want.* 🤔"),
   ]),
 
   section("Video: What is a gap year?", [
     video("Watch a 2-minute video about gap years. What reasons do people have for taking one?", "pGKtSCqd_5E"),
     text("Talk to your teacher.", "- Which reason from the video is the best, do you think?\n- Did the video change your opinion about gap years? Why / why not?"),
+    suggested("**Sample answers:**\n- *\"You learn who you are\" — I think that's the best reason.*\n- *Yes — before I thought it was a waste of time. Now I think it can be useful.* 🤔"),
   ]),
 
   section("Review: Module 4", [
     choose(
       "Choose.",
-      "1. Lucas [*is studying/studies] agriculture now. (at the moment)\n2. Aruzhan [*is going to/is] study international relations.\n3. Sam [*is starting/starts] university next year — he has a place.\n4. I'm [*going to/going] travel more one day.\n5. What [*are you doing/do you do] this Saturday?\n6. We [*'re meeting/meet] at 6 — don't be late!\n7. Look at that dark sky! It's going [*to rain/raining].\n8. My sister [*isn't going to/doesn't going to] take a gap year.",
+      "1. Lucas [*is studying/studies/study] agriculture now. (at the moment)\n2. Aruzhan [*is going to/is/going to] study international relations.\n3. Sam [*is starting/starts/start] university next year — he has a place.\n4. I'm [*going to/going/go to] travel more one day.\n5. What [*are you doing/do you do/you are doing] this Saturday?\n6. We [*'re meeting/meet/meets] at 6 — don't be late!\n7. Look at that dark sky! It's going [*to rain/raining/rain].\n8. My sister [*isn't going to/doesn't going to/not going to] take a gap year.",
     ),
     gaps(
       "Complete with going to or the Present Continuous.",
@@ -150,11 +154,13 @@ export default lesson("a2-4.3", "Gap year", () => [
       "Plan your ideal year 🗺️",
       "You have one year and **$5,000**. Plan your gap year — month by month!\n\n- Where are you going to go? 🌍\n- What are you going to do: work, volunteer, study, travel? 💼🤝📚✈️\n- How are you going to earn more money? 💵\n- What are you going to learn?\n\nPresent your plan to your teacher. Your teacher asks: *Why there? Isn't it too expensive? Are you going to be homesick?* 😄",
     ),
+    suggested("**Sample plan:** *First, I'm going to work in a café for three months and save money. Then I'm going to go to Thailand and volunteer at an elephant park. After that, I'm going to travel around Japan. I'm going to learn to cook and to speak some Japanese. I'm going to earn more money by teaching English online.* 🗺️\n\n**Your questions:** *Where are you going to sleep? Is $5,000 enough? What's going to be the hardest part?*"),
     tip("Be the worried parent! 😄 *A whole year? Alone? What about university?* — the student defends the plan with reasons. Then switch: the student is the parent."),
     text(
       "Talk to your teacher.",
       "- What's the longest time you were away from home? How did you feel? 🏠\n- What do you want to learn that school or work doesn't teach you?\n- Are you a “plan everything” person or a “just go” person? 🎲",
     ),
+    suggested("**Sample answers:**\n- *Two weeks at a summer camp. I felt homesick at first.* 🏠\n- *How to manage money. / How to cook.*\n- *A \"just go\" person!* 🎲 / *I plan everything.*"),
   ]),
 
   section("Wrap-up", [

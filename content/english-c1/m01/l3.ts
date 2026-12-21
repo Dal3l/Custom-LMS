@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -32,6 +33,7 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       "A memory experiment 🎧",
       "Your teacher will read a list of 15 words, slowly, only once. Don't write anything — just listen and try to remember as many words as you can.\n\nThen close your eyes for 30 seconds… and answer the questions below. Be honest!",
     ),
+    suggested("**Tip:** read 15 related words (e.g. *bed, rest, tired, dream, pillow, night, snore, blanket, doze, nap, yawn…*) but **not** the word *sleep*. Many people \"remember\" hearing *sleep* — a false memory.\n\n**Follow-up:** *Were you sure? Why do you think your brain added the word?*"),
     tip(
       "Read slowly, about one word per second, only once: *bed, rest, awake, tired, dream, wake, snooze, blanket, doze, slumber, snore, nap, peace, yawn, drowsy.* Then wait 30 seconds and let the student do the quiz. The word **sleep** is NOT on the list — many people are sure they heard it (Roediger & McDermott, 1995). Reveal it after the quiz.",
     ),
@@ -75,7 +77,7 @@ export default lesson("c1-1.3", "The unreliable self", () => [
   section("Vocabulary in context: Remember, remind or recall?", [
     choose(
       "Choose the right word.",
-      "1. [*Remind/Remember] me to call Grandma tonight.\n2. I can't [*remember/remind] where I put my keys.\n3. This song [*reminds/remembers] me of our first holiday.\n4. Police asked witnesses to [*recall/remind] what they had seen.\n5. Do you [*remember/remind] meeting her before?\n6. She has a [*vivid/hazy] memory of that day — she can describe every detail.",
+      "1. [*Remind/Remember/Recall] me to call Grandma tonight.\n2. I can't [*remember/remind/reminder] where I put my keys.\n3. This song [*reminds/remembers/recalls] me of our first holiday.\n4. Police asked witnesses to [*recall/remind/remember of] what they had seen.\n5. Do you [*remember/remind/recall of] meeting her before?\n6. She has a [*vivid/hazy/forgettable] memory of that day — she can describe every detail.",
     ),
   ]),
 
@@ -134,6 +136,7 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       "After the video: talk about it.",
       "- What real case does Loftus begin with? What went wrong?\n- Which of her experiments from the article does she describe? Did you learn anything new?\n- Loftus says memory works “a little bit more like a Wikipedia page”. What does she mean?\n- Should courts still use eyewitness evidence? With what precautions?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Steve Titus — he was wrongly convicted after a victim's memory changed; it ruined his life.*\n- *The \"lost in a shopping mall\" study — people remembered events that never happened.*\n- *Memories can be edited by anyone, like a Wikipedia page — they aren't fixed recordings.*\n- *Only with other evidence and careful, neutral questioning.*"),
     tip("The talk is about 17 minutes — watch the first 10 in class and the rest at home if there's time. Ask the student to retell the first case in 4–5 sentences, using past perfect: *He had been… The victim had…*"),
   ]),
 
@@ -162,12 +165,14 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       "Complete the sentences from the podcast.",
       "1. I'd felt [guilty] about it for twenty years.\n2. A vivid memory isn't necessarily an [accurate] one.\n3. Our brain fills in the [gaps] with details that seem likely.\n4. My brother [will] always take the last biscuit.\n5. In ten years, you'll probably have [changed] several details.\n6. Be careful with [leading] questions, especially with children.",
     ),
+    text("Talk about the listening.", "- Why might both Zarina and her brother \"remember\" breaking the vase?\n- Why isn't a vivid memory always accurate?\n- Do you have a memory that your family remembers differently?"),
+    suggested("**Answers:** *They heard the story so often that both placed themselves in it. The brain fills gaps with likely details; every time we recall a memory, we rebuild it — like retelling a joke.*\n\n**Sample opinion:** *Yes — my parents and I disagree about who got lost at the zoo!*"),
   ]),
 
   section("Module review: perfect forms and habits", [
     choose(
       "Choose.",
-      "1. I [*'d always believed/always believed] that memories were like recordings — until I read the article.\n2. By the end of the year, she [*'ll have been working/'ll work] here for a decade.\n3. [*Having heard/Hearing] the story so many times, I started to believe it was mine.\n4. My grandmother [*would/used] tell the same story at every dinner.\n5. He [*keeps forgetting/keeps forget] where he parked.\n6. People [*tend to/tend] remember emotions better than details.\n7. I seem [*to have lost/to lose] my glasses — have you seen them?\n8. Back then, I [*would never have guessed/never would guess] the truth.",
+      "1. I [*'d always believed/always believed/'d always believing] that memories were like recordings — until I read the article.\n2. By the end of the year, she [*'ll have been working/'ll work/'ll working] here for a decade.\n3. [*Having heard/Hearing/Have heard] the story so many times, I started to believe it was mine.\n4. My grandmother [*would/used/use] tell the same story at every dinner.\n5. He [*keeps forgetting/keeps forget/keep forgetting] where he parked.\n6. People [*tend to/tend/tends] remember emotions better than details.\n7. I seem [*to have lost/to lose/having lost] my glasses — have you seen them?\n8. Back then, I [*would never have guessed/never would guess/will never guess] the truth.",
     ),
     drag(
       "Complete the paragraph with the words.",
@@ -181,6 +186,7 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       "Discuss 🗣️",
       "- Tell a story from your childhood that your family remembers differently. Who do you think is right — and why?\n- Have you ever been completely sure about something and then found out you were wrong?\n- Should courts convict people mainly on eyewitness evidence? Why / why not?\n- Would you take a pill to erase a painful memory? What might you lose?\n\nUse: *I'd always assumed… / It turned out that… / In hindsight… / I tend to… / It could be that…*",
     ),
+    suggested("**Sample answers:**\n- *My parents say I fell into a river at five; I remember my brother falling in. I think my version is wrong, actually.*\n- *Yes — I was sure I'd locked the door. I hadn't!*\n- *No — eyewitness memory is too easy to influence.*\n- *I wouldn't take a pill to erase memories — even painful ones make us who we are.*"),
     tip("Push for extended answers (1–2 minutes each) and for language from the module: perfect forms, habits, memory vocabulary. Challenge the student's view politely: *But what if…? Isn't it possible that…?* In a group: split into pairs for the first two questions, then discuss the last two all together."),
   ]),
 

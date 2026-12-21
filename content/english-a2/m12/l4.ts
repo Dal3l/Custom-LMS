@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -37,6 +38,7 @@ export default lesson("a2-12.4", "Final revision", () => [
       "Talk to your teacher.",
       "- What's your favorite lesson or story from the course? Why? 🏆\n- What was the most difficult grammar for you? Is it easier now? 💪\n- What can you do in English now that you couldn't do before the course? 🎉",
     ),
+    suggested("**Sample answers:**\n- *The lesson about blue zones — it was interesting.* 🏆\n- *The Present Perfect. Yes, it's easier now!* 💪\n- *I can talk about my experiences and give advice.* 🎉"),
     tip("Make this lesson a celebration! 🎉 The tasks give points — but say clearly: this is to see the progress, not a scary test. Compare with the entry test if you have the results."),
   ]),
 
@@ -91,7 +93,7 @@ export default lesson("a2-12.4", "Final revision", () => [
   section("Grammar: past and present perfect", [
     choose(
       "Choose.",
-      "1. I [*went/'ve been] to Turkey last summer.\n2. Have you ever [*tried/try] horse riding?\n3. I was cooking [*when/while] the phone rang.\n4. She's lived here [*since/for] 2020.\n5. I haven't finished [*yet/already].\n6. What [*were you doing/did you doing] at 9 p.m.?\n7. Who [*invented/did invent] the telephone?\n8. We've [*just/yet] arrived — we're at the door!",
+      "1. I [*went/'ve been/go] to Turkey last summer.\n2. Have you ever [*tried/try/tries] horse riding?\n3. I was cooking [*when/while/during] the phone rang.\n4. She's lived here [*since/for/during] 2020.\n5. I haven't finished [*yet/already/just].\n6. What [*were you doing/did you doing/was you doing] at 9 p.m.?\n7. Who [*invented/did invent/invent] the telephone?\n8. We've [*just/yet/ever] arrived — we're at the door!",
     ),
     gaps(
       "Complete with the right form.",
@@ -102,7 +104,7 @@ export default lesson("a2-12.4", "Final revision", () => [
   section("Grammar: future, modals and more", [
     choose(
       "Choose.",
-      "1. I've decided: I [*'m going to/will to] learn Spanish.\n2. If it [*rains/will rain], we'll stay home.\n3. You [*should/should to] see a doctor.\n4. You [*mustn't/don't have to] use your phone in the exam.\n5. It's Sunday — I [*don't have to/mustn't] work!\n6. This is [*the best/the better] day of my life!\n7. My phone is [*cheaper/more cheap] than yours.\n8. I enjoy [*listening/to listen] to music.",
+      "1. I've decided: I [*'m going to/will to/going to] learn Spanish.\n2. If it [*rains/will rain/rained], we'll stay home.\n3. You [*should/should to/shoulds] see a doctor.\n4. You [*mustn't/don't have to/doesn't have to] use your phone in the exam.\n5. It's Sunday — I [*don't have to/mustn't/doesn't have to] work!\n6. This is [*the best/the better/the goodest] day of my life!\n7. My phone is [*cheaper/more cheap/cheapest] than yours.\n8. I enjoy [*listening/to listen/listen] to music.",
     ),
     gaps(
       "Complete.",
@@ -142,6 +144,8 @@ export default lesson("a2-12.4", "Final revision", () => [
       ["Arman can play two Beatles songs.", true],
       ["Aigerim is still scared to speak English.", false],
     ]),
+    text("Talk about the listening.", "- What's new in Leo's, Mia's and Dana's lives?\n- What has Aigerim learned about mistakes?\n- What's your news since the start of the course? 🎉"),
+    suggested("**Answers:** *Leo sleeps better and has a new job at a café; Mia and Kenji are getting married next summer in Istanbul; Dana passed her driving test and drove to Charyn Canyon. Aigerim: making mistakes is OK.*\n\n**Sample opinion:** *I can talk about my plans and experiences in English now!*"),
   ]),
 
   section("Speaking: Your A2 story", [
@@ -149,6 +153,7 @@ export default lesson("a2-12.4", "Final revision", () => [
       "Speaking: talk for 1 minute about each topic 🗣️",
       "1. Your English journey: *When did you start? What has been the most useful? What was difficult?*\n2. Your life now: *What have you done this year? What's new?*\n3. Your future: *What are you going to do next year? If you have time, what will you learn?*",
     ),
+    suggested("**Sample answers:**\n1. *I started English 2 years ago. Series have been the most useful. Listening was difficult.*\n2. *This year I've started university and I've made new friends.*\n3. *Next year I'm going to start B1. If I have time, I'll learn Spanish too.*\n\n**Check:** the Present Perfect, *going to*, the First Conditional."),
     order("Make questions for your teacher.", [
       "What was your favorite lesson?",
       "Have you ever been to London?",
@@ -165,12 +170,14 @@ export default lesson("a2-12.4", "Final revision", () => [
       "Make a 2–3 minute video (or a long text + photos) — **Me in 5 years**:\n\n1. **Me now:** who you are, what you do, what you've achieved this year (*I've… I've just…*)\n2. **My journey:** a story from the past (*When I was… I decided to…*)\n3. **My plans:** *I'm going to… I'll probably… I might…*\n4. **Plan B:** *If…, I'll…*\n5. **A message to me in 5 years:** advice and promises (*You should… Don't forget… I promise I'll…*)\n\nUse grammar from the whole course! Start planning now — finish it at home. 🌟",
     ),
     text("Plan your project. Talk to your teacher.", "- Where will you be in 5 years — city, job, home? 🏡\n- What's the most important goal for you? Why? 🎯\n- What message will you send to yourself? 💌"),
+    suggested("**Sample answers:**\n- *In 5 years I'll live in Astana and work as a designer.* 🏡\n- *Speaking English fluently — it opens doors.* 🎯\n- *\"Don't give up — you're doing great!\"* 💌"),
     tip("Remind the student: the project is a time capsule. Save it — and watch it together in 5 years if you can! 😄 Congratulations on finishing A2! 🎓"),
   ]),
 
   section("Wrap-up: Congratulations!", [
     box("🎓 You've finished English A2!", "You can now:\n\n- tell stories about the past 📖\n- talk about plans, predictions and possibilities 🔮\n- compare things and describe people and places 🌍\n- talk about your experiences: *Have you ever…?* ✈️\n- give advice and talk about rules 💡\n- deal with real situations: hotels, shops, doctors, airports, job interviews 🛄\n\n**See you in B1!** 🚀"),
     text("Talk to your teacher. 🎉", "- Which topic from the course did you love most? Which one was just OK? 😄\n- What would you like to talk about in B1? 🚀\n- Give your teacher one piece of advice for the next students! 💡"),
+    suggested("**Sample answers:**\n- *I loved the lesson about travel. Rules were just OK.* 😄\n- *Movies, technology and work.* 🚀\n- *Speak every day — even to yourself!* 💡"),
   ]),
 
   homework(
@@ -186,7 +193,7 @@ export default lesson("a2-12.4", "Final revision", () => [
     [
       choose(
         "Final grammar check. Choose.",
-        "1. I [*'ve already done/already did] my homework today.\n2. If you [*come/will come], I'll be happy.\n3. She's [*taller/more tall] than her brother.\n4. I [*was reading/read] when you called.\n5. You [*mustn't/don't must] be late.\n6. This is the café [*where/which] we met.",
+        "1. I [*'ve already done/already did/'ve already did] my homework today.\n2. If you [*come/will come/came], I'll be happy.\n3. She's [*taller/more tall/tallest] than her brother.\n4. I [*was reading/read/reads] when you called.\n5. You [*mustn't/don't must/not must] be late.\n6. This is the café [*where/which/who] we met.",
       ),
       gaps(
         "Final review. Complete.",

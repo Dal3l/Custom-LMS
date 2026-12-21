@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -45,6 +46,7 @@ export default lesson("c1-6.2", "Not only… but…", () => [
       "Talk to your teacher.",
       "- Which words helped you find the right order?\n- Would you like a car-free center in your city? What would you gain — and lose?\n- How do you usually get around your city? Why?",
     ),
+    suggested("**Sample answers:**\n- *\"The former\", \"hence\", \"as such\" — they connect to the sentence before.*\n- *Yes — cleaner air and safer streets; but deliveries would be harder.*\n- *By bus — it's cheap, though slow.*"),
     tip("The order is fixed by cohesion: *This road* needs a road before it, *The decision* needs a decision, *These fears* need fears. That's the topic of today's grammar. Ji-woo and Daniyar from our course live in Seoul — the stream is a real place you can find on a map."),
   ]),
 
@@ -93,7 +95,7 @@ export default lesson("c1-6.2", "Not only… but…", () => [
     table("cohesion"),
     choose(
       "Choose the correct option.",
-      "1. The city offered free bikes and cheaper buses. [*The former/The latter] was more popular with students — they love cycling.\n2. [*Owing to/Owing that] the strike, the metro was closed.\n3. Prices rose sharply; [*hence/thereby] the protests.\n4. The new lane cut traffic, [*thereby reducing/thereby reduced] pollution.\n5. Trees cool the streets, which [*in turn/on turn] reduces the need for air conditioning.\n6. It is only a pilot project and, as [*such/so], it may change.\n7. Not only [*did the air improve/the air improved], but shops also gained customers.\n8. Many people opposed the plan. [*Such/So] opposition is common at first.",
+      "1. The city offered free bikes and cheaper buses. [*The former/The latter/The formerly] was more popular with students — they love cycling.\n2. [*Owing to/Owing that/Owing] the strike, the metro was closed.\n3. Prices rose sharply; [*hence/thereby/thereof] the protests.\n4. The new lane cut traffic, [*thereby reducing/thereby reduced/thereby reduce] pollution.\n5. Trees cool the streets, which [*in turn/on turn/at turn] reduces the need for air conditioning.\n6. It is only a pilot project and, as [*such/so/so much], it may change.\n7. Not only [*did the air improve/the air improved/the air did improve], but shops also gained customers.\n8. Many people opposed the plan. [*Such/So/Such a] opposition is common at first.",
     ),
     gaps(
       "Rewrite the sentences. Use the word in brackets.",
@@ -171,6 +173,8 @@ export default lesson("c1-6.2", "Not only… but…", () => [
       "Complete the sentences from the discussion.",
       "1. [Hence] the traffic jams every morning on the roads into the center.\n2. [Not] only do I live close to everything, but I also don't have to take children to school.\n3. The [former] is popular; the latter, as you can imagine, is not.\n4. The predicted chaos often didn't happen, [owing] to an effect we call traffic evaporation.\n5. That, in [turn], would make walking and cycling far more attractive.\n6. They make the streets cooler in summer, [thereby] making walking more pleasant.",
     ),
+    text("Talk about the listening.", "- Why is traffic in Almaty so bad, according to Timur?\n- Why doesn't Dana drive? Why does she call it a privilege?\n- Which approach would work better in your city?"),
+    suggested("**Answers:** *The city has spread outwards; new neighborhoods were built far from jobs and around the car. She lives near the center and works from home — not everyone can, especially parents driving kids across the city. Improve public transport (popular) or make driving less convenient (unpopular).*\n\n**Sample opinion:** *Better public transport first — then limits on cars.*"),
   ]),
 
   section("Let's talk: Make your case", [
@@ -178,6 +182,7 @@ export default lesson("c1-6.2", "Not only… but…", () => [
       "Argue for one change in your city 🏙️",
       "Choose **one** change for your city or town: a car-free street, more buses, protected cycle lanes, more trees and parks, a congestion charge, cleaner heating, more homes near the metro…\n\nPresent it in **2 minutes** to the “city council” (your teacher):\n\n1. The problem — with a figure or an example (*Owing to…, hence…*)\n2. Your proposal — and a city that has tried something similar\n3. The benefits — a chain of results (*which in turn…, thereby…*)\n4. One possible objection — and your answer (*Admittedly… Such concerns…*)\n\nThe council asks two tough questions. Answer them!",
     ),
+    suggested("**Sample case (protected cycle lanes):** *The problem: only 2% of trips in our city are by bike, largely owing to unsafe roads. The proposal: 50 km of protected lanes, thereby making cycling safer. The evidence: in Paris, cycling doubled after similar lanes were built. Admittedly, it will reduce space for cars; however, fewer cars will in turn reduce pollution.*\n\n**Your questions (the council):** *How much will it cost? What about winter?*"),
     tip("Play a skeptical council member: *Who will pay? What about people with children? What happened in that city in winter?* Note cohesion devices and accurate figures; correct *owing to the traffic was* → *owing to the traffic / because the traffic was*. In a group: several proposals, then a vote."),
   ]),
 
@@ -199,7 +204,7 @@ export default lesson("c1-6.2", "Not only… but…", () => [
       video("Watch: BBC Learning English — In a warming world, is air conditioning all positive? (6 Minute English).", "npka43vhwNo"),
       choose(
         "Choose.",
-        "1. Tea and coffee are both popular; [*the latter/the later] contains more caffeine.\n2. [*Owing to/Owing] a technical problem, the train stopped.\n3. Fuel became expensive; [*hence/thereby] the rise in bus fares.\n4. The city banned old cars, [*thereby improving/thereby improved] air quality.\n5. Better buses attract more passengers, which [*in turn/as such] reduces traffic.\n6. [*Such/So] changes take time.\n7. Not only [*did they build/they built] a metro, but they also added bus lanes.\n8. It's an experiment and, [*as such/such as], it may fail.",
+        "1. Tea and coffee are both popular; [*the latter/the later/the lately] contains more caffeine.\n2. [*Owing to/Owing/Owing that] a technical problem, the train stopped.\n3. Fuel became expensive; [*hence/thereby/thereof] the rise in bus fares.\n4. The city banned old cars, [*thereby improving/thereby improved/thereby improve] air quality.\n5. Better buses attract more passengers, which [*in turn/as such/on turn] reduces traffic.\n6. [*Such/So/Such a] changes take time.\n7. Not only [*did they build/they built/they did build] a metro, but they also added bus lanes.\n8. It's an experiment and, [*as such/such as/so such], it may fail.",
       ),
       gaps(
         "Complete with one word.",

@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -37,6 +38,7 @@ export default lesson("b2-12.3", "B2 First practice", () => [
       "Talk to your teacher.",
       "- Which paper do you think will be easiest for you? Which hardest? Why?\n- What do you do when you feel nervous before a test? 😬\n- Which exam tip from this course has helped you most?",
     ),
+    suggested("**Sample answers:**\n- *Reading — I read a lot. Listening — hardest, people speak fast.*\n- *I breathe slowly and remind myself I've prepared.* 😬\n- *\"Read the questions before you listen.\"*"),
     tip("Today's tasks are short versions of each paper — about 60% of a real exam's difficulty in 60 minutes. Time each part. Don't explain answers during the tasks; go through them at the end. The writing tasks are for homework."),
   ]),
 
@@ -120,6 +122,8 @@ export default lesson("b2-12.3", "B2 First practice", () => [
       ["The band is worried about how many copies the new album will sell.", false],
       ["Leo lost his voice three days before the festival.", true],
     ]),
+    text("Talk about the listening.", "- Which extract was the most difficult? Why?\n- What are the answers?"),
+    suggested("**Answers:** *1 — they liked that she stayed calm and laughed. 2 — cycling takes 25 minutes, and he's fitter and happier. 3 — she wishes she'd started revising earlier. 4 — no photos in the special exhibition; 10% off in the café.*"),
   ]),
 
   section("Speaking: Watch and practice", [
@@ -142,6 +146,7 @@ export default lesson("b2-12.3", "B2 First practice", () => [
       "🗣️ Speaking practice (about 12 minutes)",
       "**Part 1 (2 min):** *Where are you from? What do you enjoy about learning English? What are your plans for next year?*\n\n**Part 2 (1 min + 30 sec):** Imagine two photos: **A** — a student studying alone late at night; **B** — a group of friends studying together in a café. *Compare them and say which way of studying is more effective, and why.*\n\n**Part 3 (2 min + 1 min):** *How important are these things for success in an exam?* — 📅 a study plan · 😴 enough sleep · 👥 studying with others · 🧠 past papers · 🎧 listening to English every day. Then decide: *Which TWO are the most important?*\n\n**Part 4 (4 min):** *Is it better to take exams or to be assessed on coursework? Should schools teach students how to deal with stress? Will exams exist in 50 years?*",
     ),
+    suggested("**Sample answers:**\n- *Part 1: I'm from Almaty. What I enjoy most about English is watching films without subtitles. Next year I'm planning to apply to a university abroad.*\n- *Part 2: Both photos show students preparing for exams, but in very different ways. The student in the first photo seems tired, whereas the friends in the café look relaxed. I'd say studying together is more effective for speaking, but you need quiet to memorize.*\n- *Part 3: I think a study plan and past papers are the most important.*\n- *Part 4: Yes, schools should teach students to deal with stress. Exams will probably exist, but they might be online.*"),
     tip("Time each part exactly. In Part 3 the teacher plays the partner — interrupt the student once politely to check they can handle it (*Sorry, can I just add…?*). Give feedback with the four Speaking criteria: grammar and vocabulary, discourse management, pronunciation, interactive communication."),
   ]),
 
@@ -174,7 +179,7 @@ export default lesson("b2-12.3", "B2 First practice", () => [
     ]),
     choose(
       "Grammar of the whole course. Choose.",
-      "1. Who [*told/did tell] you about the exam?\n2. By June, I [*will have finished/will finish] the course.\n3. I [*needn't have worried/didn't need worry] — it was easy!\n4. The bridge [*is being built/is building] right now.\n5. She accused me [*of copying/to copy] her answers.\n6. If I had slept more, I [*would feel/would have felt] better now.\n7. He [*must have left/must leave] early — his coat isn't here.\n8. [*Having finished/Finished] the exam, she went home.",
+      "1. Who [*told/did tell/did told] you about the exam?\n2. By June, I [*will have finished/will finish/will finished] the course.\n3. I [*needn't have worried/didn't need worry/needn't worried] — it was easy!\n4. The bridge [*is being built/is building/is been built] right now.\n5. She accused me [*of copying/to copy/for copying] her answers.\n6. If I had slept more, I [*would feel/would have felt/will feel] better now.\n7. He [*must have left/must leave/must left] early — his coat isn't here.\n8. [*Having finished/Finished/Have finished] the exam, she went home.",
     ),
     trueFalse("Check yourself. Can you do it? True or false? ✅", [
       ["I know what happens in each of the four papers.", true],
@@ -198,7 +203,7 @@ export default lesson("b2-12.3", "B2 First practice", () => [
     [
       choose(
         "Use of English Part 1 practice. Choose.",
-        "1. Can you [*take/make] care of my cat while I'm away?\n2. I [*made/did] a mistake in the last question.\n3. She [*paid/gave] no attention to the warning.\n4. They [*reached/arrived] an agreement after hours of talks.\n5. We need to [*come/get] up with a better plan.\n6. He [*kept/held] his promise.",
+        "1. Can you [*take/make/do] care of my cat while I'm away?\n2. I [*made/did/took] a mistake in the last question.\n3. She [*paid/gave/made] no attention to the warning.\n4. They [*reached/arrived/did] an agreement after hours of talks.\n5. We need to [*come/get/go] up with a better plan.\n6. He [*kept/held/did] his promise.",
       ),
       gaps(
         "Use of English Part 4 practice.",

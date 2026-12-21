@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b1-11.2", "Both, either, neither", () => [
       "Talk to your teacher.",
       "- Which answer surprised you most? Why?\n- What's one thing you already do for the environment? And one thing you'd find hard to change? 🌍\n- Who's “greener” in your family — the young people or the older people?",
     ),
+    suggested("**Sample answers:**\n- *That a cotton bag must be used many times to be better than plastic!*\n- *I sort my rubbish. Giving up my car would be hard.* 🌍\n- *The older people — they never waste food.*"),
     tip("Give the answers briefly after the quiz — especially the surprising one about paper bags: they need a lot of energy and water to make, so they must be reused several times. The video explains it."),
   ]),
 
@@ -83,6 +85,7 @@ export default lesson("b1-11.2", "Both, either, neither", () => [
       "After the video: talk to your teacher.",
       "- Was your guess right? What surprised you?\n- What's the most important thing to do with ANY bag, according to the video?\n- Which bags do you use? Will you change anything? 🛍️",
     ),
+    suggested("**Help (answers depend on the video):**\n- *My guess was the paper bag — but it isn't always the best.*\n- *Use it again and again, as many times as possible.*\n- *I use plastic bags. I'll take a reusable one to the shop.* 🛍️"),
   ]),
 
   section("Reading: Which is greener?", [
@@ -125,7 +128,7 @@ export default lesson("b1-11.2", "Both, either, neither", () => [
     table("both-either-neither"),
     choose(
       "Choose the right word.",
-      "1. [*Both/Either] my parents recycle everything.\n2. You can pay [*either/both] by card or in cash.\n3. [*Neither/Both] of the bags is perfect.\n4. I like [*both/either] tea and coffee. ☕🍵\n5. We can go [*either/neither] today or tomorrow — you choose.\n6. [*Neither/Either] Leo nor Dana has a car.\n7. A: I don't eat meat. B: [*Neither do I./So do I.]\n8. A: I love hiking. B: [*So do I!/Neither do I!]",
+      "1. [*Both/Either/Neither] my parents recycle everything.\n2. You can pay [*either/both/neither] by card or in cash.\n3. [*Neither/Both/Nor] of the bags is perfect.\n4. I like [*both/either/neither] tea and coffee. ☕🍵\n5. We can go [*either/neither/both] today or tomorrow — you choose.\n6. [*Neither/Either/Both] Leo nor Dana has a car.\n7. A: I don't eat meat. B: [*Neither do I./So do I./So don't I.]\n8. A: I love hiking. B: [*So do I!/Neither do I!/Neither I do!]",
     ),
     gaps(
       "Complete with both, either, neither, and, or, nor, so.",
@@ -170,6 +173,8 @@ export default lesson("b1-11.2", "Both, either, neither", () => [
       "Complete what they said. Listen again if you need.",
       "1. Madina: What if you offered [both]?\n2. Asel: [Neither] the cups nor the lids can be recycled here.\n3. Madina: You could [either] sell reusable cups or give a discount.\n4. Madina: Some cafés do [both].\n5. Madina: There's a food bank [which] collects bread every evening.\n6. Asel: I could use either… or [both]!",
     ),
+    text("Talk about the listening.", "- What three problems does Asel have? What solutions do they find?\n- Why isn't paper always greener?\n- Which idea could work in shops or cafés in your town?"),
+    suggested("**Answers:** *Plastic bags — small paper bags plus reusable cotton bags (and a discount for your own bag). Cups — sell reusable cups and give a discount for your own. Leftover bread — half to a food bank, half on an app. (Also cardboard cake boxes.) Paper takes a lot of energy to make.*\n\n**Sample opinion:** *The discount for your own cup — it's easy.*"),
   ]),
 
   section("Let's talk: Tough choices", [
@@ -177,6 +182,7 @@ export default lesson("b1-11.2", "Both, either, neither", () => [
       "Discuss: Which would you choose? ⚖️",
       "For each pair, say what's good and bad about **both** options — then choose **either** one, or say **neither**!\n\n- 🚗 a car OR 🚲 a bike + public transport\n- 👕 cheap new clothes OR 👔 fewer, better second-hand clothes\n- 🏖️ one long holiday by plane OR ⛰️ several short trips by train\n- 📱 a new phone every two years OR 🔧 repairing your old one\n\n*Both… are… / Neither… is… / I'd choose either… or… / So do I! / Neither do I!*",
     ),
+    suggested("**Sample answers:**\n- *Both have pros: a car is comfortable, a bike is healthy and cheap. I'd choose a bike + public transport.*\n- *Neither cheap new clothes nor second-hand ones are perfect, but I'd choose fewer, better clothes.*\n- *Both are nice, but several short trips by train are better for the planet.*\n- *I'd repair my old phone — new ones are too expensive.*\n\n**Reactions:** *So do I! / Neither do I!*"),
     tip("Ask follow-up questions and agree / disagree with the student using *So do I / Neither do I / Really? I don't.* Push for reasons and compromises."),
   ]),
 
@@ -198,7 +204,7 @@ export default lesson("b1-11.2", "Both, either, neither", () => [
       video("Watch: how to use both, either and neither.", "E6sthu2Cgw8"),
       choose(
         "Choose.",
-        "1. [*Both/Either] of my friends are vegetarian.\n2. You can have [*either/both] cake or ice cream — not both!\n3. [*Neither/Both] of the films was good. 😴\n4. She can speak [*both/either] French and Spanish.\n5. A: I don't like spiders. B: [*Neither do I./So do I.]\n6. A: I love summer. B: [*So do I./Neither do I.]\n7. [*Neither/Either] Asel nor Madina wanted plastic bags.\n8. We can go [*either/neither] by train or by bus.",
+        "1. [*Both/Either/Neither] of my friends are vegetarian.\n2. You can have [*either/both/neither] cake or ice cream — not both!\n3. [*Neither/Both/Nor] of the films was good. 😴\n4. She can speak [*both/either/neither] French and Spanish.\n5. A: I don't like spiders. B: [*Neither do I./So do I./So don't I.]\n6. A: I love summer. B: [*So do I./Neither do I./Neither I do.]\n7. [*Neither/Either/Both] Asel nor Madina wanted plastic bags.\n8. We can go [*either/neither/both] by train or by bus.",
       ),
     ],
     "Homework: Grammar",

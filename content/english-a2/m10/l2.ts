@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -31,6 +32,7 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
       "Talk to your teacher.",
       "- Who are they, do you think? Why are so many people at the airport? 🤔\n- What music did your parents or grandparents love when they were young? Do you like it? 🎶\n- Have you ever been to a big concert? How did you feel — excited, tired, deaf? 😄\n- Is there a band or singer you'd scream for? 😱",
     ),
+    suggested("**Sample answers:**\n- *They're a famous band. People are waiting for them.* 🤔\n- *My mom loved Russian pop. I like some songs.* 🎶\n- *Yes — I felt excited, but my ears hurt!* 😄\n- *Yes — for Imagine Dragons!* 😱"),
     tip("If the student doesn't know — it's the Beatles! Let them guess first. If they know a Beatles song, ask them to hum it. 🎵 A little secret: this lesson is the course author's small tribute to a favorite band. 🎸"),
   ]),
 
@@ -80,7 +82,7 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
     table("ed-ing"),
     choose(
       "Choose.",
-      "1. The fans were very [*excited/exciting]. 🤩\n2. The concert was really [*exciting/excited].\n3. I'm [*bored/boring]. Let's do something!\n4. This film is so [*boring/bored]. 😴\n5. I'm [*interested/interesting] in old rock music.\n6. The news was very [*surprising/surprised]. 😲\n7. After the tour, the band was [*tired/tiring].\n8. Was the book [*interesting/interested]?",
+      "1. The fans were very [*excited/exciting/excite]. 🤩\n2. The concert was really [*exciting/excited/excite].\n3. I'm [*bored/boring/bore]. Let's do something!\n4. This film is so [*boring/bored/bore]. 😴\n5. I'm [*interested/interesting/interest] in old rock music.\n6. The news was very [*surprising/surprised/surprise]. 😲\n7. After the tour, the band was [*tired/tiring/tire].\n8. Was the book [*interesting/interested/interest]?",
     ),
     gaps(
       "Complete with -ed or -ing.",
@@ -95,6 +97,7 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
       "Talk to your teacher.",
       "- How do the fans feel? How do you know? 😱🤩\n- Do you like the song? Is it catchy? 🎵\n- Is there a band or singer today with fans like this? Who?\n- Why do you think fans scream at concerts? 🤔",
     ),
+    suggested("**Sample answers:**\n- *They're excited — they're screaming and crying.* 😱🤩\n- *Yes, it's very catchy!* 🎵\n- *Yes — BTS or Taylor Swift.*\n- *Because they're happy and excited.* 🤔"),
   ]),
 
   section("Grammar: want to, enjoy -ing", [
@@ -105,7 +108,7 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
     }),
     choose(
       "Choose.",
-      "1. The Beatles decided [*to stop/stopping] touring.\n2. They enjoyed [*recording/to record] in the studio.\n3. I want [*to learn/learning] the guitar. 🎸\n4. Do you enjoy [*listening/to listen] to old music?\n5. We hope [*to see/seeing] them live one day.\n6. He finished [*writing/to write] the song at 3 a.m.\n7. I don't mind [*waiting/to wait] in the queue.\n8. She'd like [*to go/going] to Liverpool.",
+      "1. The Beatles decided [*to stop/stopping/stop] touring.\n2. They enjoyed [*recording/to record/record] in the studio.\n3. I want [*to learn/learning/learn] the guitar. 🎸\n4. Do you enjoy [*listening/to listen/listen] to old music?\n5. We hope [*to see/seeing/see] them live one day.\n6. He finished [*writing/to write/write] the song at 3 a.m.\n7. I don't mind [*waiting/to wait/wait] in the queue.\n8. She'd like [*to go/going/go] to Liverpool.",
     ),
     drag(
       "Complete the message.",
@@ -139,10 +142,12 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
       "Tell your teacher about a film, a series or a concert 🎬🎤",
       "Choose one — the best or the worst!\n\n- What was it? When did you watch / go?\n- Was it exciting, boring, frightening, surprising…? Why?\n- How did you feel at the end — amazed, disappointed, confused? 🤔\n- Would you recommend it? *I enjoyed… I didn't enjoy…*\n\nYour teacher asks questions and then tells you about theirs!",
     ),
+    suggested("**Sample answer:** *I watched the film Inception last month. It was exciting and surprising. At the end I felt confused but amazed! I'd recommend it — I enjoyed the story, but I didn't enjoy the long fights.* 🎬\n\n**Your questions:** *Who was in it? What was the best moment? Was it frightening?*\n\n**Check:** *-ed* (feelings) vs *-ing* (the thing): *bored / boring*."),
     text(
       "Talk to your teacher.",
       "- What do you enjoy doing at the weekend? What do you hate doing? 😄\n- What's something you want to learn this year? Something you hope to do one day? 🎯\n- What's the most boring thing you have to do every week? 😴\n- What music makes you feel excited? Relaxed? Sad? 🎶",
     ),
+    suggested("**Sample answers:**\n- *I enjoy meeting friends. I hate cleaning!* 😄\n- *I want to learn to swim. I hope to visit Japan one day.* 🎯\n- *Doing the shopping.* 😴\n- *Rock makes me excited. Jazz is relaxing.* 🎶\n\n**Check:** *enjoy / hate + -ing*, *want / hope + to*."),
     tip("*If you have time:* “Song quiz” 🎵 — play 10 seconds of 3 famous songs from different decades (any style). The student guesses the decade and says how the song makes them feel: *This song is relaxing. I'm bored by this one!*"),
   ]),
 
@@ -164,7 +169,7 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
       ),
       choose(
         "Choose.",
-        "1. I'd like [*to visit/visiting] London.\n2. She keeps [*calling/to call] me at night! 📞\n3. They want [*to buy/buying] tickets.\n4. Have you finished [*reading/to read] the book?\n5. I need [*to practice/practicing] more.\n6. We enjoyed [*meeting/to meet] your friends.",
+        "1. I'd like [*to visit/visiting/visit] London.\n2. She keeps [*calling/to call/call] me at night! 📞\n3. They want [*to buy/buying/buy] tickets.\n4. Have you finished [*reading/to read/read] the book?\n5. I need [*to practice/practicing/practiced] more.\n6. We enjoyed [*meeting/to meet/meet] your friends.",
       ),
     ],
     "Homework: Grammar",

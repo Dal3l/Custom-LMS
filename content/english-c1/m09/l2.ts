@@ -10,6 +10,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("c1-9.2", "As it were…", () => [
       "Talk to your teacher.",
       "- Which messages sound the most formal? Which words make them formal?\n- Have you ever sent a message in the wrong tone — too formal, too casual, too short?\n- In your language, how do you show respect in writing? Is it different in English?",
     ),
+    suggested("**Sample answers:**\n- *\"We regret to inform you…\" — very formal: \"regret\", \"inform\", passives.*\n- *Yes — I wrote \"Hey!\" to my boss's boss. Embarrassing.*\n- *In Russian we use \"Вы\" and full names; English uses \"Dear…\" and more indirect phrases.*"),
     tip("Point out formal markers: *regret to inform, I would be grateful, at your earliest convenience, whether you might be willing*; and informal ones: *any chance, grab, came up, Miss you!* The table in the grammar section organizes them."),
   ]),
 
@@ -122,6 +124,7 @@ export default lesson("c1-9.2", "As it were…", () => [
       "After the video: talk about it.",
       "- What features of formal and informal English does the video mention?\n- Which examples were new to you?\n- Rewrite one of Kenji's quoted emails in two different registers.",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Formal: longer words of Latin origin, passives, no contractions. Informal: phrasal verbs, contractions, short sentences.*\n- *\"Kindly\", \"furthermore\" — new for me.*\n- *Formal: \"I would be grateful if you could send the contract.\" Informal: \"Any chance you could send the contract?\"*"),
     tip("Ask the student to explain the difference using today's markers: *Formal English tends to… whereas informal English, mind you, …*"),
   ]),
 
@@ -138,7 +141,7 @@ export default lesson("c1-9.2", "As it were…", () => [
     }),
     choose(
       "Choose the best option for the situation.",
-      "1. To a new client: [*I would be grateful if you could send the contract./Send me the contract, yeah?]\n2. To a close friend: [*Any chance you could pick me up?/I would be grateful if you could collect me.]\n3. Softening: He's a genius, [*so to speak/as a speak] — at least in his own opinion.\n4. Contrast: The hotel was expensive. [*Mind you/Mind it], the breakfast was amazing.\n5. Other side: I'd love to live in London. [*Then again/Again then], the rent is crazy.\n6. Formal letter ending: [*I look forward to hearing from you./Talk soon!]",
+      "1. To a new client: [*I would be grateful if you could send the contract./Send me the contract, yeah?/Oi, contract. Now.]\n2. To a close friend: [*Any chance you could pick me up?/I would be grateful if you could collect me./Dear Sir or Madam, kindly collect me.]\n3. Softening: He's a genius, [*so to speak/as a speak/so speaking] — at least in his own opinion.\n4. Contrast: The hotel was expensive. [*Mind you/Mind it/Minding you], the breakfast was amazing.\n5. Other side: I'd love to live in London. [*Then again/Again then/Then again of], the rent is crazy.\n6. Formal letter ending: [*I look forward to hearing from you./Talk soon!/Bye bye, kisses!]",
     ),
     gaps(
       "Rewrite in the register given. Complete.",
@@ -172,6 +175,8 @@ export default lesson("c1-9.2", "As it were…", () => [
       "Complete the phrases. Then say who Aliya was talking to.",
       "1. I'm afraid I have some news that I wanted to share with you [personally]. (the client)\n2. I apologize for the [inconvenience]. (the client)\n3. Should you have any questions, please don't [hesitate] to call me. (the client)\n4. [Mind] you, if anything else comes up, it'll be tight. (Kenji)\n5. We've pushed it [back] two weeks. (Dana)\n6. Kind of grumpy at first, but fine in the end. Then [again], I did grovel a bit. (Dana)",
     ),
+    text("Talk about the listening.", "- What's the news? How does Aliya explain the decision to the client?\n- How does her language change for the other two people?\n- Which register is hardest for you? Why?"),
+    suggested("**Answers:** *A payment problem on older phones means postponing the launch by two weeks, to the 20th. To Mrs. Omarova: formal, apologetic, with reasons (\"We'd rather lose two weeks than your customers' trust\") and a written summary. With colleagues and friends she becomes more direct and informal.*\n\n**Sample opinion:** *Formal phone calls — I'm afraid of sounding rude.*"),
   ]),
 
   section("Let's talk: Same news, three people", [
@@ -179,6 +184,7 @@ export default lesson("c1-9.2", "As it were…", () => [
       "Tell it three ways 🗣️",
       "Choose a piece of news (or use your own):\n\n- You can't finish an important project on time.\n- You're leaving your job / school / course.\n- An event you organized has to be canceled.\n- You've broken something you borrowed.\n\nTell it to **three people**, one after another (your teacher plays each):\n\n1. 🎩 someone senior you don't know well (formal)\n2. 👔 a colleague or classmate (neutral)\n3. 👕 a close friend (informal)\n\nUse: *I'm afraid… / I regret… / as it were / mind you / then again / any chance… / give me a shout*\n\nThen discuss: **Which version was hardest for you? Why?**",
     ),
+    suggested("**Sample (can't finish the project):**\n- *To the boss: \"I'm afraid the project won't be completed by Friday. I would be grateful if we could discuss a new deadline.\"*\n- *To a colleague: \"Bad news — we're not going to make Friday. Could you help me with the data?\"*\n- *To a friend: \"Ugh, the project's a mess — no way I'm finishing by Friday!\"*\n\n**Your roles:** react in each register."),
     tip("Listen for consistent register within each version — mixing *I regret to inform you* with *gonna* is a typical C1 problem. Give feedback on one strong phrase and one phrase that was in the wrong register. In a group: each student takes one register; the class guesses who the listener was."),
   ]),
 
@@ -199,7 +205,7 @@ export default lesson("c1-9.2", "As it were…", () => [
     [
       choose(
         "Choose the best option.",
-        "1. Formal: [*We regret to inform you/Sorry to say] that the course is full.\n2. Informal: [*Give me a shout/Please contact me] if you need anything.\n3. The film was long. [*Mind you/Mind it], the ending was brilliant.\n4. I'd love a bigger flat. [*Then again/Again then], I'd have to clean it.\n5. He's the king of the office, [*so to speak/so speaking].\n6. Formal: I look forward to [*hearing/hear] from you.\n7. Neutral: [*Could you send it, please?/I would be most grateful should you send it.]\n8. Informal: [*Any chance you could/Would it be possible for you to] lend me your charger?",
+        "1. Formal: [*We regret to inform you/Sorry to say/Ha, bad luck,] that the course is full.\n2. Informal: [*Give me a shout/Please contact me/Kindly contact the undersigned] if you need anything.\n3. The film was long. [*Mind you/Mind it/Minding you], the ending was brilliant.\n4. I'd love a bigger flat. [*Then again/Again then/Then again of], I'd have to clean it.\n5. He's the king of the office, [*so to speak/so speaking/so to speaking].\n6. Formal: I look forward to [*hearing/hear/heard] from you.\n7. Neutral: [*Could you send it, please?/I would be most grateful should you send it./Send it now!]\n8. Informal: [*Any chance you could/Would it be possible for you to/I hereby request that you] lend me your charger?",
       ),
       gaps(
         "Rewrite in a formal register. Complete with one word.",

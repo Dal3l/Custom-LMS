@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -30,10 +31,12 @@ export default lesson("a2-10.4", "Revision 9–10", () => [
       "Game: How do you…? ⚡",
       "Answer fast with an adverb — then ask your teacher!\n\n- How do you drive / ride a bike? 🚗\n- How do you sing in the shower? 🚿🎤\n- How do you eat when you're very hungry? 🍔\n- How do you answer the phone when you're tired? 📞\n- How do you get up on Monday mornings? 😴\n- How do you dance at weddings? 💃",
     ),
+    suggested("**Sample answers:** *I drive carefully. 🚗 I sing loudly in the shower! 🚿 I eat fast when I'm hungry. 🍔 I answer the phone quietly. 📞 I get up slowly on Mondays. 😴 I dance badly — but happily!*\n\n**Your turn:** answer the same questions when the student asks."),
     text(
       "Talk to your teacher.",
       "- What have you enjoyed most in our last 8 lessons? What was boring? 😄\n- What do you want to learn next in English?",
     ),
+    suggested("**Sample answers:**\n- *I enjoyed the lesson about blue zones. Adverbs were a bit boring.* 😄\n- *I want to speak more fluently and learn phrasal verbs.*"),
   ]),
 
   section("Vocabulary", [
@@ -68,11 +71,11 @@ export default lesson("a2-10.4", "Revision 9–10", () => [
   section("Grammar", [
     choose(
       "Quantifiers, too and enough: choose.",
-      "1. I ate [*a few/a little] cookies.\n2. There's [*a little/a few] milk left.\n3. I don't drink [*much/many] coffee.\n4. I drink [*too much/too many] coffee! ☕\n5. I don't get [*enough sleep/sleep enough].\n6. She's not old [*enough/too] to drive.\n7. There are [*too many/too much] cars in the city.\n8. It's [*too/enough] cold to swim.",
+      "1. I ate [*a few/a little/much] cookies.\n2. There's [*a little/a few/many] milk left.\n3. I don't drink [*much/many/a few] coffee.\n4. I drink [*too much/too many/too few] coffee! ☕\n5. I don't get [*enough sleep/sleep enough/enough of sleep].\n6. She's not old [*enough/too/very] to drive.\n7. There are [*too many/too much/too little] cars in the city.\n8. It's [*too/enough/so much] cold to swim.",
     ),
     choose(
       "Adverbs, -ed / -ing, verb patterns: choose.",
-      "1. She speaks English very [*well/good].\n2. He drives [*carefully/careful].\n3. The film was [*boring/bored].\n4. I was [*surprised/surprising] by the ending.\n5. They decided [*to stop/stopping].\n6. I enjoy [*cooking/to cook].\n7. We worked very [*hard/hardly].\n8. I want [*to learn/learning] to play the drums. 🥁",
+      "1. She speaks English very [*well/good/goodly].\n2. He drives [*carefully/careful/care].\n3. The film was [*boring/bored/bore].\n4. I was [*surprised/surprising/surprise] by the ending.\n5. They decided [*to stop/stopping/stop].\n6. I enjoy [*cooking/to cook/cook].\n7. We worked very [*hard/hardly/hardness].\n8. I want [*to learn/learning/learn] to play the drums. 🥁",
     ),
     drag(
       "Complete the message.",
@@ -141,6 +144,8 @@ export default lesson("a2-10.4", "Revision 9–10", () => [
       ["Phones aren't allowed at all.", false],
       ["The first meeting this month is on 5 March.", true],
     ]),
+    text("Talk about the listening.", "- When and where does the club meet? How much is it?\n- What do they do at the meetings?\n- Would you go to a club like this? Why / why not?"),
+    suggested("**Answers:** *Every Thursday at seven, room 12, second floor of the city library. It's free (register on the website). They play games, watch videos and talk.*\n\n**Sample opinion:** *Yes — it's free and there are cookies!* 😄"),
   ]),
 
   section("Writing", [
@@ -160,6 +165,7 @@ export default lesson("a2-10.4", "Revision 9–10", () => [
       "Speaking: talk for 1 minute about each topic 🗣️",
       "1. Your healthy (and unhealthy!) habits: *I eat a lot of… I don't get enough… I drink too much…*\n2. Something you do well and something you do badly — and how you learned it\n3. A film, book or concert that was exciting — or boring. How did you feel?",
     ),
+    suggested("**Sample answers:**\n1. *I eat a lot of fruit, but I don't get enough sleep. I drink too much coffee.*\n2. *I cook well — my grandma taught me. I sing badly!*\n3. *I went to a concert last summer. It was exciting — I felt amazed.*\n\n**Check:** *too much / enough*, adverbs, *-ed / -ing* adjectives."),
     order("Make questions.", [
       "How much water do you drink?",
       "Do you get enough sleep?",
@@ -176,6 +182,7 @@ export default lesson("a2-10.4", "Revision 9–10", () => [
       "Make a short video (1–2 minutes) — or a step-by-step poster — with your best lifehack: for learning, cooking, sleeping, saving money, cleaning, using your phone…\n\n1. **The problem:** *Do you spend too much time…? Don't you have enough…?*\n2. **The hack, step by step:** *First… Then… Do it carefully / slowly…*\n3. **Why it works** and how you feel: *It's amazing! I'm never bored / tired now…*\n\nStart planning now with your teacher — film or draw it at home!",
     ),
     text("Plan your project. Talk to your teacher.", "- What's your hack? Show it in 30 seconds now! ⏱️\n- What will you need for the video? 🎬\n- How will you start — with a question? A joke? 😄"),
+    suggested("**Sample answers:**\n- *How to fold a T-shirt in 2 seconds!* ⏱️\n- *My phone and a T-shirt.* 🎬\n- *With a question: \"Do you hate folding clothes?\"* 😄"),
   ]),
 
   homework(
@@ -211,7 +218,7 @@ export default lesson("a2-10.4", "Revision 9–10", () => [
       ),
       choose(
         "Choose.",
-        "1. I hope [*to see/seeing] you soon.\n2. He was [*bored/boring] at the party.\n3. Do you have [*enough money/money enough]?\n4. She runs very [*fast/fastly].\n5. There isn't [*much/many] time.\n6. I finished [*writing/to write] my essay.",
+        "1. I hope [*to see/seeing/see] you soon.\n2. He was [*bored/boring/bore] at the party.\n3. Do you have [*enough money/money enough/enough of money]?\n4. She runs very [*fast/fastly/speed].\n5. There isn't [*much/many/a few] time.\n6. I finished [*writing/to write/write] my essay.",
       ),
     ],
     "Homework: Review",

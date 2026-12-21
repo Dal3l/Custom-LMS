@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -38,6 +39,7 @@ export default lesson("b1-11.3", "Young changemakers", () => [
       "Talk to your teacher.",
       "- Do you think young people can really change the world? Or do they need adults to help? 🤔\n- What did you want to change in the world when you were 14?\n- Who is a young person you admire — famous or not? What did they do?",
     ),
+    suggested("**Sample answers:**\n- *Yes, they can — Greta Thunberg started alone at 15. But adults help.* 🤔\n- *I wanted to stop people throwing rubbish in the streets.*\n- *My cousin — she organized a charity concert at her school.*"),
     tip("Most students guess much older ages — that surprise is the point of the lesson. Ask: *Why do you think they could do it so young?*"),
   ]),
 
@@ -119,6 +121,7 @@ export default lesson("b1-11.3", "Young changemakers", () => [
       "After the video: talk to your teacher.",
       "- What did the sisters do to get attention? Which idea was the most creative?\n- Why do you think adults listened to them?\n- Could a campaign like this work in your town? What would you ban? 🚫",
     ),
+    suggested("**Help (answers depend on the video):**\n- *They started a petition, gave talks and even went on a hunger strike. The most creative idea was…*\n- *Because they were so determined — and they had clear facts.*\n- *Yes — I'd ban plastic straws and bags in our town.* 🚫"),
   ]),
 
   section("Listening: Clean mountains", [
@@ -147,12 +150,14 @@ export default lesson("b1-11.3", "Young changemakers", () => [
       "Complete what they said. Listen again if you need.",
       "1. Ruslan: We save people in the mountains, but who saves the [mountains]?\n2. Ruslan: Everyone gets gloves and a big [bag].\n3. Daniyar: My dad wouldn't [let] me go hiking without adults.\n4. Ruslan: We've started a [petition] to put more bins and signs.\n5. Daniyar: Start [small].\n6. Ruslan: Alone, it's hard. Together, it's [fun].",
     ),
+    text("Talk about the listening.", "- Why did Ruslan start \"Clean Mountains\"? How does it work?\n- What surprised Daniyar most?\n- Would you join a project like this? What would you clean up in your town?"),
+    suggested("**Answers:** *He saw so much rubbish on the paths during rescues — \"who saves the mountains?\" Once a month about twenty teenagers clean a path and learn mountain safety. They collected 40 kilos on the first hike; most rubbish came from tourists who think one bottle doesn't matter.*\n\n**Sample opinion:** *Yes — the river bank near my house.*"),
   ]),
 
   section("Review: relative clauses", [
     choose(
       "Choose the right word.",
-      "1. Boyan Slat is a Dutch inventor [*who/which] wants to clean the oceans.\n2. Bali, [*where/which] the sisters live, banned plastic bags.\n3. Kelvin is a boy [*whose/who's] inventions were made from scrap.\n4. The windmill [*which/who] William built gave electricity to his home.\n5. Ruslan, [*who/that] is a mountain rescuer, started the project.\n6. 2013 was the year [*when/where] The Ocean Cleanup was founded.\n7. [*Both/Either] Ruslan and Daniyar spoke on the radio.\n8. [*Neither/Either] age nor money stopped them.",
+      "1. Boyan Slat is a Dutch inventor [*who/which/what] wants to clean the oceans.\n2. Bali, [*where/which/what] the sisters live, banned plastic bags.\n3. Kelvin is a boy [*whose/who's/whom] inventions were made from scrap.\n4. The windmill [*which/who/what] William built gave electricity to his home.\n5. Ruslan, [*who/that/what] is a mountain rescuer, started the project.\n6. 2013 was the year [*when/where/what] The Ocean Cleanup was founded.\n7. [*Both/Either/Neither] Ruslan and Daniyar spoke on the radio.\n8. [*Neither/Either/Both] age nor money stopped them.",
     ),
     drag(
       "Complete the summary.",
@@ -166,6 +171,7 @@ export default lesson("b1-11.3", "Young changemakers", () => [
       "Plan your own project 💡",
       "Think of a small problem in your street, school, town or online. Plan a project to help.\n\n- 🔍 **The problem:** What's wrong? Who does it affect?\n- 💡 **Your idea:** What will you do? (a clean-up, a campaign, a petition, a video, an app…)\n- 👥 **Your team:** Who can help you? Who would support it?\n- 📅 **First step:** What can you do next week?\n- ✨ **The difference:** How will things be better?\n\nPresent it to your teacher in 2 minutes — your teacher asks tough questions! 🤨",
     ),
+    suggested("**Sample plan:** *The problem: there's a lot of rubbish in the park near my house, and children play there. My idea: a monthly clean-up and a video for social media. My team: my neighbors and my school friends — the local café would support it. First step: I'll talk to the neighbors this weekend.* 💡\n\n**Your questions:** *How will you get people to come? What if nobody joins?*"),
     tip("Help the student keep the idea small and realistic — that's the lesson from all the stories. Ask: *Who exactly would help? What could go wrong? How will you know it worked?*"),
   ]),
 
@@ -205,7 +211,7 @@ export default lesson("b1-11.3", "Young changemakers", () => [
       ),
       choose(
         "Choose.",
-        "1. Malala is a young woman [*who/which] fights for education.\n2. This is the beach [*where/when] the clean-up took place.\n3. The boy [*whose/who] windmill gave light to his village became famous.\n4. The Ocean Cleanup, [*which/that] was founded in 2013, cleans the oceans.\n5. [*Both/Neither] the sisters were very young.\n6. You can help [*either/neither] by volunteering or by donating.",
+        "1. Malala is a young woman [*who/which/what] fights for education.\n2. This is the beach [*where/when/what] the clean-up took place.\n3. The boy [*whose/who/whom] windmill gave light to his village became famous.\n4. The Ocean Cleanup, [*which/that/what] was founded in 2013, cleans the oceans.\n5. [*Both/Neither/Either] the sisters were very young.\n6. You can help [*either/neither/both] by volunteering or by donating.",
       ),
       match("Match the people and what they did.", [
         ["Boyan Slat", "started an organization to clean the oceans"],

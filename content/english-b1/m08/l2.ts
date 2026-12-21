@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b1-8.2", "Real or imaginary?", () => [
       "Talk to your teacher.",
       "- Do people in your country believe any of these? What other superstitions do you know? 🧂\n- Are you superstitious at all? Do you have a lucky number, a lucky item or a ritual before an exam? 🍀\n- If you found a four-leaf clover, what would you wish for?",
     ),
+    suggested("**Sample answers:**\n- *Yes — don't whistle at home or you'll lose money. Don't sit at the corner of the table.* 🧂\n- *Not really, but I wear the same socks for exams!* 🍀\n- *I'd wish for good health for my family.*"),
     tip("Share a superstition from your culture. Notice that most superstitions use *If + present, will / present* — that's today's grammar. Don't explain yet."),
   ]),
 
@@ -101,6 +103,8 @@ export default lesson("b1-8.2", "Real or imaginary?", () => [
       ["Daniyar fixed the brakes last week.", true],
       ["Daniyar prefers card to cash.", false],
     ]),
+    text("Talk about the listening.", "- What price do they agree on? What's included?\n- Why does Laura want to try the bike first?\n- Are you good at haggling? Tell a story."),
+    suggested("**Answers:** *55,000 tenge, with the lock and the lights (not the helmet). In case there's a problem with the brakes — Daniyar fixed them last week.*\n\n**Sample opinion:** *Not really — I always pay the first price!*"),
   ]),
 
   section("Grammar: Real or imaginary?", [
@@ -111,8 +115,8 @@ export default lesson("b1-8.2", "Real or imaginary?", () => [
     ]),
     table("conditionals"),
     choose(
-      "Real (1st) or imaginary (2nd)? Choose.",
-      "1. If it [*rains/rained] tomorrow, we'll stay at home. (The forecast says it might.)\n2. If I [*had/have] wings, I'd fly to work. 🪽\n3. If you [*study/studied] hard, you'll pass the exam.\n4. If I [*were/am] the president, I'd make public transport free.\n5. If you heat water to 100°C, it [*boils/would boil].\n6. If we [*leave/left] now, we'll catch the bus.\n7. If I [*spoke/speak] Chinese, I'd work in Shanghai.\n8. If she [*calls/called] me tonight, I'll tell her the news.",
+      "Choose the right form.",
+      "1. If it [*rains/rained/will rain] tomorrow, we'll stay at home. (The forecast says it might.)\n2. If I [*had/have/will have] wings, I'd fly to work. 🪽\n3. If you [*study/studied/will study] hard, you'll pass the exam.\n4. If I [*were/am/will be] the president, I'd make public transport free.\n5. If you heat water to 100°C, it [*boils/would boil/boiled].\n6. If we [*leave/left/will leave] now, we'll catch the bus.\n7. If I [*spoke/speak/will speak] Chinese, I'd work in Shanghai.\n8. If she [*calls/called/will call] me tonight, I'll tell her the news.",
     ),
     gaps(
       "Complete with the right form: zero, first or second conditional.",
@@ -128,7 +132,7 @@ export default lesson("b1-8.2", "Real or imaginary?", () => [
     table("unless-in-case"),
     choose(
       "Choose the right word.",
-      "1. I won't go [*unless/in case] you come with me.\n2. Take a jacket [*in case/unless] it gets cold. 🧥\n3. You can borrow my laptop [*as long as/unless] you're careful with it.\n4. We'll miss the flight [*unless/as long as] we leave now.\n5. Write down my number [*in case/as long as] you get lost.\n6. I'll lend you the money [*as long as/in case] you pay me back next week.\n7. [*Unless/In case] you study, you won't pass.\n8. Bring some cash [*in case/unless] they don't take cards.",
+      "1. I won't go [*unless/in case/as long] you come with me.\n2. Take a jacket [*in case/unless/unless that] it gets cold. 🧥\n3. You can borrow my laptop [*as long as/unless/as long] you're careful with it.\n4. We'll miss the flight [*unless/as long as/as long] we leave now.\n5. Write down my number [*in case/as long as/unless if] you get lost.\n6. I'll lend you the money [*as long as/in case/in case of] you pay me back next week.\n7. [*Unless/In case/As long] you study, you won't pass.\n8. Bring some cash [*in case/unless/in case of] they don't take cards.",
     ),
     drag(
       "Complete the market conversation.",
@@ -149,10 +153,12 @@ export default lesson("b1-8.2", "Real or imaginary?", () => [
       "Role-play: At the market 🛍️",
       "One of you is a seller, the other is a buyer. Haggle until you agree on a price!\n\n🧥 a vintage leather jacket — 30,000 tenge\n🎸 a second-hand guitar — 80,000 tenge\n🚲 a bike in good condition — 60,000 tenge\n🪑 an old wooden chair — 15,000 tenge\n\n**Use:** *If you gave me a discount, I'd… I'll take it as long as… I won't pay more than… unless… It's a deal!* 🤝\n\nThen swap roles.",
     ),
+    suggested("**Your lines (the seller):** *It's a real vintage jacket — 30,000 is a good price. If you paid in cash, I'd give you 10% off. — 25,000 is my last price.*\n\n**Sample student lines (the buyer):** *It's a bit old. If you gave me a discount, I'd take it today. — How about 20,000? — I'll take it as long as you include the bag. — I won't pay more than 24,000.*\n\n**Check:** First and Second Conditional, *as long as, unless*."),
     text(
       "Talk to your teacher.",
       "- Do you like haggling? Where is it normal to haggle in your country, and where is it rude?\n- Do you buy second-hand things? Which things would you never buy second-hand? ♻️\n- What do you always take with you when you travel, just in case?\n- What would you do if you had to live on half your budget for a month?",
     ),
+    suggested("**Sample answers:**\n- *Yes! At markets it's normal; in shopping centers it's rude.*\n- *Yes — clothes and furniture. Never shoes or a mattress.* ♻️\n- *Painkillers and a power bank, just in case.*\n- *I'd cook at home and stop buying coffee.*"),
     tip("Be a tough seller first — make the student work for a discount with conditions. Then swap. Note good conditional sentences and 2–3 mistakes (especially *will* after *if / unless / in case*)."),
   ]),
 
@@ -174,7 +180,7 @@ export default lesson("b1-8.2", "Real or imaginary?", () => [
       video("Watch: “unless” vs “as long as” — English in a Minute.", "Or_Zm7QdSgc"),
       choose(
         "Choose.",
-        "1. If you [*press/pressed] this button, the machine starts.\n2. If I [*see/saw] Dana tomorrow, I'll give her the book.\n3. If I [*were/am] you, I'd buy the cheaper one.\n4. We'll go to the beach [*unless/in case] it rains.\n5. Take your passport [*in case/as long as] they ask for ID.\n6. You can use my car [*as long as/unless] you fill it with petrol.\n7. If she [*had/has] more money, she'd travel more.\n8. I [*won't/wouldn't] tell anyone if you tell me your secret. 🤫",
+        "1. If you [*press/pressed/will pressed] this button, the machine starts.\n2. If I [*see/saw/will see] Dana tomorrow, I'll give her the book.\n3. If I [*were/am/will be] you, I'd buy the cheaper one.\n4. We'll go to the beach [*unless/in case/unless if] it rains.\n5. Take your passport [*in case/as long as/in case of] they ask for ID.\n6. You can use my car [*as long as/unless/in case of] you fill it with petrol.\n7. If she [*had/has/will have] more money, she'd travel more.\n8. I [*won't/wouldn't/didn't] tell anyone if you tell me your secret. 🤫",
       ),
     ],
     "Homework: Grammar",

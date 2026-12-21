@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b2-9.1", "They must have been planning it", () => [
       "Talk to your teacher.",
       "- How do you think the thief got the painting out of the museum? 🤔\n- Why would someone steal a painting that is too famous to sell?\n- Do you like detective stories or true-crime podcasts? Which ones?",
     ),
+    suggested("**Sample answers:**\n- *He must have hidden it under his coat — it's quite small.* 🤔\n- *Maybe for a private collector — or just to become famous.*\n- *Yes — I love Sherlock and true-crime podcasts.*"),
     tip("Answers: Vincenzo Peruggia, who had worked at the Louvre, walked out with it under his clothes; the poet Apollinaire was arrested and Picasso questioned; it was found in Florence in 1913. Encourage guesses like *He must have… / He might have…* — today's grammar."),
   ]),
 
@@ -117,7 +119,7 @@ export default lesson("b2-9.1", "They must have been planning it", () => [
     table("past-deduction"),
     choose(
       "Choose.",
-      "1. The ground is wet. It [*must have rained/can't have rained] last night. 🌧️\n2. She [*can't have seen/must have seen] me — she didn't say hello. (I'm sure she didn't)\n3. I can't find my keys. I [*might have left/must leave] them at work.\n4. He [*must have been driving/must drive] very fast — he arrived in ten minutes.\n5. They [*can't have finished/must have finished] already — they only started five minutes ago!\n6. The parcel [*should have arrived/must arrive] yesterday. Let's call the shop.\n7. Her phone was off, so I [*had to/must have] send an email. (obligation)\n8. You [*must have been/had to be] tired after such a long flight.",
+      "1. The ground is wet. It [*must have rained/can't have rained/must rained] last night. 🌧️\n2. She [*can't have seen/must have seen/can't saw] me — she didn't say hello. (I'm sure she didn't)\n3. I can't find my keys. I [*might have left/must leave/might left] them at work.\n4. He [*must have been driving/must drive/must been driving] very fast — he arrived in ten minutes.\n5. They [*can't have finished/must have finished/can't finished] already — they only started five minutes ago!\n6. The parcel [*should have arrived/must arrive/should arrived] yesterday. Let's call the shop.\n7. Her phone was off, so I [*had to/must have/must] send an email. (obligation)\n8. You [*must have been/had to be/must been] tired after such a long flight.",
     ),
     gaps(
       "Rewrite the sentences with must have, can't have or might have.",
@@ -188,6 +190,8 @@ export default lesson("b2-9.1", "They must have been planning it", () => [
       "Complete the deductions from the conversation.",
       "1. So someone [must] have taken it between the end of your set and now.\n2. They can't have [hidden] it under a coat.\n3. So someone must have [looked] inside.\n4. They [might] have sold it already.\n5. He must have [wanted] to play it.\n6. Dad, you [could] have told me!",
     ),
+    text("Talk about the listening.", "- When and where did Leo last see the guitar?\n- Why is the empty case strange?\n- What do you think happened to the guitar?"),
+    suggested("**Answers:** *At the end of their set — he put it in its case behind the stage and left it next to the drums. A thief would have taken the whole case; someone must have opened it and taken only the guitar.*\n\n**Sample opinion:** *Someone might have borrowed it for the next set — or a fan took it as a souvenir.*"),
   ]),
 
   section("Let's play: Detective", [
@@ -195,6 +199,7 @@ export default lesson("b2-9.1", "They must have been planning it", () => [
       "🕵️ Solve the mystery",
       "Your teacher describes a strange situation. Ask yes / no questions, then explain what happened with **must have, can't have, might have, could have**.\n\n**Mystery 1:** A man is found in a field with a pack on his back. He is dead. There are no footprints around him. What happened?\n\n**Mystery 2:** A woman walks into a café, asks for a glass of water. The waiter points a toy gun at her. She says “Thank you” and leaves happy. Why?\n\n**Mystery 3:** Your own mystery! Tell your teacher about something strange that happened to you (a lost object, a strange message…). Your teacher makes deductions.",
     ),
+    suggested("**Answers:**\n- *Mystery 1: He must have jumped from a plane — his parachute can't have opened.*\n- *Mystery 2: She must have had hiccups. The waiter scared her, so the hiccups stopped.*\n\n**Your yes / no answers:** let the student ask many questions before you give hints. For Mystery 3, make deductions with *must have / can't have / might have*."),
     tip("Classic lateral-thinking puzzles. Answers: 1 — his parachute didn't open (the “pack”); 2 — she had hiccups, and the fright cured them. Insist on full deductions before the answer: *He can't have walked there — there are no footprints. He must have fallen from the sky!*"),
   ]),
 
@@ -216,7 +221,7 @@ export default lesson("b2-9.1", "They must have been planning it", () => [
       video("Watch: BBC Learning English — Modals in the past.", "1PY6xIDkIj4"),
       choose(
         "Choose.",
-        "1. The door is open. Someone [*must have opened/can't have opened] it.\n2. He [*can't have eaten/must have eaten] the whole cake — it's still in the fridge!\n3. I'm not sure where she is. She [*might have gone/must go] to the gym.\n4. They [*must have been waiting/must wait] for hours — they look so tired.\n5. The film [*should have started/must start] at 8, but it started late.\n6. I [*had to/must have] get up early yesterday for my flight.",
+        "1. The door is open. Someone [*must have opened/can't have opened/must opened] it.\n2. He [*can't have eaten/must have eaten/can't ate] the whole cake — it's still in the fridge!\n3. I'm not sure where she is. She [*might have gone/must go/might went] to the gym.\n4. They [*must have been waiting/must wait/must been waiting] for hours — they look so tired.\n5. The film [*should have started/must start/should started] at 8, but it started late.\n6. I [*had to/must have/must] get up early yesterday for my flight.",
       ),
       gaps(
         "Complete with must have / can't have / might have + the verb.",

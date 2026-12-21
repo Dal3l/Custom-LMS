@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -44,6 +45,7 @@ export default lesson("b2-2.3", "Survivors", () => [
       "Talk to your teacher.",
       "- Why did you put your first item at the top? What would you do with the phone's 5%?\n- Have you ever been lost — in a city, a forest, the mountains? What did you do?\n- Do you think you'd be good in an emergency? Why?",
     ),
+    suggested("**Sample answers:**\n- *Water — you can't survive without it. With 5% I'd send my location.*\n- *Yes, in the mountains — I stayed in one place and called the rescue service.*\n- *I hope so — I usually stay calm and think.*"),
     tip("There's no single right order — survival experts usually put shelter and warmth (the jacket) and water first, and many say: use the last 5% of the phone to send your location, then switch it off. The listening comes back to this."),
   ]),
 
@@ -140,6 +142,7 @@ export default lesson("b2-2.3", "Survivors", () => [
       "After the video: talk about it.",
       "- What happens in our body and mind under pressure, according to the video?\n- Which tip from the video could help you before an exam or an interview?\n- How did Juliane stay calm? Compare her with the advice in the video.",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Stress hormones make it harder to think clearly; we forget things and make mistakes.*\n- *Preparing in advance — practicing in exam-like conditions.*\n- *Juliane stayed calm and used what her parents had taught her — follow the water.*"),
     tip("Ask the student to explain one idea from the video in their own words first. Then link it with the reading: *Juliane didn't panic because…*"),
   ]),
 
@@ -170,8 +173,10 @@ export default lesson("b2-2.3", "Survivors", () => [
     ),
     choose(
       "Review: narrative tenses and so / such. Choose.",
-      "1. I [*had gone/have gone] for a one-day walk alone.\n2. I [*'d left/was leaving] the path, and then the fog came down.\n3. They [*had been walking/have walked] for hours when they realized they were lost.\n4. She was [*so/such] determined that she survived two nights in the snow.\n5. It's [*such/so] a simple thing, and it saves lives.\n6. If I'd told someone, they [*would have found/would find] me in two hours.",
+      "1. I [*had gone/have gone/had went] for a one-day walk alone.\n2. I [*'d left/was leaving/'d leaving] the path, and then the fog came down.\n3. They [*had been walking/have walked/had been walk] for hours when they realized they were lost.\n4. She was [*so/such/such a] determined that she survived two nights in the snow.\n5. It's [*such/so/so much] a simple thing, and it saves lives.\n6. If I'd told someone, they [*would have found/would find/will have found] me in two hours.",
     ),
+    text("Talk about the listening.", "- What is the most important thing for survival, according to Ruslan?\n- What does STOP mean?\n- Why was Juliane right to keep walking?"),
+    suggested("**Answers:** *The first ten minutes after you realize you're lost — most people panic and walk fast in any direction. Stop, Think, Observe, Plan. She had a plan — follow the water — because nobody would find her under the trees.*\n\n**Sample opinion:** *I'd probably panic — STOP is easy to remember.*"),
   ]),
 
   section("Let's talk: What helps people survive?", [
@@ -184,6 +189,7 @@ export default lesson("b2-2.3", "Survivors", () => [
       "Discuss 🗣️",
       "- Which matters most for survival: luck, knowledge or attitude? Give examples from the lesson.\n- Juliane went back to work in the jungle. Would you? Why / why not?\n- What everyday “survival skills” should everyone learn at school?\n- Tell me about a difficult situation in your life when you had to *keep going*. What helped you?",
     ),
+    suggested("**Sample answers:**\n- *Attitude — Juliane didn't give up, but her knowledge (follow a river) saved her too.*\n- *I don't think I would — it would bring back bad memories. / Yes — I'd want to understand the place.*\n- *First aid, how to swim, how to manage money.*\n- *When I failed my first exam, I kept going because my family believed in me.*"),
     tip("Push for B2 discussion language: *I'd argue that… / On the other hand… / Take Juliane, for example…* This prepares for the first debate in 3.3."),
   ]),
 
@@ -207,6 +213,7 @@ export default lesson("b2-2.3", "Survivors", () => [
         "After the video: answer in the next lesson.",
         "- Which details in the video weren't in the article?\n- What would you have done in Juliane's place?",
       ),
+      suggested("**Help (answers depend on the video):**\n- *The video showed / mentioned… which wasn't in the article.*\n- *I would have followed the river too — but I don't think I'd have been so calm.*"),
       gaps(
         "Complete with the right form of the word in brackets.",
         "1. Her [survival] was a miracle. (survive)\n2. He was [injured] in a car accident. (injury)\n3. She showed great [determination]. (determined)\n4. Without water, the risk of [dehydration] is high. (dehydrate)\n5. The [rescuers] worked all night. (rescue)\n6. It was a [miraculous] escape. (miracle)",
@@ -218,7 +225,7 @@ export default lesson("b2-2.3", "Survivors", () => [
     [
       choose(
         "Review: choose.",
-        "1. She [*had been walking/has walked] for days when she found the boat.\n2. The forest was [*so/such] thick that nobody could see her.\n3. [*Luckily/Hopefully], the forest workers arrived the next day.\n4. It was [*such/so] a terrible storm that the plane broke apart.\n5. [*Eventually/At first], after eleven days, she was safe.\n6. They [*had searched/were searching] for her for days, but they hadn't found her.",
+        "1. She [*had been walking/has walked/had been walk] for days when she found the boat.\n2. The forest was [*so/such/such a] thick that nobody could see her.\n3. [*Luckily/Hopefully/Lucky], the forest workers arrived the next day.\n4. It was [*such/so/so much] a terrible storm that the plane broke apart.\n5. [*Eventually/At first/At finally], after eleven days, she was safe.\n6. They [*had searched/were searching/had been search] for her for days, but they hadn't found her.",
       ),
       write("Write an essay (140–190 words): “What matters more for survival: luck, knowledge or attitude?” Use examples from the lesson and your own ideas.", 140, {
         read: "*Plan:* 1) introduction — the question and your opinion · 2) one argument with an example · 3) another argument with an example · 4) conclusion. *Useful:* In my opinion, … · Take Juliane Koepcke, for example. · On the other hand, … · To sum up, …",
