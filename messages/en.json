@@ -1353,7 +1353,10 @@
         "almost": "Almost — a small typo",
         "wrongAgain": "Wrong — this word comes again at the end of the step"
       },
-      "startEmpty": "Start"
+      "startEmpty": "Start",
+      "learnDemo": "Learn words",
+      "demoNote": "Teacher's demo: show the trainer to the student. The student's progress doesn't change.",
+      "demoDone": "That was a demo — nothing changed in the student's dictionary."
     },
     "panel": {
       "title": "Dictionary",

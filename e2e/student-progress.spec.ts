@@ -136,6 +136,13 @@ test.describe("student progress", () => {
     const words = page.getByRole("list", { name: "Слова ученика" });
     await expect(words.getByRole("listitem").filter({ hasText: "dog" })).toContainText("Пора повторить");
 
+    // "Learn words" with the student's words — a demo: the student's progress stays as it was.
+    await page.getByRole("button", { name: "Учить слова" }).click();
+    await page.getByRole("dialog").getByRole("button", { name: /^Начать/ }).click();
+    await expect(page.getByRole("note").filter({ hasText: "Демо для учителя" })).toBeVisible();
+    await page.reload();
+    await expect(summary).toHaveText(["3", "1", "2", "1"]);
+
     // A word for this student, right here.
     await page.getByRole("button", { name: "Добавить слово" }).click();
     const dialog = page.getByRole("dialog", { name: "Слово в словарь ученика" });
