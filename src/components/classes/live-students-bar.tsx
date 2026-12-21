@@ -178,7 +178,7 @@ function Chip({
       aria-label={label}
       onClick={onClick}
       className={cn(
-        "flex shrink-0 items-center gap-2 rounded-xl border bg-card px-2 transition-colors hover:bg-accent",
+        "flex shrink-0 items-center gap-2 surface px-2 transition-colors hover:bg-accent",
         slim ? "h-10 py-0.5" : "min-h-10 py-1",
         active && "border-primary bg-primary/5 ring-2 ring-primary/30",
       )}

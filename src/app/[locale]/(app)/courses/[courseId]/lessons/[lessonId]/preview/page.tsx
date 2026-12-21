@@ -25,7 +25,7 @@ export default async function LessonPreviewPage({
   return (
     // Full width, like a real lesson (data-lesson-focus: the app around it gets quieter).
     <div className="flex w-full flex-col gap-4" data-lesson-focus>
-      <h1 className="flex flex-wrap items-center gap-2 text-2xl font-semibold">
+      <h1 className="flex flex-wrap items-center gap-2 text-[26px] leading-tight font-black tracking-tight">
         {lesson.lesson.title}
         {lesson.lesson.is_test && <Badge variant="secondary">{t("testBadge")}</Badge>}
       </h1>

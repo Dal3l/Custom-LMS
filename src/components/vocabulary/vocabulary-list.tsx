@@ -166,7 +166,7 @@ export function VocabularyList({
       )}
 
       {tab !== "learned" && words.length > 0 && (
-        <div className="flex flex-col items-center gap-2 rounded-2xl border bg-card p-4 text-center sm:flex-row sm:text-left">
+        <div className="flex flex-col items-center gap-2 surface p-4 text-center sm:flex-row sm:text-left">
           <p className="flex-1 text-sm text-muted-foreground">
             {toLearn.length > 0 ? t("learn.toLearn", { count: toLearn.length }) : t("learn.nothingToLearn")}
             {noTranslation > 0 && ` ${t("learn.noTranslation", { count: noTranslation })}`}
@@ -178,7 +178,7 @@ export function VocabularyList({
         </div>
       )}
       {tab === "learned" && learnedWords.length > 0 && (
-        <div className="flex flex-col items-center gap-2 rounded-2xl border bg-card p-4 text-center sm:flex-row sm:text-left">
+        <div className="flex flex-col items-center gap-2 surface p-4 text-center sm:flex-row sm:text-left">
           <p className="flex-1 text-sm" role="status">
             {dueIds.size > 0 ? (
               <span className="font-medium text-amber-800">{t("learn.timeToReview", { count: dueIds.size })}</span>
@@ -251,7 +251,7 @@ export function VocabularyList({
       ) : (
         <ul className="flex flex-col gap-2" aria-label={t("title")}>
           {shown.map((w) => (
-            <li key={w.id} className="flex gap-2 rounded-2xl border bg-card p-3">
+            <li key={w.id} className="flex gap-2 surface p-3">
               <div className="flex min-w-0 flex-1 flex-col gap-1">
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                   <span className="text-lg font-semibold break-words" lang={w.language}>

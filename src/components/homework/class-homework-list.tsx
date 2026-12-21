@@ -29,7 +29,7 @@ export async function ClassHomeworkList({ items }: { items: TeacherHomeworkItem[
           <Link
             href={`/homework/${h.homeworkId}/${h.studentId}`}
             aria-label={`${t("openAnswers")}: ${h.studentName || t("noName")}, ${h.lessonTitle}`}
-            className="flex flex-col gap-1 rounded-2xl border bg-card p-3 transition-colors hover:bg-accent sm:flex-row sm:items-center sm:gap-3"
+            className="flex flex-col gap-1 surface p-3 transition-colors hover:bg-accent sm:flex-row sm:items-center sm:gap-3"
           >
             <span className="flex min-w-0 flex-1 flex-col">
               <span className="font-medium break-words">

@@ -42,7 +42,7 @@ export default async function LessonBuilderPage({
       </Link>
       <div className="flex flex-col gap-1">
         <p className="text-sm text-muted-foreground">{data.module.title}</p>
-        <h1 className="flex flex-wrap items-center gap-2 text-2xl font-semibold">
+        <h1 className="flex flex-wrap items-center gap-2 text-[26px] leading-tight font-black tracking-tight">
           {data.lesson.title}
           {data.lesson.is_test && <Badge variant="secondary">{t("testBadge")}</Badge>}
         </h1>

@@ -24,7 +24,7 @@ export function Section({
   children: ReactNode;
 }) {
   return (
-    <section className="flex flex-col gap-3 rounded-2xl border bg-card p-4" aria-label={title}>
+    <section className="flex flex-col gap-3 surface p-4" aria-label={title}>
       <div className="flex items-center gap-2">
         <Icon className="size-5 text-primary" aria-hidden="true" />
         <h2 className="flex-1 font-semibold">

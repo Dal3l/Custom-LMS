@@ -19,7 +19,7 @@ export default async function AdminPage({ params }: PageProps<"/[locale]/admin">
   return (
     <div className="flex flex-col gap-8">
       <div className="flex flex-col gap-1">
-        <h1 className="text-2xl font-bold">{t("title")}</h1>
+        <h1 className="text-[26px] leading-tight font-black tracking-tight">{t("title")}</h1>
         <p className="text-muted-foreground">{t("subtitle")}</p>
       </div>
       <AdminPayments pending={payments.pending} recent={payments.recent} teachers={who} />

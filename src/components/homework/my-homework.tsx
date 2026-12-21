@@ -105,7 +105,7 @@ export function MyHomeworkView({
         </div>
       )}
 
-      <div className="flex flex-wrap items-center gap-2 rounded-2xl border bg-card p-3">
+      <div className="flex flex-wrap items-center gap-2 surface p-3">
         <HomeworkStatusBadge status={hw.status} />
         <span className="text-sm text-muted-foreground">
           {submitted

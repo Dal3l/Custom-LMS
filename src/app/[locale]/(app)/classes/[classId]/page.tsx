@@ -132,7 +132,7 @@ export default async function ClassPage({ params, searchParams }: PageProps<"/[l
             </TabsTrigger>
             <TabsTrigger value="settings">{t("settingsTab")}</TabsTrigger>
           </TabsList>
-          <TabsContent value="chat">{chatData && <ClassChat data={chatData} me={profile.id} isTeacher className="h-[min(70svh,40rem)] rounded-2xl border bg-card" />}</TabsContent>
+          <TabsContent value="chat">{chatData && <ClassChat data={chatData} me={profile.id} isTeacher className="h-[min(70svh,40rem)] surface" />}</TabsContent>
           <TabsContent value="homework">
             <ClassHomeworkList items={homework} />
           </TabsContent>
@@ -177,7 +177,7 @@ export default async function ClassPage({ params, searchParams }: PageProps<"/[l
           </TabsList>
           <TabsContent value="lessons">{lessons}</TabsContent>
           <TabsContent value="chat">
-            {chatData && <ClassChat data={chatData} me={profile.id} isTeacher={false} className="h-[min(70svh,40rem)] rounded-2xl border bg-card" />}
+            {chatData && <ClassChat data={chatData} me={profile.id} isTeacher={false} className="h-[min(70svh,40rem)] surface" />}
           </TabsContent>
         </Tabs>
       )}

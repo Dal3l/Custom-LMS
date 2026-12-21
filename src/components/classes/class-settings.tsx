@@ -39,7 +39,7 @@ export function ClassSettings({
   };
   return (
     <div className="flex flex-col gap-4">
-      <section className="flex flex-col gap-3 rounded-2xl border bg-card p-4" aria-label={t("settingsTitle")}>
+      <section className="flex flex-col gap-3 surface p-4" aria-label={t("settingsTitle")}>
         <div className="flex items-center gap-2">
           <h2 className="flex-1 font-medium">{t("settingsTitle")}</h2>
           <Button variant="outline" size="sm" onClick={() => setEditing(true)}>
@@ -65,7 +65,7 @@ export function ClassSettings({
           </dd>
         </dl>
       </section>
-      <section className="flex flex-col gap-3 rounded-2xl border bg-card p-4" aria-label={ts("classSchedule")}>
+      <section className="flex flex-col gap-3 surface p-4" aria-label={ts("classSchedule")}>
         <div className="flex flex-wrap items-center gap-2">
           <h2 className="flex flex-1 items-center gap-2 font-medium">
             <CalendarDays className="size-5 text-muted-foreground" aria-hidden="true" />

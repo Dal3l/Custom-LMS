@@ -167,7 +167,7 @@ export function ScheduleView({
         {view === "week" ? (
           <ol className="grid gap-2 lg:grid-cols-7">
             {days.map((d) => (
-              <li key={d} className={cn("flex flex-col gap-1.5 rounded-2xl border bg-card p-2 lg:min-h-24", d === today && "border-primary ring-1 ring-primary/30")}>
+              <li key={d} className={cn("flex flex-col gap-1.5 surface p-2 lg:min-h-24", d === today && "border-primary ring-1 ring-primary/30")}>
                 <div className="flex items-center justify-between px-1">
                   <span className={cn("text-sm font-medium first-letter:uppercase", d === today && "text-primary")}>{dayName(d, "short")}</span>
                   {isTeacher && classList.length > 0 && (
@@ -183,7 +183,7 @@ export function ScheduleView({
             ))}
           </ol>
         ) : (
-          <div className="overflow-hidden rounded-2xl border bg-card">
+          <div className="overflow-hidden surface">
             <div className="grid grid-cols-7 border-b text-center text-xs font-medium text-muted-foreground">
               {days.slice(0, 7).map((d) => (
                 <span key={d} className="py-1.5 first-letter:uppercase">

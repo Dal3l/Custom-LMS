@@ -30,7 +30,7 @@ export default async function LibraryPage({ params, searchParams }: PageProps<"/
   return (
     <div className="flex flex-col gap-6">
       <div>
-        <h1 className="text-2xl font-semibold">{t("title")}</h1>
+        <h1 className="text-[26px] leading-tight font-black tracking-tight">{t("title")}</h1>
         <p className="text-muted-foreground">{ready ? t("subtitle") : t("mineSubtitle")}</p>
       </div>
       <nav className="flex gap-2 overflow-x-auto pb-1" aria-label={t("tabs")}>
