@@ -97,7 +97,7 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
           "**Aigerim:** Sure, here you are.",
           "**Receptionist:** Thank you. Breakfast is included — it's from 7 to 10 on the first floor.",
           "**Aigerim:** Great! Could I have a room with a sea view?",
-          "**Receptionist:** Let me see… Yes, room 512 has a sea view. Here's your key card. The lift is on the left.",
+          "**Receptionist:** Let me see… Yes, room 512 has a sea view. Here's your key card. The lift is on the left. And room service is open until midnight.",
           "**Aigerim:** Thank you! And what's the Wi-Fi password?",
           "**Receptionist:** It's on the card. Enjoy your stay!",
         ].join("\n\n"),
@@ -145,11 +145,11 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
   section("Let's talk: Hotel role-play", [
     text(
       "Role-play: the hotel 🎭",
-      "**1. Check in.** Student A — the receptionist: greet, ask for the name and passport, give the key card, tell about breakfast.\nStudent B — the guest: say you have a reservation, ask for a room with a view and the Wi-Fi password.\n\n**2. A problem.** The guest calls the reception: *I'm sorry, but… doesn't work / there isn't any…* The receptionist apologizes and helps.\n\nThen change roles! Use *Could you…? Could I…?* 🙂",
+      "**1. Check in.** Student A — the receptionist: greet, ask for the name and passport, give the key card, tell about breakfast.\nStudent B — the guest: say you have a reservation, ask for a room with a view and the Wi-Fi password.\n\n**2. A problem.** The guest calls the reception: *I'm sorry, but… doesn't work / there isn't any…* The receptionist apologizes and helps.\n\n**3. Room service.** It's 11 p.m. and you're hungry. Call room service and order dinner — the receptionist says some dishes aren't available.\n\nThen change roles! Use *Could you…? Could I…?* 🙂",
     ),
     suggested("**Your lines (the receptionist):** *Good evening! Welcome to the Grand Hotel. Do you have a reservation? Can I see your passport, please? Here's your key card — room 412. Breakfast is from 7 to 10 on the first floor. The Wi-Fi password is on the card. Enjoy your stay!*\n\n**A problem (you as the receptionist):** *I'm so sorry about that. I'll send someone right away. / Would you like a different room?*\n\n**Sample student lines (the guest):** *Hi, I have a reservation. My name is Dana Bekova. Could I have a room with a view, please? What's the Wi-Fi password? — I'm sorry, but the air conditioning doesn't work. Could you send someone, please?*"),
-    text("Talk to your teacher.", "- What was your best hotel? Your worst? 🏨\n- Do you read hotel reviews before you book? ⭐\n- What do you ask for at a hotel? (late checkout, extra pillow, a quiet room…)"),
-    suggested("**Sample answers:**\n- *My best hotel was in Antalya — there was a big pool. My worst was in a small town — no hot water!* 🏨\n- *Yes, always! / No, never.* ⭐\n- *A late checkout and an extra pillow.*"),
+    text("Talk to your teacher.", "- What was your best hotel? Your worst? Why? 🏨\n- It's 2 a.m. Your room is **noisy** and the reception doesn't answer the phone. What would you do?\n- You booked a **double room**, but they give you a **twin room**. Would you complain or say nothing? Why?\n- Do you read hotel reviews before you book? What's important for you: the price, the location or **breakfast included**? ⭐"),
+    suggested("**Sample answers:**\n- *My best hotel was in Antalya — there was a big pool. My worst was in a small town — no hot water!* 🏨\n- *I'd go down to the reception and ask for a different room.*\n- *I'd complain politely: \"Excuse me, I have a reservation for a double room.\"*\n- *Yes, always! The location is the most important for me.*"),
   ]),
 
   section("Wrap-up", [
