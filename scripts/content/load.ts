@@ -209,15 +209,27 @@ async function main() {
     console.log("↑ cover");
   }
 
-  // Pictures go up first (same file → same path: uploading again just replaces it).
-  for (const u of flag("--titles") ? [] : uploads.values()) {
+  // Pictures and audio go up first. The path comes from the file's bytes, so a
+  // path that is already there holds the same file: it is not sent again
+  // (replacing it could cut off an audio that a class is playing right now).
+  const stored = new Set<string>();
+  for (const folder of new Set([...uploads.values()].map((u) => u.storagePath.split("/")[0]!))) {
+    for (let offset = 0; ; offset += 1000) {
+      const { data, error } = await db.storage.from("lesson-media").list(folder, { limit: 1000, offset });
+      if (error || !data?.length) break;
+      data.forEach((f) => stored.add(`${folder}/${f.name}`));
+      if (data.length < 1000) break;
+    }
+  }
+  const fresh = [...uploads.values()].filter((u) => !stored.has(u.storagePath));
+  for (const u of flag("--titles") ? [] : fresh) {
     const { readFile } = await import("node:fs/promises");
     must(
       await db.storage.from("lesson-media").upload(u.storagePath, await readFile(u.file), { contentType: u.mime, upsert: true }),
       `upload ${path.basename(u.file)}`,
     );
   }
-  if (uploads.size && !flag("--titles")) console.log(`↑ ${uploads.size} file(s)`);
+  if (uploads.size && !flag("--titles")) console.log(`↑ ${fresh.length} new file(s), ${uploads.size - fresh.length} already there`);
 
   for (const [mi, m] of course.modules.entries()) {
     // 3) Modules and lessons are found by their place in the course.

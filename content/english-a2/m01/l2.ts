@@ -23,7 +23,7 @@ import {
   write,
 } from "../../kit";
 
-// 1.2 Famous firsts — G: irregular verbs; subject questions (Who invented…?). V: inventions, records. Say it right: bought / thought / taught /ɔː/. Main format: reading (a timeline) + video.
+// 1.2 Famous firsts — G: irregular verbs; subject questions (Who invented…?). V: inventions, records. Say it right: bought / thought / taught /ɔː/. Main format: reading (a timeline) + a video about Gagarin's life.
 export default lesson("a2-1.2", "Famous firsts", () => [
   section("Warm-up: Which came first?", [
     box("Today you will…", "- learn irregular past forms: *went, flew, made…*\n- ask *Who invented…? What happened in…?*\n- tell the story of a famous “first” 🏆"),
@@ -36,15 +36,15 @@ export default lesson("a2-1.2", "Famous firsts", () => [
   section("Vocabulary: Inventions and records", [
     words("Inventions and records", [
       ["invent — an invention — an inventor", "💡", "Bell invented the telephone."],
-      ["discover", "🔍 find something that exists", "Columbus didn't discover America first!"],
+      ["a founder", "👩‍💼 a person who starts a company", "Jawed Karim is one of the founders of YouTube."],
       ["the first person to…", "🥇", "Gagarin was the first person to fly into space."],
       ["fly — flew", "✈️"],
       ["send — sent", "📤", "He sent the first text message."],
       ["build — built", "🏗️"],
       ["become — became", "🔄 = started to be", "He became famous."],
       ["upload", "⬆️📹 put a video on the internet"],
-      ["a spaceship — a rocket", "🚀"],
-      ["a record", "🏆 the best / first / fastest ever"],
+      ["a rocket — a spaceship", "🚀", "Gagarin's spaceship was called Vostok 1."],
+      ["a record", "🏆 the best / first / fastest ever", "12 seconds — a world record!"],
       ["famous", "⭐ everyone knows him / her"],
       ["take off — land", "🛫 — 🛬"],
     ]),
@@ -57,11 +57,11 @@ export default lesson("a2-1.2", "Famous firsts", () => [
     ]),
     gaps(
       "Write the word.",
-      "1. A person who invents things: an [inventor]\n2. Put a video on YouTube: [upload] it\n3. A plane goes up: it takes [off]\n4. A plane comes down: it [lands]\n5. Everyone knows her — she's [famous] ⭐\n6. The best or the fastest ever: a [record] 🏆\n7. It takes people into space: a [rocket/spaceship] 🚀\n8. Find something that exists: [discover] 🔍",
+      "1. A person who invents things: an [inventor]\n2. Put a video on YouTube: [upload] it\n3. A plane goes up: it takes [off]\n4. A plane comes down: it [lands]\n5. Everyone knows her — she's [famous] ⭐\n6. The best or the fastest ever: a [record] 🏆\n7. It takes people into space: a [rocket/spaceship] 🚀\n8. A person who starts a company: a [founder] 👩‍💼",
     ),
     match("Match the words and the meanings.", [
       ["an inventor", "a person who makes new things"],
-      ["discover", "find something that exists"],
+      ["a founder", "a person who starts a company"],
       ["upload", "put a video on the internet"],
       ["land", "come down to the ground"],
       ["a record", "the best or the first ever"],
@@ -83,9 +83,9 @@ export default lesson("a2-1.2", "Famous firsts", () => [
       {
         read: [
           "## 🏆 Famous firsts",
-          "**📞 1876 — the telephone.** Alexander Graham Bell made the first phone call. His first words were: *“Mr. Watson, come here — I want to see you.”*",
-          "**✈️ 1903 — the first flight.** The Wright brothers, Orville and Wilbur, built a plane in the USA. It flew for only 12 seconds — but it changed the world.",
-          "**🚀 1961 — the first person in space.** On 12 April, Yuri Gagarin flew around the Earth. His rocket took off from Baikonur, in Kazakhstan. He said “Poyekhali!” — “Let's go!” The flight took 108 minutes.",
+          "**📞 1876 — the telephone.** Alexander Graham Bell invented the telephone and made the first phone call. His first words were: *“Mr. Watson, come here — I want to see you.”*",
+          "**✈️ 1903 — the first flight.** The Wright brothers, Orville and Wilbur, built a plane in the USA. It flew for only 12 seconds — but it was a world record, and it changed the world.",
+          "**🚀 1961 — the first person in space.** On 12 April, Yuri Gagarin became the first person to fly into space. His spaceship, Vostok 1, took off from Baikonur, in Kazakhstan. He said “Poyekhali!” — “Let's go!” He flew around the Earth, and after 108 minutes he landed in a field. Overnight, he became the most famous man in the world.",
           "**🌕 1969 — people on the Moon.** Neil Armstrong and Buzz Aldrin walked on the Moon. Armstrong was the first.",
           "**💬 1992 — the first text message.** Neil Papworth sent it from a computer to a phone. It said: *“Merry Christmas.”*",
           "**▶️ 2005 — the first YouTube video.** Jawed Karim, one of the founders of YouTube, uploaded “Me at the zoo”. It's 19 seconds long — about elephants! 🐘",
@@ -100,6 +100,8 @@ export default lesson("a2-1.2", "Famous firsts", () => [
       ["Neil Papworth sent the first text message from a phone.", false],
       ["Bell's first words on the phone were to Mr. Watson.", true],
     ]),
+    text("Talk about the reading.", "- Which “first” on the timeline is the most important, do you think? Why?\n- Which one surprised you? (12 seconds! “Merry Christmas”!) 😮\n- Gagarin's rocket took off from Kazakhstan. Have you ever been to Baikonur — or would you like to go? 🚀"),
+    suggested("**Sample answers:**\n- *The telephone — without it, there would be no smartphones today.* / *Gagarin's flight — it opened space for everyone.*\n- *That the first flight was only 12 seconds! / That the first text message was “Merry Christmas”.*\n- *No, but I'd love to watch a rocket launch there one day.*\n\n**Ask more:** *Which “first” would you put on the timeline next — what will happen first in 2030?*"),
   ]),
 
   section("Grammar: Irregular verbs", [
@@ -150,10 +152,9 @@ export default lesson("a2-1.2", "Famous firsts", () => [
   ]),
 
   section("Video: The first person in space", [
-    video("Watch a NASA video about Yuri Gagarin. What happened on 12 April 1961?", "DULAzpmmJkg"),
-    text("Talk to your teacher.", "- What did you learn about Gagarin's flight?\n- Do you want to go to space? Why / why not? 🚀"),
-    suggested("**Help (check with the video):**\n- *He flew in 1961. The flight was 108 minutes.*\n- *Yes — it's a dream! / No, it's too dangerous.* 🚀"),
-    video("Fun! Watch the first YouTube video ever — 19 seconds. What does Jawed say?", "jNQXAC9IVRw"),
+    video("Watch a 4-minute story of Yuri Gagarin's life. Find 3 new facts that aren't on the timeline.", "TYXeSo_F-xk"),
+    text("Talk about the video.", "- What was Gagarin's job before he flew into space?\n- How did he come back to the Earth?\n- What happened to his life after the flight?\n- Gagarin was 27. Would you fly into space at 27 — with no one who did it before you? 🚀"),
+    suggested("**Answers (the facts of his life — check with the video):**\n- *He was a pilot in the air force (as a teenager he worked in a factory and learned to fly at a flying club).*\n- *His spaceship came down, and he jumped out and landed with a parachute in a field.*\n- *He became famous all over the world — he traveled to many countries and met a lot of people.*\n\n**Sample opinion:** *No way — it was too dangerous! / Yes — to be the first is worth the risk.*"),
   ]),
 
   section("Let's talk: Quiz show", [
@@ -173,7 +174,7 @@ export default lesson("a2-1.2", "Famous firsts", () => [
       { q: "bought = /bɔːt/ — it rhymes with…", options: ["*thought", "out", "boat"] },
       { q: "___ did Bell call? — Mr. Watson.", options: ["*Who", "What", "When"] },
     ]),
-    box("Word of the day: OG", "**OG** 😎 = *original* — the first, the classic one (slang).\n\n*“Me at the zoo” is the OG YouTube video!*"),
+    box("Word of the day: OG", "**OG** 😎 = *original* — the first, the classic one (slang).\n\n*Gagarin is the OG astronaut!*"),
   ]),
 
   homework(
