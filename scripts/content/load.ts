@@ -6,6 +6,7 @@
 //   node --env-file=.env.local scripts/content/run.mjs english-a1 --check      only check, load nothing
 //   CONTENT_OWNER_ID=<teacher> … --as <new uuid>                                  a copy under another id
 //   node --env-file=.env.local scripts/content/run.mjs english-a1 --titles     only (re)name modules and lessons
+//   node --env-file=.env.local scripts/content/run.mjs english-a1 --only 2.1 --patch   update lessons in use, keeping the students' work (see patch.ts)
 //
 // Modules and lessons are numbered on the platform: "Module 2: Stories",
 // "1. What were you doing?" (an entry module 0 keeps its plain title).
@@ -17,6 +18,7 @@ import { getDefinition } from "@/features/exercises/definitions";
 import path from "node:path";
 import { resolveAssets, type Upload } from "../../content/assets";
 import { problems, size, type ContentLesson } from "../../content/kit";
+import { alignBlocks, keepIds, remapChoice, type PatchExercise } from "./patch";
 
 export type CourseFile = {
   id: string;
@@ -98,6 +100,84 @@ async function main() {
     return data;
   };
 
+  /**
+   * --patch: the lesson's sections and exercises stay (and with them the students'
+   * answers, homework, drawings); changed blocks are updated in place, new ones
+   * added. Nothing is deleted: an exercise no longer in content/ stays, at the end.
+   */
+  async function patchLesson(lessonId: string, l: ContentLesson, n: string) {
+    const sections =
+      must(await db.from("sections").select("id, title, position, kind").eq("lesson_id", lessonId).order("position"), `${n} sections`) ?? [];
+    let added = 0;
+    let updated = 0;
+    let unchanged = 0;
+    for (const [si, s] of l.sections.entries()) {
+      // The section: the one in the same place (same kind), else a new one.
+      let sec = sections.find((x) => x.position === si && x.kind === s.kind) ?? null;
+      if (!sec) {
+        sec = one(await db.from("sections").insert({ lesson_id: lessonId, title: s.title, position: si, kind: s.kind }).select("id, title, position, kind").single(), `${n} section`);
+      } else if (sec.title !== s.title) {
+        must(await db.from("sections").update({ title: s.title }).eq("id", sec.id), `${n} section title`);
+      }
+      const existing = must(
+        await db.from("exercises").select("id, type, title, content, position, exercise_keys(answer_key)").eq("section_id", sec.id).order("position"),
+        `${n} exercises`,
+      ) as unknown as (PatchExercise & { position: number; exercise_keys: { answer_key: unknown } | null })[];
+      const pairs = alignBlocks(s.blocks, existing);
+      const used = new Set<number>();
+      for (const [bi, b] of s.blocks.entries()) {
+        const def = getDefinition(b.type)!;
+        const j = pairs[bi];
+        if (j === null || j === undefined) {
+          const content = def.publicContent && b.key ? def.publicContent(b.content, b.key) : b.content;
+          const ex = one(await db.from("exercises").insert({ section_id: sec.id, type: b.type, title: b.title, content, position: bi }).select("id").single(), `${n} new block`);
+          if (def.keySchema) must(await db.from("exercise_keys").insert({ exercise_id: ex.id, answer_key: b.key }), `${n} new key`);
+          added++;
+          continue;
+        }
+        used.add(j);
+        const old = existing[j]!;
+        // The old ids where the structure is the same (the answers are keyed by them).
+        const matched = keepIds(old.content, b.content, b.key);
+        if (matched === null) console.log(`    ! ${n} "${b.title}": new structure, earlier answers may not fit`);
+        const kept = matched ?? { content: b.content, key: b.key };
+        const content = def.publicContent && kept.key ? def.publicContent(kept.content, kept.key) : kept.content;
+        const same =
+          JSON.stringify(content) === JSON.stringify(old.content) &&
+          JSON.stringify(kept.key ?? null) === JSON.stringify(old.exercise_keys?.answer_key ?? null) &&
+          old.position === bi;
+        if (same) {
+          unchanged++;
+          continue;
+        }
+        // A "choose" whose options changed: the students' picks point to the same texts again.
+        if (b.type === "gap_select" && JSON.stringify(content) !== JSON.stringify(old.content)) {
+          for (const table of ["class_answers", "homework_answers"] as const) {
+            const cols = table === "homework_answers" ? "answer, checked_answer, first_answer" : "answer, checked_answer";
+            const rows = must(await db.from(table).select(`exercise_id, student_id, ${table === "homework_answers" ? "homework_id" : "class_id"}, ${cols}`).eq("exercise_id", old.id), `${n} ${table}`) as unknown as Record<string, unknown>[];
+            for (const r of rows) {
+              const patch: Record<string, unknown> = {};
+              for (const c of cols.split(", ")) if (r[c]) patch[c] = remapChoice(old.content, content, r[c]);
+              const scope = table === "homework_answers" ? { homework_id: r.homework_id } : { class_id: r.class_id };
+              must(await db.from(table).update(patch).match({ exercise_id: old.id, student_id: r.student_id, ...scope }), `${n} remap answers`);
+            }
+          }
+        }
+        must(await db.from("exercises").update({ title: b.title, content, position: bi }).eq("id", old.id), `${n} update block`);
+        if (def.keySchema) must(await db.from("exercise_keys").upsert({ exercise_id: old.id, answer_key: kept.key }), `${n} update key`);
+        updated++;
+      }
+      // Left over (no longer in content/): kept, after the others.
+      let after = s.blocks.length;
+      for (const [j, e] of existing.entries()) {
+        if (used.has(j)) continue;
+        console.log(`    ! ${n} "${e.title}" (${e.type}) is not in content/ any more: kept at the end`);
+        must(await db.from("exercises").update({ position: after++ }).eq("id", e.id), `${n} keep block`);
+      }
+    }
+    console.log(`↻ ${n} ${l.title}: ${updated} updated, ${added} added, ${unchanged} unchanged`);
+  }
+
   // 2) The course: a library course, hidden until it is published.
   const existing = must(await db.from("courses").select("id, is_published").eq("id", course.id).maybeSingle(), "course");
   must(
@@ -155,6 +235,11 @@ async function main() {
       // --titles: only the names, the lesson itself stays as it is.
       if (flag("--titles")) {
         if (row) must(await db.from("lessons").update({ title: l.title }).eq("id", row.id), "rename lesson");
+        continue;
+      }
+      if (row && flag("--patch")) {
+        must(await db.from("lessons").update({ title: l.title }).eq("id", row.id), "rename lesson");
+        await patchLesson(row.id, l, n);
         continue;
       }
       if (row) {

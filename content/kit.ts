@@ -131,6 +131,8 @@ export function note(title: string, source: string, options: { shown?: boolean }
 
 /** A teacher's tip (hidden note). */
 export const tip = (source: string) => note("Teacher's note", source);
+/** Sample answers, questions to ask and the teacher's lines for a speaking task (hidden note). */
+export const suggested = (source: string) => note("Suggested answers", source);
 /** What the student sees as the rule / goals / tip (shown note). */
 export const box = (title: string, source: string) => note(title, source, { shown: true });
 
