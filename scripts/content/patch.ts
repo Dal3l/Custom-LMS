@@ -60,17 +60,22 @@ export function alignBlocks(blocks: PatchBlock[], existing: PatchExercise[]): (n
   return out;
 }
 
-/** The "id" values inside a content, in order. */
-function collectIds(value: unknown, out: string[] = []): string[] {
-  if (Array.isArray(value)) value.forEach((v) => collectIds(v, out));
+/** One item with an id: where it sits (the path without indices) and its text, if any. */
+type IdItem = { id: string; group: string; text: string | null };
+
+/** The items with an "id" inside a content, in order, with their group and text. */
+function collectIds(value: unknown, path = "", out: IdItem[] = []): IdItem[] {
+  if (Array.isArray(value)) value.forEach((v) => collectIds(v, path + "[]", out));
   else if (value && typeof value === "object") {
-    for (const [k, v] of Object.entries(value as Record<string, unknown>)) {
-      if (k === "id" && typeof v === "string") out.push(v);
-      else collectIds(v, out);
-    }
+    const o = value as Record<string, unknown>;
+    if (typeof o.id === "string") out.push({ id: o.id, group: path, text: typeof o.text === "string" ? o.text : null });
+    for (const [k, v] of Object.entries(o)) if (k !== "id") collectIds(v, path + "." + k, out);
   }
   return out;
 }
+
+/** The first letter tells the kind of an id (g1 a gap, w… a word, c… a card…). */
+const sameKind = (a: string, b: string) => a[0] === b[0];
 
 /** Replaces ids (as values and as object keys) by the map. */
 function renameIds<T>(value: T, map: Map<string, string>): T {
@@ -94,9 +99,35 @@ export function keepIds<C, K>(oldContent: unknown, content: C, key: K): { conten
   const after = collectIds(content);
   if (before.length !== after.length) return null;
   const map = new Map<string, string>();
-  after.forEach((id, i) => {
-    if (id !== before[i]) map.set(id, before[i]!);
-  });
+  const decided = new Set<string>(); // an id seen twice (a gap and its word) is matched once
+  const take = (from: string, to: string) => {
+    if (decided.has(from)) return;
+    decided.add(from);
+    if (from !== to && sameKind(from, to)) map.set(from, to);
+  };
+  // Items are matched inside their own group (gaps with gaps, cards with cards):
+  // by text when every item there has its own text (shuffled lists), else in order.
+  const groups = [...new Set(after.map((i) => i.group))];
+  for (const g of groups) {
+    const olds = before.filter((i) => i.group === g);
+    const news = after.filter((i) => i.group === g);
+    if (olds.length !== news.length) return null;
+    const texts = (list: IdItem[]) => list.map((i) => i.text);
+    const byText =
+      news.every((i) => i.text !== null) && new Set(texts(news)).size === news.length && new Set(texts(olds)).size === olds.length;
+    news.forEach((n, i) => {
+      const o = byText ? olds.find((x) => x.text === n.text) : olds[i];
+      if (o) take(n.id, o.id);
+    });
+  }
+  // Every id must stay unique after the renaming; otherwise keep the new ids.
+  const final = after.map((i) => map.get(i.id) ?? i.id);
+  const firstOf = new Map<string, string>();
+  for (const [i, f] of final.entries()) {
+    const src = after[i]!.id;
+    if (firstOf.has(f) && firstOf.get(f) !== src) return { content, key };
+    firstOf.set(f, src);
+  }
   return { content: renameIds(content, map), key: renameIds(key, map) };
 }
 
