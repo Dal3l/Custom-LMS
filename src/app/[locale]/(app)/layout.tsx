@@ -59,7 +59,7 @@ export default async function AppLayout({ children, params }: LayoutProps<"/[loc
           </div>
           <NewYearDecor />
         </header>
-        <div className="app-content mx-auto w-full max-w-5xl flex-1 p-4 sm:p-6 in-lesson:max-w-[86rem]">
+        <div className="app-content mx-auto w-full max-w-5xl flex-1 p-4 sm:p-6 in-lesson:max-w-[74rem]">
           <AccessGate blocked={blocked} role={profile.role}>
             {liveClasses && !blocked ? (
               // Students follow their classes live: lessons open by themselves, "Show to students".

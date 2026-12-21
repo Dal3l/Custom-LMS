@@ -200,7 +200,7 @@ export function LessonPlayer({
     <TestModeProvider mode={classAnswers ? test : undefined}>
     <AnswerPlaceContext.Provider value={answerPlace}>
     {/* Wide screens: tools on the left, sections on the right, both always in view. */}
-    <div className="xl:grid xl:grid-cols-[3.5rem_minmax(0,1fr)_17rem] xl:items-start xl:gap-7">
+    <div className="xl:grid xl:grid-cols-[3rem_minmax(0,46rem)_15rem] xl:items-start xl:justify-center xl:gap-6">
       {/* The tools: one white column (wide screens); its place stays even without tools. */}
       <aside
         className="hidden empty:invisible xl:sticky xl:top-20 xl:flex xl:flex-col xl:items-center xl:gap-1.5 xl:rounded-[20px] xl:bg-card xl:p-2 xl:shadow-[0_2px_10px_rgba(27,31,59,0.06)]"
@@ -260,20 +260,20 @@ export function LessonPlayer({
       {/* The lesson's sheet: the section's title, then its tasks divided by lines. */}
       <div
         data-lesson-sheet
-        className="-mx-4 bg-card px-4 pt-6 pb-6 sm:mx-0 sm:rounded-[28px] sm:px-8 sm:pt-9 sm:shadow-[0_4px_24px_rgba(27,31,59,0.07)] sm:ring-1 sm:ring-border/50 lg:px-12"
+        className="-mx-4 bg-card px-4 pt-5 pb-5 sm:mx-0 sm:rounded-3xl sm:px-7 sm:pt-7 sm:shadow-[0_4px_24px_rgba(27,31,59,0.07)] sm:ring-1 sm:ring-border/50 lg:px-10"
       >
-        <div className="flex flex-col gap-1.5 border-b pb-6">
+        <div className="flex flex-col gap-1 border-b pb-5">
           <span className="text-xs font-black tracking-[0.08em] text-primary uppercase">
             {inExtra && extraGroup ? `${extraGroup.label} · ` : ""}
             {t("sectionNumber", { n: index + 1 })}
           </span>
-          <h2 className="text-[26px] leading-tight font-black sm:text-[34px]">{active.title}</h2>
+          <h2 className="text-[22px] leading-tight font-black sm:text-[26px]">{active.title}</h2>
         </div>
 
         {active.exercises.length === 0 ? (
           <p className="mt-6 rounded-2xl border border-dashed p-6 text-center text-muted-foreground">{t("emptySection")}</p>
         ) : (
-          <ol className="flex flex-col divide-y text-[17px] sm:text-lg">
+          <ol className="flex flex-col divide-y text-base">
             {active.exercises.map((exercise, i) => (
               <PlayerExercise
                 // Remounting clears typed answers when the teacher presses "Reset".
@@ -303,10 +303,10 @@ export function LessonPlayer({
         )}
 
         {(next || previous || sectionFooter) && (
-          <div className="mt-6 flex flex-col-reverse gap-3 border-t pt-6 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-4 flex flex-col-reverse gap-3 border-t pt-5 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex flex-wrap gap-2">
               {previous && (
-                <Button variant="outline" size="lg" className="h-12 max-w-full rounded-2xl px-5" onClick={() => select(previous.id)}>
+                <Button variant="outline" size="lg" className="h-10 max-w-full rounded-xl px-4" onClick={() => select(previous.id)}>
                   <ArrowLeft aria-hidden="true" />
                   <span className="truncate">{t("previous", { title: previous.title })}</span>
                 </Button>
@@ -314,7 +314,7 @@ export function LessonPlayer({
               {sectionFooter?.(active, !next)}
             </div>
             {next && (
-              <Button size="lg" className="h-12 max-w-full rounded-2xl px-6 shadow-md shadow-primary/25" onClick={() => select(next.id)}>
+              <Button size="lg" className="h-10 max-w-full rounded-xl px-5 shadow-sm shadow-primary/25" onClick={() => select(next.id)}>
                 <span className="truncate">{t("next", { title: next.title })}</span>
                 <ArrowRight aria-hidden="true" />
               </Button>
@@ -324,7 +324,7 @@ export function LessonPlayer({
       </div>
     </div>
       <aside className="hidden xl:sticky xl:top-20 xl:block" data-lesson-sections>
-        <nav aria-label={t("sections")} className="flex flex-col gap-0.5 rounded-3xl bg-card p-4 shadow-[0_2px_10px_rgba(27,31,59,0.06)]">
+        <nav aria-label={t("sections")} className="flex flex-col gap-0.5 rounded-2xl bg-card p-3 shadow-[0_2px_10px_rgba(27,31,59,0.06)]">
           <p className="px-2 text-xs font-black tracking-[0.06em] text-muted-foreground uppercase">{t("sections")}</p>
           {completedSectionIds && (
             <div className="mb-2 flex flex-col gap-1.5 px-2 pt-1">
@@ -349,18 +349,18 @@ export function LessonPlayer({
                 aria-current={isActive ? "true" : undefined}
                 onClick={() => select(s.id)}
                 className={cn(
-                  "flex items-start gap-2.5 rounded-xl px-2 py-2 text-left text-sm font-semibold text-foreground/80 transition-colors hover:bg-accent",
+                  "flex items-start gap-2 rounded-lg px-2 py-1.5 text-left text-[13px] font-semibold text-foreground/80 transition-colors hover:bg-accent",
                   isActive && "bg-primary/10 text-primary hover:bg-primary/15",
                 )}
               >
                 <span
                   className={cn(
-                    "mt-px grid size-5 shrink-0 place-items-center rounded-full border-2 border-border bg-background",
+                    "mt-px grid size-4 shrink-0 place-items-center rounded-full border-2 border-border bg-background",
                     isDone && "border-emerald-500 bg-emerald-500 text-white",
                     isActive && !isDone && "border-primary shadow-[inset_0_0_0_3px_var(--background)] bg-primary",
                   )}
                 >
-                  {isDone && <Check className="size-3 stroke-[3]" aria-label={t("sectionDone")} />}
+                  {isDone && <Check className="size-2.5 stroke-[3]" aria-label={t("sectionDone")} />}
                 </span>
                 <span className="min-w-0 flex-1 break-words">
                   {i + 1}. {s.title}
@@ -370,7 +370,7 @@ export function LessonPlayer({
           })}
         </nav>
         {extraGroup && (
-          <nav aria-label={extraGroup.label} className="mt-3 flex flex-col gap-0.5 rounded-3xl border border-dashed bg-card p-4">
+          <nav aria-label={extraGroup.label} className="mt-3 flex flex-col gap-0.5 rounded-2xl border border-dashed bg-card p-3">
             <p className="px-2 pb-1 text-xs font-black tracking-[0.06em] text-muted-foreground uppercase">{extraGroup.label}</p>
             {extra.length === 0 && <p className="px-2 pb-1 text-sm text-muted-foreground">{t("noExtraSections")}</p>}
             {extra.map((s, i) => (
@@ -380,7 +380,7 @@ export function LessonPlayer({
                 aria-current={s.id === activeId ? "true" : undefined}
                 onClick={() => select(s.id)}
                 className={cn(
-                  "flex items-start gap-2 rounded-xl px-2 py-2 text-left text-sm font-semibold text-foreground/80 transition-colors hover:bg-accent",
+                  "flex items-start gap-2 rounded-lg px-2 py-1.5 text-left text-[13px] font-semibold text-foreground/80 transition-colors hover:bg-accent",
                   s.id === activeId && "bg-primary/10 text-primary hover:bg-primary/15",
                 )}
               >
@@ -607,7 +607,7 @@ function ReviewExercise({
         <div className="flex items-start gap-3">
           <TaskNumber number={number} />
           {/* The task's instruction: big and bold, so it stands out from the text of the task. */}
-          {exercise.title && <p className="min-w-0 flex-1 pt-1 text-xl leading-snug font-extrabold break-words sm:text-2xl">{exercise.title}</p>}
+          {exercise.title && <p className="min-w-0 flex-1 pt-0.5 text-lg leading-snug font-extrabold break-words">{exercise.title}</p>}
           {mode && (
             <span className={cn("ml-auto shrink-0 pt-2 text-sm font-semibold tabular-nums", studentResult?.correct ? "text-emerald-700" : "text-muted-foreground")}>
               {!saved
@@ -775,7 +775,7 @@ function AnswerExercise({
         <div className="flex items-start gap-3">
           <TaskNumber number={number} />
           {/* The task's instruction: big and bold, so it stands out from the text of the task. */}
-          {exercise.title && <p className="min-w-0 flex-1 pt-1 text-xl leading-snug font-extrabold break-words sm:text-2xl">{exercise.title}</p>}
+          {exercise.title && <p className="min-w-0 flex-1 pt-0.5 text-lg leading-snug font-extrabold break-words">{exercise.title}</p>}
           {(pending || (result && total > 0)) && (
             <span
               className={cn(
@@ -825,7 +825,7 @@ function AnswerExercise({
           <div className="flex justify-end">
             <Button
               size="lg"
-              className="h-11 rounded-xl px-5"
+              className="rounded-xl px-4"
               onClick={() => void runCheck(answer)}
               disabled={pending || !hasAnyAnswer(answer) || (result !== null && !answeredSinceCheck)}
             >
@@ -845,11 +845,11 @@ function AnswerExercise({
  * lines (see the list), a big number and a big instruction start each one.
  */
 const TASK_SHELL =
-  "relative flex flex-col gap-4 py-7 transition-shadow group-data-[flash=true]:rounded-2xl group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/40";
+  "relative flex flex-col gap-3.5 py-6 transition-shadow group-data-[flash=true]:rounded-2xl group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/40";
 
 function TaskNumber({ number }: { number: string }) {
   return (
-    <span className="grid h-9 min-w-11 shrink-0 place-items-center rounded-xl bg-primary/10 px-2 text-[15px] font-black text-primary tabular-nums sm:h-10 sm:min-w-12 sm:text-base">
+    <span className="grid h-8 min-w-10 shrink-0 place-items-center rounded-lg bg-primary/10 px-2 text-sm font-black text-primary tabular-nums">
       {number}
     </span>
   );
