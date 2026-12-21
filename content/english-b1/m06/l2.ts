@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("b1-6.2", "Fake or fact?", () => [
       "Talk to your teacher.",
       "- Which of these did you believe before? Where did you hear it?\n- Have you ever shared something online and later found out it wasn't true? What happened? 😳\n- Who do you trust most for news: TV, newspapers, bloggers, friends? Why?",
     ),
+    suggested("**Sample answers:**\n- *I believed that we use only 10% of our brain. I heard it in a film.*\n- *Yes — I shared a \"news\" story about a celebrity, and it was fake.* 😳\n- *Newspapers with a long history — they check facts.*"),
     tip("After the quiz, give the real facts briefly: lightning often hits tall buildings again and again; goldfish can remember things for months. Ask: *Why do myths spread so easily?* — it leads into the topic."),
   ]),
 
@@ -83,6 +85,7 @@ export default lesson("b1-6.2", "Fake or fact?", () => [
       "After the video: talk to your teacher.",
       "- Which steps did the video suggest? Which ones do you already do?\n- Which step is the hardest for you? Why?\n- Do you think young people or older people believe fake news more easily? 🤔",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Check the source, the date, the author, and look for the story on other websites. I already check the date.*\n- *Checking the source — it takes time.*\n- *Older people — they trust anything in the family chat!* 🤔"),
   ]),
 
   section("Reading: How a fake goes viral", [
@@ -131,7 +134,7 @@ export default lesson("b1-6.2", "Fake or fact?", () => [
     table("passive-more"),
     choose(
       "Choose the right form.",
-      "1. The video [*has been watched/has watched] 5 million times.\n2. Photos [*can be edited/can edited] in seconds.\n3. Facts [*should be checked/should checked] before you share them.\n4. The results [*will be announced/will announced] on Friday.\n5. My account [*has been hacked/has hacked]! 😱\n6. Mobile phones [*must be switched/must switched] off during the exam.\n7. The story [*hasn't been confirmed/hasn't confirmed] yet.\n8. This problem [*can't be solved/can't solve] in one day.",
+      "1. The video [*has been watched/has watched/has been watch] 5 million times.\n2. Photos [*can be edited/can edited/can be edit] in seconds.\n3. Facts [*should be checked/should checked/should be check] before you share them.\n4. The results [*will be announced/will announced/will be announce] on Friday.\n5. My account [*has been hacked/has hacked/has been hack]! 😱\n6. Mobile phones [*must be switched/must switched/must be switch] off during the exam.\n7. The story [*hasn't been confirmed/hasn't confirmed/hasn't been confirm] yet.\n8. This problem [*can't be solved/can't solve/can't be solve] in one day.",
     ),
     gaps(
       "Complete with the passive.",
@@ -160,10 +163,12 @@ export default lesson("b1-6.2", "Fake or fact?", () => [
       "Game: Real or fake headline? 🔍",
       "Your teacher reads headlines — some real, some invented. Decide: real or fake? Explain why!\n\n*It sounds too surprising / too perfect… There's no source… It could be checked by… I've seen it on a reliable website…*\n\nThen invent two headlines yourself — one real, one fake — and test your teacher! 😄",
     ),
+    suggested("**Your headlines (examples):**\n- *Real: \"Man finds lost wedding ring inside a carrot.\"*\n- *Fake: \"Scientists prove cats can read.\"*\n- *Real: \"Iceland has no mosquitoes.\"*\n\n**Sample student reasoning:** *It sounds too perfect. There's no source. It could be checked on a reliable website.* 🔍"),
     text(
       "Talk to your teacher.",
       "- Should social media companies be made to remove fake news? Who should decide what's fake? ⚖️\n- Should AI images always be marked as AI? Why / why not?\n- Has a fake story ever been shared in your family chat? What happened?\n- What would you teach a 12-year-old about fake news?",
     ),
+    suggested("**Sample answers:**\n- *Yes, they should be made to remove it — but independent experts should decide.* ⚖️\n- *Yes — people should know if an image was created by AI.*\n- *Yes — a fake message about free money from the bank. My aunt believed it!*\n- *Always check the source before you share.*"),
     tip("For the headline game, prepare 6 headlines: 3 real recent (surprising but true) ones from reliable sites and 3 invented. Make the student justify each answer with language from the lesson."),
   ]),
 
@@ -185,7 +190,7 @@ export default lesson("b1-6.2", "Fake or fact?", () => [
       video("Watch: the passive with modal verbs.", "duc5sFPsq4U"),
       choose(
         "Choose.",
-        "1. The museum [*has been closed/has closed] for repairs since May.\n2. Tickets [*can be bought/can bought] online.\n3. The new park [*will be opened/will open by] next month.\n4. All phones [*must be turned/must turn] off.\n5. Our flight [*has been cancelled/has cancelled]! ✈️\n6. These rules [*should be followed/should follow] by everyone.\n7. The thief [*hasn't been found/hasn't found] yet.\n8. This mistake [*could be/could] avoided if we check the facts.",
+        "1. The museum [*has been closed/has closed/has been close] for repairs since May.\n2. Tickets [*can be bought/can bought/can be buy] online.\n3. The new park [*will be opened/will open by/will be open] next month.\n4. All phones [*must be turned/must turn/must be turn] off.\n5. Our flight [*has been cancelled/has cancelled/has been cancel]! ✈️\n6. These rules [*should be followed/should follow/should be follow] by everyone.\n7. The thief [*hasn't been found/hasn't found/hasn't been find] yet.\n8. This mistake [*could be/could/could been] avoided if we check the facts.",
       ),
     ],
     "Homework: Grammar",

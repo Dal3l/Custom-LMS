@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
       "Talk to your teacher.",
       "- What's one new thing in your life this year — a hobby, a habit, a series, a person? How did it start?\n- Is there something you keep putting off? Why do you think you avoid it? 😅\n- Who haven't you seen for a long time that you'd really love to catch up with? What would you ask them first?",
     ),
+    suggested("**Sample answers:**\n- *I've taken up running. A friend invited me to a park run and I've been going every Saturday since then.*\n- *Going to the dentist! I hate it, so I keep putting it off.* 😅\n- *My cousin who lives in Canada. I'd ask: \"How's life there? Do you miss home?\"*"),
     tip("Answer the questions yourself first, with real details — it makes the student open up. Use the new grammar naturally (*I've been reading a great book lately…*), but don't explain it yet."),
   ]),
 
@@ -105,6 +107,8 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
       ["Dana has completely given up sugar.", false],
       ["Dana has been thinking about a change for a long time.", true],
     ]),
+    text("Talk about the listening.", "- What has Leo been doing since he came back from Berlin?\n- What has Dana been doing this year? What does she want to change?\n- Which of them would you like to have a coffee with? Why?"),
+    suggested("**Answers:** *Leo has been working remotely for a German company, staying with his parents and learning the guitar. Dana has been training for a marathon, has given up sugar (mostly) and has been doing an online design course — she wants to leave the bank and work in design.*\n\n**Sample opinion:** *Dana — she's brave to change her career at thirty.*"),
   ]),
 
   section("Grammar: Present Perfect Continuous", [
@@ -116,15 +120,15 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
     table("ppc"),
     choose(
       "Choose the right form.",
-      "1. I'm exhausted — I [*'ve been working/'m working] since 7 a.m.\n2. How long [*have you been learning/are you learning] English?\n3. She [*'s been looking/looks] for a new flat for two months.\n4. We [*haven't been sleeping/don't sleep] well lately — the neighbors are noisy.\n5. It [*'s been raining/rains] all day. Take an umbrella! ☔\n6. They [*'ve been dating/date] for three years.\n7. What [*have you been doing/do you do]? Your hands are covered in paint! 🎨\n8. He [*'s been feeling/feels] stressed since he started his new job.",
+      "1. I'm exhausted — I [*'ve been working/'m working/'ve been work] since 7 a.m.\n2. How long [*have you been learning/are you learning/you have been learning] English?\n3. She [*'s been looking/looks/been looking] for a new flat for two months.\n4. We [*haven't been sleeping/don't sleep/haven't been slept] well lately — the neighbors are noisy.\n5. It [*'s been raining/rains/'s been rain] all day. Take an umbrella! ☔\n6. They [*'ve been dating/date/'ve been date] for three years.\n7. What [*have you been doing/do you do/you have been doing]? Your hands are covered in paint! 🎨\n8. He [*'s been feeling/feels/'s been feel] stressed since he started his new job.",
     ),
     gaps(
       "Complete with the Present Perfect Continuous.",
       "1. I [have been waiting/'ve been waiting] for you for an hour! (wait)\n2. She [has been studying/'s been studying] all night for the exam. (study)\n3. How long [have you been living] in Astana? (you / live)\n4. My brother [has been playing/'s been playing] video games since lunch. (play)\n5. We [haven't been going/have not been going] to the gym lately. (not / go)\n6. [Have they been working] together for long? (they / work)\n7. My phone [has been acting/'s been acting] strange all week. (act)\n8. What [have you been reading] lately? (you / read)",
     ),
     choose(
-      "Present Continuous (now) or Present Perfect Continuous (how long)? Choose.",
-      "1. Shh! The baby [*is sleeping/has been sleeping] — don't wake her up.\n2. The baby [*has been sleeping/is sleeping] for three hours — is she OK?\n3. I [*'m reading/'ve been reading] a great book right now. 📖\n4. I [*'ve been reading/'m reading] this book since Monday.\n5. Where are you? I [*'m waiting/'ve been waiting] outside the cinema.\n6. Where are you? I [*'ve been waiting/'m waiting] for 30 minutes! 😠\n7. Kenji [*is working/has been working] from home today.\n8. Kenji [*has been working/is working] from home since the summer.",
+      "Choose the right form.",
+      "1. Shh! The baby [*is sleeping/has been sleeping/sleeps already] — don't wake her up.\n2. The baby [*has been sleeping/is sleeping/sleep] for three hours — is she OK?\n3. I [*'m reading/'ve been reading/reading] a great book right now. 📖\n4. I [*'ve been reading/'m reading/read] this book since Monday.\n5. Where are you? I [*'m waiting/'ve been waiting/wait] outside the cinema.\n6. Where are you? I [*'ve been waiting/'m waiting/waited] for 30 minutes! 😠\n7. Kenji [*is working/has been working/working] from home today.\n8. Kenji [*has been working/is working/working] from home since the summer.",
     ),
     drag(
       "Complete the messages.",
@@ -159,10 +163,12 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
       "Role-play: Long time no see! ☕",
       "You meet an old friend (your teacher) in a café. You haven't seen each other for two years.\n\n**Find out:**\n- where they've been living and working\n- what new things they've been doing (hobbies, courses, sport…)\n- what they've given up or taken up\n- one thing they've been putting off\n\n**Useful:** *No way! How long has it been? What have you been up to? Seriously? Good for you! Let's not wait another two years!*",
     ),
+    suggested("**Your lines (the old friend):** *Hi! Wow, long time no see! I've been living in Istanbul for the last two years — I've been working for a travel company. I've taken up diving, and I've given up coffee, believe it or not! I've been putting off learning Turkish properly…*\n\n**Sample student questions:** *Where have you been living? What have you been doing lately? How long have you been diving? What made you give up coffee?*\n\n**Check:** the Present Perfect Continuous for recent activities: *I've been doing…*"),
     text(
       "Talk to your teacher.",
       "- What have you been doing lately to look after yourself? 🧘\n- Have you ever felt close to burning out? What helped?\n- What's something you've been meaning to try for years? What's stopping you?\n- If you could have a fresh start somewhere, where would it be and why? 🌱",
     ),
+    suggested("**Sample answers:**\n- *I've been going to bed earlier and walking more.* 🧘\n- *Yes, last year before my exams. A week in the mountains helped me.*\n- *Pottery — I've been meaning to try it for years, but I never have time.*\n- *By the sea in Portugal — life seems slower there.* 🌱"),
     tip("*If you have time:* “Then and now” — the student says 3 true things and 1 lie about the last year (*I've been learning to cook. I've given up coffee…*). You ask *How long have you been…?* and guess the lie."),
   ]),
 
@@ -201,7 +207,7 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
       video("Watch: the Present Perfect Continuous.", "Ttr7DowBUBk"),
       choose(
         "Choose.",
-        "1. How long [*have you been playing/do you play] tennis?\n2. Sorry I'm late! [*Have you been waiting/Are you waiting] long?\n3. I [*'ve been feeling/feel] tired lately.\n4. She [*'s been crying/cries] — her eyes are red.\n5. We [*'ve been saving/save] for a new car since last year.\n6. It [*hasn't been snowing/doesn't snow] this week.\n7. What [*have you been watching/do you watch] lately? Any good series?\n8. My neighbor [*'s been building/builds] a garage for months!",
+        "1. How long [*have you been playing/do you play/you have been playing] tennis?\n2. Sorry I'm late! [*Have you been waiting/Are you waiting/Have you been wait] long?\n3. I [*'ve been feeling/feel/feeling] tired lately.\n4. She [*'s been crying/cries/been crying] — her eyes are red.\n5. We [*'ve been saving/save/saving] for a new car since last year.\n6. It [*hasn't been snowing/doesn't snow/hasn't been snow] this week.\n7. What [*have you been watching/do you watch/you have been watching] lately? Any good series?\n8. My neighbor [*'s been building/builds/building] a garage for months!",
       ),
       gaps(
         "Write questions with How long…? and answer about you.",

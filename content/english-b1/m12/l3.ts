@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b1-12.3", "B1 Preliminary practice", () => [
       "Talk to your teacher.",
       "- How do you feel before exams — calm, excited or terrified? 😅\n- What's your secret for staying calm?\n- Which part of the exam do you think will be the easiest for you? And the hardest?",
     ),
+    suggested("**Sample answers:**\n- *A bit terrified!* 😅\n- *I breathe slowly and remember that I've prepared.*\n- *Reading will be the easiest. Listening — the hardest.*"),
     table("exam-b1"),
     tip("Today is a practice test: time each part (Reading Part 3 — 8 minutes, Part 4 — 7 minutes). Don't help during the tasks; check after each part and give the tip. Count the points together at the end."),
   ]),
@@ -124,6 +126,8 @@ export default lesson("b1-12.3", "B1 Preliminary practice", () => [
       { q: "4. What will the weather be like on Saturday afternoon?", options: ["*sunny", "cloudy", "rainy"] },
       { q: "5. Where's the post office?", options: ["*opposite the supermarket", "next to the bank", "inside the café"] },
     ]),
+    text("Talk about the listening.", "- Which conversation was the most difficult? Why?\n- What are the answers?"),
+    suggested("**Answers:** *1 — they'll meet at 6:45. 2 — she bought a scarf (and a card). 3 — Dana cycled. 4 — cloudy in the morning, sunny in the afternoon, no rain. 5 — opposite the supermarket, next to a small café.*"),
   ]),
 
   section("Listening Part 3: Complete the notes", [
@@ -136,6 +140,8 @@ export default lesson("b1-12.3", "B1 Preliminary practice", () => [
       "Complete the notes.",
       "1. Name of the place: Green [Valley]\n2. Length of the camp: [12/twelve] days\n3. Maximum students in a group: [10/ten]\n4. Afternoon activities: hiking, photography and [drama]\n5. On the last evening: every group performs a short [play]\n6. Apply before: the first of [June]",
     ),
+    text("Talk about the listening.", "- Where and when is the camp? How much does it cost?\n- What can students do in the afternoons?\n- Would you like to go to a camp like this? Which activity would you choose?"),
+    suggested("**Answers:** *Green Valley, near Almaty, 3–14 July (12 days), ages 14–18, groups of max 10. 90,000 tenge with food, lessons and transport. Hiking, photography or drama; on the last evening — a play for the parents. Apply on the website before 1 June.*\n\n**Sample opinion:** *Yes — drama sounds fun!*"),
   ]),
 
   section("Listening Part 4: An interview", [
@@ -152,6 +158,8 @@ export default lesson("b1-12.3", "B1 Preliminary practice", () => [
       { q: "What did Madina do in the speaking test?", options: ["*She listened and asked her partner questions.", "She tried to speak more than her partner.", "She spoke very fast."] },
       { q: "What was the problem on the exam day?", options: ["*The room was very cold.", "She hadn't slept well.", "She was late."] },
     ]),
+    text("Talk about the listening.", "- How did Madina change her study plan? Why?\n- What helped her with writing and listening?\n- Which of her tips will you use?"),
+    suggested("**Answers:** *Two hours every evening exhausted her, so she did 30 minutes every day and a practice test at the weekend. Writing: a list of her typical mistakes to check after every text. Listening: podcasts on the way to university — she stopped translating in her head. Speaking: it's a conversation, not a competition.*\n\n**Sample opinion:** *The list of typical mistakes — I make the same ones too.*"),
   ]),
 
   section("Writing Part 1: An email", [
@@ -176,16 +184,19 @@ export default lesson("b1-12.3", "B1 Preliminary practice", () => [
       "Part 1: Questions about you 🗣️",
       "Answer your teacher's questions with 2–3 sentences:\n\n- Where do you live? What do you like about it?\n- What do you usually do at the weekend?\n- Tell me about a teacher you remember well.\n- What would you like to learn in the future?",
     ),
+    suggested("**Sample answers:**\n- *I live in Almaty. I like it because the mountains are so close.*\n- *At the weekend I usually meet friends or go hiking.*\n- *My history teacher — she told stories, not just facts.*\n- *I'd like to learn to code and maybe Spanish.*\n\n**Tip:** 2–3 sentences per answer, with a reason or an example."),
     picture("Part 2: Describe the photo. Talk for about one minute: the place, the people, what they're doing, the weather, how they feel.", ["photos/exam-river-cleanup.jpg"]),
     picture("Part 2 (your teacher's turn): Listen to your teacher describe this photo. Then say what they forgot!", ["photos/exam-beach-cleanup.jpg"]),
     text(
       "Part 3: Talk together 🤝",
       "Your town wants young people to spend less time on their phones. Here are some ideas:\n\n- ⚽ a free sports club\n- 🎸 a music studio\n- 🍳 a cooking class\n- 🌳 a volunteering group\n- 🎲 a board games café\n\nTalk together about how each idea could help. Then decide which ONE is the best. Use: *What do you think about…? That's a good point, but… Shall we choose…?*",
     ),
+    suggested("**Sample discussion:** *What do you think about a free sports club? It would get young people moving. — That's true, but not everyone likes sport. A music studio might be more creative. — A board games café is a good idea too — people talk face to face. — So which one is the best? — I think the sports club, because it's free and helps both health and friendships.*\n\n**Your role:** ask the student questions; agree and disagree politely."),
     text(
       "Part 4: Discussion",
       "- Do you think young people spend too much time online? Why / why not?\n- What did you do in your free time when you were a child?\n- Is it better to have one hobby or many?",
     ),
+    suggested("**Sample answers:**\n- *Yes — many spend five or six hours a day on their phones.*\n- *I used to play outside with my friends and read comics.*\n- *Many hobbies when you're young; one when you know what you love.*"),
     tip("Part 2 in the exam: about 1 minute each. If the student doesn't know a word, encourage explaining it: *a small boat — you sit in it and use a paddle* (canoe). Part 3: 2–3 minutes; don't let the student just list the ideas — they must react to yours."),
   ]),
 

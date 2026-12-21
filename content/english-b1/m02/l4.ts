@@ -1,17 +1,18 @@
 import {
-  picture,
-  drag,
   box,
   choose,
+  drag,
   gaps,
   homework,
   lesson,
   listening,
   match,
+  picture,
   quiz,
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -37,6 +38,7 @@ export default lesson("b1-2.4", "Revision 1–2", () => [
       "Talk to your teacher.",
       "- What have you been doing in English outside our lessons lately — series, music, games, chatting? 🎧\n- Which was more useful for your real life: the small talk lesson or the storytelling lessons? Why?\n- What's one thing you still find difficult? Be honest! 🙂",
     ),
+    suggested("**Sample answers:**\n- *I've been watching a series in English and listening to podcasts.* 🎧\n- *Storytelling — I often tell stories about my weekend at work.*\n- *Listening — when people speak fast, I still get lost.* 🙂"),
     tip("Every task gives points. Don't help during the tasks; go through the answers after each part. Score guide for the whole lesson: 85%+ excellent; 70–85% good — review the weak topics in the next warm-ups; under 70% — repeat the grammar sections of the weak lessons. In the real exam, students have about 45 minutes for the Reading paper — tell them that Parts 1, 5 and 6 here are like the real thing."),
   ]),
 
@@ -135,6 +137,8 @@ export default lesson("b1-2.4", "Revision 1–2", () => [
       { q: "4. Why did Ben's group turn back?", options: ["*The weather was terrible.", "Someone was hurt.", "They got lost."] },
       { q: "5. Which day does Dana want for her lessons?", options: ["*Thursday", "Tuesday", "Saturday"] },
     ]),
+    text("Talk about the listening.", "- Which conversation was the most difficult to understand? Why?\n- What are the answers? What helped you?"),
+    suggested("**Answers:** *1 — he missed the first band (the bus broke down, he took a taxi). 2 — at the bookshop since February. 3 — the living room isn't finished. 4 — they turned back and had lunch in a café. 5 — she wants the Thursday evening group.*\n\n**Tip:** the first thing you hear is often a trap — listen to the end."),
   ]),
 
   section("Writing Part 1: An email", [
@@ -157,6 +161,7 @@ export default lesson("b1-2.4", "Revision 1–2", () => [
       "Part 2: Talk about the photo for 1 minute 📸",
       "Describe what you can see: **where** it is, **who** is there, **what** is happening, the **atmosphere**.\n\n*Useful: In this photo I can see… In the background / in the foreground… It looks like… I think they're…*",
     ),
+    suggested("**Sample answer:** *In this photo I can see a group of young people at an outdoor festival. In the foreground there's a girl with a flower in her hair — she's singing and smiling. In the background there's a big stage and lots of lights. It looks like a summer evening. The atmosphere seems really relaxed and happy.* 📸\n\n**Check:** *In the foreground / background… It looks like… They seem…*"),
   ]),
 
   section("Speaking Parts 3–4: Discuss", [
@@ -164,10 +169,12 @@ export default lesson("b1-2.4", "Revision 1–2", () => [
       "Part 3: Plan together 🗣️",
       "A friend is moving to a new city where they don't know anyone. Talk with your teacher about these ideas. Which **two** will help most?\n\n- 🏃 join a sports club\n- 📝 sign up for a language course\n- 🎉 go to parties and talk to strangers\n- 💻 use an app to meet people\n- 🤝 volunteer for a charity\n\n*Useful: What about…? I think … would be better because… That's a good point, but…*",
     ),
+    suggested("**Sample discussion:** *What about joining a sports club? It's a good way to meet people regularly. — That's true, but a language course might be better — everyone there is new too. — Going to parties and talking to strangers is a bit scary for most people. — I agree. So let's choose the sports club and volunteering — you meet kind people with the same interests.*\n\n**Useful:** *What about…? How do you feel about…? I'm not sure about… Shall we choose…?*"),
     text(
       "Part 4: Your opinion",
       "- Is it easier to make friends now or when your parents were young? Why?\n- What's the best way to keep in touch with old friends?\n- Do you think people tell the truth when they post about their lives online? 🤔",
     ),
+    suggested("**Sample answers:**\n- *I think it's harder now — people spend more time online than face to face.*\n- *Regular short messages and meeting at least once a year.*\n- *Not always — people only post the best moments.* 🤔"),
     tip("Part 3: about 2–3 minutes, the student should suggest, agree / disagree and reach a decision. Part 4: about 2 minutes, ask follow-up *Why?* questions. Give feedback on: range of vocabulary, linking (*because, however, for example*), and turn-taking."),
   ]),
 
@@ -194,7 +201,7 @@ export default lesson("b1-2.4", "Revision 1–2", () => [
       ),
       choose(
         "Choose.",
-        "1. I [*'ve been reading/'ve read] this book all week, but I haven't finished it.\n2. He [*'s had/'s been having] the same car since 2010.\n3. It's cold today, [*isn't it/doesn't it]?\n4. When I got home, I realized I [*had left/left already] my bag at work.\n5. We [*were having/had] dinner when the lights went out.\n6. I [*don't believe/'m not believing] him.",
+        "1. I [*'ve been reading/'ve read/reading] this book all week, but I haven't finished it.\n2. He [*'s had/'s been having/having] the same car since 2010.\n3. It's cold today, [*isn't it/doesn't it/isn't today]?\n4. When I got home, I realized I [*had left/left already/had leave] my bag at work.\n5. We [*were having/had/having] dinner when the lights went out.\n6. I [*don't believe/'m not believing/not believe] him.",
       ),
     ],
     "Homework: Review",

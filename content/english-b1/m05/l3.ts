@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -31,10 +32,12 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
       "Game: Would you take it? 💼",
       "Your teacher reads job offers. Say YES or NO — and why!\n\n1. 💰💰💰 A huge salary, but you work every weekend.\n2. 🏝️ A job on a tropical island, but the pay is very low.\n3. 🎮 Testing games all day, but in a tiny dark office.\n4. 🧑‍💻 Work from home, but you never meet your colleagues.\n5. 🐼 Looking after pandas, but you have to move to another country.\n\nWhich one is closest to your dream job?",
     ),
+    suggested("**Sample answers:**\n1. *No — I need my weekends.*\n2. *Yes, for a year — it would be an adventure!*\n3. *No, I need daylight.*\n4. *Maybe — but I'd feel lonely.*\n5. *Yes! Pandas are worth it.* 🐼\n\n**Ask more:** *What's your limit? Which offer is the worst?*"),
     text(
       "Talk to your teacher.",
       "- What did you want to be when you were seven? What happened to that dream? 🚀\n- If money wasn't a problem, what would you do every day?\n- Do you know anyone who changed careers completely? Were they happier afterwards?",
     ),
+    suggested("**Sample answers:**\n- *An astronaut. Then I found out I'm afraid of heights!* 🚀\n- *I'd travel and take photos every day.*\n- *Yes — my uncle was a lawyer and now he's a chef. He's much happier.*"),
     tip("Share your own childhood dream job — it always makes students smile. Keep note of the student's answer to “If money wasn't a problem…” — you'll come back to it in the debate."),
   ]),
 
@@ -102,6 +105,8 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
       "Complete what they said. Listen again if you need.",
       "1. Asel: I had a good salary, job [security], a nine-to-five routine.\n2. Asel: I took a big pay [cut].\n3. Ruslan: When I got [over] my injury, I joined the rescue team.\n4. Ruslan: I had to start from [scratch].\n5. Ruslan: That was my safety [net].\n6. Ruslan: I've found my [calling].",
     ),
+    text("Talk about the listening.", "- Why did Asel and Ruslan quit their jobs?\n- What has been hard for them? Do they regret it?\n- Would you take a pay cut to do something you love?"),
+    suggested("**Answers:** *Asel was bored with numbers at the bank; Ruslan was an accountant and wanted to help people after his own rescue. Asel gets up at four and earns half; the oven broke. Ruslan had to start from scratch and live on his savings. Neither regrets it.*\n\n**Sample opinion:** *Yes, if I had a safety net, like Ruslan.*"),
   ]),
 
   section("Video: Are you unhappy at work?", [
@@ -111,6 +116,7 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
       "After the video: talk to your teacher.",
       "- What reasons for being unhappy at work did the video mention? Do you agree?\n- Which new words or phrases did you notice? Write down three. ✍️\n- What makes YOU happy or unhappy in your work or studies?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Reasons like a bad boss, no growth, a boring routine. I agree with most of them.*\n- *New words: burnout, fulfilling, a career path…* ✍️\n- *Good colleagues make me happy; long meetings make me unhappy.*"),
   ]),
 
   section("Reading: Before you quit", [
@@ -148,7 +154,7 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
   section("Review: work and ability", [
     choose(
       "Choose the right form.",
-      "1. Asel [*has to/is allowed to] get up at four every morning.\n2. In the first month, they [*couldn't/didn't manage] open for a whole weekend.\n3. Ruslan [*managed to/could] find two lost tourists last month.\n4. You [*needn't/aren't allowed to] quit tomorrow — prepare first.\n5. Ruslan [*wasn't able to/couldn't to] work full-time while he trained.\n6. You're [*supposed to/allowed to] give your manager a month's notice before you leave.\n7. When she was a child, Asel [*could/managed to] bake simple cakes.\n8. Self-employed people [*have to/don't have to] pay for their own holidays.",
+      "1. Asel [*has to/is allowed to/must to] get up at four every morning.\n2. In the first month, they [*couldn't/didn't manage/could to] open for a whole weekend.\n3. Ruslan [*managed to/could/could to] find two lost tourists last month.\n4. You [*needn't/aren't allowed to/needn't to] quit tomorrow — prepare first.\n5. Ruslan [*wasn't able to/couldn't to/can't] work full-time while he trained.\n6. You're [*supposed to/allowed to/suppose] give your manager a month's notice before you leave.\n7. When she was a child, Asel [*could/managed to/managed] bake simple cakes.\n8. Self-employed people [*have to/don't have to/has to] pay for their own holidays.",
     ),
     drag(
       "Complete Ruslan's message to a friend.",
@@ -162,6 +168,7 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
       "Discuss: Money or meaning? 💸❤️",
       "- Would you take a 50% pay cut to do a job you love? Why / why not?\n- Asel says a happy customer is worth more than money. Do you agree?\n- Is job security more important than passion? Does it depend on your age? On your family?\n- Is it a good idea to turn your hobby into your job — or does it kill the fun? 🎨\n- Remember your answer to “If money wasn't a problem…”? What would you need to do to make it real?",
     ),
+    suggested("**Sample answers:**\n- *No — I have a family to support. / Yes, if I had some savings.*\n- *Partly — a happy customer is great, but you still have to pay the bills.*\n- *Security matters more when you have kids. When you're young, passion can come first.*\n- *It can kill the fun — my friend turned her baking into a business and now she hates baking!* 🎨"),
     tip("Challenge the student's answers from both sides: *But what about your family? What if it fails?* / *But aren't you wasting your life?* Push for *I'd have to… I'd need to… I'd be able to…*"),
   ]),
 
@@ -207,7 +214,7 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
       ]),
       choose(
         "Review: choose.",
-        "1. I [*managed to/could] get the job after three interviews!\n2. You [*don't need to/aren't allowed to] have a degree for this job.\n3. When I was a student, I [*could/managed to] sleep until noon. 😄\n4. Employees [*aren't allowed to/needn't] smoke in the building.\n5. I was [*supposed to/able to] send the report yesterday, but I forgot.\n6. She [*had to/could] work two jobs to pay the rent.",
+        "1. I [*managed to/could/could to] get the job after three interviews!\n2. You [*don't need to/aren't allowed to/don't need] have a degree for this job.\n3. When I was a student, I [*could/managed to/managed] sleep until noon. 😄\n4. Employees [*aren't allowed to/needn't/needn't to] smoke in the building.\n5. I was [*supposed to/able to/suppose] send the report yesterday, but I forgot.\n6. She [*had to/could/could to] work two jobs to pay the rent.",
       ),
     ],
     "Homework: Vocabulary and grammar",

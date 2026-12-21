@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -29,10 +30,12 @@ export default lesson("b1-4.4", "Revision 3–4", () => [
       "Game: Hot seat 🔥",
       "Pick a card and talk for 1 minute without stopping! Your teacher times you. ⏱️\n\n🃏 Something I used to do as a child\n🃏 Something I'm getting used to now\n🃏 What I'll be doing this time next year\n🃏 A complaint I made (or wanted to make)\n🃏 A job robots will probably do in 20 years\n\nThen your teacher takes a card. 😄",
     ),
+    suggested("**Sample answer (\"Something I'm getting used to\"):** *I'm getting used to working from home. At first it was hard — I kept checking the fridge! Now I'm used to starting at 9 and having a proper lunch break.* ⏱️\n\n**Check:** *used to / be used to / get used to*, the Future Continuous, *likely / bound to*."),
     text(
       "Talk to your teacher.",
       "- Which habit from your childhood have you kept — and which one have you happily lost? 🔄\n- Which lesson in these two modules made you think the most? Why?\n- Be honest: are you more nostalgic about the past or excited about the future?",
     ),
+    suggested("**Sample answers:**\n- *I've kept reading before bed. I've happily lost biting my nails.* 🔄\n- *The lesson about the future of work — it made me think about my career.*\n- *Excited about the future!*"),
     tip("Every task gives points. Don't help during the tasks; check the answers after each part. Score guide: 85%+ excellent; 70–85% good — review the weak topics in the next warm-ups; under 70% — repeat the grammar sections of the weak lessons. Tell the student that Reading Parts 3 and 4 are the longest in the real exam: they should read the questions first."),
   ]),
 
@@ -86,7 +89,7 @@ export default lesson("b1-4.4", "Revision 3–4", () => [
   section("Grammar check", [
     choose(
       "Choose the right answer.",
-      "1. When I was little, we [*would/used] spend every summer at the lake.\n2. I [*used to/am used to] have long hair, but I cut it last year.\n3. She's from Spain, so she isn't used to [*the cold/be cold].\n4. I'll call you when I [*get/will get] to the station.\n5. This time tomorrow I [*'ll be flying/fly] to Istanbul.\n6. The concert [*starts/is starting to] at 8 p.m. — here are the tickets.\n7. AI is [*likely/probably] to change many jobs.\n8. A: I'm thirsty. B: I [*'ll get/'m getting tomorrow] you some water.",
+      "1. When I was little, we [*would/used/use] spend every summer at the lake.\n2. I [*used to/am used to/use to] have long hair, but I cut it last year.\n3. She's from Spain, so she isn't used to [*the cold/be cold/cold weathers].\n4. I'll call you when I [*get/will get/will getting] to the station.\n5. This time tomorrow I [*'ll be flying/fly/'ll flying] to Istanbul.\n6. The concert [*starts/is starting to/starting] at 8 p.m. — here are the tickets.\n7. AI is [*likely/probably/probable] to change many jobs.\n8. A: I'm thirsty. B: I [*'ll get/'m getting tomorrow/'ll getting] you some water.",
     ),
     gaps(
       "Complete with the right form of the verb in brackets.",
@@ -148,6 +151,8 @@ export default lesson("b1-4.4", "Revision 3–4", () => [
       ["He takes language lessons every day.", false],
       ["He thinks moving abroad is easy.", false],
     ]),
+    text("Talk about the listening.", "- Why did Ben leave London? Why Norway?\n- What was hard to get used to? How did he deal with it?\n- Would you move to a small village abroad? What would you miss?"),
+    suggested("**Answers:** *He was always tired and stressed and spent two hours a day on the train; he fell in love with the mountains on a hiking trip. The winter darkness — the locals taught him to enjoy candles, warm drinks and skiing under the northern lights.*\n\n**Sample opinion:** *Maybe for a year. I'd miss cafés and my friends.*"),
   ]),
 
   section("Writing Part 2: An article", [
@@ -163,11 +168,13 @@ export default lesson("b1-4.4", "Revision 3–4", () => [
       "Part 1: Questions about you 🗣️",
       "Answer your teacher's questions with 2–3 sentences each:\n\n- Where did you grow up? What did you use to do there as a child?\n- What's something new you're getting used to at the moment?\n- What will you be doing this weekend?\n- How do you think your job or studies will change in the future?",
     ),
+    suggested("**Sample answers:**\n- *I grew up in Taraz. I used to play outside with my cousins all day and we would go to the river in summer.*\n- *I'm getting used to my new job — I have to get up at six now.*\n- *This weekend I'll be visiting my grandparents in the village.*\n- *I think my job will change a lot — AI will probably do the reports, so I'll focus on clients.*\n\n**Check:** 2–3 sentences per answer, *used to / would*, *get used to*, the Future Continuous."),
     picture("Part 2: Describe the photo.", ["photos/retro-payphone.jpg"]),
     text(
       "Part 2: Talk about the photo for 1 minute 📸",
       "Describe the photo: **where** it is, **what** you can see, the **weather** and the **atmosphere**. Then say: *How did people use to use this? Do you think we'll still have them in 10 years?*\n\n*Useful: In the foreground… In the background… It looks like… People used to…*",
     ),
+    suggested("**Sample answer:** *In this photo I can see an old phone box on a quiet street. In the foreground there's a red phone box, and in the background there are some houses and trees. It looks like a cloudy day. People used to use phone boxes to call their families when there were no mobile phones. I don't think we'll still have them in ten years — maybe only as decorations or tiny libraries!* 📸"),
   ]),
 
   section("Your result and the project", [
@@ -193,7 +200,7 @@ export default lesson("b1-4.4", "Revision 3–4", () => [
       ),
       choose(
         "Choose.",
-        "1. When I was a child, I [*would/am used to] walk to school.\n2. I'm getting used to [*driving/drive] on the right.\n3. The train [*leaves/will leaving] at 10:15.\n4. I'll text you when I [*arrive/will arrive].\n5. Robots [*might/are bound] help in hospitals — we'll see.\n6. [*Did you use to/Were you used to] have a pet?",
+        "1. When I was a child, I [*would/am used to/use] walk to school.\n2. I'm getting used to [*driving/drive/drove] on the right.\n3. The train [*leaves/will leaving/leaving] at 10:15.\n4. I'll text you when I [*arrive/will arrive/arriving].\n5. Robots [*might/are bound/are likely] help in hospitals — we'll see.\n6. [*Did you use to/Were you used to/Used you to] have a pet?",
       ),
     ],
     "Homework: Review",

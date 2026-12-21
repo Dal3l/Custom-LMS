@@ -10,6 +10,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -37,6 +38,7 @@ export default lesson("b1-4.2", "Robots at work", () => [
       "Talk to your teacher.",
       "- Do you use AI in your study or work? What for — and what do you never use it for? 🤖\n- Which part of your job (or your future job) would you happily give to a robot? Which part never?\n- If your job disappeared tomorrow, what would you like to do instead?",
     ),
+    suggested("**Sample answers:**\n- *Yes, to check my emails and get ideas. I never use it for personal messages.* 🤖\n- *I'd give reports to a robot, but never talking to clients.*\n- *I'd like to be a photographer.*"),
     tip("Keep it personal and balanced — some students are excited about AI, others are worried. Don't give your own opinion yet: save it for the debate."),
   ]),
 
@@ -82,6 +84,7 @@ export default lesson("b1-4.2", "Robots at work", () => [
       "After the video: talk to your teacher.",
       "- Which idea from the video did you find most interesting or surprising?\n- Which new words did you notice? Write down three. ✍️\n- Do you feel more optimistic or more worried about the future of work after watching? Why?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The most surprising idea was…*\n- *New words: automation, remote, skills…* ✍️\n- *More optimistic — new jobs will appear. / More worried — it's changing so fast.*"),
   ]),
 
   section("Reading: Will a robot take my job?", [
@@ -124,7 +127,7 @@ export default lesson("b1-4.2", "Robots at work", () => [
     table("future-forms"),
     choose(
       "Choose the best future form.",
-      "1. I [*'m seeing/'ll see] the dentist at 4 tomorrow — I booked last week. 🦷\n2. A: This bag is heavy. B: I [*'ll carry/'m carrying] it for you.\n3. Look at that traffic! We [*'re going to/will] be late.\n4. The train [*leaves/is leaving to] at 7:45 tomorrow morning. 🚆\n5. I think AI [*will/is meeting] change medicine a lot.\n6. We've decided: we [*'re going to/will to] start our own business.\n7. What time [*does/is] the conference start? — At 9, it's on the program.\n8. Don't worry, I [*won't/'m not going] tell anyone your secret. 🤐",
+      "1. I [*'m seeing/'ll see/'m see] the dentist at 4 tomorrow — I booked last week. 🦷\n2. A: This bag is heavy. B: I [*'ll carry/'m carrying/'m carry] it for you.\n3. Look at that traffic! We [*'re going to/will/'re going] be late.\n4. The train [*leaves/is leaving to/leaving] at 7:45 tomorrow morning. 🚆\n5. I think AI [*will/is meeting/going] change medicine a lot.\n6. We've decided: we [*'re going to/will to/going to] start our own business.\n7. What time [*does/is/do] the conference start? — At 9, it's on the program.\n8. Don't worry, I [*won't/'m not going/not] tell anyone your secret. 🤐",
     ),
     gaps(
       "Complete with the right future form of the verb in brackets.",
@@ -142,7 +145,7 @@ export default lesson("b1-4.2", "Robots at work", () => [
     }),
     choose(
       "Choose the right word.",
-      "1. Look at those black clouds! It's [*likely/unlikely] to rain — take an umbrella.\n2. AI [*might/is bound] help us find new medicines.\n3. I'll [*probably/likely] work from home on Friday.\n4. Robots [*are unlikely/won't likely] to become our bosses.\n5. I [*probably won't/won't probably] go to the meeting.\n6. If you work this hard, you're [*bound/unlikely] to succeed! 🏆\n7. My job [*could/is bound] disappear — I'm not sure.\n8. Teachers [*definitely won't/won't definitely] disappear next year.",
+      "1. Look at those black clouds! It's [*likely/unlikely/probably] to rain — take an umbrella.\n2. AI [*might/is bound/is likely] help us find new medicines.\n3. I'll [*probably/likely/likely to] work from home on Friday.\n4. Robots [*are unlikely/won't likely/won't probably] to become our bosses.\n5. I [*probably won't/won't probably/not probably] go to the meeting.\n6. If you work this hard, you're [*bound/unlikely/probably] to succeed! 🏆\n7. My job [*could/is bound/is likely] disappear — I'm not sure.\n8. Teachers [*definitely won't/won't definitely/not definitely] disappear next year.",
     ),
     order("Make sentences.", [
       "AI is likely to change many jobs.",
@@ -158,10 +161,12 @@ export default lesson("b1-4.2", "Robots at work", () => [
       "Debate: “In 20 years, AI will do most of our jobs.” 🤖⚖️",
       "Your teacher takes one side, you take the other. Then swap!\n\n**Agree** 👍: AI is fast and cheap, it already writes, draws and drives, companies want to save money…\n**Disagree** 👎: people need empathy and creativity, new jobs will appear, laws will protect workers…\n\n**Use:** *It's likely to… It's bound to… It might… It's unlikely that… I definitely think… I'm not so sure. On the other hand…*",
     ),
+    suggested("**Sample arguments:**\n- **Agree:** *AI is bound to replace many office jobs — it's faster and cheaper, and it already writes and draws.*\n- **Disagree:** *It's unlikely to replace jobs that need empathy. New jobs will probably appear, just like after the internet.*\n\n**Your side:** take the opposite view; then swap."),
     text(
       "Talk to your teacher.",
       "- Which jobs are most likely to change in your country in the next ten years? Which are safe?\n- Should children learn to use AI at school, or should schools ban it? 🏫\n- What human skill do you think will be the most valuable in the future? Why?\n- What are you going to learn this year to be ready for the future?",
     ),
+    suggested("**Sample answers:**\n- *Bank and call-center jobs are likely to change. Doctors and teachers are probably safe.*\n- *They should learn to use it — but not for every homework.* 🏫\n- *Empathy — machines can't really understand people.*\n- *I'm going to take a course in data analysis.*"),
     tip("Give 2 minutes to prepare three arguments. Each side speaks for 1 minute, then free discussion. Note how the student shows certainty: push for *likely to / bound to / might* instead of just *will*. After swapping sides, ask what they REALLY think."),
   ]),
 
@@ -183,7 +188,7 @@ export default lesson("b1-4.2", "Robots at work", () => [
       video("Watch: future tenses — present continuous, going to, will.", "De_54szvmFM"),
       choose(
         "Choose.",
-        "1. I'm sure you [*'ll pass/'re passing] the exam.\n2. We [*'re having/'ll have] a party on Saturday — everyone's invited!\n3. The museum [*opens/is going to open] at 10 every day.\n4. A: It's cold in here. B: I [*'ll close/'m closing] the window.\n5. She's bought paint. She [*'s going to/will to] paint her room.\n6. AI is [*likely/probably] to change education.\n7. I [*probably won't/won't probably] come tonight.\n8. Robots [*might/are bound] do the housework one day — who knows?",
+        "1. I'm sure you [*'ll pass/'re passing/passing] the exam.\n2. We [*'re having/'ll have/having] a party on Saturday — everyone's invited!\n3. The museum [*opens/is going to open/opening] at 10 every day.\n4. A: It's cold in here. B: I [*'ll close/'m closing/closing] the window.\n5. She's bought paint. She [*'s going to/will to/going] paint her room.\n6. AI is [*likely/probably/probable] to change education.\n7. I [*probably won't/won't probably/not probably] come tonight.\n8. Robots [*might/are bound/is likely] do the housework one day — who knows?",
       ),
     ],
     "Homework: Grammar",

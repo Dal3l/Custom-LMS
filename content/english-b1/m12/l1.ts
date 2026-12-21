@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -41,6 +42,7 @@ export default lesson("b1-12.1", "I wish I could…", () => [
       "Talk to your teacher.",
       "- Which of the six wishes is the closest to yours? Why?\n- What's one skill you wish you had? What would you do with it?\n- Think of a small thing that annoys you every day. Finish: *I wish…* 😄\n- Is it better to wish for things or to plan them?",
     ),
+    suggested("**Sample answers:**\n- *\"I wish I could travel anywhere\" — that's mine.*\n- *I wish I could play the guitar. I'd play at parties.*\n- *I wish my neighbors wouldn't drill on Sunday mornings!* 😄\n- *Plan them — wishes don't happen on their own.*"),
     tip("Don't explain the grammar yet — just let the student use *I wish I could / had…* naturally. Then ask: *Is it true now?* (No!) — that's the key idea of the lesson."),
   ]),
 
@@ -120,7 +122,7 @@ export default lesson("b1-12.1", "I wish I could…", () => [
     table("wish"),
     choose(
       "Choose the right form.",
-      "1. I'm so tired. I wish I [*didn't have/don't have] to work today. 😴\n2. It's raining again. If only it [*were/is] sunny!\n3. I wish I [*could/can] speak Korean like Daniyar.\n4. We live in a tiny flat. I wish we [*had/have] a garden. 🌳\n5. I [*hope/wish] you have a great holiday! (= it's possible)\n6. My brother always takes my charger. I wish he [*wouldn't/doesn't] do that!\n7. She wishes she [*lived/lives] closer to the sea. 🌊\n8. I [*hope/wish] I pass the exam tomorrow.",
+      "1. I'm so tired. I wish I [*didn't have/don't have/won't have] to work today. 😴\n2. It's raining again. If only it [*were/is/will be] sunny!\n3. I wish I [*could/can/will] speak Korean like Daniyar.\n4. We live in a tiny flat. I wish we [*had/have/will have] a garden. 🌳\n5. I [*hope/wish/want] you have a great holiday! (= it's possible)\n6. My brother always takes my charger. I wish he [*wouldn't/doesn't/won't] do that!\n7. She wishes she [*lived/lives/will live] closer to the sea. 🌊\n8. I [*hope/wish/want] I pass the exam tomorrow.",
     ),
     gaps(
       "Reality → wish. Complete.",
@@ -140,6 +142,7 @@ export default lesson("b1-12.1", "I wish I could…", () => [
       "Talk about it.",
       "- Which type of regret is the most common for people of your age? Why?\n- Pink says regret can be useful. How can a regret help us?\n- Can you give an example of a boldness regret from a film or a book?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Probably foundation regrets — \"I wish I had saved / studied more.\"*\n- *It shows us what's really important, so we can do better next time.*\n- *A boldness regret: a character who never told someone \"I love you\".*"),
     tip("The video uses *If only I'd…* (wish + past perfect) — that's B2 grammar, just recognize it. Students answer with *I should have…* — the next section."),
   ]),
 
@@ -147,7 +150,7 @@ export default lesson("b1-12.1", "I wish I could…", () => [
     table("should-have"),
     choose(
       "Choose.",
-      "1. I failed the test. I [*should have/shouldn't have] studied more. 📚\n2. I'm so full! I [*shouldn't have/should have] eaten that third pizza. 🍕\n3. We missed the train. We [*should have left/should leave] earlier.\n4. She's angry with me. I [*shouldn't have said/shouldn't say] that.\n5. You look tired. You [*should go/should have gone] to bed now.\n6. It was a great party! You [*should have come/should come] — why didn't you?",
+      "1. I failed the test. I [*should have/shouldn't have/should had] studied more. 📚\n2. I'm so full! I [*shouldn't have/should have/shouldn't had] eaten that third pizza. 🍕\n3. We missed the train. We [*should have left/should leave/should have leave] earlier.\n4. She's angry with me. I [*shouldn't have said/shouldn't say/shouldn't have say] that.\n5. You look tired. You [*should go/should have gone/should going] to bed now.\n6. It was a great party! You [*should have come/should come/should have came] — why didn't you?",
     ),
     drag(
       "Complete Dana's message to a friend.",
@@ -203,6 +206,8 @@ export default lesson("b1-12.1", "I wish I could…", () => [
       "Complete what they said. Listen again if you need.",
       "1. Tom: I should have [kept] it.\n2. Tom: I just wish I [had] something to show my kids.\n3. Leo: If only the walls [were] thicker!\n4. Leo: I shouldn't have [spent] it all so fast.\n5. Laura: I wish I [could] speak the local languages well.\n6. Kenji: I should have [gone].",
     ),
+    text("Talk about the listening.", "- What are Tom's and Leo's regrets?\n- What does Laura wish?\n- Do you have a funny regret like Tom's? What should you have done?"),
+    suggested("**Answers:** *Tom threw away his Live Aid ticket — he should have kept it. Leo should have saved money in Berlin instead of spending it on a guitar, a phone and concert tickets; he wishes he had his own place. Laura wishes she could speak the local languages well.*\n\n**Sample opinion:** *I should have kept my old toys — my kids would love them!*"),
   ]),
 
   section("Let's talk: Wishes and regrets", [
@@ -210,6 +215,7 @@ export default lesson("b1-12.1", "I wish I could…", () => [
       "The wish line 💬",
       "Answer your teacher's questions. Give reasons and examples.\n\n- What do you wish you could change about your daily routine?\n- Is there a skill you should have learned as a child? Why didn't you?\n- What's something you were afraid to do — but you're glad you did?\n- If a genie gave you ONE wish for your town, what would it be?\n- What advice would you give your younger self? *You should have… / You shouldn't have…*\n\nThen swap: you ask your teacher! 🔄",
     ),
+    suggested("**Sample answers:**\n- *I wish I could get up later — I'm always tired.*\n- *I should have learned to swim — my parents didn't have time to take me.*\n- *Speaking at my friend's wedding — I'm glad I did it.*\n- *I'd wish for clean air in Almaty.*\n- *You should have studied languages earlier. You shouldn't have worried so much!*\n\n**Then swap:** answer the same questions for the student."),
     tip("Keep the topic positive — the student chooses how personal to be. Note 3 good *wish / should have* sentences and 2 mistakes (typical: *I wish I have…*, *I should had…*)."),
   ]),
 
@@ -230,7 +236,7 @@ export default lesson("b1-12.1", "I wish I could…", () => [
     [
       choose(
         "Choose.",
-        "1. I wish I [*knew/know] the answer.\n2. If only we [*had/have] more time!\n3. I wish I [*could/can] drive.\n4. I [*hope/wish] it doesn't rain tomorrow.\n5. You [*should have/should] told me — I would have helped!\n6. I [*shouldn't have/should have] drunk so much coffee — now I can't sleep. ☕\n7. My sister wishes she [*lived/lives] in Paris.\n8. I wish my neighbors [*wouldn't/don't] park in front of my garage!",
+        "1. I wish I [*knew/know/will know] the answer.\n2. If only we [*had/have/will have] more time!\n3. I wish I [*could/can/will] drive.\n4. I [*hope/wish/want] it doesn't rain tomorrow.\n5. You [*should have/should/should had] told me — I would have helped!\n6. I [*shouldn't have/should have/shouldn't had] drunk so much coffee — now I can't sleep. ☕\n7. My sister wishes she [*lived/lives/will live] in Paris.\n8. I wish my neighbors [*wouldn't/don't/won't] park in front of my garage!",
       ),
       gaps(
         "Write the wish or the regret.",

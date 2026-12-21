@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -36,6 +37,7 @@ export default lesson("b1-5.1", "What does it take?", () => [
       "Talk to your teacher.",
       "- Which job do you think is the hardest in the world? Why — the stress, the hours, the responsibility? 🏋️\n- What's a rule at your work or school that you think is silly? What rule would you add? 📏\n- Would you do a job you love for half the money? Where's your limit? 💸",
     ),
+    suggested("**Sample answers:**\n- *A surgeon — the responsibility is huge and the hours are long.* 🏋️\n- *We're not allowed to wear sneakers at work — it's silly. I'd add a rule: no emails after 7 p.m.* 📏\n- *Yes, I would — but only if I could still pay my rent.* 💸"),
     tip("Push for reasons and examples. If the student works, ask about real rules at their workplace (dress code, phones, breaks) — it prepares the grammar naturally."),
   ]),
 
@@ -125,7 +127,7 @@ export default lesson("b1-5.1", "What does it take?", () => [
     table("obligation"),
     choose(
       "Choose the right phrase.",
-      "1. You [*don't need to/aren't allowed to] bring food — lunch is free. 🍝\n2. Passengers [*aren't allowed to/don't need to] smoke on the plane. 🚭\n3. I'm [*supposed to/allowed to] be at work at 9, but the bus was late again.\n4. You [*needn't/mustn't] worry — everything's fine.\n5. Students [*are allowed to/need to] use dictionaries in this exam — it's OK.\n6. Do I [*need to/needn't] book a table, or can we just come?\n7. We [*were supposed to/were allowed to] finish yesterday, but we didn't.\n8. You [*mustn't/don't have to] touch the paintings in the museum.",
+      "1. You [*don't need to/aren't allowed to/don't need] bring food — lunch is free. 🍝\n2. Passengers [*aren't allowed to/don't need to/aren't allow to] smoke on the plane. 🚭\n3. I'm [*supposed to/allowed to/suppose] be at work at 9, but the bus was late again.\n4. You [*needn't/mustn't/needn't to] worry — everything's fine.\n5. Students [*are allowed to/need to/are allow] use dictionaries in this exam — it's OK.\n6. Do I [*need to/needn't/needing] book a table, or can we just come?\n7. We [*were supposed to/were allowed to/were suppose] finish yesterday, but we didn't.\n8. You [*mustn't/don't have to/don't must] touch the paintings in the museum.",
     ),
     gaps(
       "Rewrite the sentences. Use the word in brackets.",
@@ -169,10 +171,12 @@ export default lesson("b1-5.1", "What does it take?", () => [
       "Game: What's my job? 🕵️",
       "Your teacher thinks of a job. Ask up to 15 Yes / No questions to guess it:\n\n*Do you need to wear a uniform? Are you allowed to work from home? Do you have to work shifts? Do you need a degree? Are you supposed to… ? Do you work under pressure?*\n\nThen swap — you think of a job and your teacher asks. 🎯",
     ),
+    suggested("**Your job (example):** *a pilot.*\n\n**Sample student questions:** *Do you need to wear a uniform? — Yes. Are you allowed to work from home? — No. Do you have to work shifts? — Yes. Do you need a degree? — I need special training. Do you work under pressure? — Yes! Do you travel? — Yes!* → *Are you a pilot?*\n\n**Then swap:** the student chooses a job and you ask."),
     text(
       "Talk to your teacher.",
       "- What do you need to do in your job or studies that you'd happily stop? What do you love?\n- Which perk would make you accept a lower salary: flexible hours, working from home, a 4-day week…? 🎁\n- Should employees be allowed to use their phones at work? Why / why not?\n- What are you supposed to do this week that you haven't done yet? Be honest! 😅",
     ),
+    suggested("**Sample answers:**\n- *I'd happily stop writing reports. I love working with people.*\n- *A 4-day week — I'd accept a lower salary for that.* 🎁\n- *Yes, but only for important calls.*\n- *I'm supposed to finish my presentation, but I haven't even started!* 😅"),
     tip("*If you have time:* “Rules for a perfect workplace” — together, write five rules for an ideal company using the target phrases (*Employees are allowed to… Nobody needs to… Managers are supposed to…*)."),
   ]),
 
@@ -193,7 +197,7 @@ export default lesson("b1-5.1", "What does it take?", () => [
     [
       choose(
         "Choose.",
-        "1. You [*needn't/mustn't] pay — the concert is free.\n2. Children [*aren't allowed to/don't need to] swim here without an adult.\n3. I [*was supposed to/was allowed to] call my mom yesterday, but I forgot. 😬\n4. Do we [*need to/needn't] bring our passports?\n5. Employees [*are allowed to/are supposed to not] take a one-hour lunch break.\n6. You [*mustn't/don't need to] tell anyone — it's a secret!\n7. We [*don't need to/aren't allowed to] hurry — we have plenty of time.\n8. Students [*are supposed to/allowed to] switch off their phones in class.",
+        "1. You [*needn't/mustn't/needn't to] pay — the concert is free.\n2. Children [*aren't allowed to/don't need to/don't allowed] swim here without an adult.\n3. I [*was supposed to/was allowed to/was suppose] call my mom yesterday, but I forgot. 😬\n4. Do we [*need to/needn't/needing] bring our passports?\n5. Employees [*are allowed to/are supposed to not/are allow] take a one-hour lunch break.\n6. You [*mustn't/don't need to/needn't to] tell anyone — it's a secret!\n7. We [*don't need to/aren't allowed to/don't need] hurry — we have plenty of time.\n8. Students [*are supposed to/allowed to/suppose to] switch off their phones in class.",
       ),
       gaps(
         "Complete.",

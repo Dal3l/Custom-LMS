@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -33,6 +34,7 @@ export default lesson("b1-2.3", "The concert of the century", () => [
       "Talk to your teacher.",
       "- What's the best live event you've ever been to — a concert, a match, a festival? What made it special? 🎶\n- Would you rather watch your favorite band live in a huge stadium or in a tiny club? Why?\n- If you could travel back in time to one concert in history, which one would you choose? 🕰️",
     ),
+    suggested("**Sample answers:**\n- *An Imagine Dragons concert — the energy of the crowd was amazing.* 🎶\n- *A tiny club — you can see the band up close.*\n- *A Beatles concert in the 1960s!* 🕰️"),
     tip("This is the owner's favorite topic 🎸 — be enthusiastic! If the student doesn't know Queen, that's fine: the lesson tells the story from the beginning. Ask what music their parents listened to in the 1980s."),
     picture("Live Aid, 13 July 1985: the stage at JFK Stadium in Philadelphia.", ["photos/liveaid-jfk.jpg"]),
   ]),
@@ -110,6 +112,7 @@ export default lesson("b1-2.3", "The concert of the century", () => [
       "After the video: talk to your teacher.",
       "- What did you notice about the crowd? How do you think it felt to be there? 👏\n- Why do you think this performance became so famous? Was it the music, Freddie, or the moment?\n- Is there a performer today who could do the same with a stadium? Who? 🎤",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The crowd was clapping and singing together. It must have felt incredible.* 👏\n- *I think it was Freddie — he had amazing energy.*\n- *Maybe Taylor Swift or Coldplay.* 🎤"),
   ]),
 
   section("Listening: I was there", [
@@ -133,12 +136,14 @@ export default lesson("b1-2.3", "The concert of the century", () => [
       ["Tom's brother cried during the last song.", true],
       ["Tom still volunteers today.", true],
     ]),
+    text("Talk about the listening.", "- Why was Tom at Live Aid? Was he a Queen fan before?\n- What does he remember about Queen's performance?\n- Have you ever been to an event that changed your mind about something?"),
+    suggested("**Answers:** *His older brother queued for tickets and took him. Not really — he liked punk more. Everyone stood up, the whole stadium clapped above their heads, Freddie sang \"Ay-oh!\" and the crowd sang back. He had goosebumps.*\n\n**Sample opinion:** *Yes — a jazz concert. I thought jazz was boring, but live it was amazing.*"),
   ]),
 
   section("Review: telling the story", [
     choose(
       "Choose the right form.",
-      "1. Bob Geldof [*had seen/was seeing] a report about the famine a year before the concert.\n2. While Queen [*were playing/had played], the crowd clapped above their heads.\n3. By the time Queen came on, many fans [*had been/were being] in the sun for hours.\n4. Tom [*had never seen/never saw already] anything like it before.\n5. Phil Collins [*flew/was flying] to Philadelphia on Concorde after his first show.\n6. Tom's brother [*had queued/was queued] for hours to buy the tickets.\n7. When Queen [*finished/had been finishing], everyone was singing.\n8. Freddie [*sat/was sitting] at the piano and started the first song.",
+      "1. Bob Geldof [*had seen/was seeing/had saw] a report about the famine a year before the concert.\n2. While Queen [*were playing/had played/playing], the crowd clapped above their heads.\n3. By the time Queen came on, many fans [*had been/were being/being] in the sun for hours.\n4. Tom [*had never seen/never saw already/had never saw] anything like it before.\n5. Phil Collins [*flew/was flying/flying] to Philadelphia on Concorde after his first show.\n6. Tom's brother [*had queued/was queued/had queue] for hours to buy the tickets.\n7. When Queen [*finished/had been finishing/finishing], everyone was singing.\n8. Freddie [*sat/was sitting/sitting] at the piano and started the first song.",
     ),
     drag(
       "Complete the summary.",
@@ -161,10 +166,12 @@ export default lesson("b1-2.3", "The concert of the century", () => [
       "Tell your story ✨",
       "Tell your teacher about an event you'll never forget — a concert, a match, a wedding, a festival, a trip. Use the plan:\n\n1. **Background**: when, where, who with, what the weather / atmosphere was like (*It was raining… everyone was waiting…*)\n2. **Before**: what had happened before (*I had waited for months… I'd never seen…*)\n3. **Main events**: what happened (*Suddenly… As soon as…*)\n4. **Feelings**: *I had goosebumps! I couldn't believe it!*\n5. **The end**: *In the end… Since then…*",
     ),
+    suggested("**Sample story:** *It was my sister's wedding last summer. It was a warm evening and everyone was dancing. I had prepared a speech for weeks, but I'd never spoken in front of so many people. When I started, my hands were shaking — but people laughed at my jokes! In the end, my sister cried and hugged me. I'll never forget it.* ✨\n\n**Your questions:** *How did you feel before? What happened next? What was the best moment?*"),
     text(
       "Talk to your teacher.",
       "- Can a concert or a song really change the world? Give an example. 🌍\n- Would you give money to a charity because a famous person asks you to? Why / why not?\n- Which song would you choose for 72,000 people to sing together? 🎶",
     ),
+    suggested("**Sample answers:**\n- *Yes — Live Aid raised millions for people in Africa.* 🌍\n- *Maybe, if I trust the charity. But I'd check it first.*\n- *\"We Are the Champions\"! / A Kazakh song everyone knows.* 🎶"),
     tip("Give the student 2 minutes to plan with the five steps, then 2–3 minutes to tell the story. Ask follow-up questions with the Past Perfect: *Had you ever been there before? Had you met them before?* Note good phrases and 2–3 mistakes."),
   ]),
 

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -31,10 +32,12 @@ export default lesson("b1-4.3", "School of the future", () => [
       "Game: Would you rather…? 🏫",
       "Choose — and explain why!\n\n- …have school 4 days a week but 2 hours longer each day, OR 5 normal days?\n- …learn from an AI tutor at home, OR from a strict teacher in class?\n- …have no homework but exams every month, OR homework every day but no exams?\n- …study only subjects you love, OR all subjects equally?\n- …have lessons outside in all weathers, OR always in a classroom?",
     ),
+    suggested("**Sample answers:**\n- *Four longer days — a three-day weekend!*\n- *A strict teacher in class — I need a real person.*\n- *No homework, monthly exams — I can plan my time.*\n- *Only subjects I love — I'd study harder.*\n\n**Ask more:** *Why? What would be the disadvantage?*"),
     text(
       "Talk to your teacher.",
       "- What's one thing you learned at school that you still use every day? And one thing you've never used? 😅\n- Who was the best teacher you ever had? What made them special?\n- If you could change one thing about the schools in your country, what would it be?",
     ),
+    suggested("**Sample answers:**\n- *Reading and basic maths every day. I've never used trigonometry!* 😅\n- *My English teacher — she made every lesson fun and believed in us.*\n- *Less memorizing, more practical skills.*"),
     tip("Let the student tell a real story about a teacher — it brings the topic to life. Note their ideas about changing school: you'll use them later in the design task."),
   ]),
 
@@ -130,12 +133,13 @@ export default lesson("b1-4.3", "School of the future", () => [
       "After the video: talk to your teacher.",
       "- What did you see in the video that was also in the article?\n- Which idea from the video would you like to try? Which one seems strange? 🤔\n- Would you like to study (or have studied) in a school like this? Why / why not?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Both talked about AI tutors and learning online.*\n- *I'd like to try project-based learning. Classes without teachers seem strange.* 🤔\n- *Yes — it sounds more interesting than a normal school.*"),
   ]),
 
   section("Review: the future", [
     choose(
       "Choose the best form.",
-      "1. In 2040, students [*will probably learn/are learning] with AI tutors.\n2. This time next year, I [*'ll be studying/study] at university.\n3. Our new school year [*starts/is starting to] on 1 September.\n4. I [*'m meeting/'ll meet] my old teacher for coffee on Friday — we arranged it yesterday.\n5. Teachers are [*unlikely/probably] to disappear.\n6. As soon as I [*finish/will finish] school, I'll travel. 🌍\n7. Look at this timetable — we [*'re going to/will to] be so busy!\n8. Schools [*might/are bound] not even be buildings in the future.",
+      "1. In 2040, students [*will probably learn/are learning/will learning] with AI tutors.\n2. This time next year, I [*'ll be studying/study/'ll studying] at university.\n3. Our new school year [*starts/is starting to/starting] on 1 September.\n4. I [*'m meeting/'ll meet/meeting] my old teacher for coffee on Friday — we arranged it yesterday.\n5. Teachers are [*unlikely/probably/probable] to disappear.\n6. As soon as I [*finish/will finish/finishing] school, I'll travel. 🌍\n7. Look at this timetable — we [*'re going to/will to/going] be so busy!\n8. Schools [*might/are bound/are likely] not even be buildings in the future.",
     ),
     gaps(
       "Complete with the right future form of the verb in brackets.",
@@ -157,6 +161,7 @@ export default lesson("b1-4.3", "School of the future", () => [
       "Task: The school of your dreams 🏫✨",
       "You have unlimited money to open a new school. Plan it with your teacher:\n\n- 👶 Who is it for? (age, size)\n- 📚 What will students learn? What won't they learn?\n- ⏰ What will a normal day look like? When will it start and finish?\n- 📝 How will you assess students?\n- 🤖 Will there be AI? Phones? Homework?\n- 🌳 Where will lessons take place?\n\nGive your school a name! Then present it in 2 minutes: *In our school, students will be learning… They won't have to… We're going to…*",
     ),
+    suggested("**Sample plan:** *It'll be a school for teenagers, about 200 students. They'll learn languages, coding, cooking and money skills — but not long lists of dates. Lessons will start at 10 and finish at 3. Students will be assessed through projects, not exams. There'll be AI tutors, but no phones in class. The school will be near a park.* 🏫\n\n**Your questions:** *What won't students learn? How will you choose teachers? Will there be homework?*"),
     tip("Help the student make real decisions and give reasons (*because… so that…*). Play a critical parent: *But how will they pass university exams? Isn't it expensive? What about discipline?* — the student must defend the ideas."),
   ]),
 

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -37,6 +38,7 @@ export default lesson("b1-1.3", "Generation gaps", () => [
       "Talk to your teacher.",
       "- What's one thing your parents' generation does better than yours? And one thing they do worse?\n- What advice from an older person has really helped you? And what advice did you ignore? 😅\n- What do you think people your age will be criticized for in 30 years?",
     ),
+    suggested("**Sample answers:**\n- *They're better at saving money. They're worse at accepting new ideas.*\n- *My grandma told me to learn languages — it helped. I ignored advice about my studies!* 😅\n- *Spending too much time on our phones.*"),
     tip("Keep it personal and light — the debate comes later. Note the student's opinions: you'll use them as arguments in the debate."),
   ]),
 
@@ -115,6 +117,7 @@ export default lesson("b1-1.3", "Generation gaps", () => [
       "Talk to your teacher.",
       "- Who do you agree with most — Saule, Arman or Madina? Why?\n- Is Arman right about loyalty? Is it good to stay in one job for twenty years? 💼\n- Is Madina's generation really more anxious? What do you think causes it?",
     ),
+    suggested("**Sample answers:**\n- *I agree with Madina most — her worries are the same as mine.*\n- *Partly — loyalty is good, but in twenty years you can miss a lot of opportunities.* 💼\n- *I think so — social media and unstable jobs make young people anxious.*"),
   ]),
 
   section("Video: Millennials vs Gen Z", [
@@ -124,6 +127,7 @@ export default lesson("b1-1.3", "Generation gaps", () => [
       "After the video: talk to your teacher.",
       "- Which ideas in the video were true for you or people you know? Which were just stereotypes?\n- Are generations in your country similar to the ones in the video? What's different?\n- Which generation would you like to be part of, if you could choose? Why? 🤔",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The idea that Gen Z prefers texting to calls is true for me. The idea that millennials are lazy is just a stereotype.*\n- *Quite similar, but in my country young people often live with their parents longer.*\n- *I'd choose my grandparents' generation — life was simpler.* 🤔"),
   ]),
 
   section("Review: the grammar of the module", [
@@ -133,7 +137,7 @@ export default lesson("b1-1.3", "Generation gaps", () => [
     ),
     choose(
       "Choose.",
-      "1. My grandma [*has been learning/learns] to use video calls since March.\n2. I [*'ve known/'ve been knowing] my best friend for fifteen years.\n3. He [*'s had/'s been having] the same job since 2003.\n4. Young people today [*seem/are seeming] more anxious.\n5. How long [*have you been saving/are you saving] for a flat?\n6. My parents [*don't understand/aren't understanding] why I change jobs.\n7. We [*'ve been arguing/argue now] about this for hours!\n8. She [*'s visited/'s been visiting] her grandparents twice this month.",
+      "1. My grandma [*has been learning/learns/learning] to use video calls since March.\n2. I [*'ve known/'ve been knowing/knowing] my best friend for fifteen years.\n3. He [*'s had/'s been having/having] the same job since 2003.\n4. Young people today [*seem/are seeming/seeming] more anxious.\n5. How long [*have you been saving/are you saving/you saving] for a flat?\n6. My parents [*don't understand/aren't understanding/not understanding] why I change jobs.\n7. We [*'ve been arguing/argue now/arguing] about this for hours!\n8. She [*'s visited/'s been visiting/visiting] her grandparents twice this month.",
     ),
     drag(
       "Complete Madina's post.",
@@ -155,6 +159,7 @@ export default lesson("b1-1.3", "Generation gaps", () => [
       "Debate: Life is easier for young people today. 🗣️⚖️",
       "Your teacher takes one side, you take the other. Then change sides!\n\n**For** 👍: more opportunities, technology, travel, education online, more freedom…\n**Against** 👎: can't afford a home, stress and social media, unstable jobs, competition…\n\n**Useful:**\n- *In my opinion… / I strongly believe that…*\n- *That's true, but… / You have a point, however…*\n- *For example… / Look at…*\n- *I'm afraid I disagree.*",
     ),
+    suggested("**Sample arguments:**\n- **For:** *Young people have far more opportunities than before — you can study online, travel and work from anywhere.*\n- **Against:** *I strongly believe it's harder: houses are too expensive, jobs aren't stable and social media creates a lot of pressure.*\n\n**Your side:** take the opposite view, then swap. *That's true, but… I see your point, however…*"),
     tip("Give the student 2 minutes to prepare 3 arguments. Each side speaks for 1 minute, then free discussion. After changing sides, ask: *Which side was easier to defend? What do you really think?* Write down 3–4 good phrases the student used and 2–3 mistakes to correct at the end."),
   ]),
 

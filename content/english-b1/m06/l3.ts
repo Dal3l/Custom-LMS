@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -38,6 +39,7 @@ export default lesson("b1-6.3", "Behind the screen", () => [
       "Talk to your teacher.",
       "- Do you prefer watching films in the original language with subtitles, or dubbed? Why? 🎧\n- Which film or series made you believe something impossible was real?\n- If you could work on a film set, which job would you choose — actor, director, or something behind the camera?",
     ),
+    suggested("**Sample answers:**\n- *Original with subtitles — the actors' real voices are better.* 🎧\n- *Jurassic Park — the dinosaurs looked so real!*\n- *Something behind the camera — maybe special effects.*"),
     tip("Make it a race: the student answers the emoji quiz as fast as possible. Then ask them to create an emoji puzzle for their favorite film for you to guess."),
   ]),
 
@@ -118,6 +120,7 @@ export default lesson("b1-6.3", "Behind the screen", () => [
       "After the video: talk to your teacher.",
       "- Which sound surprised you most? How was it made?\n- Would you like to be a foley artist? Why / why not? 🔊\n- Try it! Make a sound with objects around you — your teacher guesses what it is. 😄",
     ),
+    suggested("**Help (answers depend on the video):**\n- *The most surprising sound was… It was made with…*\n- *Yes — it looks creative and fun! / No — it's too much detail for me.* 🔊\n- *Example sounds: crunching paper = fire, tapping fingers = rain, shaking keys = coins.* 😄"),
   ]),
 
   section("Listening: A voice from another world", [
@@ -144,12 +147,14 @@ export default lesson("b1-6.3", "Behind the screen", () => [
       "Complete what Zarina said. Listen again if you need.",
       "1. First, the script is [translated].\n2. So it's [adapted] by a special writer.\n3. Then I'm [given] my lines.\n4. Sometimes a single line is [recorded] twenty times.\n5. I don't know how the story ends until it's [released]!\n6. Last year a little girl was [told] that I was the voice of her favorite princess.",
     ),
+    text("Talk about the listening.", "- How did Zarina start? How is a film dubbed?\n- What's the hardest and the best part of her job?\n- Would you like to be a voice actor? Which character would you dub?"),
+    suggested("**Answers:** *By accident — a friend asked her to voice a small mouse. The script is translated and adapted to fit lip movements, then she records her lines in a dark studio, one sentence at a time. Hardest: crying and screaming. Best: children's reactions — millions know her voice.*\n\n**Sample opinion:** *Yes — a villain in a cartoon!*"),
   ]),
 
   section("Review: the passive", [
     choose(
       "Choose the right form.",
-      "1. Most films [*are dubbed/dub] in Kazakhstan and Russia.\n2. The dragon [*was created/created] on a computer.\n3. This series [*has been watched/has watched] by 50 million people.\n4. Stunts [*must be planned/must plan] very carefully.\n5. The next film [*will be released/will release] in December.\n6. The sounds [*were recorded/recorded] in a studio later.\n7. Whole cities [*can be added/can add] with VFX.\n8. The director [*chose/was chosen] Zarina for the role of the queen.",
+      "1. Most films [*are dubbed/dub/are dub] in Kazakhstan and Russia.\n2. The dragon [*was created/created/was create] on a computer.\n3. This series [*has been watched/has watched/has been watch] by 50 million people.\n4. Stunts [*must be planned/must plan/must be plan] very carefully.\n5. The next film [*will be released/will release/will be release] in December.\n6. The sounds [*were recorded/recorded/were record] in a studio later.\n7. Whole cities [*can be added/can add/can be add] with VFX.\n8. The director [*chose/was chosen/was choose] Zarina for the role of the queen.",
     ),
     drag(
       "Complete the film facts.",
@@ -163,6 +168,7 @@ export default lesson("b1-6.3", "Behind the screen", () => [
       "Tell your teacher about a film or series you love 🍿",
       "- What is it called? When was it released? Where was it shot?\n- What's the plot (without spoilers! 🤫)?\n- Who's in the cast? Who's your favorite character?\n- What makes it special — the soundtrack, the special effects, the story?\n- Do you watch it dubbed or with subtitles?\n\nThen your teacher tells you about theirs — ask questions!",
     ),
+    suggested("**Sample answer:** *My favorite series is \"Dark\". It was released in 2017 and it was shot in Germany. It's about a small town where four families discover a secret about time travel. The cast is mostly German actors — my favorite character is Jonas. What makes it special is the story — everything is connected. I watch it with subtitles, because the dubbing isn't good.* 🎬\n\n**Your questions:** *Who would you recommend it to? Did you like the ending?*"),
     tip("Encourage passives naturally: *It was directed by… It was shot in… It's been watched by…* Then a quick debate: *Are films with lots of special effects better or worse than old films?*"),
   ]),
 
@@ -202,7 +208,7 @@ export default lesson("b1-6.3", "Behind the screen", () => [
       ),
       choose(
         "Choose.",
-        "1. The Harry Potter books [*have been translated/have translated] into more than 80 languages.\n2. This scene [*was filmed/filmed] at night.\n3. Phones [*must be switched/must switch] off in the cinema.\n4. The winners [*will be announced/will announce] tonight.\n5. The film [*is shown/shows] in 3D in our cinema.\n6. The actor [*was hurt/hurt himself was] during a stunt.",
+        "1. The Harry Potter books [*have been translated/have translated/have been translate] into more than 80 languages.\n2. This scene [*was filmed/filmed/was film] at night.\n3. Phones [*must be switched/must switch/must be switch] off in the cinema.\n4. The winners [*will be announced/will announce/will be announce] tonight.\n5. The film [*is shown/shows/is show] in 3D in our cinema.\n6. The actor [*was hurt/hurt himself was/was hurted] during a stunt.",
       ),
       sort("Film words: genre or job? Sort. 🎭", {
         "🎭 genres": ["comedy", "horror", "documentary", "thriller"],

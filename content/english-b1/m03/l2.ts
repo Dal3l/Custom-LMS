@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("b1-3.2", "Getting used to it", () => [
       "Talk to your teacher.",
       "- Have you ever moved — to a new city, school, job or country? What was the hardest thing at first?\n- What would surprise a foreigner most about life in your country? 🤔\n- Imagine you move abroad tomorrow. What would you miss most — food, people, a place, a habit?",
     ),
+    suggested("**Sample answers:**\n- *Yes, I moved to Almaty for university. The hardest thing was the traffic and not knowing anyone.*\n- *How much people drink tea — and how many guests come to dinner!* 🤔\n- *My mom's food and my friends.*"),
     tip("If the student hasn't moved, talk about starting a new school or job — the feelings are the same. Share your own example of something that felt strange at first and became normal."),
   ]),
 
@@ -101,6 +103,8 @@ export default lesson("b1-3.2", "Getting used to it", () => [
       ["Laura goes hiking with local friends now.", true],
       ["Kenji's advice is to stay at home when you're tired.", false],
     ]),
+    text("Talk about the listening.", "- What surprised Kenji most? What was hard for Laura?\n- What helped them feel at home?\n- What would be the hardest thing for you if you moved abroad?"),
+    suggested("**Answers:** *Kenji — the hospitality (so much food!) and the cold winter. Laura — the language and driving on the right; she was homesick. Kenji bought a good coat and got used to it; Laura made local friends and goes hiking every weekend. Advice: say yes to every invitation.*\n\n**Sample opinion:** *The language — and missing my family.*"),
   ]),
 
   section("Grammar: be used to and get used to", [
@@ -113,7 +117,7 @@ export default lesson("b1-3.2", "Getting used to it", () => [
     table("be-get-used-to"),
     choose(
       "Choose the right form.",
-      "1. I've lived here for years, so I'm used to [*the noise/hear the noise].\n2. She [*isn't used to/doesn't used to] working at night.\n3. It took me a month to [*get used to/be used to use] my new phone.\n4. I [*used to/am used to] live in Canada, but I moved back home.\n5. Are you [*used to/use to] driving on the right yet?\n6. He's slowly [*getting used to/used to getting] his new job.\n7. We [*used to/are used to] have a dog when I was a kid.\n8. I'll never get used to [*waking/wake] up at 5 a.m.! ⏰",
+      "1. I've lived here for years, so I'm used to [*the noise/hear the noise/hearing noise of].\n2. She [*isn't used to/doesn't used to/not use] working at night.\n3. It took me a month to [*get used to/be used to use/got use] my new phone.\n4. I [*used to/am used to/using to] live in Canada, but I moved back home.\n5. Are you [*used to/use to/use] driving on the right yet?\n6. He's slowly [*getting used to/used to getting/get used] his new job.\n7. We [*used to/are used to/using to] have a dog when I was a kid.\n8. I'll never get used to [*waking/wake/woke] up at 5 a.m.! ⏰",
     ),
     gaps(
       "Complete with the right form of used to, be used to or get used to.",
@@ -143,10 +147,12 @@ export default lesson("b1-3.2", "Getting used to it", () => [
       "Role-play: The newcomer 🧳",
       "Your teacher has just moved to your city from another country. They're a bit homesick and confused.\n\n**Your teacher asks:**\n- What will be hard to get used to here? (weather, food, transport, customs…)\n- What are people here used to that might surprise me?\n- How can I make friends with locals?\n- Where should I go first?\n\n**Help them!** *You'll soon get used to… People here are used to… Don't worry, it took me… too. You should…*",
     ),
+    suggested("**Your lines (the newcomer):** *I've just moved here from Spain. I'm finding it hard to get used to the cold! What else will be hard to get used to? What are people here used to that might surprise me? How can I make friends with locals? Where should I go first?*\n\n**Sample student answers:** *You'll get used to the winter — just buy a good coat. People here are used to big family dinners, so don't be surprised if you're invited! Join a sports club or a language exchange. First, go to the mountains — Medeu and Shymbulak.*\n\n**Check:** *be used to + -ing / noun* vs *get used to*."),
     text(
       "Talk to your teacher.",
       "- What's something you've never got used to, even after years? (an alarm clock, a neighbor, the winter…) 😅\n- What do people in your country take for granted that might be a luxury somewhere else?\n- Is it better to adapt completely to a new culture or to keep your own customs? Why?",
     ),
+    suggested("**Sample answers:**\n- *I've never got used to getting up early, even after ten years of work!* 😅\n- *Clean water from the tap and cheap internet.*\n- *Keep your own customs, but respect the new ones.*"),
     tip("In the role-play, be a slightly difficult newcomer — complain a bit (*Why is everyone so…?*). The student must reassure you and give practical tips. Then swap: the student is a newcomer in YOUR (imagined) country."),
   ]),
 
@@ -167,7 +173,7 @@ export default lesson("b1-3.2", "Getting used to it", () => [
     [
       choose(
         "Choose.",
-        "1. I'm used to [*living/live] alone.\n2. My grandpa [*used to/is used to] be a pilot.\n3. You'll soon [*get used to/be used] the new system.\n4. She [*isn't used to/didn't use to] speaking in public — she's really nervous.\n5. Have you [*got used to/used to] your new flat yet?\n6. We [*used to/are used to] go camping every summer.",
+        "1. I'm used to [*living/live/lived] alone.\n2. My grandpa [*used to/is used to/use to] be a pilot.\n3. You'll soon [*get used to/be used/used] the new system.\n4. She [*isn't used to/didn't use to/not use to] speaking in public — she's really nervous.\n5. Have you [*got used to/used to/get use] your new flat yet?\n6. We [*used to/are used to/use to] go camping every summer.",
       ),
       drag(
         "Complete Laura's message to her mum.",

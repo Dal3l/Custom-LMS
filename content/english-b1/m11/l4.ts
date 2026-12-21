@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -35,6 +36,7 @@ export default lesson("b1-11.4", "Practical: Giving a presentation", () => [
       "Talk to your teacher.",
       "- Have you ever given a presentation — at school, university or work? How did it go? 😅\n- What's the worst presentation you've ever watched? What went wrong?\n- What makes you nervous about speaking in front of people? What helps?",
     ),
+    suggested("**Sample answers:**\n- *Yes, at university. I was so nervous I spoke too fast!* 😅\n- *The speaker just read the slides for 40 minutes.*\n- *Forgetting my words. Practicing a lot helps.*"),
     tip("Act out 2–3 “don'ts” in a funny way (reading from a paper without looking up, talking super fast) and let the student say what's wrong. It relaxes everyone before their own presentation."),
   ]),
 
@@ -65,7 +67,7 @@ export default lesson("b1-11.4", "Practical: Giving a presentation", () => [
     ]),
     choose(
       "Choose the best phrase.",
-      "1. [*Today I'm going to talk about/Now I tell] our city's parks.\n2. [*First of all/Firstly of all], let me tell you why parks matter.\n3. [*Moving on to/Moving to on] my second point…\n4. [*As you can see/How you see] in this photo, the park is empty.\n5. [*Let me give you an example./Let me example.]\n6. [*Finally/At finally], I'd like to suggest a solution.\n7. [*To sum up/To summing], we need more green spaces.\n8. [*Thank you for listening./Thanks you for listen.]",
+      "1. [*Today I'm going to talk about/Now I tell/Today I talking about] our city's parks.\n2. [*First of all/Firstly of all/First of the all], let me tell you why parks matter.\n3. [*Moving on to/Moving to on/Moving in] my second point…\n4. [*As you can see/How you see/As you can seeing] in this photo, the park is empty.\n5. [*Let me give you an example./Let me example./Let me giving an example.]\n6. [*Finally/At finally/Final], I'd like to suggest a solution.\n7. [*To sum up/To summing/Summing up to], we need more green spaces.\n8. [*Thank you for listening./Thanks you for listen./Thanking you for listen.]",
     ),
   ]),
 
@@ -105,6 +107,8 @@ export default lesson("b1-11.4", "Practical: Giving a presentation", () => [
       ].join("\n")],
       "lines",
     ),
+    text("Talk about the listening.", "- Why does Almaty need a design festival, according to Madina?\n- What will the festival include? What does she need from the city?\n- Was it a good presentation? Which signposts did she use?"),
+    suggested("**Answers:** *There's no place for young designers to show their work, and many leave the city. A three-day event in the central park: a market, free workshops for teenagers, talks by foreign designers. She needs permission to use the park, help with electricity and security, and social-media support.*\n\n**Sample opinion:** *Yes — clear structure: \"First of all…\", \"Moving on to…\", \"Let me give you an example…\", \"To sum up…\"*"),
   ]),
 
   section("Practice: Make it clear", [
@@ -144,11 +148,13 @@ export default lesson("b1-11.4", "Practical: Giving a presentation", () => [
       "Prepare: 5 minutes ⏱️",
       "Choose a topic you know and care about:\n\n- 💡 your project idea from the last lesson\n- 🏙️ “What our city needs”\n- 🎨 a hobby that everyone should try\n- 🌍 a place everyone should visit\n- 📱 an app or invention that changed your life\n\nPlan **three parts** and write only **key words** on a card — not full sentences!",
     ),
+    suggested("**Sample card (key words):**\n- *Intro: \"What our city needs\" — more green spaces*\n- *Problem: traffic, pollution, few parks*\n- *Solution: parks on roofs, bike lanes; example — Singapore*\n- *End: sum up + questions*\n\n**Tip:** key words only — not full sentences."),
     write("Write your plan with key words for each part (40+ words): start · point 1 · point 2 (+ an example) · sum up.", 40),
     text(
       "Present: 2–3 minutes 🎤",
       "Stand up if you can. Use at least **five signposts** from the table. Look at your teacher, pause between parts, and finish with *Any questions?*\n\nYour teacher asks 2 questions at the end — answer them! Then your teacher gives feedback on: structure ✅ signposts ✅ voice and pauses ✅ eye contact ✅",
     ),
+    suggested("**Sample opening:** *Today I'm going to talk about what our city needs. First of all, let me tell you about the problem. As you can see in this photo, there are almost no trees in the center. Moving on to my second point… Let me give you an example: Singapore. To sum up, we need more green spaces. Thank you for listening. Any questions?*\n\n**Your questions after:** *How much would it cost? Who would pay for it?*"),
     tip("Time the presentation. Give feedback in a “sandwich”: one strong point, one thing to improve, one more strong point. If time allows, let the student give it again with the improvement — the second try is always much better."),
   ]),
 
@@ -173,7 +179,7 @@ export default lesson("b1-11.4", "Practical: Giving a presentation", () => [
       ),
       choose(
         "Choose.",
-        "1. [*First of all/Firstly of all], I'll explain the problem.\n2. [*Let me give/Let me to give] you an example.\n3. [*As you can see/As you can to see] on this slide…\n4. [*In conclusion/In concluding], we need your help.\n5. Are there [*any questions/some question]?\n6. [*Next, let's look/Next, let's looking] at the results.",
+        "1. [*First of all/Firstly of all/First of the all], I'll explain the problem.\n2. [*Let me give/Let me to give/Let me giving] you an example.\n3. [*As you can see/As you can to see/How you can see] on this slide…\n4. [*In conclusion/In concluding/In conclude], we need your help.\n5. Are there [*any questions/some question/any question]?\n6. [*Next, let's look/Next, let's looking/Next, let look] at the results.",
       ),
       match("Match the words and the meanings.", [
         ["a slide", "one page of a presentation"],

@@ -11,6 +11,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("b1-11.1", "The city which never sleeps", () => [
       "Talk to your teacher.",
       "- Describe your town in one sentence starting “It's a place where…” — let your teacher guess more about it! 🏡\n- What's a city you've visited that surprised you? Why?\n- If you could change ONE thing about your city tomorrow, what would it be?",
     ),
+    suggested("**Sample answers:**\n- *It's a place where you can see mountains from every street.* 🏡\n- *Tallinn — the old town is like a fairy tale, and public transport is free.*\n- *I'd build more bike lanes.*"),
     tip("Make the quiz a race. Then ask the student to make a riddle about a city they know, using *where / which / whose*, for you to guess."),
   ]),
 
@@ -124,7 +126,7 @@ export default lesson("b1-11.1", "The city which never sleeps", () => [
     table("relative-clauses"),
     choose(
       "Choose the right word.",
-      "1. A pilot is a person [*who/which] flies planes. ✈️\n2. This is the café [*where/which] I met my best friend.\n3. I've lost the book [*that/who] you gave me.\n4. She's the singer [*whose/who's] song is number one.\n5. I'll never forget the day [*when/where] I got my first job.\n6. A library is a place [*where/which] you can borrow books. 📚\n7. Do you know the man [*who/which] lives upstairs?\n8. That's the girl [*whose/who] brother plays for our football team. ⚽",
+      "1. A pilot is a person [*who/which/what] flies planes. ✈️\n2. This is the café [*where/which/what] I met my best friend.\n3. I've lost the book [*that/who/what] you gave me.\n4. She's the singer [*whose/who's/whom] song is number one.\n5. I'll never forget the day [*when/where/what] I got my first job.\n6. A library is a place [*where/which/what] you can borrow books. 📚\n7. Do you know the man [*who/which/what] lives upstairs?\n8. That's the girl [*whose/who/whom] brother plays for our football team. ⚽",
     ),
     gaps(
       "Complete with who, which, where, whose or when.",
@@ -135,8 +137,8 @@ export default lesson("b1-11.1", "The city which never sleeps", () => [
   section("Grammar: With or without commas?", [
     table("non-defining"),
     choose(
-      "Defining or non-defining? Choose.",
-      "1. Almaty[*, which is in the south, /which is in the south] is famous for apples.\n2. The man [*who/, who] lives next door is a doctor.\n3. My mother[*, who is a teacher, /who is a teacher] loves reading.\n4. The bike [*that/, that] I bought last week is red.\n5. Singapore[*, which is very crowded, /that is very crowded] has many green spaces.\n6. The students [*who/, who] passed the exam got a certificate.",
+      "Choose the right option.",
+      "1. Almaty[*, which is in the south, /which is in the south/, what is in the south,] is famous for apples.\n2. The man [*who/, who/what] lives next door is a doctor.\n3. My mother[*, who is a teacher, /who is a teacher/, what is a teacher,] loves reading.\n4. The bike [*that/, that/what] I bought last week is red.\n5. Singapore[*, which is very crowded, /that is very crowded/, what is very crowded,] has many green spaces.\n6. The students [*who/, who/what] passed the exam got a certificate.",
     ),
     drag(
       "Complete the text about Laura's city.",
@@ -178,6 +180,8 @@ export default lesson("b1-11.1", "The city which never sleeps", () => [
       "Complete what they said. Listen again if you need.",
       "1. Laura: Manchester is a city [which] people often think is grey and rainy.\n2. Laura: My favorite place is the Northern Quarter, [which] is full of small cafés.\n3. Kenji: It's a city [where] everything works.\n4. Kenji: … where the owner, [who] must be eighty, still cooks every day.\n5. Aliya: Almaty is a city which has [mountains] right next to it.\n6. Aliya: … the big ice rink [where] I learned to skate as a child.",
     ),
+    text("Talk about the listening.", "- What does Laura love about Manchester? What does Kenji miss and not miss about Tokyo?\n- What would Aliya change about Almaty?\n- Which city would you like to visit most? Why?"),
+    suggested("**Answers:** *Laura: something is always happening — football, music, the Northern Quarter; she doesn't like the traffic. Kenji misses a tiny noodle restaurant (the owner must be eighty); he doesn't miss the crowded morning trains. Aliya would change the winter air pollution.*\n\n**Sample opinion:** *Tokyo — I want to see how everything works!*"),
   ]),
 
   section("Let's talk: My place", [
@@ -185,6 +189,7 @@ export default lesson("b1-11.1", "The city which never sleeps", () => [
       "Describe a place 🏙️",
       "Choose a city, town or village you know well. Describe it to your teacher in 2 minutes:\n\n- What kind of place is it? *It's a city where… / which…*\n- A landmark or a favorite place: *There's a café where…*\n- People: *The people who live there are…*\n- What you'd change: *The thing which I'd change is…*\n- An idea from the reading that would work there\n\nYour teacher asks questions — then describes their place. 🗺️",
     ),
+    suggested("**Sample answer:** *Almaty is a city where you can ski in the morning and sit in a café in the evening. There's a café on Panfilov Street where I meet my friends — it has the best coffee. The people who live there are friendly but always in a hurry. The thing which I'd change is the traffic. I'd take an idea from Tallinn — free public transport!* 🏙️\n\n**Check:** *who / which / where / whose*, and non-defining clauses with commas."),
     tip("Encourage longer sentences with relative clauses — and at least one non-defining one with commas (*My town, which is near the mountains, …*). Note 3 good sentences and 2 mistakes."),
   ]),
 
@@ -206,7 +211,7 @@ export default lesson("b1-11.1", "The city which never sleeps", () => [
       video("Watch: defining and non-defining relative clauses.", "ppyws3GdZ2E"),
       choose(
         "Choose.",
-        "1. A chef is a person [*who/which] cooks in a restaurant.\n2. This is the town [*where/which] I grew up.\n3. I like films [*that/who] make me laugh.\n4. Kenji, [*who/that] is from Tokyo, lives in Almaty.\n5. The girl [*whose/who's] bag was stolen called the police.\n6. Do you remember the summer [*when/where] we went to the sea?\n7. Tallinn, [*which/that] is the capital of Estonia, has free buses.\n8. The people [*who/whose] live next door are very friendly.",
+        "1. A chef is a person [*who/which/what] cooks in a restaurant.\n2. This is the town [*where/which/what] I grew up.\n3. I like films [*that/who/what] make me laugh.\n4. Kenji, [*who/that/what] is from Tokyo, lives in Almaty.\n5. The girl [*whose/who's/whom] bag was stolen called the police.\n6. Do you remember the summer [*when/where/what] we went to the sea?\n7. Tallinn, [*which/that/what] is the capital of Estonia, has free buses.\n8. The people [*who/whose/what] live next door are very friendly.",
       ),
     ],
     "Homework: Grammar",

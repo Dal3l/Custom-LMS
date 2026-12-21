@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b1-5.4", "Practical: Emails that work", () => [
       "Talk to your teacher.",
       "- How many emails or work messages do you get a day? Which ones do you hate answering? 📥\n- Have you ever sent a message to the wrong person — or in the wrong style? What happened? 😬\n- What makes an email annoying: too long, too short, too formal, too many emojis…?",
     ),
+    suggested("**Sample answers:**\n- *About 40. I hate answering long group emails.* 📥\n- *Yes — I sent a funny meme to my boss instead of my sister!* 😬\n- *Too long, and too many people in copy.*"),
     tip("If the student works, ask them to show (or describe) a real email they had to write in English recently. Note typical problems — too direct, too informal, no greeting."),
   ]),
 
@@ -50,6 +52,7 @@ export default lesson("b1-5.4", "Practical: Emails that work", () => [
       "After the video: talk to your teacher.",
       "- Which formal phrases did you notice? Which informal ones?\n- In your language, are formal emails very different from informal ones? How?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Formal: \"I am writing to…\", \"I look forward to hearing from you.\" Informal: \"Hi!\", \"See you soon!\"*\n- *Yes — in Russian we use \"Вы\" in formal emails and \"ты\" with friends.*"),
   ]),
 
   section("Phrases: Formal or informal?", [
@@ -68,7 +71,7 @@ export default lesson("b1-5.4", "Practical: Emails that work", () => [
     ]),
     choose(
       "Choose the right phrase for a FORMAL email.",
-      "1. [*Dear Ms. Lee,/Hey Ms. Lee!]\n2. [*I am writing to/I'm just writing to] ask about the English course.\n3. [*Could you please tell me/Tell me] the price?\n4. [*I would be grateful if/It'd be cool if] you could send me a timetable.\n5. [*I apologize for/Sorry about] the late reply.\n6. [*Please find attached/Here's] my CV.\n7. [*I look forward to hearing from you./Write back soon!]\n8. [*Kind regards,/Lots of love,]",
+      "1. [*Dear Ms. Lee,/Hey Ms. Lee!/Yo Ms. Lee,]\n2. [*I am writing to/I'm just writing to/I am write to] ask about the English course.\n3. [*Could you please tell me/Tell me/Give me] the price?\n4. [*I would be grateful if/It'd be cool if/Send me now if] you could send me a timetable.\n5. [*I apologize for/Sorry about/Whatever about] the late reply.\n6. [*Please find attached/Here's/Take] my CV.\n7. [*I look forward to hearing from you./Write back soon!/Bye-bye, sweetie!]\n8. [*Kind regards,/Lots of love,/XOXO,]",
     ),
   ]),
 
@@ -160,6 +163,8 @@ export default lesson("b1-5.4", "Practical: Emails that work", () => [
       { q: "What else does Laura ask for?", options: ["*ideas for topics", "money for pizza", "a CV"] },
       { q: "What will there be at the event?", options: ["*free pizza", "a concert", "an exam"] },
     ]),
+    text("Talk about the listening.", "- When and where is the speaking evening? What should you do by Monday?\n- Would you volunteer for something like this? Why / why not?"),
+    suggested("**Answers:** *Thursday the 15th, 7–9 p.m., City Library, the big room on the second floor. Send Laura an email to say if you can come (and suggest topics). Free pizza!*\n\n**Sample opinion:** *Yes — it's great speaking practice.*"),
   ]),
 
   section("Writing: Answer Laura", [
@@ -181,6 +186,7 @@ export default lesson("b1-5.4", "Practical: Emails that work", () => [
       "Talk to your teacher.",
       "- Which phrases from today will you use in your next real email?\n- Is it easier for you to write formal or informal emails? Why?",
     ),
+    suggested("**Sample answers:**\n- *\"I would be grateful if…\" and \"Please find attached…\"*\n- *Informal emails are easier — I don't worry about mistakes.*"),
     quiz("Quick quiz. Choose.", [
       { q: "A formal ending:", options: ["*I look forward to hearing from you.", "Write soon!", "Bye!"] },
       { q: "A formal start for an unknown person:", options: ["*Dear Sir or Madam,", "Hi there!", "Hey!"] },
@@ -200,8 +206,8 @@ export default lesson("b1-5.4", "Practical: Emails that work", () => [
         "1. I am [writing] to ask about your summer courses.\n2. I would be [grateful] if you could send me more information.\n3. Please find [attached] my application.\n4. I [apologize/apologise] for the late reply.\n5. I look forward to [hearing] from you.\n6. Kind [regards],",
       ),
       choose(
-        "Formal or informal? Choose the best phrase for each email.",
-        "1. To your boss: [*Could you please check my report?/Check my report!]\n2. To a friend: [*Hey! How are you?/Dear Sir,]\n3. To a hotel: [*I would like to book a room./Gimme a room.]\n4. To your cousin: [*Love, Mia/Yours faithfully, Mia]\n5. To a company: [*I am interested in the position./I want the job lol.]\n6. To a friend: [*See you soon!/I look forward to your reply.]",
+        "Choose the best phrase for each email.",
+        "1. To your boss: [*Could you please check my report?/Check my report!/Do my report now.]\n2. To a friend: [*Hey! How are you?/Dear Sir,/To whom it may concern,]\n3. To a hotel: [*I would like to book a room./Gimme a room./Room. Now.]\n4. To your cousin: [*Love, Mia/Yours faithfully, Mia/Yours sincerely, Ms. Mia Lee]\n5. To a company: [*I am interested in the position./I want the job lol./Job pls.]\n6. To a friend: [*See you soon!/I look forward to your reply./Yours faithfully,]",
       ),
     ],
     "Homework: Phrases",

@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -36,6 +37,7 @@ export default lesson("b1-1.4", "Practical: Small talk", () => [
       "Talk to your teacher.",
       "- Do you enjoy talking to people you don't know? Where is it easy for you — and where is it hard?\n- What topics are safe for small talk in your country? Which topics are a bad idea? 🙊\n- What's the most awkward conversation you've ever had with a stranger? What happened? 😬",
     ),
+    suggested("**Sample answers:**\n- *On trains it's easy for me. At parties it's harder.*\n- *Weather, food and travel are safe. Salary, age and politics are a bad idea.* 🙊\n- *I once talked to a man for 10 minutes thinking he was my friend's dad — he wasn't!* 😬"),
     tip("Share a funny awkward moment of your own first — it makes the topic relaxed. Note any cultural differences the student mentions: small talk rules are different in every country."),
   ]),
 
@@ -90,12 +92,14 @@ export default lesson("b1-1.4", "Practical: Small talk", () => [
       ["Kate works in software development.", false],
       ["Tom is going to Japan for a month.", false],
     ]),
+    text("Talk about the listening.", "- Where are the people in each conversation? How do they start talking?\n- How does Tom finish the conversation politely?\n- Which conversation would be the easiest for you? Which the hardest?"),
+    suggested("**Answers:** *1 — at Dana's party: \"Great party, isn't it?\" 2 — at a tech conference: \"Is anyone sitting here?\" 3 — at the end of an evening: Tom says it's been nice talking and he has to find his sister.*\n\n**Sample opinion:** *The party — it's relaxed. The conference is harder — I'd be nervous.*"),
   ]),
 
   section("Keep it going", [
     choose(
       "Choose the best follow-up question.",
-      "1. A: I've just started a new job. B: [*Oh, congratulations! What's it like?/OK.]\n2. A: I've been living in Japan for two years. B: [*Really? How come?/I don't like Japan.]\n3. A: I'm a nurse. B: [*That must be busy! Do you work nights?/Nurses are boring.]\n4. A: I came here by bike. B: [*Wow! How far is it?/Why?]\n5. A: I've been learning to cook Korean food. B: [*Cool! What's your best dish?/I can't cook.]\n6. A: We used to work together. B: [*Oh, where was that?/Fine.]",
+      "1. A: I've just started a new job. B: [*Oh, congratulations! What's it like?/OK./Why did you do that?]\n2. A: I've been living in Japan for two years. B: [*Really? How come?/I don't like Japan./Japan is too far.]\n3. A: I'm a nurse. B: [*That must be busy! Do you work nights?/Nurses are boring./I'm not ill.]\n4. A: I came here by bike. B: [*Wow! How far is it?/Why?/I don't have a car.]\n5. A: I've been learning to cook Korean food. B: [*Cool! What's your best dish?/I can't cook./Korean food is bad.]\n6. A: We used to work together. B: [*Oh, where was that?/Fine./Work is boring.]",
     ),
     tip("Point out the pattern: react (*Really? Wow! Cool!*) + ask a follow-up question. Then quick practice: you say a fact about yourself, the student reacts and asks a follow-up — 6 rounds, fast."),
   ]),
@@ -127,7 +131,7 @@ export default lesson("b1-1.4", "Practical: Small talk", () => [
     ]),
     choose(
       "Complete the conversation with tags.",
-      "A: You're Kate's sister, [*aren't you/isn't she]?\nB: Yes! And you work with her, [*don't you/aren't you]?\nA: That's right. It's a great party, [*isn't it/is it]?\nB: It is. You haven't tried the cake yet, [*have you/haven't you]?\nA: Not yet. Kate made it herself, [*didn't she/did she]?\nB: She did. She can cook really well, [*can't she/can she]?",
+      "A: You're Kate's sister, [*aren't you/isn't she/are you]?\nB: Yes! And you work with her, [*don't you/aren't you/do you]?\nA: That's right. It's a great party, [*isn't it/is it/isn't she]?\nB: It is. You haven't tried the cake yet, [*have you/haven't you/did you]?\nA: Not yet. Kate made it herself, [*didn't she/did she/doesn't she]?\nB: She did. She can cook really well, [*can't she/can she/can't you]?",
     ),
     order("Make sentences with tags.", [
       "You're a teacher, aren't you?",
@@ -143,10 +147,12 @@ export default lesson("b1-1.4", "Practical: Small talk", () => [
       "Role-play 1: A friend's birthday party 🎂",
       "You don't know anyone except the birthday girl, Mia. Your teacher is another guest.\n\n1. **Start**: say something about the party or the food — use a tag! (*Great music, isn't it?*)\n2. Find out **how they know Mia** and **what they do**.\n3. Find **one thing you have in common**.\n4. **Finish** politely and exchange contacts.",
     ),
+    suggested("**Your lines (the guest):** *Hi! Yes, it's great music, isn't it? I'm Alex. I know Mia from university — we studied together. I'm an architect. What about you? Oh, you're into hiking? Me too! Have you been to the Kolsai Lakes? It was lovely to meet you — shall we swap numbers?*\n\n**Sample student lines:** *Great food, isn't it? So how do you know Mia? What do you do? Really? What's that like? It's been great talking to you — let's keep in touch!*"),
     text(
       "Role-play 2: A coffee break at a conference ☕",
       "You're at a professional event in your field (or a field you'd like to work in). Your teacher is a person who might be useful for your career.\n\n1. **Start**: ask to join them / comment on a talk.\n2. Talk about **what you've been working on** lately.\n3. Ask **two follow-up questions**: *Really? What's that like? How did you get into that?*\n4. **Finish**: *It's been great talking to you…* — and suggest a next step.",
     ),
+    suggested("**Your lines (the professional):** *Sure, have a seat. Yes, the talk was interesting, wasn't it? I work in marketing for a tech company. Lately I've been working on a big project about AI. And you?*\n\n**Sample student lines:** *Mind if I join you? What did you think of the last talk? What have you been working on lately? Really? How did you get into that? Here's my card — it'd be great to stay in touch.*"),
     tip("After each role-play, give feedback on three things: Did the student ask follow-up questions? Did they use at least two tags? Did they finish naturally (not just “Bye”)? Then repeat the role-play with you starting — be a bit difficult (short answers!) so the student has to work to keep the conversation going."),
   ]),
 
@@ -188,7 +194,7 @@ export default lesson("b1-1.4", "Practical: Small talk", () => [
     [
       choose(
         "Choose the best reply.",
-        "1. A: Is this your first time here? B: [*Yes, it is. It's great, isn't it?/Yes. Bye.]\n2. A: What do you do? B: [*I'm a designer. What about you?/Nothing.]\n3. A: I've just come back from Peru. B: [*Really? What was it like?/OK.]\n4. A: Mind if I join you? B: [*Not at all!/Yes, I mind.]\n5. A: It's been great talking to you. B: [*You too! Let's keep in touch./What?]\n6. A: How do you know Dana? B: [*We were at school together./I know her.]",
+        "1. A: Is this your first time here? B: [*Yes, it is. It's great, isn't it?/Yes. Bye./No, I'm Dana.]\n2. A: What do you do? B: [*I'm a designer. What about you?/Nothing./I do it every day.]\n3. A: I've just come back from Peru. B: [*Really? What was it like?/OK./Who are you?]\n4. A: Mind if I join you? B: [*Not at all!/Yes, I mind./I'm fine, thanks.]\n5. A: It's been great talking to you. B: [*You too! Let's keep in touch./What?/Sorry, I'm talking.]\n6. A: How do you know Dana? B: [*We were at school together./I know her./Yes, I do.]",
       ),
       write("You met someone interesting at a party last weekend. Write a message to them (80+ words): remind them who you are, mention something you talked about, and suggest meeting again.", 80, {
         read: "*Example:* Hi Kate! It's Kenji — we met at the tech conference on Saturday, in the coffee break. 😊 You told me about your company's plans for a new app, and I've been thinking about it since then. It sounds like a really interesting project! I've been working on something similar this year, so maybe I could help. Are you free for a coffee next week? Let me know what works for you. Best, Kenji",

@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("b1-12.4", "Final revision", () => [
       "Talk to your teacher.",
       "- Which character do you remember best? Why?\n- Which lesson or topic from this year did you enjoy most?\n- What can you do in English now that you couldn't do a year ago? 💪",
     ),
+    suggested("**Sample answers:**\n- *Asel, who opened a bakery — her story was inspiring.*\n- *The lesson about mysteries — it was fun.*\n- *I can follow a podcast and explain my opinion in a discussion.* 💪"),
     tip("A light, warm start. Remind the student of a few funny moments from the year. Then show the grammar map and ask the student to mark each line: 😎 easy / 🙂 OK / 😬 needs work — use it to choose what to spend more time on today."),
   ]),
 
@@ -47,7 +49,7 @@ export default lesson("b1-12.4", "Final revision", () => [
     table("b1-map"),
     choose(
       "Round 1: Choose the right form.",
-      "1. I've [*been learning/learned] English for three years.\n2. When I arrived, the film [*had already started/already started].\n3. I [*used to/was used to] play football every day as a child.\n4. This time next week, I [*'ll be lying/'ll lie] on a beach. 🏖️\n5. The Mona Lisa [*was painted/painted] by Leonardo da Vinci.\n6. You [*mustn't/don't have to] smoke here — it's against the rules.\n7. She [*can't have/mustn't have] seen me — I was hiding.\n8. I enjoy [*cooking/to cook] for my friends.",
+      "1. I've [*been learning/learned/be learning] English for three years.\n2. When I arrived, the film [*had already started/already started/has already start].\n3. I [*used to/was used to/use to] play football every day as a child.\n4. This time next week, I [*'ll be lying/'ll lie/'ll lying] on a beach. 🏖️\n5. The Mona Lisa [*was painted/painted/was paint] by Leonardo da Vinci.\n6. You [*mustn't/don't have to/don't must] smoke here — it's against the rules.\n7. She [*can't have/mustn't have/can't had] seen me — I was hiding.\n8. I enjoy [*cooking/to cook/cook] for my friends.",
     ),
     gaps(
       "Round 2: Complete with ONE word.",
@@ -103,6 +105,7 @@ export default lesson("b1-12.4", "Final revision", () => [
       "Talk about your year 💬",
       "- Which topic from this year would you like to discuss again — and why?\n- What was the most interesting text or story? Retell it in one minute.\n- Which new words do you use most often now?",
     ),
+    suggested("**Sample answers:**\n- *Fake news — it's so important today.*\n- *The story of Asel — she worked in a bakery every weekend for a year before she quit her bank job…*\n- *\"Bound to\", \"get used to\" and \"I see your point, but…\"*"),
   ]),
 
   section("Reading: From “Hello” to Seoul", [
@@ -175,6 +178,8 @@ export default lesson("b1-12.4", "Final revision", () => [
       "Complete what they said. Listen again if you need.",
       "1. Daniyar: I've been [preparing] for this for three years.\n2. Leo: I've finally moved [into] my own flat!\n3. Dana: If I'd stayed at the bank, this would never have [happened].\n4. Asel: We've just [opened] a second shop.\n5. Laura: I've been [going] to my Kazakh class every week.\n6. Kenji: It wasn't the wedding, but it was the next best [thing].",
     ),
+    text("Talk about the listening.", "- What's new for Daniyar, Leo, Dana and Asel?\n- Which news made you happiest? Why?\n- What's your news since the start of B1? 🎉"),
+    suggested("**Answers:** *Daniyar is flying to Seoul. Leo has moved into his own flat. Dana is at a design festival in Barcelona — a publisher wants a whole series of book covers. Asel has opened a second shop (Madina designed the menu). Laura is learning Kazakh.*\n\n**Sample opinion:** *Dana's — she was brave to change her career.*"),
   ]),
 
   section("Final project: My English journey", [
@@ -186,6 +191,7 @@ export default lesson("b1-12.4", "Final revision", () => [
       "Plan with your teacher.",
       "- Make notes for each point (key words, not sentences).\n- Choose ONE photo or object to show — your first English book, a ticket, a screenshot…\n- Practice the first minute now. Your teacher gives you two tips.\n\nThe full talk is your homework — record it, or present it in the next lesson. 🎤",
     ),
+    suggested("**Sample notes:** *Start: first lesson — nervous. Turning point: first film without subtitles. Hardest: conditionals. Now: work emails, small talk. Future: B2, IELTS.*\n\n**Sample object:** *a cinema ticket — my first film in English.*\n\n**Tips to give:** *Start with a question. Slow down. Look up from your notes.*"),
     tip("Help the student plan, practice the opening, and give two clear tips (pace, pauses, linking words). Celebrate the year! Decide together what's next: B2, an exam, or more speaking practice."),
   ]),
 
@@ -212,7 +218,7 @@ export default lesson("b1-12.4", "Final revision", () => [
       ]),
       choose(
         "Final grammar check. Choose.",
-        "1. How long [*have you been/are you] living here?\n2. I didn't recognize him because he [*had changed/has changed] a lot.\n3. I [*'m used to/used to] working at night — it's normal for me now.\n4. The new bridge [*will be finished/will finish] next year.\n5. She told me she [*would/will] call me later.\n6. If it [*hadn't rained/didn't rain], we would have gone out.\n7. My parents made me [*do/to do] my homework every day.\n8. I don't mind [*waiting/to wait].",
+        "1. How long [*have you been/are you/you have been] living here?\n2. I didn't recognize him because he [*had changed/has changed/had change] a lot.\n3. I [*'m used to/used to/'m use to] working at night — it's normal for me now.\n4. The new bridge [*will be finished/will finish/will finished] next year.\n5. She told me she [*would/will/wills] call me later.\n6. If it [*hadn't rained/didn't rain/not rained], we would have gone out.\n7. My parents made me [*do/to do/doing] my homework every day.\n8. I don't mind [*waiting/to wait/wait].",
       ),
       write("Write a short text for the next B1 students (80+ words): your three best tips for learning English, and one thing you should have done earlier. 😉", 80),
     ],

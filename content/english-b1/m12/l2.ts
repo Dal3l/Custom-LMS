@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -45,6 +46,7 @@ export default lesson("b1-12.2", "If I hadn't…", () => [
       "Talk to your teacher.",
       "- What if Paul had stayed at home that afternoon? Would the Beatles have existed? 🤔\n- Think of a friend you met by chance. How did it happen?\n- Do you believe in luck — or do we make our own luck?",
     ),
+    suggested("**Sample answers:**\n- *If Paul had stayed at home, he wouldn't have met John — and the Beatles might never have existed!* 🤔\n- *I met my best friend because we sat next to each other on a train.*\n- *I think we make our own luck — but chance helps.*"),
     tip("Don't teach the form yet. Let the student guess: *If Paul hadn't gone to the party…* — help with the second half: *…the Beatles might not have existed.* Ask: *Did it happen?* (Yes, he went!) — that's the key idea."),
   ]),
 
@@ -124,7 +126,7 @@ export default lesson("b1-12.2", "If I hadn't…", () => [
     table("third-conditional"),
     choose(
       "Choose the right form.",
-      "1. If I [*had known/knew] about the party, I would have come. 🎉\n2. If she hadn't missed the bus, she [*wouldn't have met/wouldn't meet] him.\n3. We would have won if we [*had practiced/would have practiced] more.\n4. If Fleming had cleaned the dishes, he [*might not have/might not] found penicillin.\n5. I [*would have called/would call] you if my phone hadn't died. 📱\n6. If it hadn't rained, we [*could have/could] had a picnic.\n7. If you'd asked me, I [*would have/had] helped you.\n8. They wouldn't have got lost if they [*had taken/took] a map. 🗺️",
+      "1. If I [*had known/knew/would know] about the party, I would have come. 🎉\n2. If she hadn't missed the bus, she [*wouldn't have met/wouldn't meet/won't meet] him.\n3. We would have won if we [*had practiced/would have practiced/have practiced] more.\n4. If Fleming had cleaned the dishes, he [*might not have/might not/might not had] found penicillin.\n5. I [*would have called/would call/will call] you if my phone hadn't died. 📱\n6. If it hadn't rained, we [*could have/could/will have] had a picnic.\n7. If you'd asked me, I [*would have/had/will] helped you.\n8. They wouldn't have got lost if they [*had taken/took/have taken] a map. 🗺️",
     ),
     gaps(
       "Complete with the right form of the verbs in brackets.",
@@ -170,6 +172,8 @@ export default lesson("b1-12.2", "If I hadn't…", () => [
       "Complete what they said. Listen again if you need.",
       "1. Ruslan: If I hadn't got [lost], I would never have met those volunteers.\n2. Ruslan: If I hadn't met them, I wouldn't have [become] a rescuer.\n3. Ruslan: If I'd taken a [map], I'd have saved my family a terrible night.\n4. Asel: If that bakery hadn't [cancelled] the order, I would never have baked that cake.\n5. Asel: I would have been [bored].\n6. Zarina: If I hadn't [answered] the phone that day, I would never have become a voice [actor].",
     ),
+    text("Talk about the listening.", "- What was Ruslan's turning point? What would have happened without it?\n- How did a birthday cake change Asel's life?\n- Do you agree that small moments can change everything? Give an example."),
+    suggested("**Answers:** *He got lost in the mountains and 50 volunteers searched for him; if he hadn't got lost, he wouldn't have become a rescuer. The bakery cancelled a colleague's daughter's cake, Asel baked one, and three parents asked for her number — if the bakery hadn't cancelled, she would never have…*\n\n**Sample opinion:** *Yes — I met my wife because I missed a bus!*"),
   ]),
 
   section("Grammar: All the conditionals", [
@@ -182,7 +186,7 @@ export default lesson("b1-12.2", "If I hadn't…", () => [
     }),
     choose(
       "Mixed review. Choose.",
-      "1. If you [*press/pressed] this button, the machine starts. (always)\n2. If I [*see/saw] Kenji tomorrow, I'll tell him.\n3. If I [*had/have] more time, I'd learn to paint. (but I don't)\n4. If she [*had told/told] me yesterday, I would have helped.\n5. I'll call you if I [*get/will get] lost.\n6. If I [*were/am] rich, I'd buy an island. 🏝️\n7. We [*would have gone/would go] to the beach last week if it hadn't rained.\n8. Unless you hurry, you [*'ll miss/'d missed] the bus.",
+      "1. If you [*press/pressed/would press] this button, the machine starts. (always)\n2. If I [*see/saw/will see] Kenji tomorrow, I'll tell him.\n3. If I [*had/have/will have] more time, I'd learn to paint. (but I don't)\n4. If she [*had told/told/has told] me yesterday, I would have helped.\n5. I'll call you if I [*get/will get/got] lost.\n6. If I [*were/am/will be] rich, I'd buy an island. 🏝️\n7. We [*would have gone/would go/will go] to the beach last week if it hadn't rained.\n8. Unless you hurry, you [*'ll miss/'d missed/missed] the bus.",
     ),
   ]),
 
@@ -191,6 +195,7 @@ export default lesson("b1-12.2", "If I hadn't…", () => [
       "Your sliding doors story 🚪",
       "Think of a moment that changed something in your life — big or small: a person you met, a choice, a mistake, a lucky accident.\n\nTell your teacher in 2 minutes:\n\n- What happened? When and where?\n- What would have happened if it hadn't happened? *If I hadn't…, I wouldn't have…*\n- Are you glad it happened?\n\n🔗 **Chain game:** then play with your teacher: *If I hadn't woken up late, I wouldn't have missed the bus. If I hadn't missed the bus, I wouldn't have…* — who can make the longest chain?",
     ),
+    suggested("**Sample story:** *Five years ago I missed my flight to Astana. If I hadn't missed it, I wouldn't have met Aliya at the airport café. And if I hadn't met her, I wouldn't have got my job — she told me about it! I'm really glad it happened.* 🚪\n\n**Sample chain:** *If I hadn't woken up late, I wouldn't have missed the bus. → If I hadn't missed the bus, I wouldn't have walked. → If I hadn't walked, I wouldn't have found 5,000 tenge!*"),
     tip("Help the student build the chain step by step. Note good third conditional sentences and typical mistakes: *If I would have known…*, *If I knew, I would have…*."),
   ]),
 
@@ -212,7 +217,7 @@ export default lesson("b1-12.2", "If I hadn't…", () => [
       video("Watch: the third conditional.", "uyIoPpVbOhc"),
       choose(
         "Choose.",
-        "1. If I [*had seen/saw] you, I would have said hello.\n2. She [*would have been/would be] late if she hadn't taken a taxi.\n3. If we [*hadn't/didn't] lost the map, we wouldn't have got lost.\n4. If you'd told me, I [*could have/can] helped.\n5. If it [*rains/rained] tomorrow, we'll stay at home.\n6. If I [*were/would be] you, I'd talk to her.\n7. He [*might have/might] passed if he'd studied more.\n8. If you mix red and white, you [*get/would have got] pink.",
+        "1. If I [*had seen/saw/have seen] you, I would have said hello.\n2. She [*would have been/would be/will be] late if she hadn't taken a taxi.\n3. If we [*hadn't/didn't/haven't] lost the map, we wouldn't have got lost.\n4. If you'd told me, I [*could have/can/will] helped.\n5. If it [*rains/rained/will rain] tomorrow, we'll stay at home.\n6. If I [*were/would be/will be] you, I'd talk to her.\n7. He [*might have/might/might had] passed if he'd studied more.\n8. If you mix red and white, you [*get/would have got/will got] pink.",
       ),
       gaps(
         "Write Third Conditional sentences.",

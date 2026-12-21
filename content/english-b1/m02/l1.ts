@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("b1-2.1", "It had already started", () => [
       "Talk to your teacher.",
       "- Have you ever arrived somewhere just too late — for a train, a flight, a concert, an exam? What happened next? 🏃\n- Are you usually early, on time or late? Has being late ever cost you something important?\n- What's the luckiest thing that has ever happened to you by chance? 🍀",
     ),
+    suggested("**Sample answers:**\n- *Yes, I missed a train by one minute. I had to wait three hours for the next one.* 🏃\n- *I'm usually on time. Once I was late for an interview and didn't get the job.*\n- *I met my best friend because I got on the wrong bus!* 🍀"),
     tip("Tell a short true story of your own about being late — use the Past Perfect naturally (*…and when I got to the gate, they'd closed it!*). Don't explain the grammar yet; just let the student hear it."),
   ]),
 
@@ -112,6 +114,7 @@ export default lesson("b1-2.1", "It had already started", () => [
       "Talk to your teacher.",
       "- Whose day was the worst, in your opinion? Why?\n- What would you do in Saule's situation? Would you go back for the passport or try something else?\n- Which lesson from these stories is the most useful for you? ✍️",
     ),
+    suggested("**Sample answers:**\n- *Saule's — losing a passport abroad is a nightmare.*\n- *I'd go back for the passport — you can't fly without it.*\n- *Always keep a copy of your documents.* ✍️"),
   ]),
 
   section("Grammar: Past Perfect", [
@@ -123,15 +126,15 @@ export default lesson("b1-2.1", "It had already started", () => [
     table("past-perfect"),
     choose(
       "Choose the right form.",
-      "1. When we got to the cinema, the film [*had already started/already started]. 🎬\n2. I [*had never flown/never fly] before my trip to Dubai, so I was nervous.\n3. She was upset because she [*had lost/has lost] her keys.\n4. By the time the police arrived, the thieves [*had escaped/escape].\n5. We [*had just sat/just sit] down when the phone rang.\n6. [*Had you met/Have you met] him before the party last week?\n7. I didn't recognize her — she [*had changed/changes] a lot.\n8. They were hungry because they [*hadn't eaten/didn't eat already] all day.",
+      "1. When we got to the cinema, the film [*had already started/already started/has already starting]. 🎬\n2. I [*had never flown/never fly/had never flew] before my trip to Dubai, so I was nervous.\n3. She was upset because she [*had lost/has lost/had losing] her keys.\n4. By the time the police arrived, the thieves [*had escaped/escape/have escaping].\n5. We [*had just sat/just sit/had just sitting] down when the phone rang.\n6. [*Had you met/Have you met/Did you met] him before the party last week?\n7. I didn't recognize her — she [*had changed/changes/had change] a lot.\n8. They were hungry because they [*hadn't eaten/didn't eat already/hadn't ate] all day.",
     ),
     gaps(
       "Complete with the Past Perfect.",
       "1. When I got home, my brother [had eaten/'d eaten] all the pizza! 🍕 (eat)\n2. I didn't know the city because I [had never been/'d never been] there before. (never / be)\n3. She couldn't pay because she [had left/'d left] her wallet at home. (leave)\n4. By the time we arrived, everyone [had gone/'d gone] home. (go)\n5. The road was wet. It [had rained/'d rained] in the night. (rain)\n6. We [hadn't booked/had not booked] a table, so we couldn't get in. (not / book)\n7. [Had you finished] your work before you went out? (you / finish)\n8. He was nervous because he [had never spoken/'d never spoken] in public before. (never / speak)",
     ),
     choose(
-      "Past Simple or Past Perfect? Choose.",
-      "1. When the guests arrived, I [*had cooked/cooked] dinner, so we ate at once.\n2. When the guests arrived, I [*opened/had opened] the door and said hello.\n3. I [*called/had called] him as soon as I heard the news.\n4. She told me she [*had seen/saw] the film twice before.\n5. After we [*had finished/were finishing] dinner, we went for a walk.\n6. The plane [*landed/had landed] at 9 and we took a taxi to the hotel.\n7. I realized I [*had forgotten/forgot] my umbrella when it started to rain.\n8. It [*was/had been] a beautiful day, so we went to the beach.",
+      "Choose the right form.",
+      "1. When the guests arrived, I [*had cooked/cooked/cooking] dinner, so we ate at once.\n2. When the guests arrived, I [*opened/had opened/opening] the door and said hello.\n3. I [*called/had called/calling] him as soon as I heard the news.\n4. She told me she [*had seen/saw/sees] the film twice before.\n5. After we [*had finished/were finishing/had finish] dinner, we went for a walk.\n6. The plane [*landed/had landed/landing] at 9 and we took a taxi to the hotel.\n7. I realized I [*had forgotten/forgot/had forgot] my umbrella when it started to rain.\n8. It [*was/had been/being] a beautiful day, so we went to the beach.",
     ),
     drag(
       "Complete Saule's story.",
@@ -166,10 +169,12 @@ export default lesson("b1-2.1", "It had already started", () => [
       "Game: The worst day ever 🎲",
       "Make a story together with your teacher. Each person adds one sentence. Every sentence must use a new word from the list — and at least three sentences must use the Past Perfect!\n\n*set off · run out of · break down · get lost · turn back · just in time · by mistake · it turned out that*\n\n**Start:** *Last summer my friend and I set off on a road trip. We had planned everything — or so we thought…*",
     ),
+    suggested("**Sample chain:** *Last summer my friend and I set off for the mountains. → After an hour we realized we had forgotten the map. → We got lost, and then we ran out of water. → Suddenly our car broke down. → It turned out that we had put in the wrong petrol by mistake! → We turned back and got home just in time for dinner.*\n\n**Check:** at least three sentences with the Past Perfect: *had forgotten, had put…*"),
     text(
       "Talk to your teacher.",
       "- Tell the story of your worst (or luckiest) day on a trip. What had happened before? How did it end? 🧳\n- Have you ever had to turn back — on a trip, or in life? Was it the right decision?\n- Do you prepare a lot before a trip, or do you prefer to improvise? What happened the last time?",
     ),
+    suggested("**Sample answer:** *My worst day was in Istanbul. I'd booked a hotel online, but when I arrived, it turned out that they had given my room to someone else. I had to find another hotel at midnight. In the end, a taxi driver helped me.* 🧳\n\n**More sample answers:**\n- *Yes — I turned back on a hike because of a storm. It was the right decision.*\n- *I prefer to improvise. Last time, we didn't book anything and slept in a car!*"),
     tip("*If you have time:* “What had happened?” — you describe a final scene (*When I came into the kitchen, there was water everywhere and the cat was on the fridge*), the student explains with the Past Perfect: *Someone had left the tap on… the cat had…*"),
   ]),
 
@@ -191,7 +196,7 @@ export default lesson("b1-2.1", "It had already started", () => [
       video("Watch: the Past Perfect — 6 Minute Grammar.", "vyvGJrB7WNM"),
       choose(
         "Choose.",
-        "1. When I woke up, my parents [*had already left/already leave] for work.\n2. I [*had never eaten/never eat] sushi before I went to Japan.\n3. We got to the shop, but it [*had closed/has closed].\n4. She [*was/had been] happy because she had passed her exam.\n5. He told me he [*had met/meets] her at university.\n6. By the time the film ended, I [*had fallen/fell already] asleep.\n7. [*Had they finished/Have they finished] dinner when you arrived?\n8. I didn't go to the party because I [*hadn't been/haven't been] invited.",
+        "1. When I woke up, my parents [*had already left/already leave/had already leaving] for work.\n2. I [*had never eaten/never eat/had never ate] sushi before I went to Japan.\n3. We got to the shop, but it [*had closed/has closed/had close].\n4. She [*was/had been/being] happy because she had passed her exam.\n5. He told me he [*had met/meets/had meet] her at university.\n6. By the time the film ended, I [*had fallen/fell already/had fell] asleep.\n7. [*Had they finished/Have they finished/Had they finish] dinner when you arrived?\n8. I didn't go to the party because I [*hadn't been/haven't been/hadn't being] invited.",
       ),
       gaps(
         "Join the sentences. Use the Past Perfect.",

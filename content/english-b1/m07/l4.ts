@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -31,10 +32,12 @@ export default lesson("b1-7.4", "Practical: Agreeing and disagreeing", () => [
       "Game: The opinion line 📏",
       "Your teacher reads a statement. Show your opinion on a line from 1 (I totally disagree 👎) to 10 (I totally agree 👍) — and explain in one sentence. Then your teacher says their number!\n\n- 🍍 Pineapple belongs on pizza.\n- 🐱 Cats are better than dogs.\n- ☀️ Summer is the best season.\n- 📱 Children under 12 shouldn't have phones.\n- 🎬 The book is always better than the film.\n- 🌅 Early mornings are the most productive time.",
     ),
+    suggested("**Sample answers:** *Pineapple on pizza — 2. I totally disagree, fruit doesn't belong on pizza! Cats are better than dogs — 8, they're so independent. Summer is the best season — 6, it's too hot sometimes. Children under 12 shouldn't have phones — 7, they need to play outside.*\n\n**Your numbers:** say yours and react: *I see what you mean, but… / I couldn't agree more!*"),
     text(
       "Talk to your teacher.",
       "- Do you enjoy arguing, or do you avoid it? What about your family? 😄\n- When did you last disagree with someone? How did it end?\n- In your culture, is it OK to disagree openly with an older person or your boss?",
     ),
+    suggested("**Sample answers:**\n- *I avoid it. My dad loves arguing!* 😄\n- *Yesterday with my colleague about a project. We found a compromise.*\n- *It's better to disagree very politely with older people and bosses.*"),
     tip("Make the game playful — exaggerate your own extreme opinions. Notice how the student disagrees with you: too direct (*No, you're wrong*), too soft, or just right? You'll come back to it."),
   ]),
 
@@ -45,6 +48,7 @@ export default lesson("b1-7.4", "Practical: Agreeing and disagreeing", () => [
       "After the video: talk to your teacher.",
       "- Which phrases did you write down? Which ones will you use?\n- Why is it important to disagree politely, especially at work?",
     ),
+    suggested("**Help (answers depend on the video):**\n- *\"I see what you mean, but…\", \"I'm not sure that's true.\" I'll use them at work.*\n- *So that people don't feel offended and you can still work together.*"),
   ]),
 
   section("Phrases: From strong to soft", [
@@ -64,7 +68,7 @@ export default lesson("b1-7.4", "Practical: Agreeing and disagreeing", () => [
     ]),
     choose(
       "Choose the most polite phrase.",
-      "1. [*I see what you mean, but/You're totally wrong, because] I think it's too expensive.\n2. [*I'm afraid I don't agree./No. Bad idea.]\n3. [*How about/You must] going to the mountains instead?\n4. [*You have a point./Fine, whatever.]\n5. [*Perhaps we could/We will] meet halfway?\n6. [*I couldn't agree more!/I agree more.]\n7. [*I'm not sure that's true./That's not true, obviously.]\n8. [*What if we/Why don't you just] try both ideas?",
+      "1. [*I see what you mean, but/You're totally wrong, because/Shut up,] I think it's too expensive.\n2. [*I'm afraid I don't agree./No. Bad idea./Whatever. Stop talking.]\n3. [*How about/You must/You should never] going to the mountains instead?\n4. [*You have a point./Fine, whatever./I don't care.]\n5. [*Perhaps we could/We will/You have to] meet halfway?\n6. [*I couldn't agree more!/I agree more./I agree no.]\n7. [*I'm not sure that's true./That's not true, obviously./Stop lying to me.]\n8. [*What if we/Why don't you just/Do it my way and] try both ideas?",
     ),
   ]),
 
@@ -91,6 +95,8 @@ export default lesson("b1-7.4", "Practical: Agreeing and disagreeing", () => [
       ["At first, Arman is sure Burabay is good for young people.", false],
       ["Arman will book the guesthouse.", false],
     ]),
+    text("Talk about the listening.", "- Why don't they choose Turkey or the mountains?\n- Where do they decide to go? Why is it good for everyone?\n- How does your family choose a holiday? Who usually wins? 😄"),
+    suggested("**Answers:** *Turkey is too hot in July and they went there two years ago; Grandma can't climb mountains. Lake Burabay — a quiet lake and forest for Grandma, bikes and boats, and a day hike with a guide for Daniyar.*\n\n**Sample opinion:** *My mom decides — and we all agree!*"),
   ]),
 
   section("Practice: Find a compromise", [
@@ -147,10 +153,12 @@ export default lesson("b1-7.4", "Practical: Agreeing and disagreeing", () => [
       "Role-play 1: Plan a weekend 🗓️",
       "You and your teacher are flatmates. You have one free weekend and 50,000 tenge. You want different things!\n\n🧑 **You**: a trip to the mountains\n👤 **Your teacher**: a city break with museums and restaurants\n\nDisagree politely, give reasons, and find a compromise in 3 minutes. ⏱️",
     ),
+    suggested("**Your lines (flatmate):** *I'd really prefer a city break. The museums are amazing, and we could try some new restaurants. — I see your point, but the mountains are cold in this season. — What if we did one day in the mountains and one day in the city? — OK, let's meet halfway!*\n\n**Sample student lines:** *How about the mountains? It's cheaper and we need fresh air. — I'm afraid I don't agree — restaurants are expensive. — That's a good compromise!*"),
     text(
       "Role-play 2: The family council 👨‍👩‍👧‍👦",
       "Choose a topic. Your teacher plays different family members. Reach an agreement!\n\n- 🐶 Should the family get a pet?\n- 🚗 Should we buy a new car or go on holiday?\n- 📵 Should there be a phone-free dinner every day?\n- 🏠 Should Grandma move in with the family?\n\n*Use the phrases from the table — and try to meet halfway!* 🤝",
     ),
+    suggested("**Your lines (family members):**\n- *Mom: A dog is a lot of work. Who'll walk it every morning?*\n- *Dad: I'm not sure we can afford it.*\n- *Grandma: When I was young, we always had animals!*\n\n**Sample student lines:** *I see your point, but I'll walk it every day. What if we got a small dog? Perhaps we could try for a month?*\n\n**Goal:** a compromise — *Let's meet halfway…*"),
     tip("Play a stubborn character first so the student has to use partly-agree phrases and compromise. Then swap. Give feedback on phrases AND tone — was the student too direct or too soft?"),
   ]),
 
@@ -175,7 +183,7 @@ export default lesson("b1-7.4", "Practical: Agreeing and disagreeing", () => [
       ),
       choose(
         "Choose the most polite reply.",
-        "1. [*Hmm, I'm not sure about that./That's rubbish.]\n2. [*What if we tried a different way?/Your way is bad.]\n3. [*I see your point, but I think it's too late./No. Too late.]\n4. [*Absolutely, great idea!/Fine, I suppose.]\n5. [*I'm afraid I can't agree with that./You don't know anything.]\n6. [*How about meeting on Sunday instead?/Sunday. Final answer.]",
+        "1. [*Hmm, I'm not sure about that./That's rubbish./Are you crazy?]\n2. [*What if we tried a different way?/Your way is bad./Do it my way!]\n3. [*I see your point, but I think it's too late./No. Too late./Too late. Bye.]\n4. [*Absolutely, great idea!/Fine, I suppose./Whatever.]\n5. [*I'm afraid I can't agree with that./You don't know anything./That's stupid.]\n6. [*How about meeting on Sunday instead?/Sunday. Final answer./I'm busy forever.]",
       ),
       match("Match the situations and the best phrases.", [
         ["You agree 100%.", "I couldn't agree more."],

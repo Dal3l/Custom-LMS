@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -40,6 +41,7 @@ export default lesson("b1-10.3", "Unsolved mysteries", () => [
       "Talk to your teacher.",
       "- Which of these three would you most like to visit? Why?\n- Do you know any mysteries from your country's history? 🇰🇿\n- Do you think every mystery has a scientific explanation — or not? 🤔",
     ),
+    suggested("**Sample answers:**\n- *Stonehenge — I want to see the sunrise there.*\n- *The Golden Man — nobody knows exactly who he was.* 🇰🇿\n- *Most mysteries have an explanation — we just haven't found it yet.* 🤔"),
     tip("Let the student guess first with *It must be… It might be…* before checking. If they know Kazakhstan's own mysteries (e.g. the Steppe Geoglyphs in Turgai, seen from space), they're a great link!"),
   ]),
 
@@ -118,6 +120,7 @@ export default lesson("b1-10.3", "Unsolved mysteries", () => [
       "After the video: talk to your teacher.",
       "- What theories about the book did the video mention? Which one do you believe?\n- Why do you think nobody has decoded it yet?\n- If you could solve one mystery from today's lesson, which would it be? 🔐",
     ),
+    suggested("**Help (answers depend on the video):**\n- *Theories: a secret code, a made-up language, a hoax, a medical book. I think it might be a hoax.*\n- *Because the language doesn't look like any other — and there's nothing to compare it with.*\n- *The Mary Celeste — what happened to the crew?* 🔐"),
   ]),
 
   section("Listening: The ghost ship", [
@@ -139,12 +142,14 @@ export default lesson("b1-10.3", "Unsolved mysteries", () => [
       ["Kenji says his theory is definitely true.", false],
       ["Zarina thinks the story is sad.", true],
     ]),
+    text("Talk about the listening.", "- Why can't it have been pirates? Why not bad food?\n- What's Kenji's alcohol theory?\n- Do you believe Kenji's theory? What's yours?"),
+    suggested("**Answers:** *Pirates would have taken the valuables, but everything was still there. There was plenty of fresh water and food. The captain might have smelled alcohol from the barrels, thought the ship would explode and put everyone in the lifeboat; the rope might have broken in a storm and the ship sailed away.*\n\n**Sample opinion:** *It's the most logical theory I've heard.*"),
   ]),
 
   section("Review: deduction", [
     choose(
       "Choose the right form.",
-      "1. The stones are very heavy. Moving them [*must have been/must be yesterday] very difficult.\n2. The Nazca Lines [*can't have been/must have been] made for airplanes — there were no planes then!\n3. The book [*might be/must have] a secret code.\n4. The crew [*must have left/must leave] in a hurry.\n5. It [*can't have been/must have been] pirates — nothing was taken.\n6. Stonehenge [*might have been/might be built] a calendar.\n7. Look at that strange light in the sky — it [*must be/must have been] a plane.\n8. Nobody can read the book. The writer [*might have invented/might invent] a new language.",
+      "1. The stones are very heavy. Moving them [*must have been/must be yesterday/must have be] very difficult.\n2. The Nazca Lines [*can't have been/must have been/can't have be] made for airplanes — there were no planes then!\n3. The book [*might be/must have/might to have] a secret code.\n4. The crew [*must have left/must leave/must have leave] in a hurry.\n5. It [*can't have been/must have been/can't have be] pirates — nothing was taken.\n6. Stonehenge [*might have been/might be built/might have be] a calendar.\n7. Look at that strange light in the sky — it [*must be/must have been/must to be] a plane.\n8. Nobody can read the book. The writer [*might have invented/might invent/might have invent] a new language.",
     ),
     drag(
       "Complete the archaeologist's notes.",
@@ -158,6 +163,7 @@ export default lesson("b1-10.3", "Unsolved mysteries", () => [
       "Talk to your teacher 🕵️",
       "Choose one mystery from today. Present your own theory in 1–2 minutes:\n\n- What do we know for sure? (facts)\n- What must / might / can't have happened? (deductions)\n- What's your favorite theory and why?\n- What evidence would prove it?\n\nYour teacher plays a skeptic: *But how can you be sure? What about…?* 🤨\n\n**Then:** Should we try to solve every mystery — or are some mysteries better left unsolved?",
     ),
+    suggested("**Sample theory (the Mary Celeste):** *We know for sure that the ship was found empty in 1872 and one lifeboat was missing. The crew must have left in a hurry. They might have thought the ship was sinking. They can't have been attacked by pirates — nothing was taken. My favorite theory is that they were scared of an explosion. If the lifeboat were found, it would prove it.*\n\n**Your skeptic lines:** *But how can you be sure? What about the storm? Why didn't they come back?* 🤨"),
     tip("Push the student to separate facts from theories and to use all three levels of certainty. Being a skeptic makes the student defend their ideas — great speaking practice."),
   ]),
 
@@ -197,7 +203,7 @@ export default lesson("b1-10.3", "Unsolved mysteries", () => [
       ),
       choose(
         "Choose.",
-        "1. The stones [*must have been/must be yesterday] moved by many people.\n2. The book [*can't have been/must have been] written last year — it's 600 years old!\n3. The lines [*might have been/might be] paths for ceremonies.\n4. They [*must have left/must leave] in a hurry.\n5. It [*can't/mustn't] be a real dragon in the photo!\n6. The crew [*might have got/might get] into the lifeboat.",
+        "1. The stones [*must have been/must be yesterday/must have be] moved by many people.\n2. The book [*can't have been/must have been/can't have be] written last year — it's 600 years old!\n3. The lines [*might have been/might be/might have be] paths for ceremonies.\n4. They [*must have left/must leave/must have leave] in a hurry.\n5. It [*can't/mustn't/can't to] be a real dragon in the photo!\n6. The crew [*might have got/might get/might have get] into the lifeboat.",
       ),
       match("Match the mysteries and the facts.", [
         ["Stonehenge", "lines up with the sun on special days"],

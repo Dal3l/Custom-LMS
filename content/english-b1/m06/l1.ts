@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -38,6 +39,7 @@ export default lesson("b1-6.1", "Made in…", () => [
       "Talk to your teacher.",
       "- Look at your clothes and your phone. Do you know where they were made? Check the labels! 🏷️\n- Which invention could you NOT live without? Who do you think invented it?\n- Do you care where things are made when you buy them? Why / why not?",
     ),
+    suggested("**Sample answers:**\n- *My T-shirt was made in Bangladesh and my phone was assembled in China.* 🏷️\n- *The washing machine! I'm not sure who invented it.*\n- *Not really — I usually look at the price.*"),
     tip("Read the quiz questions aloud with weak *was* (/wəz/) — the student hears the passive before learning it. After the quiz, ask the student to check the label of something they're wearing: *It was made in…*"),
   ]),
 
@@ -132,8 +134,8 @@ export default lesson("b1-6.1", "Made in…", () => [
     ]),
     table("passive"),
     choose(
-      "Active or passive? Choose.",
-      "1. Coffee [*is grown/grows] in Brazil and Vietnam. ☕\n2. The Eiffel Tower [*was built/built] in 1889.\n3. My grandma [*made/was made] this scarf by hand.\n4. Millions of phones [*are sold/sell] every day. 📱\n5. The first Harry Potter book [*was written/wrote] by J.K. Rowling.\n6. Tea [*isn't grown/doesn't grow] in the UK, but people drink a lot of it.\n7. Where [*was/did] your bag made?\n8. Our office [*is cleaned/cleans] every evening.",
+      "Choose the right form.",
+      "1. Coffee [*is grown/grows/is growing by] in Brazil and Vietnam. ☕\n2. The Eiffel Tower [*was built/built/was build] in 1889.\n3. My grandma [*made/was made/was making] this scarf by hand.\n4. Millions of phones [*are sold/sell/are sell] every day. 📱\n5. The first Harry Potter book [*was written/wrote/was write] by J.K. Rowling.\n6. Tea [*isn't grown/doesn't grow/isn't grow] in the UK, but people drink a lot of it.\n7. Where [*was/did/were] your bag made?\n8. Our office [*is cleaned/cleans/is clean] every evening.",
     ),
     gaps(
       "Complete with the passive (Present or Past Simple).",
@@ -176,10 +178,12 @@ export default lesson("b1-6.1", "Made in…", () => [
       "Game: How is it made? 🍞🧀",
       "Choose a card and explain the process in 1 minute using the passive. Your teacher guesses or asks questions.\n\n🃏 bread · 🃏 cheese · 🃏 plov (or your favorite national dish) · 🃏 a smartphone · 🃏 paper · 🃏 a cup of tea\n\n*First, the… is / are… Then it's… After that… Finally, it's…*\n\nThen your teacher chooses a card for you to guess!",
     ),
+    suggested("**Sample answer (bread):** *First, flour, water, salt and yeast are mixed together. Then the dough is left for an hour. After that, it's shaped and put into the oven. Finally, it's baked for about 40 minutes and sold in shops.* 🍞\n\n**Sample (a cup of tea):** *Tea leaves are grown in India or China. They're picked by hand, dried and packed. Then the tea is shipped all over the world.*\n\n**Check:** *is / are + past participle*."),
     text(
       "Talk to your teacher.",
       "- What's something that is made or grown in your country that you're proud of? 🇰🇿\n- Would you pay more for clothes that were made in good conditions? How much more?\n- Do you buy second-hand clothes? Why / why not? ♻️\n- What's the most interesting factory or workshop you've ever visited (or would like to visit)?",
     ),
+    suggested("**Sample answers:**\n- *Apples are grown in Almaty — they're famous. Felt carpets are made by hand.* 🇰🇿\n- *Yes — maybe 20% more.*\n- *Yes, sometimes — it's cheaper and better for the planet.* ♻️\n- *A chocolate factory — I'd love to see how chocolate is made!*"),
     tip("In the game, help with process linkers (*first, then, after that, finally*) and keep the passive: if the student says “They put milk…”, ask *What happens to the milk? — It's heated…*"),
   ]),
 
@@ -201,7 +205,7 @@ export default lesson("b1-6.1", "Made in…", () => [
       video("Watch: present and past passives — 6 Minute Grammar.", "nI5zaB6QL-o"),
       choose(
         "Choose.",
-        "1. The Mona Lisa [*was painted/painted] by Leonardo da Vinci.\n2. Spanish [*is spoken/speaks] in many countries.\n3. These cakes [*were made/made] by my sister this morning.\n4. My brother [*fixed/was fixed] the car himself.\n5. Paper [*is made/makes] from wood.\n6. When [*was/did] your house built?\n7. Thousands of emails [*are sent/send] every second.\n8. The match [*was watched/watched] by millions of people.",
+        "1. The Mona Lisa [*was painted/painted/was paint] by Leonardo da Vinci.\n2. Spanish [*is spoken/speaks/is speak] in many countries.\n3. These cakes [*were made/made/were make] by my sister this morning.\n4. My brother [*fixed/was fixed/was fix] the car himself.\n5. Paper [*is made/makes/is make] from wood.\n6. When [*was/did/were] your house built?\n7. Thousands of emails [*are sent/send/are send] every second.\n8. The match [*was watched/watched/was watch] by millions of people.",
       ),
     ],
     "Homework: Grammar",
