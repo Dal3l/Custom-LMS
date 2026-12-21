@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Loader2, MessageSquare } from "lucide-react";
+import { Loader2, MessageSquare } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { Textarea } from "@/components/ui/textarea";
