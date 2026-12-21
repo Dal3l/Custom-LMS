@@ -23,12 +23,13 @@ export const ToolButton = forwardRef<
     <Button
       ref={ref}
       type="button"
-      variant={pressed ? "default" : "outline"}
+      variant={pressed ? "default" : "ghost"}
       size="icon"
       aria-label={label}
       aria-pressed={pressed}
       title={label}
-      className={cn("relative size-10 shrink-0 bg-card max-xl:size-9", pressed && "bg-primary", className)}
+      // Wide screens: borderless in the white tools column; narrower: outlined in the top strip.
+      className={cn("relative size-11 shrink-0 rounded-xl text-foreground/70 max-xl:size-9 max-xl:border max-xl:bg-card [&_svg]:size-5", pressed && "bg-primary text-primary-foreground", className)}
       {...props}
     >
       {children}

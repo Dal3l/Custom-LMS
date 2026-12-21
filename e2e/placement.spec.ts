@@ -165,7 +165,7 @@ test.describe("placement test", () => {
     await checkPart.click();
     await sp.getByRole("alertdialog").getByRole("button", { name: "Проверить часть" }).click();
     // Half right or more: part 2 opens by itself.
-    await expect(sp.getByRole("heading", { name: /\d\. Part 2 · A2/ })).toBeVisible();
+    await expect(sp.locator("[data-lesson-sheet]").getByRole("heading", { name: "Part 2 · A2", exact: true })).toBeVisible();
     await expect(gate).toContainText("Part 2 · A2");
     if (testInfo.project.name === "desktop") await sp.screenshot({ path: testInfo.outputPath("part2.png") });
     // Part 1 is checked: its answers can't be changed any more.

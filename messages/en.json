@@ -803,7 +803,9 @@
       "belowA1": "Below A1 for now — we'll start from the very beginning, that's fine!",
       "opening": "Opening the next part…",
       "openNext": "Open the next part"
-    }
+    },
+    "sectionNumber": "Section {n}",
+    "sectionsDone": "{done} of {total} done"
   },
   "classes": {
     "title": "Classes",

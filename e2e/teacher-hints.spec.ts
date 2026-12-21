@@ -121,6 +121,8 @@ test.describe("teacher's answer hints", () => {
 
     // A long hint is shown whole, inside the screen and not clipped by the card.
     const first = page.getByText(story[2], { exact: true });
+    // In the middle of the screen, not under the strip that stays at the top.
+    await first.evaluate((el) => el.scrollIntoView({ block: "center" }));
     if (testInfo.project.name === "phone") await first.tap({ force: true });
     else await first.hover();
     const long = page.getByRole("tooltip").filter({ hasText: story[0] });
