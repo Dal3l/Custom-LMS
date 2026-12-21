@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -31,6 +32,7 @@ export default lesson("a1-4.1", "Room tour", () => [
       "Talk about the photo.",
       "- Do you like this room? What's nice for you, and what isn't? 🛋️\n- What's your favorite room at home? Why?\n- What's your favorite place in your room? 🪑\n- What's one thing you want for your room? ✨",
     ),
+    suggested("**Sample answers:**\n- *Yes, I do. The sofa is nice. The plant isn't nice.* 🛋️\n- *My room. It's quiet. / The kitchen — there's food!*\n- *My bed! / My desk.* 🪑\n- *A big TV. / A gaming chair.* ✨"),
     tip("New words are OK here — help the student, then come back to the photo after the vocabulary."),
   ]),
 
@@ -91,8 +93,8 @@ export default lesson("a1-4.1", "Room tour", () => [
       ["There aren't any windows.", false],
     ]),
     choose(
-      "there's or there are? Choose.",
-      "1. [*There's/There are] a lamp on the desk.\n2. [There's/*There are] three posters on the wall.\n3. [*There isn't/There aren't] a TV in my room.\n4. [There isn't/*There aren't] any chairs in the kitchen.",
+      "Choose the right words.",
+      "1. [*There's/There are/There] a lamp on the desk.\n2. [There's/*There are/There is] three posters on the wall.\n3. [*There isn't/There aren't/There not] a TV in my room.\n4. [There isn't/*There aren't/There no] any chairs in the kitchen.",
     ),
     gaps("Complete with is, isn't, are or aren't.", "1. There [is] a rug on the floor. ✅\n2. There [are] two beds in the room. ✅\n3. There [isn't/is not] a balcony. ❌\n4. There [aren't/are not] any plants. ❌"),
   ]),
@@ -102,7 +104,7 @@ export default lesson("a1-4.1", "Room tour", () => [
     picture("Look at the photos.", ["photos/room-desk.jpg", "photos/cat-under-bed.jpg"]),
     choose(
       "Look at the photos. Choose.",
-      "1. The laptop is [*on/under] the desk.\n2. The plant is [*next to/in] the laptop.\n3. The cat is [on/*under] the bed.\n4. The lamp is [*on/under] the desk.",
+      "1. The laptop is [*on/under/between] the desk.\n2. The plant is [*next to/in/at] the laptop.\n3. The cat is [on/*under/in] the bed.\n4. The lamp is [*on/under/between] the desk.",
     ),
     drag(
       "Complete.",
@@ -128,6 +130,8 @@ export default lesson("a1-4.1", "Room tour", () => [
       ["There are two posters on the wall.", true],
       ["The plant is on the desk.", false],
     ]),
+    text("Talk about the listening.", "- What's on Leo's desk? Where's his book?\n- Is Leo's room like your room? What's different?\n- What's on the walls in your room?"),
+    suggested("**Answers:**\n- *A laptop, a lamp and gaming headphones. The book is under the bed!*\n- *Yes, it's small too. / No — there's a TV in my room.*\n- *There are photos and a clock. / There aren't any posters.*"),
   ]),
 
   section("Let's talk: My room", [
@@ -135,10 +139,12 @@ export default lesson("a1-4.1", "Room tour", () => [
       "Room tour! 🎥",
       "Give a room tour of your room — real or your dream room. Use the camera, a photo or a drawing.\n\n*This is my room. There's a… There are… The lamp is next to…*\n\nYour teacher asks: *Where's your bed? Are there any posters?*",
     ),
+    suggested("**Sample answer:** *This is my room. There's a bed, a desk and a chair. There are two posters on the wall. The lamp is on the desk. My laptop is next to the lamp. My cat is under the bed!*\n\n**Your questions:** *Where's your bed? Are there any posters? Is there a TV? What's on your desk?*"),
     text(
       "Talk to your teacher.",
       "- What's your favorite place in your home? Why? 🏠\n- What's on your desk right now?\n- What's under your bed? 😄\n- Is your room tidy or messy? 🧹",
     ),
+    suggested("**Sample answers:**\n- *My room. It's quiet. / The balcony — it's sunny.* 🏠\n- *My laptop, my phone and a cup of tea.*\n- *My old sneakers and a box!* 😄\n- *It's tidy. / It's messy!* 🧹"),
     order("Put the words in order.", ["There's a plant on the desk.", "There are two posters on the wall.", "My cat is under the bed."]),
   ]),
 
@@ -164,7 +170,7 @@ export default lesson("a1-4.1", "Room tour", () => [
   ),
   homework(
     [
-      choose("Choose.", "1. [*There's/There are] a desk in my room.\n2. There [isn't/*aren't] any posters.\n3. The keys are [*in/on] my bag. 📦\n4. The phone is [*on/under] the table. ⬆️"),
+      choose("Choose.", "1. [*There's/There are/There] a desk in my room.\n2. There [isn't/*aren't/not] any posters.\n3. The keys are [*in/on/at] my bag. 📦\n4. The phone is [*on/under/between] the table. ⬆️"),
       video("Watch the grammar video: there is / there are.", "U-vMdpfxbnw"),
     ],
     "Homework: Grammar",

@@ -6,17 +6,18 @@ import {
   homework,
   lesson,
   match,
+  picture,
   quiz,
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
   video,
   words,
   write,
-  picture,
 } from "../../kit";
 
 // 9.3 Dream city — skills lesson: reading about cities and digital nomads; cheap / expensive, busy / quiet; review of module 9. Main format: reading + video.
@@ -27,6 +28,7 @@ export default lesson("a1-9.3", "Dream city", () => [
       "Talk to your teacher.",
       "- Big city or small town — what's better for you? 🏙️🏡\n- What's the best city in your country? Why?\n- What city in the world do you want to visit? ✈️\n- Can you work or study from a beach? 🏖️💻\n- What's important in a city for you: parks, cafés, metro, beaches, mountains?",
     ),
+    suggested("**Sample answers:**\n- *A big city. There are a lot of cafés and shops. / A small town — it's quiet.* 🏙️🏡\n- *Almaty. There are mountains and nice parks.*\n- *Tokyo! / Paris.* ✈️\n- *Yes, I can! / No — the sun on the laptop!* 🏖️💻\n- *Parks and a metro are important for me.*"),
   ]),
 
   section("Vocabulary: Describing cities", [
@@ -85,17 +87,19 @@ export default lesson("a1-9.3", "Dream city", () => [
       ["Bali is cold in winter.", false],
     ]),
     text("Talk to your teacher.", "- Which place is the best for you? Why? 🏆\n- Can you be a digital nomad? What job can you do online?\n- What's bad about the nomad life? 🤔"),
+    suggested("**Sample answers:**\n- *Bali. It's warm and cheap.* 🏆\n- *Yes, I can. I can be a designer or a translator.*\n- *You don't see your family. You don't have a home.* 🤔"),
   ]),
 
   section("Video: A digital nomad's day", [
     video("Watch the first 3–4 minutes: a day in the life of a digital nomad. Where is he? What does he do?", "5PZzPdBaDEQ"),
     text("Talk to your teacher.", "- Where does he work? What does he do after work?\n- Is it a dream job? Why / why not? 💭"),
+    suggested("**Answers (check with the video):**\n- *He works in a café. After work he goes to the beach / surfs.*\n- *Yes, it's a dream job — sun and freedom! / No, it's lonely.* 💭"),
   ]),
 
   section("Review: Module 9", [
     choose(
       "Choose.",
-      "1. [*Go/Goes] straight and turn left.\n2. [*Don't/Not] take a taxi — it's expensive!\n3. The café is [*next to/next] the bank.\n4. I go to work [*by/on] tram.\n5. Tokyo is very [*busy/quiet] — millions of people!",
+      "1. [*Go/Goes/Going] straight and turn left.\n2. [*Don't/Not/No] take a taxi — it's expensive!\n3. The café is [*next to/next/next of] the bank.\n4. I go to work [*by/on/in] tram.\n5. Tokyo is very [*busy/quiet/empty] — millions of people!",
     ),
     drag(
       "Complete the message.",
@@ -110,7 +114,9 @@ export default lesson("a1-9.3", "Dream city", () => [
       "Present your dream city 🏙️✨",
       "Invent a dream city or choose a real one. Tell your teacher:\n\n- *Where is it? Is it big or small?*\n- *What's the weather like?*\n- *Is it cheap or expensive? Safe? Clean?*\n- *What's there?* (a beach, mountains, a metro, cool cafés…)\n- *How do people get around?*\n- *Why is it your dream city?*",
     ),
+    suggested("**Sample answer:** *My dream city is Barcelona. It's in Spain. It's big. The weather is warm and sunny. It's expensive, but it's safe and clean. There's a beach and there are cool cafés. People walk or take the metro. It's my dream city because I love the sea and football!*\n\n**Ask more:** *Is there a mountain? How do you get there?*"),
     text("Debate: city or village? ⚖️", "Say 2 good things and 2 bad things about life in a big city and in a village. *In a big city there's a metro, but it's noisy…*"),
+    suggested("**Sample answers:**\n- *Big city: good — there's a metro, there are a lot of shops. Bad — it's noisy and expensive.*\n- *Village: good — the air is clean, it's quiet. Bad — there isn't a cinema, the internet is slow.*"),
   ]),
 
   section("Wrap-up", [
@@ -125,7 +131,7 @@ export default lesson("a1-9.3", "Dream city", () => [
   homework(
     [
       gaps("Complete.", "1. 💸 It costs a lot: [expensive]\n2. 🤫 No noise, no cars: [quiet]\n3. ✨ No rubbish: [clean]\n4. 🏛️ Astana is the [capital] of Kazakhstan."),
-      choose("Choose.", "1. [*Turn/Turns] right at the bank.\n2. The pharmacy is [*opposite/opposite of] the park.\n3. I go to school [*on/by] foot."),
+      choose("Choose.", "1. [*Turn/Turns/Turning] right at the bank.\n2. The pharmacy is [*opposite/opposite of/opposite to] the park.\n3. I go to school [*on/by/with] foot."),
     ],
     "Homework: Vocabulary and grammar",
   ),

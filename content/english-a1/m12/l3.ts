@@ -10,6 +10,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -26,6 +27,7 @@ export default lesson("a1-12.3", "Life before smartphones", () => [
       "Talk to your teacher.",
       "- How old were you when you had your first phone? 📱\n- What did people do before smartphones? Guess! 🤔\n- How do you find a new place without a map app? 🗺️\n- Can you live one day without your phone? A week? 😱",
     ),
+    suggested("**Sample answers:**\n- *I was ten.* 📱\n- *They read books, called friends from home and played outside.* 🤔\n- *I ask people! / I look at a paper map.* 🗺️\n- *One day — yes. A week — no!* 😱"),
   ]),
 
   section("Vocabulary: Old technology", [
@@ -84,18 +86,20 @@ export default lesson("a1-12.3", "Life before smartphones", () => [
       ["People remembered phone numbers.", true],
     ]),
     text("Talk to your teacher.", "- What's good about life without smartphones? What's bad? 👍👎\n- Which old thing do you want to try? 💿📸\n- Ask your parents: what was their first phone?"),
+    suggested("**Sample answers:**\n- *Good: people talked a lot. Bad: it was slow.* 👍👎\n- *A Polaroid camera!* 💿📸\n- *My mom's first phone was a Nokia.*"),
   ]),
 
   section("Video: Kids react to Walkmans", [
     video("Watch kids try an old Walkman. Can they use it? 😄", "Uk_vV-JRZ6E"),
     text("Talk to your teacher.", "- Can the kids use the Walkman?\n- What do they think about it?\n- Can you use a Walkman? A landline? A paper map? 😅"),
+    suggested("**Answers (check with the video):**\n- *No, they can't. It's difficult for them.*\n- *They think it's old and funny.*\n- *No, I can't! / Yes, I can use a paper map.* 😅"),
     tip("The video is fast — watch the first 3–4 minutes. The reactions are funny even without understanding every word."),
   ]),
 
   section("Review: was / were and the past", [
     choose(
       "Choose.",
-      "1. There [*were/was] phone boxes in the street.\n2. The internet [*was/were] slow.\n3. There [*weren't/wasn't] any smartphones.\n4. My mom [*had/has] a Walkman in 1995.\n5. People [*listened/listen] to cassettes 30 years ago.",
+      "1. There [*were/was/is] phone boxes in the street.\n2. The internet [*was/were/are] slow.\n3. There [*weren't/wasn't/isn't] any smartphones.\n4. My mom [*had/has/have] a Walkman in 1995.\n5. People [*listened/listen/listens] to cassettes 30 years ago.",
     ),
     drag(
       "Complete: then and now.",
@@ -110,7 +114,9 @@ export default lesson("a1-12.3", "Life before smartphones", () => [
       "Debate: Then or now? ⚖️",
       "Choose and say why:\n\n- Letters ✉️ or messages 💬?\n- A paper map 🗺️ or a map app 📱?\n- Photos on film 📸 or 1,000 photos on your phone?\n- TV at a fixed time 📺 or streaming?\n\n*I think … was better, because… / Now it's better, because…*",
     ),
+    suggested("**Sample answers:**\n- *Letters were better — they're special. / Messages — they're fast.* ✉️💬\n- *A map app is better. It's easy.* 🗺️📱\n- *Photos on film were better — every photo was special.* 📸\n- *Now it's better — streaming! I watch at any time.* 📺"),
     text("Challenge: one day without a smartphone 📵", "Plan a day without your phone: *How do you wake up? How do you find the way? How do you call friends?* Can you do it? 😅"),
+    suggested("**Sample answer:** *I wake up with an old alarm clock. I find the way with a paper map. I call friends from the home phone. I can do it! / No, I can't do it!* 😅"),
   ]),
 
   section("Wrap-up", [
@@ -125,7 +131,7 @@ export default lesson("a1-12.3", "Life before smartphones", () => [
   homework(
     [
       gaps("Complete.", "1. ☎️ a [landline]\n2. 🗺️ a paper [map]\n3. ✉️ a [letter]\n4. 💿 a [CD]"),
-      choose("Choose.", "1. There [*was/were] a CD player in my room.\n2. My dad [*had/have] a cassette player.\n3. There [*weren't/wasn't] any apps."),
+      choose("Choose.", "1. There [*was/were/are] a CD player in my room.\n2. My dad [*had/have/haved] a cassette player.\n3. There [*weren't/wasn't/isn't] any apps."),
     ],
     "Homework: Vocabulary and grammar",
   ),

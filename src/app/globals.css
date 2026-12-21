@@ -809,3 +809,20 @@ input, textarea, select, [data-slot="input"] {
     display: none;
   }
 }
+
+/* A tool panel on the right (irregular verbs) stands in for the lesson's sections list while open. */
+html[data-side-panel] [data-lesson-sections] {
+  visibility: hidden;
+}
+
+/* A lesson: a soft tinted page, so the white sheet of the lesson stands out (variant A). */
+:root {
+  --lesson-page: oklch(0.965 0.012 270);
+}
+.dark {
+  --lesson-page: var(--background);
+}
+body:has([data-lesson-sheet]),
+body:has([data-lesson-sheet]) [data-slot="sidebar-inset"] {
+  background-color: var(--lesson-page);
+}

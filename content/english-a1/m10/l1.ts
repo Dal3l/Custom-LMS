@@ -12,6 +12,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -29,6 +30,7 @@ export default lesson("a1-10.1", "What are you doing?", () => [
       "Talk to your teacher.",
       "- Do you post stories? What do you usually show? 📱\n- Do you watch live streams? Who? 🔴\n- What are your friends doing right now, do you think? 🤔\n- What's your teacher doing right now? 😄",
     ),
+    suggested("**Sample answers:**\n- *Yes, I do. I usually show my food and my cat.* 📱\n- *Yes, I watch gamers. / No, I don't.* 🔴\n- *My friend is sleeping. My best friend is studying.* 🤔\n- *You're teaching! / You're drinking coffee!* 😄"),
     tip("Right now / at the moment is the key idea of the lesson. Ask the student to look out of the window: *What can you see? What are people doing?*"),
   ]),
 
@@ -66,7 +68,7 @@ export default lesson("a1-10.1", "What are you doing?", () => [
     ]),
     choose(
       "Choose.",
-      "1. I [*'m/'s/'re] watching a stream right now.\n2. She [am/*is/are] wearing a red T-shirt.\n3. They [am/is/*are] dancing.\n4. Look! It's [*raining/rains]!\n5. We [*'re waiting/wait] for the bus at the moment.",
+      "1. I [*'m/'s/'re] watching a stream right now.\n2. She [am/*is/are] wearing a red T-shirt.\n3. They [am/is/*are] dancing.\n4. Look! It's [*raining/rains/rain]!\n5. We [*'re waiting/wait/waiting] for the bus at the moment.",
     ),
     drag(
       "Complete the story caption.",
@@ -92,6 +94,8 @@ export default lesson("a1-10.1", "What are you doing?", () => [
       ["Some kids are waiting in line.", true],
       ["Mia is reading a book.", false],
     ]),
+    text("Talk about the listening.", "- What are people doing at the festival? What's Dana doing?\n- Is it raining?\n- Do you like music festivals? Do you watch live streams from events?"),
+    suggested("**Answers:**\n- *A band is playing, people are dancing and singing. Dana is taking photos with her old camera.*\n- *No, it isn't. It's sunny.*\n- *Yes, I love festivals! / No — it's very loud. / Yes, I sometimes watch concerts live.*"),
   ]),
 
   section("Let's talk: Describe it!", [
@@ -99,10 +103,12 @@ export default lesson("a1-10.1", "What are you doing?", () => [
       "Game: What am I doing? 🎭",
       "Mime an action (no words!). Your teacher guesses: *Are you swimming? — No! — Are you playing tennis? — Yes!*\n\nThen your teacher mimes and you guess. Try: *cooking, taking a selfie, playing the guitar, waiting for a bus, dancing…*",
     ),
+    suggested("**Actions to mime:** *cooking, taking a selfie, playing the guitar, waiting for a bus, dancing, swimming, reading, brushing your teeth.*\n\n**Sample guesses:** *Are you cooking? — No, I'm not! — Are you washing the dishes? — Yes, I am!*"),
     text(
       "Your story 📱",
       "Open a photo from your phone (or describe one). Tell your teacher what's happening in it:\n\n*In this photo I'm sitting on the beach. My friends are swimming. My dog is running…*",
     ),
+    suggested("**Sample answer:** *In this photo I'm sitting on the beach. My friends are swimming. My dog is running. The sun is shining. My mom is taking a photo.*\n\n**Ask more:** *Where are you? What's your dad doing?*"),
     order("Make sentences.", ["I'm waiting for my friend.", "They're playing football in the park.", "She's wearing a big jacket."]),
   ]),
 
@@ -118,7 +124,7 @@ export default lesson("a1-10.1", "What are you doing?", () => [
   homework(
     [
       gaps("Complete with am, is or are.", "1. I [am/'m] doing my homework.\n2. My mom [is/'s] cooking dinner.\n3. My brothers [are/'re] playing games.\n4. It [is/'s] snowing! ❄️"),
-      choose("Choose.", "1. Look! The cat [*is sleeping/sleeps] on my laptop!\n2. We [*'re watching/are watch] a film now.\n3. He's [*sitting/siting] next to me."),
+      choose("Choose.", "1. Look! The cat [*is sleeping/sleeps/sleeping] on my laptop!\n2. We [*'re watching/are watch/watching] a film now.\n3. He's [*sitting/siting/sits] next to me."),
     ],
     "Homework: Grammar",
   ),

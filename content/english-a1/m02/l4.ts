@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -38,6 +39,7 @@ export default lesson("a1-2.4", "Revision 1–2", () => [
       "Speed round! ⚡ Answer fast.",
       "- What's your name? How do you spell it?\n- Where are you from?\n- What's in your bag today?",
     ),
+    suggested("**Sample answers:**\n- *My name is Aliya. A-L-I-Y-A.*\n- *I'm from Kazakhstan. I'm from Almaty.*\n- *My phone, my keys, a notebook and a water bottle are in my bag.*"),
   ]),
 
   section("Vocabulary", [
@@ -66,16 +68,16 @@ export default lesson("a1-2.4", "Revision 1–2", () => [
   section("Grammar", [
     choose(
       "be: choose.",
-      "1. I [*'m/'s/'re] from Almaty.\n2. She [am/*is/are] a designer.\n3. [Is/*Are] you a student? — Yes, I [*am/'m].\n4. They [*aren't/isn't] from Spain.",
+      "1. I [*'m/'s/'re] from Almaty.\n2. She [am/*is/are] a designer.\n3. [Is/*Are/Am] you a student? — Yes, I [*am/'m/is].\n4. They [*aren't/isn't/not] from Spain.",
     ),
     choose(
       "my / your / his / her / our / their: choose.",
-      "1. Leo is my friend. [*His/Her] name is cool.\n2. Mia and Kenji are gamers. [Our/*Their] team is Nova.\n3. What's [*your/you] email?\n4. Aigerim is from Astana. [His/*Her] last name is Bekova.",
+      "1. Leo is my friend. [*His/Her/Their] name is cool.\n2. Mia and Kenji are gamers. [Our/*Their/His] team is Nova.\n3. What's [*your/you/yours] email?\n4. Aigerim is from Astana. [His/*Her/Their] last name is Bekova.",
     ),
     gaps("a or an?", "1. She's [an] engineer.\n2. It's [a] power bank.\n3. This is [an] umbrella.\n4. I'm [a] student."),
     choose(
       "this / that / these / those: choose.",
-      "1. 👇 [*These/This] are my keys.\n2. 👉 [*That/Those] is my bus!\n3. 👉 Are [*those/that] your sneakers?\n4. 👇 What's [*this/these]?",
+      "1. 👇 [*These/This/That] are my keys.\n2. 👉 [*That/Those/These] is my bus!\n3. 👉 Are [*those/that/this] your sneakers?\n4. 👇 What's [*this/these/those]?",
     ),
     gaps("Write the plural.", "1. phone → [phones]\n2. box → [boxes]\n3. child → [children]\n4. person → [people]\n5. city → [cities]"),
     drag(
@@ -126,6 +128,8 @@ export default lesson("a1-2.4", "Revision 1–2", () => [
       { q: "Dana's water bottle is…", options: ["new", "*old", "blue"] },
     ]),
     gaps("Listen again. Write Dana's email.", "Email: [dana.k@mail.kz]"),
+    text("Talk about the listening.", "- Where is Leo from? How old is Dana?\n- What's Dana's old thing? Do you have an old thing you love?\n- Is an English club a good place to meet friends? Why?"),
+    suggested("**Answers:**\n- *Leo is from Brazil. Dana is fifteen.*\n- *Her water bottle. / Yes — my old watch. It's from my dad.*\n- *Yes — people talk in English and make friends. / No, I'm shy!*"),
   ]),
 
   section("Speaking and writing", [
@@ -133,6 +137,7 @@ export default lesson("a1-2.4", "Revision 1–2", () => [
       "Speaking: tell your teacher about you and your things 🗣️",
       "Talk for 1 minute:\n\n- your name, age, country and city\n- your job or what you study\n- 3 things in your bag: *This is my… It's… These are my…*\n\nYour teacher asks 3 questions. Answer them!",
     ),
+    suggested("**Sample answer (1 minute):** *Hi! My name is Leo. I'm seventeen. I'm from Kazakhstan, from Astana. I'm a student. This is my phone. It's new and black. These are my headphones. They're white. This is my water bottle. It's blue.*\n\n**Your 3 questions:** *How do you spell your name? What color is your bag? Is your phone new?*"),
     order("Put the words in order.", ["What's your favorite thing?", "These are my new sneakers.", "Where are you from?"]),
     tip("Look at the points for each task together. Find the most difficult part (be? plurals? this / these?) and go back to it in the next lesson."),
   ]),
@@ -146,6 +151,7 @@ export default lesson("a1-2.4", "Revision 1–2", () => [
       "Plan your project. Talk to your teacher.",
       "- What's your nickname or username? 😎\n- What 3–5 things are in your project?\n- Photos or drawings? 📸🎨",
     ),
+    suggested("**Sample answers:**\n- *My username is leo_gamer.* 😎\n- *My phone, my headphones, my sneakers and my keychain.*\n- *Photos. / Drawings — I like art.* 📸🎨\n\n**Help:** a good project has 3–5 things, a photo of each and 1–2 sentences: *This is my… It's…*"),
   ]),
 
   homework(

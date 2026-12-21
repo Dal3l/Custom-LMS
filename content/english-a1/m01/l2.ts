@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -39,6 +40,7 @@ export default lesson("a1-1.2", "Where are you from?", () => [
       "Talk to your teacher.",
       "- What countries are near your country?\n- What country is cool for a holiday? 🏖️\n- What food from other countries is popular in your city?\n- What country is your favorite singer or player from?",
     ),
+    suggested("**Sample answers:**\n- *Russia, China, Uzbekistan and Kyrgyzstan are near Kazakhstan.*\n- *Turkey is cool for a holiday. / Thailand! The sea is great.* 🏖️\n- *Sushi from Japan and pizza from Italy are popular.*\n- *My favorite singer is from the USA. / Messi is from Argentina.*\n\n**Ask more:** *Is Turkey near Kazakhstan? Is sushi from China?*"),
   ]),
 
   section("Vocabulary: Countries and nationalities", [
@@ -115,6 +117,7 @@ export default lesson("a1-1.2", "Where are you from?", () => [
       "Talk to your teacher.",
       "- Are you a gamer? 🎮 What games are cool?\n- Is your favorite game from Japan, the USA or another country?\n- Where are your friends from?\n- Is English important for gamers? Why?",
     ),
+    suggested("**Sample answers:**\n- *Yes, I am! Minecraft and FIFA are cool. / No, I'm not a gamer.*\n- *It's from Japan. / It's from the USA.*\n- *My friends are from Almaty. One friend is from Turkey.*\n- *Yes, it is. Games are in English. Gamers talk in English online.*\n\n**Ask more:** *Where is Minecraft from? Is your friend a gamer?*"),
   ]),
 
   section("Listening: At the airport", [
@@ -130,6 +133,7 @@ export default lesson("a1-1.2", "Where are you from?", () => [
     ]),
     gaps("Listen again. Complete.", "1. Are you [Chinese]? — No, I'm not.\n2. I'm from [Tokyo].\n3. Aidar is from [Kazakhstan]."),
     text("Talk to your teacher.", "- Imagine you're at an airport. Say hello to a person and ask *Where are you from?*\n- What countries are on your travel list? ✈️"),
+    suggested("**Sample dialogue:** *A: Hello! Where are you from? — B: Hi! I'm from Kazakhstan. And you? — A: I'm from Spain.*\n\n**Sample answers:**\n- *Japan, Korea and Italy are on my travel list.* ✈️\n\n**Ask more:** *Why Japan? Is Korea far from Kazakhstan?*"),
   ]),
 
   section("Grammar: be — negatives and questions", [
@@ -139,7 +143,7 @@ export default lesson("a1-1.2", "Where are you from?", () => [
     table("possessives"),
     choose(
       "Choose the correct word.",
-      "1. [*Are/Is/Am] you from Astana?\n2. [Are/*Is/Am] Sofia Brazilian?\n3. Yuki and Ren [*aren't/isn't] from Korea.\n4. Emma [aren't/*isn't] a player.\n5. Sofia is from Brazil. [His/*Her] nickname is Rocket.\n6. Yuki and Ren are brothers. [Our/*Their] team is Nova.",
+      "1. [*Are/Is/Am] you from Astana?\n2. [Are/*Is/Am] Sofia Brazilian?\n3. Yuki and Ren [*aren't/isn't/not] from Korea.\n4. Emma [aren't/*isn't/not] a player.\n5. Sofia is from Brazil. [His/*Her/Their] nickname is Rocket.\n6. Yuki and Ren are brothers. [Our/*Their/His] team is Nova.",
     ),
     gaps(
       "Complete the answers.",
@@ -155,12 +159,15 @@ export default lesson("a1-1.2", "Where are you from?", () => [
       "Ask and answer. Where are they from?",
       "- Dimash Kudaibergen 🎤\n- Lionel Messi ⚽\n- BTS 🎶\n- Ed Sheeran 🎸\n- Taylor Swift 🎤\n- Neymar ⚽\n\n*A: Where is Dimash from? — B: He's from Kazakhstan. He's Kazakh.*",
     ),
+    suggested("**Answers:**\n- *Dimash is from Kazakhstan. He's Kazakh.*\n- *Messi is from Argentina. He's Argentinian.*\n- *BTS are from South Korea. They're Korean.*\n- *Ed Sheeran is from the UK (England). He's British.*\n- *Taylor Swift is from the USA. She's American.*\n- *Neymar is from Brazil. He's Brazilian.*"),
     tip("Answers: Dimash — Kazakhstan; Messi — Argentina (Argentinian); BTS — South Korea; Ed Sheeran — the UK; Taylor Swift — the USA; Neymar — Brazil. Then ask about the student's favorite singers or players."),
     text(
       "Guess who! Think of a famous person. Your teacher asks questions.",
       "*Is he / she a singer? Is he / she American? Is he / she from Asia? Is he / she young?*\n\nAnswer *Yes, he is. / No, she isn't.*",
     ),
+    suggested("**How to play:** the student thinks of a person; you ask: *Is he a singer? Is he American? Is he from Asia? Is he young? Is he a football player?*\n\n**Sample answers:** *Yes, he is. / No, he isn't. / Yes, she is. / No, she isn't.*\n\n**Then change roles:** you think of a person (e.g. *Dimash* or *Taylor Swift*) — the student asks."),
     text("Talk to your teacher.", "- Where are you from?\n- Where is your best friend from?\n- Is your city big? 🏙️\n- Where are your parents from?"),
+    suggested("**Sample answers:**\n- *I'm from Kazakhstan. I'm from Astana.*\n- *My best friend is from Almaty.*\n- *Yes, it is. It's a big city. / No, it isn't. It's small.* 🏙️\n- *My parents are from Shymkent. / My mom is from Almaty and my dad is from Karaganda.*"),
   ]),
 
   section("Wrap-up", [

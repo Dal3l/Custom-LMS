@@ -12,6 +12,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -34,6 +35,7 @@ export default lesson("a1-11.2", "How much is it?", () => [
     ]),
     picture("Euro coins and banknotes", ["photos/money-euro.jpg"]),
     text("Talk to your teacher.", "- Do you pay with cash, a card or your phone? Why? 💵💳📱\n- What do you buy online? What do you never buy online? 🛒\n- Is it easy for you to save money? 💰"),
+    suggested("**Sample answers:**\n- *With my phone — it's fast. / With a card.* 💵💳📱\n- *I buy clothes and books online. I never buy food online.* 🛒\n- *No, it's difficult! / Yes, it's easy for me.* 💰"),
   ]),
 
   section("Vocabulary: Numbers and money", [
@@ -86,13 +88,14 @@ export default lesson("a1-11.2", "How much is it?", () => [
       },
     ),
     text("Talk to your teacher.", "- You have $100. What do you buy? 🛒\n- Is it a good price for headphones? Is $35 for a hoodie expensive?\n- Do you read reviews before you buy? ⭐"),
+    suggested("**Sample answers:**\n- *Headphones and a hoodie.* 🛒\n- *Yes, it's a good price. No, $35 isn't expensive.*\n- *Yes, I do. Always.* ⭐"),
   ]),
 
   section("Grammar: How much? How many?", [
     table("how-much"),
     choose(
       "Choose.",
-      "1. How [*many/much] hoodies are there?\n2. How [*much/many] money do you have?\n3. How much [*is/are] the backpack?\n4. How much [is/*are] these sneakers?\n5. I have [*a lot of/a lot] friends.",
+      "1. How [*many/much/lot] hoodies are there?\n2. How [*much/many/lot] money do you have?\n3. How much [*is/are/am] the backpack?\n4. How much [is/*are/am] these sneakers?\n5. I have [*a lot of/a lot/much] friends.",
     ),
     drag(
       "Complete.",
@@ -112,6 +115,8 @@ export default lesson("a1-11.2", "How much is it?", () => [
       { q: "How much is the bag?", options: ["*$70", "$43", "$18"] },
       { q: "What do they buy?", options: ["*flowers, a book and a cake", "a bag", "a phone"] },
     ]),
+    text("Talk about the listening.", "- How much money do Leo and Mia have? Why don't they buy the bag?\n- What do they buy?\n- What's a good present for your mom? 🎁"),
+    suggested("**Answers:**\n- *55 dollars. The bag is 70 dollars — it's too expensive.*\n- *A book, flowers and a cake.*\n- *Flowers and chocolate. / A nice scarf. / A dinner at a restaurant.*"),
   ]),
 
   section("Let's talk: Money talk", [
@@ -119,10 +124,12 @@ export default lesson("a1-11.2", "How much is it?", () => [
       "Role-play: in a shop 🛍️",
       "**Student A — a shop assistant:** *Can I help you? It's… dollars. It's on sale!*\n\n**Student B — a customer:** *How much is this…? How much are these…? Can I pay by card?*\n\nUse things in your room as “products” and invent prices! Then change roles.",
     ),
+    suggested("**Your lines (the shop assistant):** *Hello! Can I help you? — This pen is 2 dollars. These headphones are 40 dollars. — They're on sale today! — Yes, you can pay by card. — Here you are. Thank you!*\n\n**Sample student lines (the customer):** *How much is this lamp? How much are these sneakers? That's expensive! Can I pay by card? I'll take it, please.*\n\n**Then change roles.**"),
     text(
       "Talk to your teacher.",
       "- Do you get pocket money? What do you spend it on? 👛\n- Do you save money? For what? 🐷\n- What's the best present for a friend? Is an expensive present always the best? 🎁\n- Online shopping or shops — what's better?",
     ),
+    suggested("**Sample answers:**\n- *Yes, I do. I spend it on food and games.* 👛\n- *Yes, I save money for a new phone.* 🐷\n- *A good book or a nice photo. No, an expensive present isn't always the best.* 🎁\n- *Online — it's easy. / Shops — I like walking.*"),
   ]),
 
   section("Wrap-up", [
@@ -137,7 +144,7 @@ export default lesson("a1-11.2", "How much is it?", () => [
   homework(
     [
       gaps("Write the numbers in words.", "1. 200 → two [hundred]\n2. 1,000 → a [thousand]\n3. 115 → a hundred and [fifteen]"),
-      choose("Choose.", "1. How [*many/much] books do you have?\n2. How [*much/many] sugar is there?\n3. How much [*are/is] the sneakers?"),
+      choose("Choose.", "1. How [*many/much/lot] books do you have?\n2. How [*much/many/lot] sugar is there?\n3. How much [*are/is/am] the sneakers?"),
     ],
     "Homework: Vocabulary and grammar",
   ),

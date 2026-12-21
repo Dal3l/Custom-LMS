@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -40,6 +41,7 @@ export default lesson("a1-1.1", "Nice to meet you", () => [
       "Talk to your teacher.",
       "- How do you say hello to a friend? And to a teacher?\n- 👋 🤝 🤗 — do you wave, shake hands or hug?\n- How many languages can you say hello in?\n- Is it easy to meet new people?",
     ),
+    suggested("**Sample answers:**\n- *I say \"Hi!\" or \"Hey!\" to a friend. I say \"Good morning!\" to a teacher.*\n- *I wave to friends. I shake hands with new people. I hug my mom.*\n- *I can say hello in three languages: Сәлем, Привет and Hello!*\n- *Yes, it's easy for me. / No, it isn't easy. I'm shy.*\n\n**Ask more:** *How do you say hello in Kazakh? Do you hug your friends?*"),
   ]),
 
   section("Vocabulary: Hello and goodbye", [
@@ -147,6 +149,7 @@ export default lesson("a1-1.1", "Nice to meet you", () => [
       "Talk to your teacher.",
       "- What's your name?\n- How old are you?\n- What's a good first message in a new group chat? 💬\n- Is your English teacher nice? 😉",
     ),
+    suggested("**Sample answers:**\n- *My name is Aigerim. / I'm Leo.*\n- *I'm sixteen. / I'm twenty-five.*\n- *Hi, everyone! I'm Aigerim. Nice to meet you! 👋*\n- *Yes, she is! 😄*\n\n**Ask more:** *How do you spell your name? Is your name popular?*"),
   ]),
 
   section("Grammar: I am / you are / he is / she is", [
@@ -155,7 +158,7 @@ export default lesson("a1-1.1", "Nice to meet you", () => [
     table("my-your"),
     choose(
       "Choose the correct word.",
-      "1. I [*am/is/are] Leo.\n2. You [*are/is/am] my friend.\n3. She [am/*is/are] Mia.\n4. He [*is/are/am] twenty.\n5. [*My/I] name is Aigerim.\n6. What's [*your/you] name?",
+      "1. I [*am/is/are] Leo.\n2. You [*are/is/am] my friend.\n3. She [am/*is/are] Mia.\n4. He [*is/are/am] twenty.\n5. [*My/I/Me] name is Aigerim.\n6. What's [*your/you/your's] name?",
     ),
     gaps(
       "Write the short form.",
@@ -172,10 +175,12 @@ export default lesson("a1-1.1", "Nice to meet you", () => [
       "Role-play: the first day of an online class.",
       "**Student A:** You're a new student. Say hello and say your name and age.\n\n**Student B:** You're the teacher. Ask the student's name and age. Say *Nice to meet you!*\n\nThen change roles!",
     ),
+    suggested("**Your lines (the teacher, Student B):** *Hello! Welcome to the class. What's your name? How do you spell it? How old are you? Nice to meet you!*\n\n**Sample student lines (Student A):** *Hi! I'm Daniyar. D-A-N-I-Y-A-R. I'm seventeen. Nice to meet you too!*\n\n**Then change roles:** you are the new student — *Hi! My name is Anna. I'm thirty.*"),
     text(
       "Who is it? Talk about famous people.",
       "Choose a famous singer, actor or player. Say: *This is… He's / She's…*\n\n*This is Dimash. He's a singer.* 🎤",
     ),
+    suggested("**Sample answers:**\n- *This is Dimash. He's a singer.* 🎤\n- *This is Messi. He's a football player.* ⚽\n- *This is Taylor Swift. She's a singer.*\n- *This is Zendaya. She's an actor.*\n\n**Ask more:** *Is he young? Is she American?*"),
     tip("Do the role-play twice: first with the useful phrases, then without them. In a one-to-one lesson, you are Student B."),
   ]),
 

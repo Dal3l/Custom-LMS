@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -31,6 +32,7 @@ export default lesson("a1-5.1", "A day in the life", () => [
       "Talk to your teacher.",
       "- What time do you get up? Is it easy or difficult for you? ⏰\n- What's your breakfast? Is it a good breakfast? 🍳\n- Where do you study or work — at home, at school, in an office? Where is better for you? 📚\n- What's your favorite time of the day? Why?",
     ),
+    suggested("**Sample answers:**\n- *I get up at seven. It's difficult!* ⏰\n- *Eggs and tea. Yes, it's a good breakfast.* 🍳\n- *At school. School is better. / At home — it's quiet.* 📚\n- *The evening. I play games and relax.*"),
   ]),
 
   section("Vocabulary: My day", [
@@ -87,6 +89,7 @@ export default lesson("a1-5.1", "A day in the life", () => [
       ["He has lunch in the school café.", true],
     ]),
     text("Talk to your teacher.", "- Is Daniyar's day like your day? What's different?\n- Is 6:30 early for you? 😴\n- What do you do after school or work?"),
+    suggested("**Sample answers:**\n- *Yes, it is. / No. I get up at 8. Daniyar gets up at 6:30.*\n- *Yes, it's very early!* 😴\n- *I play football and do my homework. / I go to the gym.*"),
   ]),
 
   section("Grammar: Present Simple", [
@@ -94,7 +97,7 @@ export default lesson("a1-5.1", "A day in the life", () => [
     table("ps-positive"),
     choose(
       "Choose.",
-      "1. I [*get up/am get up] at 7.\n2. We [*have/has] dinner at 8.\n3. They [*go/goes] to school by bus.\n4. You [*work/are work] online.",
+      "1. I [*get up/am get up/gets up] at 7.\n2. We [*have/has/is] dinner at 8.\n3. They [*go/goes/are go] to school by bus.\n4. You [*work/are work/works] online.",
     ),
     gaps("Complete with the verb.", "1. I [have] a shower in the morning. (have)\n2. We [watch] a series in the evening. (watch)\n3. My friends and I [play] games on Friday. (play)\n4. You [start] work at 9. (start)"),
     drag(
@@ -107,6 +110,7 @@ export default lesson("a1-5.1", "A day in the life", () => [
   section("Video: A day in the life", [
     video("Watch a student's day in Madrid. What does she do?", "xlM4WGMvv-g"),
     text("Talk to your teacher.", "- What does the student do in the video? Say 3 things.\n- Is her day interesting? Is it like your day?"),
+    suggested("**Answers (check with the video):**\n- *She gets up, goes to university and studies in the library.*\n- *Yes, it is. / No. It's like my day: I study too.*"),
     tip("The video is fast — pause it and ask *What's this? Where is she?* Answers like *She has coffee* are OK — he / she + s comes in the next module."),
   ]),
 
@@ -115,11 +119,14 @@ export default lesson("a1-5.1", "A day in the life", () => [
       "Your “day in the life” 🎥",
       "Tell your teacher about your day — like a vlogger! Use times:\n\n*I wake up at… I have breakfast at… I go to… I come home at… In the evening I…*",
     ),
+    suggested("**Sample answer:** *Hi, guys! I wake up at 7. I have breakfast at 7:30. I go to school at 8. I come home at 3. In the evening I do my homework and watch YouTube. I go to bed at 11.*\n\n**Ask more:** *What do you have for breakfast? How do you go to school?*"),
     text(
       "Find the differences 🔍",
       "Ask your teacher: *What time do you get up? What time do you go to bed?*\n\nCompare: *I get up at 7, and you get up at 6!*",
     ),
+    suggested("**Your answers (example):** *I get up at 6. I go to bed at 11.*\n\n**Sample student answers:** *I get up at 7, and you get up at 6! I go to bed at 12, and you go to bed at 11.*"),
     text("Talk to your teacher.", "- What's the best part of your day? 😊\n- Morning shower or evening shower? 🚿\n- What do you always do before bed? 📱"),
+    suggested("**Sample answers:**\n- *The evening. I relax with my family.* 😊\n- *An evening shower.* 🚿\n- *I check my phone and brush my teeth.* 📱"),
   ]),
 
   section("Wrap-up", [
@@ -144,7 +151,7 @@ export default lesson("a1-5.1", "A day in the life", () => [
   ),
   homework(
     [
-      choose("Choose.", "1. We [*watch/watches] a series every evening.\n2. I [*play/am play] games on Saturday.\n3. They [*start/starts] work at 9."),
+      choose("Choose.", "1. We [*watch/watches/are watch] a series every evening.\n2. I [*play/am play/plays] games on Saturday.\n3. They [*start/starts/are start] work at 9."),
       video("Watch an A1 story about a day. Write down 3 times.", "QS6zBp3sMWA"),
     ],
     "Homework: Grammar and video",

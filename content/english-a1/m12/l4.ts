@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -71,7 +72,7 @@ export default lesson("a1-12.4", "Final revision", () => [
   section("Grammar", [
     choose(
       "Choose the right form.",
-      "1. I usually [*get/'m getting] up at 7, but today I [get/*'m getting] up at 10! 😴\n2. She [*can/cans] speak three languages.\n3. There [*aren't/isn't] any eggs.\n4. Yesterday we [*were/are] at the beach.\n5. My sister [*doesn't/don't] like coffee.\n6. [*Does/Do] he live near you?",
+      "1. I usually [*get/'m getting/getting] up at 7, but today I [get/*'m getting/gets] up at 10! 😴\n2. She [*can/cans/can to] speak three languages.\n3. There [*aren't/isn't/not] any eggs.\n4. Yesterday we [*were/are/was] at the beach.\n5. My sister [*doesn't/don't/isn't] like coffee.\n6. [*Does/Do/Is] he live near you?",
     ),
     drag(
       "Complete Dana's profile.",
@@ -121,6 +122,8 @@ export default lesson("a1-12.4", "Final revision", () => [
       { q: "Where was Aigerim last weekend?", options: ["*at Big Almaty Lake", "at the cinema", "at home"] },
       { q: "When do they want to go?", options: ["*on Saturday", "on Sunday", "tomorrow"] },
     ]),
+    text("Talk about the listening.", "- Where's Kenji from? Why is he here?\n- What can Kenji do? Where was Aigerim last weekend?\n- What do you do on the weekend — city or nature? 🏔️"),
+    suggested("**Answers:**\n- *He's from Osaka, Japan. He studies at the university.*\n- *He can make really good sushi. Aigerim was at Big Almaty Lake.*\n- *Nature — I go to the mountains. / The city — cafés and the cinema.*"),
   ]),
 
   section("Speaking: Me in 2 minutes", [
@@ -128,6 +131,7 @@ export default lesson("a1-12.4", "Final revision", () => [
       "Speaking: tell your teacher about you 🗣️",
       "Talk for 2 minutes — use everything from A1!\n\n- **Me:** name, age, country, city, job or study\n- **My family and home:** *I have… There's…*\n- **My day:** *I usually… I never…*\n- **My skills and likes:** *I can… I love… I hate…*\n- **Right now:** *I'm wearing… I'm feeling…*\n- **The past:** *Last weekend I was…*",
     ),
+    suggested("**Sample answer (2 minutes):** *Hi! My name is Aliya. I'm sixteen. I'm from Kazakhstan, from Astana. I'm a student. I have a mom, a dad and a brother. There are three rooms in our flat. I usually get up at 7. I never eat breakfast! I can draw and swim. I love music. I hate getting up early. Right now I'm wearing a blue sweater. I'm feeling happy. Last weekend I was at my grandma's.*\n\n**Ask 3 questions:** *What can you draw? What do you do after school? Where were you last summer?*"),
     match("Match the questions and the answers.", [
       ["What do you do?", "I'm a student."],
       ["What are you doing?", "I'm doing my homework."],
@@ -142,6 +146,7 @@ export default lesson("a1-12.4", "Final revision", () => [
       "Make a 1–2 minute video business card: **Me in English**\n\n1. **Hello!** Name, age, where you're from\n2. **My life:** family, home, study or work\n3. **My usual day** and my habits\n4. **My skills and hobbies:** *I can… I love…*\n5. **My city:** a favorite place and how to get there\n6. **A memory:** *Last summer I was…* / a throwback\n7. **My plans:** *I want to…* — and why you love English! 💜\n\nYou can show photos, your room, your city. Smile — you speak English now! 😊",
     ),
     text("Plan your video. Talk to your teacher.", "- Where do you want to film? 🎥\n- What photos or things can you show?\n- What's the most interesting thing about you?"),
+    suggested("**Sample answers:**\n- *In my room. / In the park.* 🎥\n- *My guitar, my drawings and photos of my family.*\n- *I can speak three languages!*\n\n**Help:** use all A1 topics — me, family, home, day, skills, right now, the past."),
   ]),
 
   homework(

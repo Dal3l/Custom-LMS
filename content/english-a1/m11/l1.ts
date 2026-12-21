@@ -10,6 +10,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -28,6 +29,7 @@ export default lesson("a1-11.1", "What's in your fridge?", () => [
       "Talk to your teacher.",
       "- What's always in your fridge? 🧀\n- What does your fridge say about you? Healthy? Lazy? A good cook? 😄\n- Who does the shopping in your family? Who cooks?\n- What's your favorite food when you're tired? 🍫",
     ),
+    suggested("**Sample answers:**\n- *Milk, eggs and cheese are always in my fridge.* 🧀\n- *My fridge says: \"Lazy!\" There's only pizza!* 😄\n- *My mom does the shopping. My dad cooks.*\n- *Chocolate! / Pizza.* 🍫"),
   ]),
 
   section("Vocabulary: Food", [
@@ -66,7 +68,7 @@ export default lesson("a1-11.1", "What's in your fridge?", () => [
     }),
     choose(
       "Choose.",
-      "1. There [*is/are] some milk.\n2. There [is/*are] some eggs.\n3. Is there [*any/some] juice? 🧃\n4. There aren't [some/*any] bananas.\n5. I'd like [*an/a] apple.",
+      "1. There [*is/are/am] some milk.\n2. There [is/*are/am] some eggs.\n3. Is there [*any/some/many] juice? 🧃\n4. There aren't [some/*any/a] bananas.\n5. I'd like [*an/a/any] apple.",
     ),
     gaps("Complete with a, an, some or any.", "1. There's [some] cheese.\n2. Are there [any] tomatoes?\n3. I have [an] orange.\n4. There isn't [any] butter.\n5. Can I have [a] banana?"),
   ]),
@@ -96,11 +98,13 @@ export default lesson("a1-11.1", "What's in your fridge?", () => [
       ["Dana has a lot of vegetables.", false],
     ]),
     text("Talk to your teacher.", "- Whose fridge is like your fridge? 😄\n- Who can cook the best dinner? Why?\n- What can you cook with the food in your fridge right now?"),
+    suggested("**Sample answers:**\n- *Leo's fridge — there's a lot of juice and no vegetables!* 😄\n- *Aliya. There are vegetables, meat and eggs in her fridge.*\n- *Eggs and cheese — an omelette!*"),
   ]),
 
   section("Video: Fridge tour", [
     video("Watch the first 2–3 minutes of a fridge tour. What food can you see?", "8U0AEymg57s"),
     text("Talk to your teacher.", "- What food is in her fridge? Say 5 things.\n- Is it healthy? Is it like your fridge?"),
+    suggested("**Answers (check with the video):**\n- *Milk, eggs, apples, yogurt and carrots.*\n- *Yes, it's healthy. / No — my fridge has more sausages!*"),
     tip("Natural English — pause and ask *What's this? Is there any…? Are there any…?*"),
   ]),
 
@@ -109,7 +113,9 @@ export default lesson("a1-11.1", "What's in your fridge?", () => [
       "Your fridge challenge 🧊",
       "Imagine you open your fridge now. Tell your teacher:\n\n*There's some… There are some… There isn't any… There aren't any…*\n\nYour teacher asks: *Is there any cheese? Are there any eggs?* Then together, think of a dinner you can cook! 🍳",
     ),
+    suggested("**Sample answer:** *There's some milk and some cheese. There are some eggs and some tomatoes. There isn't any meat. There aren't any apples.*\n\n**Your questions:** *Is there any butter? Are there any potatoes?*\n\n**Dinner idea:** *We can cook an omelette with tomatoes and cheese!* 🍳"),
     text("Talk to your teacher.", "- What's your favorite food? Your least favorite? 😋🤢\n- Who cooks in your family?\n- What food do you always buy? 🛒"),
+    suggested("**Sample answers:**\n- *My favorite food is pizza. My least favorite is fish.* 😋🤢\n- *My mom. / My grandma.*\n- *Bread, milk and fruit.* 🛒"),
   ]),
 
   section("Wrap-up", [
@@ -124,7 +130,7 @@ export default lesson("a1-11.1", "What's in your fridge?", () => [
   homework(
     [
       gaps("Write the food.", "1. 🍞 [bread]\n2. 🧀 [cheese]\n3. 🥚 an [egg]\n4. 🥕 a [carrot]\n5. 🍚 [rice]"),
-      choose("Choose.", "1. There [*are/is] some apples.\n2. Is there [*any/a] milk?\n3. There [*isn't/aren't] any butter."),
+      choose("Choose.", "1. There [*are/is/am] some apples.\n2. Is there [*any/a/many] milk?\n3. There [*isn't/aren't/not] any butter."),
     ],
     "Homework: Vocabulary and grammar",
   ),

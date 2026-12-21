@@ -9,6 +9,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -25,6 +26,7 @@ export default lesson("a1-6.3", "Celebrity routines", () => [
       "Talk to your teacher.",
       "- What time do famous people get up, do you think? Early or late? ⏰\n- What does a famous footballer do every day? ⚽\n- What does a president do in the evening? 🏛️\n- Do you want a famous person's life? Why / why not? 🤔",
     ),
+    suggested("**Sample answers:**\n- *Early! At 5 or 6.* ⏰\n- *He trains, eats healthy food and sleeps.* ⚽\n- *He reads documents and has meetings.* 🏛️\n- *No. They're always busy. / Yes — they have a lot of money!* 🤔"),
   ]),
 
   section("Vocabulary: Routines", [
@@ -77,17 +79,19 @@ export default lesson("a1-6.3", "Celebrity routines", () => [
       ["Obama is a night owl.", true],
     ]),
     text("Talk to your teacher.", "- Whose routine is the most interesting for you? Why?\n- Are you an early bird 🐦 or a night owl 🦉?\n- Can you get up at 4 a.m.? 😅"),
+    suggested("**Sample answers:**\n- *The Rock's routine. He gets up at 4!*\n- *I'm a night owl.* 🦉 / *I'm an early bird.* 🐦\n- *No, I can't!* 😅"),
   ]),
 
   section("Video: I tried celebrity routines", [
     video("Watch the first 3–4 minutes. A YouTuber tries the morning routines of famous people. What does she do?", "dfGWPhHnd94"),
     text("Talk to your teacher.", "- What time does she get up?\n- What's easy and what's difficult for her? 😵\n- Do you want to try a celebrity routine? Which one?"),
+    suggested("**Answers (check with the video):**\n- *She gets up at 4 or 5 a.m.*\n- *Getting up is difficult. Drinking water is easy.* 😵\n- *Yes — Messi's routine. / No, thanks!*"),
   ]),
 
   section("Review: Module 6", [
     choose(
       "Choose.",
-      "1. The Rock [*gets/get] up at 4 a.m.\n2. Ronaldo [*doesn't/don't] sleep 8 hours at night.\n3. [*Does/Do] Tim Cook read emails?\n4. Obama [*often works/works often] late.\n5. I [*never get/get never] up at 4!",
+      "1. The Rock [*gets/get/getting] up at 4 a.m.\n2. Ronaldo [*doesn't/don't/isn't] sleep 8 hours at night.\n3. [*Does/Do/Is] Tim Cook read emails?\n4. Obama [*often works/works often/work often] late.\n5. I [*never get/get never/never gets] up at 4!",
     ),
     gaps("Complete with the right form.", "1. Tim Cook [goes] to the gym. (go)\n2. Ronaldo [trains] every day. (train)\n3. The Rock [doesn't/does not] work out in the evening. (not)\n4. [Does] Obama go to bed early? — No, he doesn't."),
     drag(
@@ -102,10 +106,12 @@ export default lesson("a1-6.3", "Celebrity routines", () => [
       "Compare your routine 🆚",
       "Choose one famous person from the text. Compare:\n\n*He gets up at 4, but I get up at 8. He works out every day — I never work out! We both… 😄*",
     ),
+    suggested("**Sample answer:** *The Rock gets up at 4, but I get up at 8. He works out every day — I never work out! He eats a lot of eggs — I eat porridge. We both drink coffee!* 😄"),
     text(
       "Invent a routine 🦸",
       "Invent a day for your favorite singer, gamer or character: *She gets up at noon. She has pizza for breakfast…*\n\nYour teacher asks: *What does she do in the evening? Does she…?*",
     ),
+    suggested("**Sample answer:** *Taylor Swift gets up at noon. She has pancakes for breakfast. She writes songs in the afternoon. In the evening she has a concert. She goes to bed at 3 a.m.*\n\n**Your questions:** *What does she do in the evening? Does she do sport? Does she cook?*"),
   ]),
 
   section("Wrap-up", [

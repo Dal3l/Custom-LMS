@@ -1,6 +1,6 @@
 "use client";
 
-import { GraduationCap, MoreHorizontal, Pencil, Plus, Search, Trash2 } from "lucide-react";
+import { GraduationCap, MoreHorizontal, Pencil, Play, Plus, Search, Trash2 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useState, useTransition } from "react";
 import { toast } from "sonner";
@@ -17,7 +17,10 @@ import { useRouter } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 import { SpeakButton } from "./speak-button";
 import { StatusBadge } from "./status-badge";
+import { LearnDialog } from "./learn-dialog";
+import { LearnSession } from "./learn-session";
 import { WordDialog } from "./word-dialog";
+import type { Step } from "@/features/trainer/session";
 
 type Tab = "learning" | "learned" | "all";
 
@@ -47,6 +50,10 @@ export function StudentWords({
   const [adding, setAdding] = useState(false);
   const [editing, setEditing] = useState<Word | null>(null);
   const [pending, startTransition] = useTransition();
+  // "Learn words" with the student's words, for showing (a trial lesson): nothing is saved.
+  const [choosing, setChoosing] = useState(false);
+  const [running, setRunning] = useState<{ ids: string[]; steps: Step[] } | null>(null);
+  const trainable = words.filter((w) => w.translation.trim());
   const place = { language: defaultLanguage, courseId: null, lessonId: null, classId };
 
   const q = query.trim().toLowerCase();
@@ -70,10 +77,30 @@ export function StudentWords({
     });
   }
 
+  if (running) {
+    const byId = new Map(trainable.map((w) => [w.id, w]));
+    return (
+      <LearnSession
+        demo
+        kind="learn"
+        words={running.ids.flatMap((id) => (byId.has(id) ? [byId.get(id)!] : []))}
+        steps={running.steps}
+        pool={trainable}
+        onExit={() => setRunning(null)}
+      />
+    );
+  }
+
   return (
     <section className="flex flex-col gap-3" aria-label={tp("words")}>
       <div className="flex flex-wrap items-center gap-2">
         <h2 className="flex-1 font-medium">{tp("words")}</h2>
+        {trainable.length > 0 && (
+          <Button variant="outline" onClick={() => setChoosing(true)}>
+            <Play aria-hidden="true" />
+            {t("learn.learnDemo")}
+          </Button>
+        )}
         <Button variant="outline" onClick={() => setAdding(true)}>
           <Plus aria-hidden="true" />
           {t("addWord")}
@@ -158,6 +185,17 @@ export function StudentWords({
           ))}
         </ul>
       )}
+      <LearnDialog
+        open={choosing}
+        onOpenChange={setChoosing}
+        kind="learn"
+        words={trainable}
+        due={new Set()}
+        onStart={(ids, steps) => {
+          setRunning({ ids, steps });
+          setChoosing(false);
+        }}
+      />
       <WordDialog open={adding} onOpenChange={setAdding} place={place} students={[student]} languages={languages} />
       <WordDialog
         open={editing !== null}

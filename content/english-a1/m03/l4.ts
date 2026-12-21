@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -31,6 +32,7 @@ export default lesson("a1-3.4", "Practical: Let's meet!", () => [
       "🌙 in the evening": ["🍝 dinner", "📺 watch a series"],
     }),
     text("Talk to your teacher.", "- Morning person 🌅 or night person 🌙 — what are you?\n- What's your favorite day of the week? Why?"),
+    suggested("**Sample answers:**\n- *I'm a night person. I go to bed at 1!* 🌙 / *I'm a morning person.*\n- *Friday! The weekend is next. / Saturday — no school.*"),
   ]),
 
   section("Days of the week", [
@@ -116,7 +118,9 @@ export default lesson("a1-3.4", "Practical: Let's meet!", () => [
       "Role-play: let's meet! 💬",
       "1. Write 3 busy days in your planner: *Monday — gym, Wednesday — English…*\n2. Ask your teacher: *Are you free on…?* Find a free day!\n3. Choose a time and a place: *Let's meet at… How about…?*\n\nThen write the plan as a chat on the board.",
     ),
+    suggested("**Your planner:** *Monday — work, Wednesday — gym, Friday — a party.*\n\n**Sample dialogue:** *Student: Are you free on Tuesday? — You: Yes, I am. — Student: Let's meet at 5 o'clock. — You: How about the café on Abay Street? — Student: OK! See you on Tuesday!*\n\n**Useful phrases:** *Are you free on…? Sorry, I'm busy. Let's meet at… How about…? See you!*"),
     text("Talk to your teacher.", "- What's your busy day? 😵\n- What do you do on the weekend? 🎉\n- Where do you meet friends in your city? A café, a mall, a park?"),
+    suggested("**Sample answers:**\n- *Monday is my busy day. I have school and English.* 😵\n- *I see my friends, play games and sleep!* 🎉\n- *In a café or in the mall. / In the park in summer.*"),
   ]),
 
   section("Wrap-up", [

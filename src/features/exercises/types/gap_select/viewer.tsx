@@ -39,7 +39,7 @@ export function GapSelectViewer({ content, answer, onAnswer, result, hint }: Exe
                 onAnswer?.({ values: next }, { check: true });
               }}
               className={cn(
-                "h-8 appearance-none rounded-md border border-input bg-background py-0 pr-7 pl-2 text-base outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:bg-muted/60",
+                "h-10 appearance-none rounded-xl border-2 border-input bg-background py-0 pr-8 pl-3 text-[17px] font-semibold outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 disabled:bg-muted/60",
                 value === undefined && "text-muted-foreground",
                 verdictClass(verdict),
               )}

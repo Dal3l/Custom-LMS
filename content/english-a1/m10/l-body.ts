@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -76,7 +77,7 @@ export default lesson("a1-10.body", "My body", () => [
     table("body-plurals"),
     choose(
       "Choose.",
-      "1. I have two [*feet/foots].\n2. Brush your [*teeth/tooths]!\n3. She has beautiful long [*hair/hairs].\n4. A cat has four [*legs/leg].\n5. Touch [*your/you] nose!\n6. Look at the baby — [*her/she] hands are so small! 👶",
+      "1. I have two [*feet/foots/feets].\n2. Brush your [*teeth/tooths/teeths]!\n3. She has beautiful long [*hair/hairs/a hair].\n4. A cat has four [*legs/leg/legses].\n5. Touch [*your/you/yours] nose!\n6. Look at the baby — [*her/she/hers] hands are so small! 👶",
     ),
     gaps(
       "One or two?",
@@ -102,6 +103,9 @@ export default lesson("a1-10.body", "My body", () => [
       ["The workout is every day.", true],
     ]),
     text("Do the workout! 🏃", "Stand up and do the workout with your teacher. Say what you're doing: *I'm raising my arms. I'm touching my toes…*"),
+    suggested("**Do it together and say:** *I'm raising my arms. I'm touching my toes. I'm turning my head. I'm moving my shoulders. I'm standing on one leg!*\n\n**Ask:** *What are you doing now?* — *I'm touching my knees!*"),
+    text("Talk about the listening.", "- What time is the workout? What do they do first? And last?\n- Is a morning workout a good idea for you? Why?\n- What exercise is easy for you? What's difficult?"),
+    suggested("**Answers:**\n- *At eight o'clock. First they raise their arms. Last they put their hands on their stomach and breathe.*\n- *Yes — it gives energy. / No, I'm sleepy in the morning!*\n- *Raising my arms is easy. Touching my toes is difficult!*"),
   ]),
 
   section("Useful phrases: What's wrong?", [
@@ -114,8 +118,8 @@ export default lesson("a1-10.body", "My body", () => [
       ["🤒 I'm sick.", "Oh no! Feel better!"],
     ]),
     choose(
-      "hurt or hurts?",
-      "1. My head [*hurts/hurt].\n2. My feet [*hurt/hurts].\n3. My eyes [*hurt/hurts] — I'm on my phone all day! 📱\n4. His back [*hurts/hurt].\n5. — What's [*wrong/bad]? — My knee hurts.\n6. I have a [*headache/head hurts].",
+      "Choose the right word.",
+      "1. My head [*hurts/hurt/hurting].\n2. My feet [*hurt/hurts/hurting].\n3. My eyes [*hurt/hurts/hurting] — I'm on my phone all day! 📱\n4. His back [*hurts/hurt/hurting].\n5. — What's [*wrong/bad/bad thing]? — My knee hurts.\n6. I have a [*headache/head hurts/headaches].",
     ),
     drag(
       "Complete the chat.",
@@ -129,11 +133,14 @@ export default lesson("a1-10.body", "My body", () => [
       "Game: Teacher says… 🎮",
       "Your teacher says: *“Teacher says: touch your nose!”* — do it!\n\nBut if your teacher says only *“Touch your nose!”* — don't move! 🙅\n\nThen change roles: you give the commands.",
     ),
+    suggested("**Commands for you to say:** *Teacher says: touch your nose! — Teacher says: raise your arms! — Close your eyes! (don't move!) — Teacher says: touch your knee! — Teacher says: stand on one leg! — Open your mouth! (don't move!)*\n\n**Then the student gives commands to you.**"),
     text(
       "Draw a monster! 👾",
       "Draw a monster on the board. Don't show it to your teacher! Describe it: *It has three eyes. It has six legs and long blue hair…*\n\nYour teacher draws it. Compare the pictures! 😄",
     ),
+    suggested("**Sample answer:** *My monster has a big head and three eyes. It has a small nose and a very big mouth. It has six legs and two arms. It has long blue hair!* 👾\n\n**Ask:** *How many eyes does it have? Does it have a tail?*"),
     text("Talk to your teacher.", "- Do you do sport or yoga? Where? When? 🧘\n- What do you do when you have a headache?\n- Is your back OK after a day at your computer? 💻"),
+    suggested("**Sample answers:**\n- *Yes, I do yoga at home in the morning. / No, I don't.* 🧘\n- *I drink water and sleep. / I take a pill.*\n- *No, my back hurts!* 💻"),
     tip("*If you have time:* a doctor role play. The student is the patient: *My back hurts. I have a headache.* You are the doctor: *Drink some water. Don't sit at your computer all day!* Then change roles."),
   ]),
 
@@ -163,7 +170,7 @@ export default lesson("a1-10.body", "My body", () => [
       video("Watch the video: parts of the body in English.", "mc5Wq0offG0"),
       choose(
         "Choose.",
-        "1. Touch your [*toes/toe] — both feet!\n2. My stomach [*hurts/hurt].\n3. I have a [*headache/head ache] today.\n4. — What's wrong? — My [*back/backs] hurts.\n5. She's [*raising/raise] her arms.\n6. Brush your [*teeth/tooth] before bed. 🪥",
+        "1. Touch your [*toes/toe/toe's] — both feet!\n2. My stomach [*hurts/hurt/hurting].\n3. I have a [*headache/head ache/ache head] today.\n4. — What's wrong? — My [*back/backs/backes] hurts.\n5. She's [*raising/raise/raises] her arms.\n6. Brush your [*teeth/tooth/tooths] before bed. 🪥",
       ),
     ],
     "Homework: Grammar and video",

@@ -10,6 +10,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   table,
   text,
   tip,
@@ -27,6 +28,7 @@ export default lesson("a1-7.4", "Practical: Tech support", () => [
       "Talk to your teacher.",
       "- What tech problems do you often have? 📱💻\n- What do you do when your phone doesn't work? Restart it? Call a friend? 😅\n- Who helps you with tech problems at home? 👨‍👩‍👧\n- Do you remember all your passwords? 🔒",
     ),
+    suggested("**Sample answers:**\n- *My phone is slow. My Wi-Fi doesn't work.* 📱💻\n- *I restart it. / I call my brother!* 😅\n- *My brother. / I help my parents.* 👨‍👩‍👧\n- *No, I don't! I write them in a notebook.* 🔒"),
     tip("A fun start: ask the student to show the “angry face” they make when the Wi-Fi is slow. 😄"),
   ]),
 
@@ -98,6 +100,8 @@ export default lesson("a1-7.4", "Practical: Tech support", () => [
       { q: "At first, the router light is…", options: ["*red", "green", "blue"] },
       { q: "What does Leo do?", options: ["*restarts the router", "buys a new router", "charges his phone"] },
     ]),
+    text("Talk about the listening.", "- What's Leo's problem? What color is the light first, and then?\n- What does Sara say to do?\n- Do you know what to do when your Wi-Fi doesn't work?"),
+    suggested("**Answers:**\n- *His internet doesn't work. The light is red, then green.*\n- *Turn off the router, wait one minute and turn it on again.*\n- *Yes — I restart the router. / No, I call my dad!*"),
   ]),
 
   section("Let's talk: Tech support role-play", [
@@ -105,7 +109,9 @@ export default lesson("a1-7.4", "Practical: Tech support", () => [
       "Role-play: user and support 🎭",
       "**Student A — the user:** choose a problem card:\n\n- 📱 *My phone is frozen.*\n- 🔒 *I can't log in to my game account.*\n- 🐢 *The Wi-Fi is very slow.*\n- 🔇 *My friends can't hear me on video calls.*\n\n**Student B — tech support:** *How can I help you? Can you…? Try to… Can I help you with anything else?*\n\nThen change roles!",
     ),
+    suggested("**Your lines (tech support):** *Hello! How can I help you? — I see. Can you restart your phone? — Try to log in again. Can you reset your password? — Can you check your microphone settings? — Does it work now? Great! Can I help you with anything else?*\n\n**Sample student lines (the user):** *Hi! My phone is frozen. I can't turn it off. — OK, wait… Yes, it works now! Thank you!*\n\n**Then change roles:** you are the user with a problem card."),
     text("Talk to your teacher.", "- What's the worst tech problem for you? 😱\n- Chatbot support or a real person — which is better? 🤖🙋\n- Are you the “tech support” for your family? 😄"),
+    suggested("**Sample answers:**\n- *No internet! / My phone dies at 1%.* 😱\n- *A real person. Chatbots don't understand me. / A chatbot — it's fast.* 🤖🙋\n- *Yes, I am! I help my mom and my grandma.* 😄"),
   ]),
 
   section("Wrap-up", [
@@ -120,7 +126,7 @@ export default lesson("a1-7.4", "Practical: Tech support", () => [
   homework(
     [
       gaps("Complete.", "1. My phone battery is at 2%. I need to [charge] it.\n2. The Wi-Fi is very [slow]. 🐢\n3. Nothing moves. The screen is [frozen].\n4. I can't remember it. I [forgot] my password."),
-      choose("Choose.", "1. My laptop [*doesn't/don't] work.\n2. [*Can you/You can] help me, please?\n3. How can I [*help/helps] you?"),
+      choose("Choose.", "1. My laptop [*doesn't/don't/isn't] work.\n2. [*Can you/You can/Do you can] help me, please?\n3. How can I [*help/helps/helping] you?"),
     ],
     "Homework: Vocabulary",
   ),

@@ -3,7 +3,6 @@
 import {
   Check,
   CircleCheck,
-  ClipboardList,
   ClipboardPlus,
   ClipboardX,
   CloudOff,
@@ -14,6 +13,7 @@ import {
   MousePointer2,
   RotateCcw,
   ScanEye,
+  Send,
   Undo2,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
@@ -54,7 +54,7 @@ import { LessonPicker } from "./lesson-picker";
 import { HomeworkFooter, HomeworkMark, HomeworkPick, receivedBy, SendHomeworkDialog } from "@/components/homework/send-homework";
 import type { SentHomework } from "@/features/homework/queries";
 import { GroupOverview } from "./group-overview";
-import { BoardDialog, BoardTool, HintsTool, TimerTool, ToolButton, useHintsOn } from "./lesson-tools";
+import { BoardDialog, BoardTool, TimerTool, ToolButton } from "./lesson-tools";
 import { DictionaryTool, WordAdderProvider } from "@/components/vocabulary/dictionary-tool";
 import { IrregularVerbsTool } from "@/components/vocabulary/irregular-verbs";
 import { ListeningTool } from "./listening-tool";
@@ -116,6 +116,8 @@ export function TeacherClassLesson({
   homework: { sections: StudentSection[]; sent: SentHomework[]; builderHref: string | null; answersHref?: string | null };
   /** the lesson is the placement test: its report is in the tools */
   placement?: boolean;
+  /** open the "Send homework" window right away (from the Homework tab's "Add tasks") */
+  openSend?: boolean;
 }) {
   const { classId, lessonId, courseId, finished, userId, inClass } = props;
   const t = useTranslations("classLessons");
@@ -129,7 +131,6 @@ export function TeacherClassLesson({
   // Whose answers are shown (the teacher always looks at a student's work).
   const [viewing, setViewing] = useState<string | null>(students[0]?.id ?? null);
   const [pointerOn, setPointerOn] = useState(false);
-  const [hintsOn, setHintsOn] = useHintsOn();
   const [boardOpen, setBoardOpen] = useState(false);
   // Wide screens: the students sit in the top bar, next to the lesson's title.
   const wide = useWideScreen();
@@ -145,7 +146,10 @@ export function TeacherClassLesson({
     else next.delete(exerciseId);
     setPicked(next);
   };
-  const [sending, setSending] = useState(false);
+  // "Add tasks" on the Homework tab opens the lesson with the send window open.
+  const [sending, setSending] = useState(Boolean(props.openSend));
+  // Where the teacher is: the floating "Send homework" shows outside the homework part (it has its own).
+  const [activeSection, setActiveSection] = useState<string | null>(null);
   const [focus, setFocus] = useState<{ sectionId: string; exerciseId: string; nonce: number } | null>(null);
 
   // Switching students keeps the same place on the page: the exercise at the top
@@ -267,17 +271,31 @@ export function TeacherClassLesson({
   const spinner = <Loader2 className="animate-spin" aria-hidden="true" />;
 
   const studentsBar = (inHeader: boolean) => (
-    <LiveStudentsBar
-      students={students}
-      sections={props.sections}
-      lessonId={lessonId}
-      online={live.online}
-      status={live.status}
-      answers={live.answers}
-      viewing={viewing}
-      onView={switchTo}
-      inHeader={inHeader}
-    />
+    <div className="flex min-w-0 items-center gap-2">
+      <LiveStudentsBar
+        students={students}
+        sections={props.sections}
+        lessonId={lessonId}
+        online={live.online}
+        status={live.status}
+        answers={live.answers}
+        viewing={viewing}
+        onView={switchTo}
+        inHeader={inHeader}
+      />
+      {/* A group: who did what, as a table (next to the students, not among the tools). */}
+      {students.length > 1 && (
+        <GroupOverview
+          students={students}
+          sections={props.sections}
+          answers={live.answers}
+          onPick={(studentId, sectionId, exerciseId) => {
+            setViewing(studentId);
+            setFocus({ sectionId, exerciseId, nonce: Date.now() });
+          }}
+        />
+      )}
+    </div>
   );
 
   function footer(section: StudentSection, isLast: boolean) {
@@ -340,26 +358,16 @@ export function TeacherClassLesson({
             extraGroup={{ label: th("partTitle"), sections: homework.sections }}
             review={viewing ? (live.answers[viewing] ?? {}) : undefined}
             solutions={props.solutions}
-            hints={hintsOn ? hints : undefined}
+            // The right answers: always shown to the teacher, quietly, in the exercises.
+            hints={hints}
+            onSectionChange={setActiveSection}
             focus={focus}
             tools={
               <>
-                <HintsTool on={hintsOn} onChange={setHintsOn} />
                 {students.length > 0 && (
                   <ToolButton label={tl("pointer")} pressed={pointerOn} onClick={() => setPointerOn(!pointerOn)}>
                     <MousePointer2 aria-hidden="true" />
                   </ToolButton>
-                )}
-                {students.length > 0 && (
-                  <GroupOverview
-                    students={students}
-                    sections={props.sections}
-                    answers={live.answers}
-                    onPick={(studentId, sectionId, exerciseId) => {
-                      setViewing(studentId);
-                      setFocus({ sectionId, exerciseId, nonce: Date.now() });
-                    }}
-                  />
                 )}
                 {inClass && (
                   <BoardTool
@@ -372,19 +380,8 @@ export function TeacherClassLesson({
                 )}
                 {inClass && <InkTool />}
                 {inClass && <TimerTool endsAt={props.timerEndsAt} teacher={{ classId, lessonId }} />}
-                {inClass && (
-                  <ToolButton label={th("sendTitle")} onClick={() => setSending(true)} data-tour="homework-tool">
-                    <ClipboardList aria-hidden="true" />
-                    {picked.size > 0 && (
-                      <span className="absolute -top-1.5 -right-1.5 min-w-5 rounded-full bg-violet-600 px-1 text-xs leading-5 text-white tabular-nums">
-                        {picked.size}
-                      </span>
-                    )}
-                  </ToolButton>
-                )}
                 <DictionaryTool />
                 {props.language === "en" && <IrregularVerbsTool />}
-                <ListeningTool />
                 {props.placement && students.length > 0 && (
                   <PlacementReportTool classId={classId} lessonId={lessonId} students={students} viewing={viewing} />
                 )}
@@ -486,9 +483,18 @@ export function TeacherClassLesson({
       </div>
       {wide && <SlotPortal id="lesson-students-slot">{studentsBar(true)}</SlotPortal>}
       <BoardDialog lessonId={lessonId} open={boardOpen} onOpenChange={setBoardOpen} />
-      {/* First steps: where homework is sent from (until the first one is sent). */}
+      {/* First steps: where homework is given (until the first one is sent). */}
       {inClass && students.length > 0 && homework.sent.length === 0 && (
-        <Coachmark id="send-homework" userId={userId} targets={["homework-tool", "tools-menu"]} text={th("tourSend")} />
+        <Coachmark id="send-homework" userId={userId} targets={["homework-tab"]} text={th("tourSend")} />
+      )}
+      {/* Lesson exercises picked for homework ("…" → "To homework"): send them from here. */}
+      {inClass && picked.size > 0 && !homeworkSectionIds.has(activeSection ?? "") && (
+        <div className="fixed right-4 bottom-4 z-20 sm:right-6 sm:bottom-6">
+          <Button size="lg" className="shadow-lg" onClick={() => setSending(true)}>
+            <Send aria-hidden="true" />
+            {th("sendPicked", { count: picked.size })}
+          </Button>
+        </div>
       )}
       {inClass && (
         <SendHomeworkDialog

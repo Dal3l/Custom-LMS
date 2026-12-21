@@ -1,4 +1,4 @@
-import { Check, ChevronLeft, CircleDashed, Radio } from "lucide-react";
+import { Check, ChevronLeft, CircleDashed, ClipboardList, Plus, Radio } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { HeaderPortal } from "@/components/app-shell/header-portal";
@@ -21,7 +21,9 @@ import { getClassLessonAnswers, getMyClassAnswers } from "@/features/lessons/ans
 import { ChatButton } from "@/components/chat/chat-button";
 import { HomeworkReview } from "@/components/homework/homework-review";
 import { chatUnread } from "@/features/chat/actions";
-import { getHomeworkReview, getMyLessonHomeworks, listLessonHomeworks } from "@/features/homework/queries";
+import { getHomeworkReview, getMyLessonHomeworks, listLessonHomeworks, listTeacherHomeworks } from "@/features/homework/queries";
+import { ClassHomeworkList } from "@/components/homework/class-homework-list";
+import { Button } from "@/components/ui/button";
 import { markHomeworkNotificationsRead } from "@/features/notifications/actions";
 import { revealedSolutions, teacherHints } from "@/features/lessons/grade";
 import { withNotes } from "@/features/lessons/notes";
@@ -70,7 +72,7 @@ export default async function ClassLessonPage({
     ? lessonSections
     : lessonSections.map((s) => ({ ...s, exercises: s.exercises.filter((e) => !hidden.includes(e.id)) }));
   if (homeworkPart && homeworkSections) homeworkPart.sections = homeworkSections;
-  const { section, show, tab, student } = await searchParams;
+  const { section, show, tab, student, send } = await searchParams;
   const live = state?.status === "live";
   const finished = Boolean(state?.finishedAt);
   const revealed = state?.revealed ?? [];
@@ -111,7 +113,10 @@ export default async function ClassLessonPage({
   }
   // The teacher: the lesson's homework (one per lesson) and whose answers to show.
   const sentHomework = sentHomeworks[0];
-  const teacherHomework = cls.isTeacher && sentHomework && tab === "homework";
+  // The teacher's Homework tab is always there: this lesson's homework (or "add tasks"), and the class's other homework.
+  const teacherHomeworkTab = cls.isTeacher && tab === "homework";
+  const teacherHomework = teacherHomeworkTab && sentHomework;
+  const otherHomework = teacherHomeworkTab ? (await listTeacherHomeworks(classId)).filter((h) => h.lessonId !== lessonId) : [];
   let review = null;
   if (teacherHomework) {
     const chosen = typeof student === "string" && sentHomework.studentIds.includes(student) ? student : null;
@@ -227,14 +232,15 @@ export default async function ClassLessonPage({
       </div>
 
       {/* Homework from this lesson (sent / received): "Lesson" and "Homework" tabs. */}
-      {(cls.isTeacher ? Boolean(sentHomework) : myHomeworks.length > 0) && (
+      {(cls.isTeacher || myHomeworks.length > 0) && (
         <nav className="flex gap-1 self-start rounded-lg bg-muted p-1" aria-label={th("tabs")}>
           {(["lesson", "homework"] as const).map((key) => {
-            const current = (key === "homework") === (showHomework || Boolean(teacherHomework));
+            const current = (key === "homework") === (showHomework || teacherHomeworkTab);
             return (
               <Link
                 key={key}
                 href={`/classes/${classId}/lessons/${lessonId}${key === "homework" ? "?tab=homework" : ""}`}
+                data-tour={key === "homework" && cls.isTeacher ? "homework-tab" : undefined}
                 aria-current={current ? "page" : undefined}
                 className={cn(
                   "rounded-md px-3 py-1.5 text-sm font-medium",
@@ -259,13 +265,42 @@ export default async function ClassLessonPage({
         </nav>
       )}
 
-      {teacherHomework && review ? (
-        <HomeworkReview
-          review={review}
-          withTitle={false}
-          stay
-          studentHref={(id) => `/classes/${classId}/lessons/${lessonId}?tab=homework&student=${id}`}
-        />
+      {teacherHomeworkTab ? (
+        <div className="flex flex-col gap-8">
+          {teacherHomework && review ? (
+            <HomeworkReview
+              review={review}
+              withTitle={false}
+              stay
+              studentHref={(id) => `/classes/${classId}/lessons/${lessonId}?tab=homework&student=${id}`}
+            />
+          ) : (
+            // No homework from this lesson yet: the way to give some.
+            <div className="flex flex-col items-center gap-3 rounded-2xl border border-dashed px-6 py-12 text-center">
+              <span className="flex size-12 items-center justify-center rounded-2xl bg-accent text-primary">
+                <ClipboardList className="size-6" aria-hidden="true" />
+              </span>
+              <h2 className="font-medium">{th("lessonEmptyTitle")}</h2>
+              <p className="max-w-md text-muted-foreground">{th("lessonEmptyText")}</p>
+              <Button asChild>
+                <Link href={`/classes/${classId}/lessons/${lessonId}?send=1`}>
+                  <Plus aria-hidden="true" />
+                  {th("addTasks")}
+                </Link>
+              </Button>
+            </div>
+          )}
+          <section className="flex flex-col gap-3" aria-labelledby="other-homework">
+            <h2 id="other-homework" className="text-lg font-semibold">
+              {th("otherLessons")}
+            </h2>
+            {otherHomework.length > 0 ? (
+              <ClassHomeworkList items={otherHomework} />
+            ) : (
+              <p className="text-muted-foreground">{th("otherLessonsEmpty")}</p>
+            )}
+          </section>
+        </div>
       ) : cls.isTeacher ? (
         <TeacherClassLesson
           {...common}
@@ -273,6 +308,7 @@ export default async function ClassLessonPage({
           hints={hints}
           initialAnswers={savedAnswers as Awaited<ReturnType<typeof getClassLessonAnswers>>}
           placement={isPlacementLesson(lesson.sections.flatMap((s) => s.exercises))}
+          openSend={send === "1"}
           homework={{
             sections: homeworkPart?.sections ?? [],
             sent: sentHomeworks,

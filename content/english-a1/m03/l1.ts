@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -30,6 +31,7 @@ export default lesson("a1-3.1", "Modern families", () => [
       "Talk about the photos.",
       "- Photo 1: Who are they, do you think? 👵👧\n- Who is your favorite person in your family? Why? ❤️\n- Is a pet a family member? Why / why not? 🐶🐱\n- What's a “modern family” for you? Are friends family too? 🤔",
     ),
+    suggested("**Sample answers:**\n- *They're a grandma and her granddaughter.* 👵👧\n- *My mom. She's kind and funny.* ❤️\n- *Yes, it is! My cat is a family member. / No, it isn't. It's a pet.*\n- *A modern family is a mom and a son, or two friends and a dog. Yes, friends are family too!*"),
     tip("Keep it light: the student doesn't have to talk about their real family. Made-up families and famous TV families are fine."),
   ]),
 
@@ -111,14 +113,15 @@ export default lesson("a1-3.1", "Modern families", () => [
       ["Mei and Jin have a big sister.", false],
     ]),
     text("Talk to your teacher.", "- Which family is like your family?\n- Is a pet a family member? Why? 🐾\n- Big family or small family — what's better? 🤔"),
+    suggested("**Sample answers:**\n- *The big family is like my family. I have two brothers and a sister.*\n- *Yes, it is. My dog is my best friend!* 🐾\n- *A big family — it's fun. / A small family — it's quiet.*"),
   ]),
 
   section("Grammar: have / has", [
     tip("Show on the board: *I have — he has*. Students often say *he have* — correct it every time with a smile."),
     table("have-has"),
     choose(
-      "have or has? Choose.",
-      "1. I [*have/has] a sister.\n2. Tom [have/*has] a dog.\n3. We [*have/has] a cat.\n4. My grandma [have/*has] a parrot.\n5. They [*have/has] two brothers.",
+      "Choose the right word.",
+      "1. I [*have/has/is] a sister.\n2. Tom [have/*has/is] a dog.\n3. We [*have/has/is] a cat.\n4. My grandma [have/*has/are] a parrot.\n5. They [*have/has/is] two brothers.",
     ),
     gaps("Write have or has.", "1. Aruzhan [has] two brothers.\n2. The twins [have] a little brother.\n3. My uncle [has] a big dog.\n4. You [have] a cool family!"),
     drag(
@@ -134,10 +137,12 @@ export default lesson("a1-3.1", "Modern families", () => [
       "Draw a family tree 🌳",
       "Draw your family tree on the board — real or made up (a famous TV family is OK too!).\n\nTell your teacher: *I have a brother. His name is… My grandma has a cat…*\n\nYour teacher asks: *How old is he? Where is she from?*",
     ),
+    suggested("**Sample answer:** *This is my family. I have a mom, a dad and a brother. My brother's name is Arman. He's twelve. My grandma has a cat. Her name is Murka.*\n\n**Your questions:** *How old is he? Where is she from? Do you have a cousin? What's your dad's name?*"),
     text(
       "Talk to your teacher.",
       "- Do you know a family from a TV show or a cartoon? Tell about it. 📺\n- What pet is good for a small flat? 🏢\n- What is a cool name for a dog? A cat? 🐶🐱",
     ),
+    suggested("**Sample answers:**\n- *The Simpsons! Homer is the dad, Marge is the mom. They have three children: Bart, Lisa and Maggie.* 📺\n- *A cat or a hamster is good for a small flat.* 🏢\n- *A cool name for a dog: Rex, Max, Bobik. For a cat: Luna, Simba, Murka.*"),
     tip("*If you have time:* the student describes a TV family (The Simpsons, a family from a cartoon), you guess the show."),
   ]),
 
@@ -166,7 +171,7 @@ export default lesson("a1-3.1", "Modern families", () => [
   ),
   homework(
     [
-      choose("have or has?", "1. My cousin [have/*has] a big dog.\n2. We [*have/has] two cats.\n3. Leo [have/*has] a sister.\n4. I [*have/has] a hamster."),
+      choose("Choose the right word.", "1. My cousin [have/*has/are] a big dog.\n2. We [*have/has/is] two cats.\n3. Leo [have/*has/are] a sister.\n4. I [*have/has/am] a hamster."),
       order("Put the words in order.", ["My grandparents have a parrot.", "She has two brothers."]),
     ],
     "Homework: Grammar",

@@ -74,7 +74,7 @@ test.describe("tries", () => {
     for (const wrong of ["London", "Rome", "Madrid"]) {
       await sp.getByRole("radio", { name: wrong }).click();
       await sp.getByRole("button", { name: "Проверить" }).click();
-      await expect(sp.getByText("0 из 1").filter({ visible: true }).first()).toBeVisible();
+      await expect(sp.getByText("0 из 1", { exact: true }).filter({ visible: true }).first()).toBeVisible();
     }
     // Out of tries: Paris is chosen by itself, but it doesn't count.
     await expect(sp.getByRole("radio", { name: "Paris" })).toBeChecked();

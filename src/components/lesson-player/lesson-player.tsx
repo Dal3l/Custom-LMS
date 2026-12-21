@@ -4,9 +4,7 @@ import { ArrowLeft, ArrowRight, Check, CircleCheck, CloudOff, EyeOff, LayoutGrid
 import { useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { toast } from "sonner";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
 import type { Attachment } from "@/features/exercises/attachment";
 import { AttachmentViewer } from "@/features/exercises/attachment-ui";
 import { changedParts, hasAnyAnswer, withoutVerdicts } from "@/features/exercises/answer-diff";
@@ -202,11 +200,16 @@ export function LessonPlayer({
     <TestModeProvider mode={classAnswers ? test : undefined}>
     <AnswerPlaceContext.Provider value={answerPlace}>
     {/* Wide screens: tools on the left, sections on the right, both always in view. */}
-    <div className="xl:grid xl:grid-cols-[3rem_minmax(0,1fr)_12rem] xl:items-start xl:gap-6">
-      <aside className="hidden xl:sticky xl:top-20 xl:flex xl:flex-col xl:items-center xl:gap-2" aria-label={t("toolsLabel")} data-tour="lesson-tools">
+    <div className="xl:grid xl:grid-cols-[3.5rem_minmax(0,1fr)_17rem] xl:items-start xl:gap-7">
+      {/* The tools: one white column (wide screens); its place stays even without tools. */}
+      <aside
+        className="hidden empty:invisible xl:sticky xl:top-20 xl:flex xl:flex-col xl:items-center xl:gap-1.5 xl:rounded-[20px] xl:bg-card xl:p-2 xl:shadow-[0_2px_10px_rgba(27,31,59,0.06)]"
+        aria-label={t("toolsLabel")}
+        data-tour="lesson-tools"
+      >
         {tools}
       </aside>
-    <div className="flex min-w-0 flex-col gap-5">
+    <div className="flex min-w-0 flex-col gap-4">
       {classAnswers && <AnswersStatus queue={queue} />}
       {/* Narrower screens: the same things in one strip that stays at the top. */}
       <div
@@ -254,84 +257,121 @@ export function LessonPlayer({
         </div>
       </div>
 
-      <h2 className="text-xl font-semibold">
-        {inExtra && extraGroup && <span className="mr-2 text-base font-medium text-primary">{extraGroup.label} ·</span>}
-        <span className="text-muted-foreground tabular-nums">{index + 1}.</span> {active.title}
-      </h2>
+      {/* The lesson's sheet: the section's title, then its tasks divided by lines. */}
+      <div
+        data-lesson-sheet
+        className="-mx-4 bg-card px-4 pt-6 pb-6 sm:mx-0 sm:rounded-[28px] sm:px-8 sm:pt-9 sm:shadow-[0_4px_24px_rgba(27,31,59,0.07)] sm:ring-1 sm:ring-border/50 lg:px-12"
+      >
+        <div className="flex flex-col gap-1.5 border-b pb-6">
+          <span className="text-xs font-black tracking-[0.08em] text-primary uppercase">
+            {inExtra && extraGroup ? `${extraGroup.label} · ` : ""}
+            {t("sectionNumber", { n: index + 1 })}
+          </span>
+          <h2 className="text-[26px] leading-tight font-black sm:text-[34px]">{active.title}</h2>
+        </div>
 
-      {active.exercises.length === 0 ? (
-        <p className="rounded-2xl border border-dashed p-6 text-center text-muted-foreground">{t("emptySection")}</p>
-      ) : (
-        <ol className="flex flex-col gap-4">
-          {active.exercises.map((exercise, i) => (
-            <PlayerExercise
-              // Remounting clears typed answers when the teacher presses "Reset".
-              key={`${exercise.id}:${resetSignal}:${resets?.[exercise.id] ?? 0}`}
-              exercise={exercise}
-              number={exerciseNumbers(index, active.exercises)[i] ?? ""}
-              review={review && !inExtra ? { saved: review[exercise.id] } : undefined}
-              menu={exerciseMenu?.(exercise, active.id)}
-              solution={solutions?.[exercise.id]}
-              hint={hints?.[exercise.id]}
-              pointer={pointer?.exerciseId === exercise.id ? pointer : null}
-              note={notes?.[exercise.id]}
-              persist={
-                classAnswers && !inExtra
-                  ? { classId: classAnswers.classId, homeworkId: classAnswers.homeworkId, saved: classAnswers.saved[exercise.id], queue }
-                  : undefined
-              }
-            />
-          ))}
-        </ol>
-      )}
+        {active.exercises.length === 0 ? (
+          <p className="mt-6 rounded-2xl border border-dashed p-6 text-center text-muted-foreground">{t("emptySection")}</p>
+        ) : (
+          <ol className="flex flex-col divide-y text-[17px] sm:text-lg">
+            {active.exercises.map((exercise, i) => (
+              <PlayerExercise
+                // Remounting clears typed answers when the teacher presses "Reset".
+                key={`${exercise.id}:${resetSignal}:${resets?.[exercise.id] ?? 0}`}
+                exercise={exercise}
+                number={exerciseNumbers(index, active.exercises)[i] ?? ""}
+                review={review && !inExtra ? { saved: review[exercise.id] } : undefined}
+                menu={exerciseMenu?.(exercise, active.id)}
+                solution={solutions?.[exercise.id]}
+                hint={hints?.[exercise.id]}
+                pointer={pointer?.exerciseId === exercise.id ? pointer : null}
+                note={notes?.[exercise.id]}
+                persist={
+                  classAnswers && !inExtra
+                    ? { classId: classAnswers.classId, homeworkId: classAnswers.homeworkId, saved: classAnswers.saved[exercise.id], queue }
+                    : undefined
+                }
+              />
+            ))}
+          </ol>
+        )}
 
-      {test && classAnswers && !inExtra && (
-        <TestPartFooter mode={test} section={active} hasNext={Boolean(next)} onChecked={() => setAdvanceFrom(active.id)} />
-      )}
+        {test && classAnswers && !inExtra && (
+          <div className="pt-2">
+            <TestPartFooter mode={test} section={active} hasNext={Boolean(next)} onChecked={() => setAdvanceFrom(active.id)} />
+          </div>
+        )}
 
-      {(next || previous || sectionFooter) && (
-        <div className="flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex flex-wrap gap-2">
-            {previous && (
-              <Button variant="outline" size="lg" className="max-w-full" onClick={() => select(previous.id)}>
-                <ArrowLeft aria-hidden="true" />
-                <span className="truncate">{t("previous", { title: previous.title })}</span>
+        {(next || previous || sectionFooter) && (
+          <div className="mt-6 flex flex-col-reverse gap-3 border-t pt-6 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex flex-wrap gap-2">
+              {previous && (
+                <Button variant="outline" size="lg" className="h-12 max-w-full rounded-2xl px-5" onClick={() => select(previous.id)}>
+                  <ArrowLeft aria-hidden="true" />
+                  <span className="truncate">{t("previous", { title: previous.title })}</span>
+                </Button>
+              )}
+              {sectionFooter?.(active, !next)}
+            </div>
+            {next && (
+              <Button size="lg" className="h-12 max-w-full rounded-2xl px-6 shadow-md shadow-primary/25" onClick={() => select(next.id)}>
+                <span className="truncate">{t("next", { title: next.title })}</span>
+                <ArrowRight aria-hidden="true" />
               </Button>
             )}
-            {sectionFooter?.(active, !next)}
           </div>
-          {next && (
-            <Button size="lg" onClick={() => select(next.id)}>
-              {t("next", { title: next.title })}
-              <ArrowRight aria-hidden="true" />
-            </Button>
-          )}
-        </div>
-      )}
+        )}
+      </div>
     </div>
-      <aside className="hidden xl:sticky xl:top-20 xl:block">
-        <nav aria-label={t("sections")} className="flex flex-col gap-1 rounded-2xl border bg-card p-2">
-          <p className="px-2 pt-1 pb-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">{t("sections")}</p>
-          {sections.map((s, i) => (
-            <button
-              key={s.id}
-              type="button"
-              aria-current={s.id === activeId ? "true" : undefined}
-              onClick={() => select(s.id)}
-              className={cn(
-                "flex items-start gap-2 rounded-lg px-2 py-1.5 text-left text-sm transition-colors hover:bg-accent",
-                s.id === activeId && "bg-primary text-primary-foreground hover:bg-primary/90",
-              )}
-            >
-              <span className="tabular-nums opacity-70">{i + 1}.</span>
-              <span className="min-w-0 flex-1 break-words">{s.title}</span>
-              {completedSectionIds?.includes(s.id) && <Check className="mt-0.5 size-4 shrink-0" aria-label={t("sectionDone")} />}
-            </button>
-          ))}
+      <aside className="hidden xl:sticky xl:top-20 xl:block" data-lesson-sections>
+        <nav aria-label={t("sections")} className="flex flex-col gap-0.5 rounded-3xl bg-card p-4 shadow-[0_2px_10px_rgba(27,31,59,0.06)]">
+          <p className="px-2 text-xs font-black tracking-[0.06em] text-muted-foreground uppercase">{t("sections")}</p>
+          {completedSectionIds && (
+            <div className="mb-2 flex flex-col gap-1.5 px-2 pt-1">
+              <p className="text-xs font-semibold text-muted-foreground">
+                {t("sectionsDone", { done: sections.filter((s) => completedSectionIds.includes(s.id)).length, total: sections.length })}
+              </p>
+              <span className="h-1.5 overflow-hidden rounded-full bg-muted" aria-hidden="true">
+                <span
+                  className="block h-full rounded-full bg-emerald-500"
+                  style={{ width: `${(sections.filter((s) => completedSectionIds.includes(s.id)).length / Math.max(sections.length, 1)) * 100}%` }}
+                />
+              </span>
+            </div>
+          )}
+          {sections.map((s, i) => {
+            const isDone = completedSectionIds?.includes(s.id);
+            const isActive = s.id === activeId;
+            return (
+              <button
+                key={s.id}
+                type="button"
+                aria-current={isActive ? "true" : undefined}
+                onClick={() => select(s.id)}
+                className={cn(
+                  "flex items-start gap-2.5 rounded-xl px-2 py-2 text-left text-sm font-semibold text-foreground/80 transition-colors hover:bg-accent",
+                  isActive && "bg-primary/10 text-primary hover:bg-primary/15",
+                )}
+              >
+                <span
+                  className={cn(
+                    "mt-px grid size-5 shrink-0 place-items-center rounded-full border-2 border-border bg-background",
+                    isDone && "border-emerald-500 bg-emerald-500 text-white",
+                    isActive && !isDone && "border-primary shadow-[inset_0_0_0_3px_var(--background)] bg-primary",
+                  )}
+                >
+                  {isDone && <Check className="size-3 stroke-[3]" aria-label={t("sectionDone")} />}
+                </span>
+                <span className="min-w-0 flex-1 break-words">
+                  {i + 1}. {s.title}
+                </span>
+              </button>
+            );
+          })}
         </nav>
         {extraGroup && (
-          <nav aria-label={extraGroup.label} className="mt-3 flex flex-col gap-1 rounded-2xl border border-dashed bg-card p-2">
-            <p className="px-2 pt-1 pb-2 text-xs font-medium tracking-wide text-muted-foreground uppercase">{extraGroup.label}</p>
+          <nav aria-label={extraGroup.label} className="mt-3 flex flex-col gap-0.5 rounded-3xl border border-dashed bg-card p-4">
+            <p className="px-2 pb-1 text-xs font-black tracking-[0.06em] text-muted-foreground uppercase">{extraGroup.label}</p>
             {extra.length === 0 && <p className="px-2 pb-1 text-sm text-muted-foreground">{t("noExtraSections")}</p>}
             {extra.map((s, i) => (
               <button
@@ -340,8 +380,8 @@ export function LessonPlayer({
                 aria-current={s.id === activeId ? "true" : undefined}
                 onClick={() => select(s.id)}
                 className={cn(
-                  "flex items-start gap-2 rounded-lg px-2 py-1.5 text-left text-sm transition-colors hover:bg-accent",
-                  s.id === activeId && "bg-primary text-primary-foreground hover:bg-primary/90",
+                  "flex items-start gap-2 rounded-xl px-2 py-2 text-left text-sm font-semibold text-foreground/80 transition-colors hover:bg-accent",
+                  s.id === activeId && "bg-primary/10 text-primary hover:bg-primary/15",
                 )}
               >
                 <span className="tabular-nums opacity-70">{i + 1}.</span>
@@ -439,7 +479,7 @@ function NoteCard({ exercise, menu }: { exercise: StudentExercise; menu?: React.
   if (!content.doc || !meta) return null;
   const hidden = content.shown === false;
   return (
-    <li className="group list-none" id={`exercise-${exercise.id}`}>
+    <li className="group list-none py-5" id={`exercise-${exercise.id}`}>
       <section
         className={cn(
           "relative flex flex-col gap-2 rounded-2xl border p-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50",
@@ -563,13 +603,13 @@ function ReviewExercise({
 
   return (
     <li className="group list-none" id={`exercise-${exercise.id}`}>
-      <Card className={cn("relative gap-3 rounded-2xl px-4 py-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50", studentResult?.correct && "border-emerald-500")}>
-        <div className="flex items-start gap-2">
-          <Badge className="mt-0.5 shrink-0 bg-primary/12 text-primary tabular-nums">{number}</Badge>
-          {/* The task's instruction: bold, so it stands out from the text of the task. */}
-          {exercise.title && <p className="flex-1 text-lg leading-snug font-bold">{exercise.title}</p>}
+      <div className={TASK_SHELL}>
+        <div className="flex items-start gap-3">
+          <TaskNumber number={number} />
+          {/* The task's instruction: big and bold, so it stands out from the text of the task. */}
+          {exercise.title && <p className="min-w-0 flex-1 pt-1 text-xl leading-snug font-extrabold break-words sm:text-2xl">{exercise.title}</p>}
           {mode && (
-            <span className="ml-auto shrink-0 text-sm text-muted-foreground tabular-nums">
+            <span className={cn("ml-auto shrink-0 pt-2 text-sm font-semibold tabular-nums", studentResult?.correct ? "text-emerald-700" : "text-muted-foreground")}>
               {!saved
                 ? t("noAnswerYet")
                 : mode === "manual"
@@ -616,7 +656,7 @@ function ReviewExercise({
           </div>
         )}
         {extra}
-      </Card>
+      </div>
     </li>
   );
 }
@@ -731,20 +771,15 @@ function AnswerExercise({
 
   return (
     <li className="group list-none" id={`exercise-${exercise.id}`}>
-      <Card
-        className={cn(
-          "relative gap-3 rounded-2xl px-4 py-4 transition-shadow group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/50",
-          result?.correct && "border-emerald-500",
-        )}
-      >
-        <div className="flex items-start gap-2">
-          <Badge className="mt-0.5 shrink-0 bg-primary/12 text-primary tabular-nums">{number}</Badge>
-          {/* The task's instruction: bold, so it stands out from the text of the task. */}
-          {exercise.title && <p className="flex-1 text-lg leading-snug font-bold">{exercise.title}</p>}
+      <div className={TASK_SHELL}>
+        <div className="flex items-start gap-3">
+          <TaskNumber number={number} />
+          {/* The task's instruction: big and bold, so it stands out from the text of the task. */}
+          {exercise.title && <p className="min-w-0 flex-1 pt-1 text-xl leading-snug font-extrabold break-words sm:text-2xl">{exercise.title}</p>}
           {(pending || (result && total > 0)) && (
             <span
               className={cn(
-                "ml-auto flex shrink-0 items-center gap-1 text-sm tabular-nums",
+                "ml-auto flex shrink-0 items-center gap-1 pt-2 text-sm font-semibold tabular-nums",
                 result?.correct && !pending ? "text-emerald-700" : "text-muted-foreground",
               )}
               role="status"
@@ -789,6 +824,8 @@ function AnswerExercise({
         {showCheckButton && (
           <div className="flex justify-end">
             <Button
+              size="lg"
+              className="h-11 rounded-xl px-5"
               onClick={() => void runCheck(answer)}
               disabled={pending || !hasAnyAnswer(answer) || (result !== null && !answeredSinceCheck)}
             >
@@ -798,8 +835,23 @@ function AnswerExercise({
           </div>
         )}
         {extra}
-      </Card>
+      </div>
     </li>
+  );
+}
+
+/**
+ * One task on the lesson's sheet: no frame of its own — tasks are divided by
+ * lines (see the list), a big number and a big instruction start each one.
+ */
+const TASK_SHELL =
+  "relative flex flex-col gap-4 py-7 transition-shadow group-data-[flash=true]:rounded-2xl group-data-[flash=true]:ring-4 group-data-[flash=true]:ring-primary/40";
+
+function TaskNumber({ number }: { number: string }) {
+  return (
+    <span className="grid h-9 min-w-11 shrink-0 place-items-center rounded-xl bg-primary/10 px-2 text-[15px] font-black text-primary tabular-nums sm:h-10 sm:min-w-12 sm:text-base">
+      {number}
+    </span>
   );
 }
 

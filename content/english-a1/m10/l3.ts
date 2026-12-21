@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -31,6 +32,7 @@ export default lesson("a1-10.3", "How are you feeling?", () => [
       { q: "⛈️ Mumbai in July (the monsoon)", options: ["*very rainy", "dry and cold", "snowy"] },
     ]),
     text("Talk to your teacher.", "- What's the weather like today where you are? 🌤️\n- What's your favorite weather? Why?"),
+    suggested("**Sample answers:**\n- *It's cold and snowy. It's minus ten.* 🌤️\n- *Sunny and warm weather. I can go to the park.*"),
   ]),
 
   section("Vocabulary: Weather", [
@@ -52,7 +54,7 @@ export default lesson("a1-10.3", "How are you feeling?", () => [
     ]),
     choose(
       "Choose.",
-      "1. Take an umbrella! It's [*raining/rains]. ☔\n2. It's [*sunny/sun] today — let's go to the park!\n3. −20°? It's very [*cold/hot]! 🥶\n4. I can't see the street. It's very [*foggy/windy]. 🌫️",
+      "1. Take an umbrella! It's [*raining/rains/rain]. ☔\n2. It's [*sunny/sun/sunshine] today — let's go to the park!\n3. −20°? It's very [*cold/hot/warm]! 🥶\n4. I can't see the street. It's very [*foggy/windy/sunny]. 🌫️",
     ),
   ]),
 
@@ -109,17 +111,19 @@ export default lesson("a1-10.3", "How are you feeling?", () => [
       ["The article says: scroll your phone in bed.", false],
     ]),
     text("Talk to your teacher.", "- Does the weather change your mood? How? 🌧️☀️\n- What do you do on a grey day? 🎮📚☕\n- What's your best tip for a bad day?"),
+    suggested("**Sample answers:**\n- *Yes. When it's sunny I'm happy. When it's rainy I'm sad.* 🌧️☀️\n- *I watch films and drink tea.* 🎮📚☕\n- *Listen to music and call a friend!*"),
   ]),
 
   section("Video: What's the weather like?", [
     video("Watch the A1 video about weather and seasons.", "x0Ty-Nd0l5Y"),
     text("Talk to your teacher.", "- What seasons are there in your country? 🍂❄️🌸☀️\n- What clothes do you wear in each season?"),
+    suggested("**Answers (check with the video):**\n- *There are four seasons: winter, spring, summer and autumn.* 🍂❄️🌸☀️\n- *In winter I wear a warm coat and boots. In summer — shorts and T-shirts.*"),
   ]),
 
   section("Review: Module 10", [
     choose(
       "Choose.",
-      "1. Look! It [*'s snowing/snows]! ❄️\n2. I [*'m wearing/wear] a warm coat today.\n3. I usually [*feel/am feeling] happy on Friday.\n4. [*Are/Do] you feeling OK?",
+      "1. Look! It [*'s snowing/snows/snowing]! ❄️\n2. I [*'m wearing/wear/wearing] a warm coat today.\n3. I usually [*feel/am feeling/feeling] happy on Friday.\n4. [*Are/Do/Does] you feeling OK?",
     ),
     drag(
       "Complete the message.",
@@ -134,7 +138,9 @@ export default lesson("a1-10.3", "How are you feeling?", () => [
       "Be a weather reporter! 🎤🌦️",
       "Present the weather in your city today, like on TV:\n\n*Good morning! It's Monday. In Almaty, it's sunny and cool — 12 degrees. People are wearing jackets. Don't forget your sunglasses!* 😎",
     ),
+    suggested("**Sample answer:** *Good morning! It's Tuesday. In Astana it's cold and windy — minus fifteen degrees. It's snowing. People are wearing warm coats and hats. Don't forget your gloves!* 🧤\n\n**Ask more:** *What's the weather like tomorrow?*"),
     text("Talk to your teacher.", "- How are you feeling today? Why? (only if you want to share 🙂)\n- What makes you happy? 😊\n- What do you do when you're stressed? 😫➡️😌"),
+    suggested("**Sample answers:**\n- *I'm feeling happy. It's Friday!* 🙂 / *I'm tired.*\n- *My family, my friends and good food make me happy.* 😊\n- *I go for a walk. / I listen to music.* 😫➡️😌"),
   ]),
 
   section("Wrap-up", [

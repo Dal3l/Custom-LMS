@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -62,7 +63,7 @@ export default lesson("a1-6.4", "Revision 5–6", () => [
   section("Grammar", [
     choose(
       "Choose.",
-      "1. I [*get/gets] up at 7.\n2. My mom [*works/work] from home.\n3. We [*don't/doesn't] have lessons on Sunday.\n4. She [*doesn't/don't] eat meat.\n5. [*Do/Does] you play games?\n6. [*Does/Do] your brother cook?",
+      "1. I [*get/gets/am get] up at 7.\n2. My mom [*works/work/working] from home.\n3. We [*don't/doesn't/aren't] have lessons on Sunday.\n4. She [*doesn't/don't/isn't] eat meat.\n5. [*Do/Does/Are] you play games?\n6. [*Does/Do/Is] your brother cook?",
     ),
     gaps("Write the he / she form.", "1. watch → [watches]\n2. go → [goes]\n3. study → [studies]\n4. have → [has]"),
     choose("in, on or at?", "1. [*on/in/at] Monday\n2. [*at/on/in] 8 o'clock\n3. [*in/on/at] the evening\n4. [*at/in/on] night"),
@@ -114,6 +115,8 @@ export default lesson("a1-6.4", "Revision 5–6", () => [
       { q: "On Saturday, he…", options: ["*works in a coffee shop", "plays football", "sleeps"] },
       { q: "On Sunday, he gets up…", options: ["*after 12", "at 7", "at 9"] },
     ]),
+    text("Talk about the listening.", "- What does Leo do on Tuesday and on Saturday?\n- Is Leo's week busy? Is your week like his week?\n- What do you do on Sunday? Do you sleep late too? 😴"),
+    suggested("**Answers:**\n- *On Tuesday he has an online English course. On Saturday he works in a coffee shop.*\n- *Yes, it's very busy. / My week is busy too — school, English and the gym.*\n- *I sleep until ten and see my friends.*"),
   ]),
 
   section("Speaking and writing", [
@@ -121,6 +124,7 @@ export default lesson("a1-6.4", "Revision 5–6", () => [
       "Speaking: tell your teacher 🗣️",
       "Talk for 1–2 minutes:\n\n- your usual weekday: times, school / work, after school / work\n- one person in your family: *He / She usually… never…*\n- your habits: *I always… I sometimes… I never…*\n\nYour teacher asks 3 questions!",
     ),
+    suggested("**Sample answer:** *I usually get up at 7. I go to school at 8. I come home at 3. After school I do my homework and play football. My dad usually works late. He never cooks! I always drink tea in the morning. I sometimes go to the gym. I never eat fast food.*\n\n**Your 3 questions:** *What time do you go to bed? Does your mom cook? How often do you do sport?*"),
     match("Match the questions and the answers.", [
       ["What do you do?", "I'm a student."],
       ["How often do you do sport?", "Twice a week."],
@@ -135,6 +139,7 @@ export default lesson("a1-6.4", "Revision 5–6", () => [
       "Make a story or a short video: **My usual day** (or **A day of…** — a family member, a friend, a character).\n\n1. **Morning:** what time? what do you do first?\n2. **Day:** school, work, online study, lunch\n3. **Evening:** hobbies, screen time, dinner, bed\n4. **Habits:** *I always… I never…*\n5. **Weekend:** how is it different?\n\nAdd photos, or film it like a “day in the life” video! 🎥",
     ),
     text("Plan your project. Talk to your teacher.", "- Story or video? 📝🎥\n- About you or about another person?\n- What's the most interesting part of your day?"),
+    suggested("**Sample answers:**\n- *A video — it's fun. / A story.* 📝🎥\n- *About me. / About my grandma.*\n- *Football in the evening!*\n\n**Help:** times + 5–6 activities + *always / usually / never*."),
   ]),
 
   homework(
@@ -149,7 +154,7 @@ export default lesson("a1-6.4", "Revision 5–6", () => [
   homework(
     [
       gaps("Review: complete.", "1. She [doesn't/does not] like coffee.\n2. [Does] he work on Saturday?\n3. I get up [at] 7.\n4. We meet [on] Friday.\n5. He [watches] TV every evening. (watch)"),
-      choose("Choose.", "1. I [*always have/have always] breakfast.\n2. Can I [*have/has] a tea, please?\n3. How often [*does/do] she cook?"),
+      choose("Choose.", "1. I [*always have/have always/always has] breakfast.\n2. Can I [*have/has/having] a tea, please?\n3. How often [*does/do/is] she cook?"),
       quiz("Choose.", [
         { q: "🇬🇧 take away = 🇺🇸 …", options: ["*to go", "for here", "the check"] },
         { q: "My screen time ___ 5 hours a day.", options: ["*is", "are", "has"] },

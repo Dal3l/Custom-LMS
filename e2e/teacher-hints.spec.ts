@@ -121,6 +121,8 @@ test.describe("teacher's answer hints", () => {
 
     // A long hint is shown whole, inside the screen and not clipped by the card.
     const first = page.getByText(story[2], { exact: true });
+    // In the middle of the screen, not under the strip that stays at the top.
+    await first.evaluate((el) => el.scrollIntoView({ block: "center" }));
     if (testInfo.project.name === "phone") await first.tap({ force: true });
     else await first.hover();
     const long = page.getByRole("tooltip").filter({ hasText: story[0] });
@@ -145,12 +147,7 @@ test.describe("teacher's answer hints", () => {
     await expect(page.getByRole("group", { name: "Fruit" })).not.toHaveClass(/emerald/);
     if (testInfo.project.name === "desktop") await page.screenshot({ path: testInfo.outputPath("hints.png"), fullPage: true });
 
-    // The lightbulb turns the hints off (and on again).
-    const tool = page.getByRole("button", { name: /Подсказки с ответами: вкл/ }).first();
-    if (!(await tool.isVisible())) return; // narrow screens: the tools are in the top strip
-    await tool.click();
-    await expect(page.getByRole("radio", { name: "Paris" })).not.toHaveClass(/emerald/);
-    await page.getByRole("button", { name: /Подсказки с ответами: выкл/ }).first().click();
-    await expect(page.getByRole("radio", { name: "Paris" })).toHaveClass(/emerald/);
+    // The hints are always on: no switch among the tools any more.
+    await expect(page.getByRole("button", { name: /Подсказки с ответами/ })).toHaveCount(0);
   });
 });

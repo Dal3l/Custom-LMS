@@ -13,6 +13,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -30,6 +31,7 @@ export default lesson("a1-2.3", "Lost and found", () => [
       "Talk to your teacher.",
       "- What things do people often lose? 🔑📱🕶️\n- What do you often lose?\n- Where is a lost and found in your city? (a school, a mall, an airport…) 🏫✈️\n- Is there an app for lost things on your phone? 📍",
     ),
+    suggested("**Sample answers:**\n- *People often lose keys, phones and sunglasses.* 🔑📱\n- *I often lose my earbuds. / my keys.*\n- *At the airport and in the mall.*\n- *Yes, there is. It's Find My.* 📍"),
     tip("Quick review of 2.2: show 2–3 things — *What color is it? Is it new or old? What are these?*"),
   ]),
 
@@ -68,6 +70,7 @@ export default lesson("a1-2.3", "Lost and found", () => [
       { q: "Where is the person?", options: ["*at a police station", "at a supermarket", "at school"] },
     ]),
     text("Talk to your teacher.", "- What does the wallet look like?\n- What's in the wallet?\n- Is the person happy at the end? 😊"),
+    suggested("**Answers (check with the video):**\n- *The wallet is brown and small.*\n- *There's money, a bank card and a photo in it.*\n- *Yes, he is. He's very happy.* 😊"),
   ]),
 
   section("Dialogue: My phone is lost!", [
@@ -110,7 +113,7 @@ export default lesson("a1-2.3", "Lost and found", () => [
   section("Review: Describe it", [
     choose(
       "Choose.",
-      "1. I can't find my keys. [*They're/It's] on a red keychain.\n2. 👉 Are [*those/that] your sunglasses?\n3. My umbrella [*is/are] black and big.\n4. 👇 Is [*this/these] your wallet?",
+      "1. I can't find my keys. [*They're/It's/It] on a red keychain.\n2. 👉 Are [*those/that/this] your sunglasses?\n3. My umbrella [*is/are/am] black and big.\n4. 👇 Is [*this/these/those] your wallet?",
     ),
     drag(
       "Complete the description.",
@@ -125,10 +128,12 @@ export default lesson("a1-2.3", "Lost and found", () => [
       "Role-play: the lost and found 📦",
       "**Student A:** You lose a thing (a phone, keys, a backpack, sunglasses…). Describe it: color, big / small, new / old, what's in it.\n\n**Student B:** You're the worker. Ask: *Can I help you? What does it look like? What's your name? How do you spell it?* Show things: *Is this your…?*\n\nThen change roles!",
     ),
+    suggested("**Your lines (the worker):** *Hello! Can I help you? — What does it look like? What color is it? Is it big or small? What's in it? — What's your name? How do you spell it? — Is this your backpack? Here you are!*\n\n**Sample student lines:** *Hi! I can't find my backpack. It's black and big. It's new. My laptop and my keys are in it. My name is Dana. D-A-N-A.*\n\n**Then change roles:** you lose your sunglasses."),
     text(
       "Talk to your teacher.",
       "- Imagine you lose your phone. What do you do? 📱\n- What's the most important thing in your bag?\n- Is it a good idea to write your name on your things? ✍️",
     ),
+    suggested("**Sample answers:**\n- *I call my phone from my friend's phone. / I use \"Find My\".* 📱\n- *My phone! / My keys.*\n- *Yes, it is. People can find you. / No. It's not safe.* ✍️"),
     tip("*If you have time:* the student draws or chooses a thing on the board, you ask *What does it look like?* and draw it from the description. Compare the pictures — fun!"),
   ]),
 

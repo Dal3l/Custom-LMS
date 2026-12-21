@@ -13,6 +13,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -59,13 +60,13 @@ export default lesson("a1-8.4", "Revision 7–8", () => [
 
   section("Grammar", [
     choose(
-      "can / can't: choose.",
-      "1. She [*can speak/cans speak] three languages.\n2. [*Can you/Do you can] help me, please?\n3. Can he drive? — No, he [*can't/doesn't].\n4. AI can [*translate/translates] texts.",
+      "Choose the right form.",
+      "1. She [*can speak/cans speak/can speaks] three languages.\n2. [*Can you/Do you can/Are you can] help me, please?\n3. Can he drive? — No, he [*can't/doesn't/isn't].\n4. AI can [*translate/translates/translating] texts.",
     ),
     gaps("Write the -ing form.", "1. dance → [dancing]\n2. swim → [swimming]\n3. play → [playing]\n4. make → [making]"),
     choose(
-      "love / hate + -ing: choose.",
-      "1. I love [*listening/listen] to music.\n2. My brother [*hates/hate] cleaning.\n3. We [*don't mind/doesn't mind] walking.",
+      "Choose the right form.",
+      "1. I love [*listening/listen/listens] to music.\n2. My brother [*hates/hate/hating] cleaning.\n3. We [*don't mind/doesn't mind/aren't mind] walking.",
     ),
     drag(
       "Object pronouns: complete.",
@@ -114,6 +115,8 @@ export default lesson("a1-8.4", "Revision 7–8", () => [
       { q: "When can he come?", options: ["*tomorrow at 10", "today at 5", "in two days"] },
       { q: "How long is the repair?", options: ["*two days", "one hour", "a week"] },
     ]),
+    text("Talk about the listening.", "- What's the problem with Arman's laptop? When can he come?\n- How long does it take to fix it?\n- What do you do when your laptop or phone doesn't work?"),
+    suggested("**Answers:**\n- *The screen is black. He can come tomorrow at 10.*\n- *Two days.*\n- *I restart it. / I take it to a shop. / I ask my brother.*"),
   ]),
 
   section("Speaking and writing", [
@@ -121,6 +124,7 @@ export default lesson("a1-8.4", "Revision 7–8", () => [
       "Speaking: tell your teacher 🗣️",
       "Talk for 1–2 minutes:\n\n- 3 things you can do and 2 things you can't do\n- what you love / don't mind / hate doing\n- your favorite artist, band or series: *I love them because…*\n- an app or a gadget you can't live without\n\nYour teacher asks 3 questions!",
     ),
+    suggested("**Sample answer:** *I can draw, swim and speak three languages. I can't cook and I can't drive. I love listening to music. I don't mind cleaning. I hate getting up early. I love BTS because their songs are positive. I can't live without my headphones.*\n\n**Your 3 questions:** *Who do you draw? Where do you swim? What's your favorite BTS song?*"),
     match("Match the questions and the answers.", [
       ["Can you cook?", "Yes, I can. I can make pizza!"],
       ["Do you like dancing?", "No, I hate it!"],
@@ -135,6 +139,7 @@ export default lesson("a1-8.4", "Revision 7–8", () => [
       "Make a page or a short video: **My skills and hobbies**\n\n1. **I can…** — 3–5 skills (and one skill you want to learn)\n2. **I love… / I hate…** — hobbies, music, series\n3. **My favorite artist** — who are they? why do you love them?\n4. **My tech** — your favorite app or gadget and what it can do\n5. **My dream project** — a hobby business or a channel\n\nAdd photos or drawings! 📸",
     ),
     text("Plan your project. Talk to your teacher.", "- Page or video? 📝🎥\n- What's your best skill to show?\n- What photos can you add?"),
+    suggested("**Sample answers:**\n- *A video! / A page.* 📝🎥\n- *Drawing. / Playing the guitar.*\n- *Photos of my drawings and my guitar.*\n\n**Help:** can / can't + love / hate + -ing + a favorite artist."),
   ]),
 
   homework(
@@ -155,7 +160,7 @@ export default lesson("a1-8.4", "Revision 7–8", () => [
         ["She loves they.", false],
         ["Can I use your laptop?", true],
       ]),
-      choose("Choose.", "1. AI [*can't/doesn't can] feel sad.\n2. I'm obsessed [*with/about] this series."),
+      choose("Choose.", "1. AI [*can't/doesn't can/not can] feel sad.\n2. I'm obsessed [*with/about/at] this series."),
     ],
     "Homework: Review",
   ),

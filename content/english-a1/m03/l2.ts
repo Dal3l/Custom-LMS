@@ -12,6 +12,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -66,7 +67,7 @@ export default lesson("a1-3.2", "Describe them", () => [
     ]),
     choose(
       "Choose.",
-      "1. She [*has/is] long hair.\n2. He [has/*is] tall.\n3. My cousin [*has/is] glasses.\n4. They [have/*are] funny.",
+      "1. She [*has/is/have] long hair.\n2. He [has/*is/have] tall.\n3. My cousin [*has/is/have] glasses.\n4. They [have/*are/is] funny.",
     ),
   ]),
 
@@ -87,13 +88,15 @@ export default lesson("a1-3.2", "Describe them", () => [
       ["Max is funny and kind.", true],
       ["Lily is from Canada.", false],
     ]),
+    text("Talk about the listening.", "- What does Max Play look like? What's Lily Cooks like?\n- Whose videos do you want to watch — Max's or Lily's? Why?\n- Is a pet in videos a good idea? 🐱"),
+    suggested("**Answers:**\n- *Max is tall. He has short dark hair, glasses and a beard. Lily is smart and friendly.*\n- *Max's videos — I love games. / Lily's — I love food.*\n- *Yes! People love cats. Muffin is cute.*"),
   ]),
 
   section("Grammar: Do you have…? doesn't have", [
     table("do-you-have"),
     choose(
       "Choose.",
-      "1. [*Do/Does] you have a pet?\n2. [Do/*Does] she have glasses?\n3. He [don't/*doesn't] have a beard.\n4. I [*don't/doesn't] have a brother.\n5. Does Max have a beard? — Yes, he [do/*does].",
+      "1. [*Do/Does/Are] you have a pet?\n2. [Do/*Does/Is] she have glasses?\n3. He [don't/*doesn't/isn't] have a beard.\n4. I [*don't/doesn't/am not] have a brother.\n5. Does Max have a beard? — Yes, he [do/*does/is].",
     ),
     gaps(
       "Complete the short answers.",
@@ -117,10 +120,12 @@ export default lesson("a1-3.2", "Describe them", () => [
       "Game: Guess who! 🕵️",
       "Think of a famous person or a character. Your teacher asks yes / no questions:\n\n*Is it a man? Is he tall? Does he have glasses? Does she have long hair?*\n\nAnswer: *Yes, he does. / No, she doesn't.* Then change roles!",
     ),
+    suggested("**Your questions:** *Is it a man? Is it a woman? Is he tall? Does he have glasses? Does she have long hair? Does he have a beard? Is she a singer?*\n\n**Sample answers:** *Yes, he is. / No, she isn't. / Yes, he does. / No, she doesn't.*\n\n**Then change roles:** you think of a person — e.g. *Harry Potter: he has glasses and short dark hair.*"),
     text(
       "Talk to your teacher.",
       "- Who's your favorite blogger or singer? What does he / she look like? 🎤\n- What's your best friend like? Funny? Kind? 🤗\n- What's a good friend like, for you?",
     ),
+    suggested("**Sample answers:**\n- *My favorite singer is Dimash. He's tall. He has short dark hair.* 🎤\n- *My best friend is funny and kind. She has long hair.*\n- *A good friend is kind and honest. He helps you.*"),
     tip("Don't ask the student to describe your or their own appearance — describe celebrities, characters, friends."),
   ]),
 
@@ -146,7 +151,7 @@ export default lesson("a1-3.2", "Describe them", () => [
   ),
   homework(
     [
-      choose("Choose.", "1. [*Does/Do] your sister have long hair?\n2. They [*don't/doesn't] have a pet.\n3. My [*friend's/friends] name is Ali.\n4. Do you have a cat? — No, I [*don't/doesn't]."),
+      choose("Choose.", "1. [*Does/Do/Is] your sister have long hair?\n2. They [*don't/doesn't/aren't] have a pet.\n3. My [*friend's/friends/friend] name is Ali.\n4. Do you have a cat? — No, I [*don't/doesn't/am not]."),
       trueFalse("Correct or not?", [
         ["She doesn't have glasses.", true],
         ["He don't have a beard.", false],

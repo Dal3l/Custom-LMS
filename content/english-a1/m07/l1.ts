@@ -11,6 +11,7 @@ import {
   record,
   section,
   sort,
+  suggested,
   table,
   text,
   tip,
@@ -29,6 +30,7 @@ export default lesson("a1-7.1", "I can do it!", () => [
       "Talk about the photos.",
       "- Which skill in the photos is the most difficult, do you think? Why? 🤹🛹♟️\n- What's your “secret skill”? 😎\n- What can your friend do, but you can't? 🤔\n- What skill do you want to learn this year? Why?",
     ),
+    suggested("**Sample answers:**\n- *Juggling. It's very difficult.* 🤹\n- *I can draw anime. / I can play the guitar.* 😎\n- *My friend can skateboard, but I can't.*\n- *Swimming — I want to swim in the sea.*"),
   ]),
 
   section("Vocabulary: Skills", [
@@ -68,7 +70,7 @@ export default lesson("a1-7.1", "I can do it!", () => [
     table("can"),
     choose(
       "Choose.",
-      "1. She [*can swim/cans swim] very well.\n2. I [*can't/don't can] drive.\n3. [*Can you/Do you can] play the piano?\n4. Can he cook? — Yes, he [*can/does].\n5. We can [*speak/to speak] English.",
+      "1. She [*can swim/cans swim/can swims] very well.\n2. I [*can't/don't can/not can] drive.\n3. [*Can you/Do you can/Are you can] play the piano?\n4. Can he cook? — Yes, he [*can/does/is].\n5. We can [*speak/to speak/speaking] English.",
     ),
     gaps("Look and write can or can't.", "1. 🐟 A fish [can] swim.\n2. 🐧 A penguin [can't/cannot] fly.\n3. 🦜 A parrot [can] talk.\n4. 🐱 A cat [can't/cannot] speak English. 😄"),
     order("Make sentences.", ["I can play the guitar.", "She can't ride a bike.", "Can you speak Chinese?"]),
@@ -99,11 +101,13 @@ export default lesson("a1-7.1", "I can do it!", () => [
       ["Sofia can swim well.", false],
     ]),
     text("Talk to your teacher.", "- Who is a good pair for Mia? Who can help her? 🤝\n- What can you teach in SkillSwap? What do you want to learn?\n- Is a skill swap a good idea? 💡"),
+    suggested("**Sample answers:**\n- *Leo. He can play the guitar and Mia wants to learn.* 🤝\n- *I can teach Kazakh. I want to learn coding.*\n- *Yes, it's a good idea. It's free!* 💡"),
   ]),
 
   section("Video: Life hacks", [
     video("Watch a life hacks video. Which hacks can you do? 🤯", "mT4Ca5AX9Y0"),
     text("Talk to your teacher.", "- Which hack is the best? Which is useless? 😄\n- Do you know a cool life hack? Show it! 💡"),
+    suggested("**Sample answers:**\n- *The phone stand from a clip is the best. The banana hack is useless!* 😄\n- *Yes: you can charge your phone fast in airplane mode.* 💡"),
   ]),
 
   section("Let's talk: Find someone who…", [
@@ -111,7 +115,9 @@ export default lesson("a1-7.1", "I can do it!", () => [
       "Game: Find someone who… 🔍",
       "Ask your teacher, then answer yourself: *Can you…?*\n\n- … speak three languages? 🗣️\n- … cook a pizza? 🍕\n- … play a musical instrument? 🎸\n- … swim 1 km? 🏊\n- … edit videos? 🎬\n- … juggle? 🤹\n- … touch your nose with your tongue? 👅😄\n\nAnswer: *Yes, I can! / No, I can't. / I can … a little.*",
     ),
+    suggested("**Your answers (example):** *Yes, I can speak three languages. No, I can't cook a pizza. I can play the piano a little. Yes, I can swim 1 km. I can't juggle!*\n\n**Sample student answers:** *Yes, I can! / No, I can't. / I can edit videos a little.*\n\n**Ask more:** *What languages? What instrument?*"),
     text("Talk to your teacher.", "- What's your best skill? 🏆\n- What can your grandparents do that you can't?\n- What skill do you want to learn this year?"),
+    suggested("**Sample answers:**\n- *I can draw very well.* 🏆\n- *My grandma can knit. My grandpa can fix cars.*\n- *Driving. / Cooking.*"),
   ]),
 
   section("Wrap-up", [
@@ -126,7 +132,7 @@ export default lesson("a1-7.1", "I can do it!", () => [
   homework(
     [
       gaps("Write the skill.", "1. 🏊 [swim]\n2. 🍳 [cook]\n3. 💃 [dance]\n4. 🚲 ride a [bike]\n5. 🎬 edit [videos]"),
-      choose("Choose.", "1. My dad [*can/cans] fix cars.\n2. [*Can you/You can] help me?\n3. I can play [*chess/the chess]."),
+      choose("Choose.", "1. My dad [*can/cans/can to] fix cars.\n2. [*Can you/You can/Do you can] help me?\n3. I can play [*chess/the chess/a chess]."),
     ],
     "Homework: Vocabulary and grammar",
   ),

@@ -43,6 +43,7 @@ export function LearnSession({
   steps,
   pool,
   onExit,
+  demo = false,
 }: {
   kind: "learn" | "review";
   words: SessionWord[];
@@ -50,6 +51,8 @@ export function LearnSession({
   /** all the student's words: wrong options for picking the translation */
   pool: SessionWord[];
   onExit: (saved: boolean) => void;
+  /** The teacher shows the trainer with a student's words: nothing is saved, the student's progress stays as it was. */
+  demo?: boolean;
 }) {
   const t = useTranslations("vocabulary.learn");
   const [session, setSession] = useState<Session>(() =>
@@ -62,6 +65,7 @@ export function LearnSession({
   const finished = isFinished(session);
 
   async function save(s: Session) {
+    if (demo) return void setSaved("yes");
     setSaved("saving");
     const input = {
       kind,
@@ -118,7 +122,7 @@ export function LearnSession({
         {saved === "yes" && (
           <p className="flex items-center gap-2 text-emerald-700" role="status">
             <GraduationCap className="size-5" aria-hidden="true" />
-            {kind === "learn" ? t("learnedCount", { count: learned }) : t("reviewedCount", { count: words.length })}
+            {demo ? t("demoDone") : kind === "learn" ? t("learnedCount", { count: learned }) : t("reviewedCount", { count: words.length })}
           </p>
         )}
         {saved === "failed" && (
@@ -152,6 +156,11 @@ export function LearnSession({
 
   return (
     <div className="mx-auto flex w-full max-w-xl flex-col gap-4">
+      {demo && (
+        <p className="rounded-xl bg-amber-50 px-3 py-2 text-sm text-amber-900" role="note">
+          {t("demoNote")}
+        </p>
+      )}
       <div className="flex items-center gap-3">
         <Button variant="ghost" size="icon-sm" aria-label={t("stop")} title={t("stop")} onClick={() => setLeaving(true)}>
           <X aria-hidden="true" />

@@ -10,6 +10,7 @@ import {
   quiz,
   record,
   section,
+  suggested,
   text,
   tip,
   trueFalse,
@@ -29,6 +30,7 @@ export default lesson("a1-8.3", "From hobby to business", () => [
       ["photos/hob-jewelry.jpg", "making jewelry"],
     ]),
     text("Talk to your teacher.", "- Which hobby do you like? Which is boring for you? 🥱\n- Do you know someone who sells things they make? 🛍️"),
+    suggested("**Sample answers:**\n- *I like drawing. Fishing is boring for me.* 🥱\n- *Yes. My aunt makes cakes and sells them on Instagram.* 🛍️"),
   ]),
 
   section("Vocabulary: Hobby and business", [
@@ -87,18 +89,20 @@ export default lesson("a1-8.3", "From hobby to business", () => [
       ["Rosa's customers are only in Spain.", false],
     ]),
     text("Talk to your teacher.", "- Which story do you like the most? Why?\n- Can a hobby be a job? Is it a good idea? 🤔\n- Is 67 too old to start a business? 👵💼"),
+    suggested("**Sample answers:**\n- *Rosa's story. She's 67 and she knits sweaters!*\n- *Yes, it can. It's a good idea — you love your job.* 🤔\n- *No, it isn't! You can start at any age.* 👵💼"),
   ]),
 
   section("Video: A teen business", [
     video("Watch the news story: a teenager and his 3D printer. What does he make and sell?", "fDLskVTXfU4"),
     text("Talk to your teacher.", "- What does he make?\n- Who are his customers?\n- Do you want a 3D printer? What can you make with it? 🖨️"),
+    suggested("**Answers (check with the video):**\n- *He makes toys and phone cases with a 3D printer.*\n- *Students and his friends.*\n- *Yes! I can make figures and keychains.* 🖨️"),
     tip("Real news English is fast — stop after 1 minute and check: *What does he love doing? What does he make?*"),
   ]),
 
   section("Review: Module 8", [
     choose(
       "Choose.",
-      "1. Asel loves [*making/make] toys.\n2. Tim [*doesn't mind/don't mind] editing videos.\n3. Rosa's sweaters are great. People love [*them/they].\n4. Her granddaughter helps [*her/she].\n5. I'm a fan of Tim. I watch [*him/he] every day.",
+      "1. Asel loves [*making/make/makes] toys.\n2. Tim [*doesn't mind/don't mind/isn't mind] editing videos.\n3. Rosa's sweaters are great. People love [*them/they/their].\n4. Her granddaughter helps [*her/she/hers].\n5. I'm a fan of Tim. I watch [*him/he/his] every day.",
     ),
     drag(
       "Complete the story.",
@@ -113,7 +117,9 @@ export default lesson("a1-8.3", "From hobby to business", () => [
       "Invent your project 🚀",
       "Think of a hobby business or a channel:\n\n- *What do you love doing?*\n- *What can you make or do?* (videos, cakes, drawings, lessons…)\n- *Who are your customers or viewers?*\n- *Where do you sell it?* (Instagram, an online shop, at school…)\n- *What's the name?*\n\nPresent it to your teacher: *My project is called… I love… I make… My customers…*",
     ),
+    suggested("**Sample answer:** *My project is called ArtByAi. I love drawing. I can draw portraits. My customers are students and families. I sell on Instagram.*\n\n**Your questions:** *How much is a portrait? How often do you draw? Who helps you?*"),
     text("Talk to your teacher.", "- Is it easy or difficult to start a business? 💪\n- What's more important: money or loving your job? 💰❤️"),
+    suggested("**Sample answers:**\n- *It's difficult. You need money and time.* 💪\n- *Loving your job! / Money — I need a car!* 💰❤️"),
   ]),
 
   section("Wrap-up", [
@@ -128,7 +134,7 @@ export default lesson("a1-8.3", "From hobby to business", () => [
   homework(
     [
       gaps("Complete.", "1. You love doing it in your free time: a [hobby]\n2. She makes things and [sells] them. 💰\n3. A shop on the internet: an [online] shop\n4. A person who buys: a [customer]"),
-      choose("Choose.", "1. My grandma loves [*knitting/knit].\n2. I like his videos. I watch [*them/they].\n3. He [*doesn't/don't] mind working at night."),
+      choose("Choose.", "1. My grandma loves [*knitting/knit/knits].\n2. I like his videos. I watch [*them/they/their].\n3. He [*doesn't/don't/isn't] mind working at night."),
     ],
     "Homework: Vocabulary and grammar",
   ),
