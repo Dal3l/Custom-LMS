@@ -29,7 +29,7 @@ export const ToolButton = forwardRef<
       aria-pressed={pressed}
       title={label}
       // Wide screens: borderless in the white tools column; narrower: outlined in the top strip.
-      className={cn("relative size-11 shrink-0 rounded-xl text-foreground/70 max-xl:size-9 max-xl:border max-xl:bg-card [&_svg]:size-5", pressed && "bg-primary text-primary-foreground", className)}
+      className={cn("relative size-10 shrink-0 rounded-xl text-foreground/70 max-xl:size-9 max-xl:border max-xl:bg-card [&_svg]:size-[18px]", pressed && "bg-primary text-primary-foreground", className)}
       {...props}
     >
       {children}
