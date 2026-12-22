@@ -65,6 +65,8 @@ export default lesson("a2-11.4", "Practical: At the airport", () => [
       "Complete.",
       "1. You get your boarding [pass] at the check-in desk. 🎫\n2. Liquids in your hand [luggage] must be under 100 ml. 🎒\n3. I prefer an [aisle] seat — I can stand up easily. 🚶\n4. Our flight is [delayed] for two hours. ⏳\n5. Check the departure [board] to find your gate. 📋\n6. Flight KC 911 is now [boarding] at gate 12. ✈️\n7. After the flight, collect your bags at baggage [reclaim/claim]. 🧳\n8. Our first flight was late, so we [missed] our connection. 🔁",
     ),
+    text("Use the new words. 🗣️", "- **A window seat** or **an aisle seat**: which is better? Why? ✈️\n- What do you have to do at **security**?\n- What do people show at **passport control**?"),
+    suggested("**Sample answers:**\n- *A window seat — I love the view.*\n- *You have to take out your laptop and put your bag on the belt.*\n- *Their passport and sometimes the ticket.*"),
   ]),
 
   section("Useful phrases: Window or aisle?", [
@@ -157,7 +159,7 @@ export default lesson("a2-11.4", "Practical: At the airport", () => [
     suggested("**Your lines (check-in staff):** *Good morning! Can I see your passport, please? — How many bags are you checking in? — Would you like a window or an aisle seat? — Here's your boarding pass. Your gate is B12. Boarding starts at 10:40.*\n\n**Problem (you as staff):** *I'm sorry, the flight is delayed by three hours. — Don't worry, I'll book you on the next connection. / Please fill in this form, and we'll send the bag to your hotel.*\n\n**Sample student lines (the passenger):** *Here you are. Just one bag. A window seat, please. — Excuse me, my flight is canceled. When is the next one? — My bag didn't arrive. It's a black suitcase.*"),
     text(
       "Talk to your teacher.",
-      "- What's the longest flight you've ever had? How did you spend the time? ✈️⏳\n- What do you do when your flight is delayed? 📱📚😴\n- Have you ever lost your luggage? What happened?\n- Which airport in the world would you like to see? (some have gardens, cinemas and pools!) 🌴",
+      "- What's the longest flight you've ever had? How did you spend the time? ✈️⏳\n- What do you do when your flight is delayed? 📱📚😴\n- Have you ever lost your luggage? What happened?\n- Which airport in the world do you want to see? (some have gardens, cinemas and pools!) 🌴",
     ),
     suggested("**Sample answers:**\n- *Eight hours to Dubai. I watched films and slept.* ✈️⏳\n- *I read or play games on my phone.* 📱📚\n- *Yes — it came after three days.*\n- *Singapore — it has a waterfall inside!* 🌴"),
     tip("*If you have time:* be the airport announcer 📢 — the student reads an announcement in a “radio voice”: *Attention, please. Flight 777 to Paris is now boarding at gate 5.* Then you announce a funny delay! 😄"),

@@ -33,9 +33,9 @@ export default lesson("a2-6.3", "Extreme sports", () => [
     tip("There's a “right” order in the checker, but it's only one opinion — what matters is the discussion. Ask: *Why is skiing more dangerous than cycling for you? Which one have you tried?*"),
     text(
       "Talk to your teacher.",
-      "- What's the most dangerous thing you've ever done? Would you do it again? 😬\n- Do you like roller coasters? Horror films? Fast cars? Why do people enjoy being scared? 🎢\n- What does your family say when you want to try something risky?",
+      "- What's the most dangerous thing you've ever done? Do you want to do it again? 😬\n- Do you like roller coasters? Horror films? Fast cars? Why do people enjoy being scared? 🎢\n- What does your family say when you want to try something risky?",
     ),
-    suggested("**Sample answers:**\n- *I rode a horse very fast. Yes, I would!* 😬\n- *I love roller coasters. People enjoy the adrenaline.* 🎢\n- *My mom says: \"Be careful!\"* 😄"),
+    suggested("**Sample answers:**\n- *I rode a horse very fast. Yes, I want to do it again!* 😬\n- *I love roller coasters. People enjoy the adrenaline.* 🎢\n- *My mom says: \"Be careful!\"* 😄"),
   ]),
 
   section("Vocabulary: Risk and courage", [
@@ -69,10 +69,12 @@ export default lesson("a2-6.3", "Extreme sports", () => [
       "Complete.",
       "1. Always wear a [helmet] when you ride a bike! ⛑️\n2. She isn't afraid of anything. She's very [brave]. 🦁\n3. I was [terrified] on the roller coaster! 😱\n4. He loves danger — he's an adrenaline [junkie]. ⚡\n5. She fell and got [injured] on the ski slope. 🤕\n6. The climbers were lucky to [survive] the storm. 💪\n7. He [trained] for two years before the race. 🏋️\n8. She broke the world [record] for the fastest swim. 🏆",
     ),
+    text("Use the new words. 🗣️", "- What **safety equipment** do you need for skiing or cycling?\n- Have you ever **got injured** doing sport? What happened?\n- Do you want to **break a record** one day? Which one? 🏆\n- Are you a **professional** or an **amateur** at your favorite sport?"),
+    suggested("**Sample answers:**\n- *A helmet, gloves and good boots.*\n- *Yes — I broke my arm when I fell off my bike.*\n- *Yes — the longest time on one leg!* 😄\n- *An amateur — I play football with friends.*"),
   ]),
 
   section("Reading: A jump from the edge of space", [
-    tip("Read in parts. After each part ask: *Would you do it? How did he feel, do you think?* At the end — vote: brave or crazy? 🗳️"),
+    tip("Read in parts. After each part ask: *Do you want to do it? How did he feel, do you think?* At the end — vote: brave or crazy? 🗳️"),
     trueFalse(
       "Read the article. True or false?",
       [
@@ -101,12 +103,14 @@ export default lesson("a2-6.3", "Extreme sports", () => [
       { q: "Why did he wear a special suit?", options: ["*There's almost no air up there.", "It was very hot.", "It looked cool on TV."] },
       { q: "What did he do when he landed?", options: ["*He fell to his knees and lifted his hands.", "He jumped again.", "He called his mom."] },
     ]),
+    text("Talk about the article.", "- What was the most dangerous part of the jump?\n- Felix's team trained for years. Why was it so important?\n- Brave or crazy? Vote — and give one reason. 🗳️"),
+    suggested("**Answers:** *Falling faster than the speed of sound, with almost no air — he needed a special suit to survive.*\n\n**Sample answers:**\n- *Because one small mistake can kill you.*\n- *Brave — he planned everything. / Crazy — it was too dangerous!*"),
   ]),
 
   section("Video: I jumped from space", [
     video("Watch Felix's jump (3.5 minutes). How do you feel when you watch it? 😱", "Hz2F_S3Tl0Y"),
-    text("Talk to your teacher.", "- What was the scariest moment in the video?\n- Would you go up in the capsule — just to look, not to jump? 🌍\n- Brave or crazy? Why?"),
-    suggested("**Help (answers depend on the video):**\n- *The scariest moment was when he stepped out of the capsule.*\n- *Yes — the view must be amazing! / No way!* 🌍\n- *Brave — he trained for years. / A bit crazy!*"),
+    text("Talk to your teacher.", "- What was the scariest moment in the video?\n- Do you want to go up in the capsule — just to look, not to jump? 🌍\n- Brave or crazy? Why?"),
+    suggested("**Help (answers depend on the video):**\n- *The scariest moment was when he stepped out of the capsule.*\n- *Yes — the view is amazing! / No way!* 🌍\n- *Brave — he trained for years. / A bit crazy!*"),
   ]),
 
   section("Listening: Risky or crazy?", [
@@ -130,8 +134,8 @@ export default lesson("a2-6.3", "Extreme sports", () => [
       ["Daniyar thinks good climbers are crazy.", false],
       ["Kate might try a climbing wall one day.", true],
     ]),
-    text("Talk about the listening.", "- What happened to Daniyar on Khan Tengri?\n- Why is Kate scared? What makes her feel better?\n- Are you more like Daniyar or like Kate? Why?"),
-    suggested("**Answers:** *A storm started near the top — they waited in the tent for two days. Her 19-year-old son has started rock climbing. Daniyar says good climbers are careful — they train a lot and check their equipment.*\n\n**Sample opinion:** *Like Kate — I prefer a book and tea!*"),
+    text("Talk about the listening.", "- What happened to Daniyar on Khan Tengri?\n- Why is Kate scared? What makes her feel better?\n- Daniyar says good climbers are careful. Do you agree? What do people need to be safe in the mountains?"),
+    suggested("**Answers:** *A storm started near the top — they waited in the tent for two days. Her 19-year-old son has started rock climbing. Daniyar says good climbers are careful — they train a lot and check their equipment.*\n\n**Sample opinion:** *Yes — they need a helmet, a map, warm clothes and a good guide.*"),
   ]),
 
   section("Review: Module 6", [
@@ -153,7 +157,7 @@ export default lesson("a2-6.3", "Extreme sports", () => [
   section("Writing: My most exciting moment", [
     box(
       "✍️ A short story about an experience",
-      "- **40+ words**\n- start with the Present Perfect: *I've done a lot of exciting things, but…*\n- tell the story in the Past Simple: *Last year I went… I was…*\n- feelings: *terrified, excited, proud, relieved*\n- an ending: *Would I do it again? Definitely! / Never!*",
+      "- **40+ words**\n- start with the Present Perfect: *I've done a lot of exciting things, but…*\n- tell the story in the Past Simple: *Last year I went… I was…*\n- feelings: *terrified, excited, proud, relieved*\n- an ending: *Do I want to do it again? Definitely! / Never!*",
     ),
     write(
       "Write about the most exciting (or scary) thing you've ever done. What was it? When and where did you do it? How did you feel? (40+ words)",
@@ -168,14 +172,14 @@ export default lesson("a2-6.3", "Extreme sports", () => [
   section("Let's talk: Risk — yes or no?", [
     text(
       "Talk to your teacher.",
-      "- Are you more like Daniyar or like Kate? Why? 🏔️☕\n- Have you ever stopped doing something because it was too risky?\n- What's something “dangerous” that you do every day without thinking? (crossing the road, cooking…) 🚗🔪\n- Should parents let teenagers do extreme sports? From what age? 🤔",
+      "- Are you more like Daniyar or like Kate? Why? 🏔️☕\n- Have you ever stopped doing something because it was too risky?\n- What's something “dangerous” that you do every day without thinking? (crossing the road, cooking…) 🚗🔪\n- Is it OK for teenagers to do extreme sports? From what age? 🤔",
     ),
     suggested("**Sample answers:**\n- *I'm more like Kate — I like safe hobbies.* 🏔️☕\n- *Yes — I stopped snowboarding after I broke my arm.*\n- *Crossing the road while looking at my phone!* 🚗\n- *Yes, from 16, with a good instructor.* 🤔"),
     text(
       "Agree or disagree? Give reasons. 🗳️",
-      "- “Extreme sports should be banned — they're too dangerous.”\n- “People who do extreme sports are selfish — they don't think about their families.”\n- “Everyone should try something scary at least once in their life.”\n- “Video games are as exciting as real adventures.”",
+      "- “Extreme sports are too dangerous. They need to be stopped.”\n- “People who do extreme sports are selfish — they don't think about their families.”\n- “Everyone needs to try something scary once in their life.”\n- “Video games are as exciting as real adventures.”",
     ),
-    suggested("**Sample arguments:**\n- *Extreme sports: \"They shouldn't be banned — people are free to choose.\"*\n- *Selfish: \"I partly agree — they should think about their families.\"*\n- *Something scary: \"I agree — it makes you stronger.\"*\n- *Video games: \"No way — real adventures are more exciting!\"*\n\n**Your side:** take the opposite view and ask *Why?*"),
+    suggested("**Sample arguments:**\n- *Extreme sports: \"I disagree — people are free to choose.\"*\n- *Selfish: \"I partly agree — they need to think about their families.\"*\n- *Something scary: \"I agree — it makes you stronger.\"*\n- *Video games: \"No way — real adventures are more exciting!\"*\n\n**Your side:** take the opposite view and ask *Why?*"),
     tip("*If you have time:* the student interviews you as Felix Baumgartner: *How did you feel? Were you scared? What was the best moment?* Then change roles."),
   ]),
 
@@ -217,7 +221,7 @@ export default lesson("a2-6.3", "Extreme sports", () => [
   homework(
     [
       write("Reply to the podcast: “What's the bravest thing you've ever done?” Write a message to the show. (60+ words)", 60),
-      record("Record your opinion: Are extreme sports brave or crazy? Would you try one? Which one? (1 minute)", 60),
+      record("Record your opinion: Are extreme sports brave or crazy? Do you want to try one? Which one? (1 minute)", 60),
     ],
     "Homework: Writing and speaking",
   ),

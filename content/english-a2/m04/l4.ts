@@ -34,9 +34,9 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
     suggested("**Sample answers:**\n- *Cats are quieter than dogs. Dogs are friendlier.* 🐱🐶\n- *Tea is healthier than coffee. Evenings are more relaxing than mornings.*\n\n**Your pairs to add:** *the sea / the mountains · trains / planes · books / films · Monday / Friday.*"),
     text(
       "Talk to your teacher.",
-      "- What's the best holiday you ever had? Why was it the best? 🏖️\n- What are you doing after this lesson? And this evening? ⏰\n- What's one thing you are going to do differently next month?",
+      "- What was the best day of your last summer? Why was it the best? 🏖️\n- What are you doing after this lesson? And this evening? ⏰\n- What's one thing you are going to do differently next month?",
     ),
-    suggested("**Sample answers:**\n- *My best holiday was in Georgia — the food was amazing and the people were friendly.* 🏖️\n- *After this lesson I'm having lunch. This evening I'm meeting a friend.* ⏰\n- *I'm going to go to bed earlier.*"),
+    suggested("**Sample answers:**\n- *The day at the lake with my cousins — we swam all day and had a barbecue.* 🏖️\n- *After this lesson I'm having lunch. This evening I'm meeting a friend.* ⏰\n- *I'm going to go to bed earlier.*"),
   ]),
 
   section("Vocabulary", [
@@ -114,7 +114,7 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
       ["At Mountain Adventure you sleep in a hotel.", false],
       ["At the end of the Coding Camp, you show your app to tech companies.", true],
     ]),
-    text("Talk to your teacher.", "- Which course would you choose? Why? 🤔\n- Which is the most useful? The most fun? The best value for money?"),
+    text("Talk to your teacher.", "- Which course do you want to choose? Why? 🤔\n- Which is the most useful? The most fun? The best value for money?"),
     suggested("**Sample answers:**\n- *Coding Camp — I want to make my own game.* 🤔\n- *Coding Camp is the most useful. Mountain Adventure is the most fun. Mountain Adventure is the best value — only $300!*"),
   ]),
 
@@ -135,8 +135,8 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
       ["The nights in the mountains are cold.", true],
       ["You can use your phone every evening.", false],
     ]),
-    text("Talk about the listening.", "- When does the camp start and finish? How much is it?\n- What should you bring? What don't you need to bring?\n- Would you like a week without your phone? Why / why not? 📵"),
-    suggested("**Answers:** *From 15 to 22 July; $300 with food. Warm clothes and good walking boots; you don't need a tent.*\n\n**Sample opinion:** *Yes — in the mountains it would be relaxing.*"),
+    text("Talk about the listening.", "- When does the camp start and finish? How much is it?\n- What do you need to bring? What don't you need to bring?\n- Do you want a week without your phone? Why / why not? 📵"),
+    suggested("**Answers:** *From 15 to 22 July; $300 with food. Warm clothes and good walking boots; you don't need a tent.*\n\n**Sample opinion:** *Yes — in the mountains it's relaxing.*"),
   ]),
 
   section("Writing", [
@@ -173,7 +173,7 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
       "Make a plan for your perfect (and real!) summer:\n\n1. **Goals:** 3 things you are going to do or learn this summer 🎯\n2. **Calendar:** your arrangements — trips, events, meetings, with dates 📅 (*On 10 June I'm flying to… On 20 July my cousin is getting married…*)\n3. **The best part:** what's going to be the best, the most exciting moment? Why? 🤩\n\nMake it a poster, a slide, a calendar or a video. Start now with your teacher — finish it at home!",
     ),
     text("Plan your project. Talk to your teacher.", "- What are you most excited about this summer? 🤩\n- What's going to be the most difficult part of your plan?\n- Poster, slide, calendar or video? 🎨📱"),
-    suggested("**Sample answers:**\n- *I'm most excited about our trip to the lake.* 🤩\n- *Saving money will be the most difficult part.*\n- *A calendar — it's easy to make.* 🎨📱"),
+    suggested("**Sample answers:**\n- *I'm most excited about our trip to the lake.* 🤩\n- *Saving money is going to be the most difficult part.*\n- *A calendar — it's easy to make.* 🎨📱"),
   ]),
 
   homework(

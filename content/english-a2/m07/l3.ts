@@ -65,10 +65,12 @@ export default lesson("a2-7.3", "Digital detox", () => [
       "Complete.",
       "1. My screen [time] was 6 hours yesterday! 😱\n2. I [scrolled] through Instagram instead of sleeping. 👆\n3. I get 100 [notifications] a day. 🔔\n4. He can't stop playing — he's [addicted] to the game. 🔗\n5. I've [muted] the family chat — too many memes! 🔇\n6. I've set a [limit]: 1 hour of TikTok a day. ⏱️\n7. I can't [focus] on my homework with my phone next to me. 🎯\n8. On holiday I'm [offline] — no Wi-Fi, no problem! 📵",
     ),
+    text("Use the new words. 🗣️", "- How long do you **scroll through** social media every day? Are you **addicted**?\n- Have you ever **deleted an app** because it took too much time? Which one?\n- Do you **mute** any group **chats**? Why? 🔕\n- When do you need to be **offline** to **focus on** your homework?"),
+    suggested("**Sample answers:**\n- *About two hours. A little addicted!* 😅\n- *Yes — I've deleted a game. I played it all night.*\n- *Yes — my class chat. 200 messages a day!*\n- *Always — I can't focus with my phone next to me.*"),
   ]),
 
   section("Reading: My week without social media", [
-    tip("Read the diary day by day. After each day, ask: *How does Kate feel? What has changed?* At the end: *Would you do it?*"),
+    tip("Read the diary day by day. After each day, ask: *How does Kate feel? What has changed?* At the end: *Can you do it?*"),
     trueFalse(
       "Read Kate's diary. True or false?",
       [
@@ -103,6 +105,8 @@ export default lesson("a2-7.3", "Digital detox", () => [
       { q: "What has she finished early?", options: ["*a work project", "a book series", "a course"] },
       { q: "What's her new rule?", options: ["*30 minutes a day, and the phone sleeps in the kitchen", "no phone at all", "only YouTube"] },
     ]),
+    text("Talk about the diary.", "- Which day was the most difficult for Kate? Which day was the best?\n- What good things has Kate noticed this week?\n- Can you live without social media for 7 days? Which day is going to be the hardest for you? 📱"),
+    suggested("**Answers:** *Monday and Tuesday were the most difficult (40 checks, FOMO). From Wednesday it got better: she has slept better, finished her project early, called her grandma and read a whole book.*\n\n**Sample answers:**\n- *Maybe! Day 2 is going to be the hardest — I always check my messages.*"),
   ]),
 
   section("Listening: Leo tries it", [
@@ -123,8 +127,8 @@ export default lesson("a2-7.3", "Digital detox", () => [
       ["Leo cooked lunch for his family on Sunday.", true],
       ["Leo is going to do a detox every weekend.", false],
     ]),
-    text("Talk about the listening.", "- Why did Leo do a digital detox? What was his screen time?\n- What did he do at the weekend? How did he feel?\n- Could you do a detox weekend? What would you do?"),
-    suggested("**Answers:** *He checked his phone every two minutes — seven hours a day. He went hiking with his brother and cooked lunch for his family. Terrible on Friday, more relaxed later.*\n\n**Sample opinion:** *Maybe — I'd go to the mountains with friends.*"),
+    text("Talk about the listening.", "- Why did Leo do a digital detox? What was his screen time?\n- What did he do at the weekend? How did he feel?\n- Can you do a detox weekend? What can you do without a phone?"),
+    suggested("**Answers:** *He checked his phone every two minutes — seven hours a day. He went hiking with his brother and cooked lunch for his family. Terrible on Friday, more relaxed later.*\n\n**Sample opinion:** *Maybe — I can go to the mountains with friends.*"),
   ]),
 
   section("Review: Module 7", [
@@ -161,9 +165,9 @@ export default lesson("a2-7.3", "Digital detox", () => [
   section("Let's talk: Could you do it?", [
     text(
       "Talk to your teacher.",
-      "- Could you live without social media for a week? Which app would you miss most? 📱\n- What do you use your phone for that is really useful? And what is just a habit? 🤔\n- Do you have any phone rules at home? (no phones at dinner, in the bedroom…) 🏠\n- How do you feel when people look at their phones while you're talking to them? 😤",
+      "- Can you live without social media for a week? Which app do you need most? 📱\n- What do you use your phone for that is really useful? And what is just a habit? 🤔\n- Do you have any phone rules at home? (no phones at dinner, in the bedroom…) 🏠\n- How do you feel when people look at their phones while you're talking to them? 😤",
     ),
-    suggested("**Sample answers:**\n- *Yes, I could. I'd miss Instagram.* 📱\n- *Maps and online banking are useful. Scrolling is just a habit.* 🤔\n- *Yes — no phones at dinner.* 🏠\n- *I feel ignored. It's rude.*"),
+    suggested("**Sample answers:**\n- *Yes, I can. But I need Instagram!* 📱\n- *Maps and online banking are useful. Scrolling is just a habit.* 🤔\n- *Yes — no phones at dinner.* 🏠\n- *I feel ignored. It's rude.*"),
     text(
       "Make a plan 📝",
       "Make your own realistic detox plan for next week — 3 rules.\n\n*I'm going to mute all group chats after 9 p.m. I'm not going to take my phone to the dinner table…*\n\nYour teacher asks: *Which rule will be the most difficult? Why?* Next lesson — tell your teacher if you kept your rules! 🤞",

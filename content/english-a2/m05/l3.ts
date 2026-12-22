@@ -30,9 +30,9 @@ export default lesson("a2-5.3", "Jobs of the future", () => [
     }),
     text(
       "Talk to your teacher.",
-      "- What did you want to be when you were 7? Why? 👩‍🚀👨‍🚒\n- What do your parents do? Did their jobs exist 50 years ago?\n- What part of your work or study is boring? Could a robot do it? 🤖\n- Is it more important for you to love your job or to earn a lot? 💖💰",
+      "- What did you want to be when you were 7? Why? 👩‍🚀👨‍🚒\n- What do your parents do? Did their jobs exist 50 years ago?\n- What jobs did people do 100 years ago that we don't see today? 🤖\n- What's more important in a future job: to love it or to earn a lot? 💖💰",
     ),
-    suggested("**Sample answers:**\n- *An astronaut — I loved space.* 👩‍🚀\n- *My mom is a teacher — yes. My dad is a programmer — no.*\n- *Writing reports — yes, AI can do it.* 🤖\n- *To love my job — but money is important too.* 💖💰"),
+    suggested("**Sample answers:**\n- *An astronaut — I loved space.* 👩‍🚀\n- *My mom is a teacher — yes. My dad is a programmer — no.*\n- *People lit street lamps by hand! And there were milkmen.* 🤖\n- *To love my job — but money is important too.* 💖💰"),
     tip("Tell the student what you wanted to be as a child — it always gets a laugh and opens the topic. Don't correct mistakes in this part."),
   ]),
 
@@ -63,6 +63,8 @@ export default lesson("a2-5.3", "Jobs of the future", () => [
       "Complete.",
       "1. I work from home. I work [remotely]. 🏠\n2. She has ideas all the time. She's very [creative]. 🎨\n3. Doctors are always in [demand]. 🔥\n4. His [salary] is $2,000 a month. 💵\n5. Many factories [automate] work with robots. 🤖\n6. I'm 40, but I'm going to [retrain] as a programmer. 📚\n7. A [freelancer] works for different clients. 🧑‍💻\n8. Speaking English is a useful [skill]. 🛠️",
     ),
+    text("Use the new words. 🗣️", "- Is a university **degree** important for a good job? Why?\n- Do you want to **work remotely** or in an office? Why? 💻\n- Will there be more **freelancers** in the future? Why?\n- What's more important: a big **salary** or an interesting job?"),
+    suggested("**Sample answers:**\n- *For a doctor — yes. For a designer — not always.*\n- *Remotely — I can work from anywhere!*\n- *Yes, I think so — people will work online.*\n- *An interesting job — but the salary is important too.*"),
   ]),
 
   section("Reading: Will a robot take your job?", [
@@ -98,6 +100,8 @@ export default lesson("a2-5.3", "Jobs of the future", () => [
       { q: "What will always be useful, says the writer?", options: ["*creative thinking, communication and languages", "a good car", "a degree in IT"] },
       { q: "“Can it hold your hand?” — the writer means robots…", options: ["*can't give people real care", "are very strong", "are too expensive"] },
     ]),
+    text("Talk about the article.", "- Which jobs are safe from robots, says the article? Why?\n- Do you agree that a robot can't hold your hand? 🤝\n- Think of a job you like. Will robots do it in 2040? What will people do?"),
+    suggested("**Answers:** *Jobs that need people — care workers, nurses, teachers, psychologists — and jobs with your hands, like plumbers and electricians.*\n\n**Sample answers:**\n- *Yes — people need people. / No — robots will be very kind in the future!*\n- *I like doctors. Robots will check the tests, but people will talk to patients.*"),
   ]),
 
   section("Listening: Career Talk podcast", [
@@ -165,9 +169,9 @@ export default lesson("a2-5.3", "Jobs of the future", () => [
   section("Let's talk: Will AI take your job?", [
     text(
       "Your job, your future 💼",
-      "Talk about **your** job or the job you want:\n\n- What do you do every day at work / school? Which part could a robot do? 🤖\n- Which part will never be automated? Why?\n- What new skill will you need in 5 years?\n- Do you use AI at work or for study now? For what? 💻\n- Would you work remotely from another country? Where? 🌍",
+      "Talk about **your** job or the job you want:\n\n- What do you do every day at work / school? Which part can a robot do? 🤖\n- Which part will never be automated? Why?\n- What new skill will you need in 5 years?\n- Do you use AI at work or for study now? For what? 💻\n- Do you want to work from another country one day? Where? 🌍",
     ),
-    suggested("**Sample answer:** *I'm a student. Every day I read, write essays and do tests. AI could check my tests. But it can't talk to my friends or play football for me! In 5 years I'll need digital skills. I use ChatGPT for ideas. I'd like to work remotely two days a week.* 💼\n\n**Ask more:** *Would you like a robot colleague? What job will never disappear?*"),
+    suggested("**Sample answer:** *I'm a student. Every day I read, write essays and do tests. AI could check my tests. But it can't talk to my friends or play football for me! In 5 years I'll need digital skills. I use ChatGPT for ideas. I'd like to work remotely two days a week.* 💼\n\n**Ask more:** *Do you want a robot colleague? What job will never disappear?*"),
     text(
       "Agree or disagree? 🤔",
       "- “In the future, everyone will be a freelancer.”\n- “A degree won't be important — skills will.”\n- “AI will make people lazy.”\n- “People will work less and have more free time.”",

@@ -88,6 +88,8 @@ export default lesson("a2-12.4", "Final revision", () => [
       ["a role", "model"],
       ["a gap", "year"],
     ]),
+    text("Talk about the post.", "- What was the most difficult for Aruzhan? Is it the same for you?\n- Which lessons from this course did you like most? Why?\n- What have you done in English this year for the first time?"),
+    suggested("**Sample answers:**\n- *The Present Perfect — me too! / For me the most difficult was listening.*\n- *The Beatles lesson — I love their songs.*\n- *I've watched a whole film in English! / I've written an email in English.*"),
   ]),
 
   section("Grammar: past and present perfect", [
@@ -176,7 +178,7 @@ export default lesson("a2-12.4", "Final revision", () => [
 
   section("Wrap-up: Congratulations!", [
     box("🎓 You've finished English A2!", "You can now:\n\n- tell stories about the past 📖\n- talk about plans, predictions and possibilities 🔮\n- compare things and describe people and places 🌍\n- talk about your experiences: *Have you ever…?* ✈️\n- give advice and talk about rules 💡\n- deal with real situations: hotels, shops, doctors, airports, job interviews 🛄\n\n**See you in B1!** 🚀"),
-    text("Talk to your teacher. 🎉", "- Which topic from the course did you love most? Which one was just OK? 😄\n- What would you like to talk about in B1? 🚀\n- Give your teacher one piece of advice for the next students! 💡"),
+    text("Talk to your teacher. 🎉", "- Which topic from the course did you love most? Which one was just OK? 😄\n- What do you want to talk about in B1? 🚀\n- Give your teacher one piece of advice for the next students! 💡"),
     suggested("**Sample answers:**\n- *I loved the lesson about travel. Rules were just OK.* 😄\n- *Movies, technology and work.* 🚀\n- *Speak every day — even to yourself!* 💡"),
   ]),
 

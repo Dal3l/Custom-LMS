@@ -34,9 +34,9 @@ export default lesson("a2-4.3", "Gap year", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- A **gap year** = a year between school and university (or a break from work) to travel, work or volunteer. Is it popular in your country? 🤔\n- Did you or someone you know ever take a long break from study or work? What did they do?\n- What do your parents think about gap years, do you think? Would they say yes? 😅\n- Which activity from the photos is the most interesting for you? Why?",
+      "- A **gap year** = a year between school and university (or a break from work) to travel, work or volunteer. Is it popular in your country? 🤔\n- Did you or someone you know ever take a long break from study or work? What did they do?\n- What do your parents think about gap years? Do they say yes or no? 😅\n- Which activity from the photos is the most interesting for you? Why?",
     ),
-    suggested("**Sample answers:**\n- *No, not really. Most people go to university right after school.* 🤔\n- *Yes — my cousin worked in a café for a year.*\n- *My parents would say \"No way!\" I'd like to take a gap year, but I'm not sure.*"),
+    suggested("**Sample answers:**\n- *No, not really. Most people go to university right after school.* 🤔\n- *Yes — my cousin worked in a café for a year.*\n- *My parents say \"No way!\" I'd like to take a gap year, but I'm not sure.*"),
     tip("The idea of a gap year is new for many students — explain it with an example from your life or a friend's. Expect strong opinions: *It's a waste of time! / It's the best idea!* — great, that's the topic of the lesson."),
   ]),
 
@@ -71,6 +71,8 @@ export default lesson("a2-4.3", "Gap year", () => [
       "Complete.",
       "1. She lived with a host [family] in Spain. 🏠\n2. He [volunteered] at a hospital for six months. 🤝\n3. I want to study [abroad] — maybe in Korea! 🌍\n4. After the trip she was more [confident]. 😎\n5. I missed my mom and my friends. I was [homesick]. 😢\n6. He worked in a café to [earn] money. 💵\n7. Living alone makes you [independent]. 🦅\n8. My parents think a gap year is a [waste] of time. 🗑️",
     ),
+    text("Use the new words. 🗣️", "- Which country do you want to see **abroad**? Why? 🌍\n- Is a gap year **a waste of time** or good **work experience**? Why?\n- Which **culture** is the most interesting for you: Japan, Turkey, Brazil…? Why?"),
+    suggested("**Sample answers:**\n- *Japan — I'm going to go there one day!*\n- *It's good work experience if you have a plan.*\n- *Korean culture — I love K-dramas and Korean food.*"),
   ]),
 
   section("Reading: Was it worth it?", [
@@ -108,7 +110,7 @@ export default lesson("a2-4.3", "Gap year", () => [
       ["“I made friends and started speaking Japanese.”", "Aruzhan"],
       ["“I spent most of the year at home.”", "Sam"],
     ]),
-    text("Talk to your teacher.", "- Whose gap year was the best? Whose was the worst? Why?\n- Which country would you choose for a year abroad? Why? 🌍\n- Is it better to start university at 18, or after a year of real life? 🤔"),
+    text("Talk to your teacher.", "- Whose gap year was the best? Whose was the worst? Why?\n- Which country do you want to choose for a year abroad? Why? 🌍\n- Is it better to start university at 18, or after a year of real life? 🤔"),
     suggested("**Sample answers:**\n- *Lucas's — he worked, traveled and now he knows what he wants. Sam's was the worst — he had no plan and stayed at home.*\n- *Japan, like Aruzhan — I'm interested in the culture.* 🌍\n- *After a year of real life — you know what you want.* 🤔"),
   ]),
 

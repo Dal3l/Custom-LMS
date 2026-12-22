@@ -67,6 +67,8 @@ export default lesson("a2-12.zero", "If you heat ice, it melts", () => [
       "Complete.",
       "1. Ice cream [melts] fast on a hot day. 🍦\n2. Put the water in the freezer and it [freezes]. 🧊\n3. [Mix] the flour and the eggs together. 🥣\n4. Wood doesn't sink — it [floats]. 🪵\n5. Don't leave the toast in too long — it [burns]! 🍞\n6. Salt [dissolves] in water. 🧂",
     ),
+    text("Use the new words. 🗣️", "- What happens if you **heat** chocolate? And if you **freeze** water?\n- What happens if you **boil** an egg for 10 minutes? 🥚\n- What **dissolves** in water: sugar, salt or oil?"),
+    suggested("**Sample answers:**\n- *If you heat chocolate, it melts. If you freeze water, it becomes ice.*\n- *If you boil an egg for 10 minutes, it gets hard.*\n- *Sugar and salt dissolve in water. Oil doesn't.*"),
   ]),
 
   section("Grammar: If you heat ice, it melts", [
@@ -122,6 +124,8 @@ export default lesson("a2-12.zero", "If you heat ice, it melts", () => [
       ["A fire can burn without oxygen.", false],
       ["You need a lot of salt for the egg experiment.", true],
     ]),
+    text("Talk about the experiments.", "- Which experiment is the most interesting? Why?\n- Which experiment can you do at home today? What do you need?\n- What happens if you put ice in hot tea? 🧊🍵"),
+    suggested("**Sample answers:**\n- *The volcano — it makes a lot of bubbles!* 🌋\n- *The floating egg. I need an egg, water and a lot of salt.*\n- *If you put ice in hot tea, it melts and the tea gets colder.*"),
   ]),
 
   section("Grammar: Zero or first?", [

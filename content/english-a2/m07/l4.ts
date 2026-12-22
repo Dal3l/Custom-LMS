@@ -65,6 +65,8 @@ export default lesson("a2-7.4", "Practical: At the doctor's", () => [
       "Complete.",
       "1. My head hurts — I've got a [headache]. 🤕\n2. It hurts when I swallow. I've got a sore [throat]. 🗣️\n3. I can't stop coughing — I've got a bad [cough]. 😷\n4. My temperature is 38.5°. I think I've got the [flu]. 🤒\n5. I ate too much cake. Now I feel [sick]. 🤢\n6. I'm [allergic] to cats — I can't stop sneezing! 🐱🤧\n7. Take a [painkiller] for your headache. 💊\n8. You need a [prescription] from the doctor for this medicine. 📝",
     ),
+    text("Use the new words. 🗣️", "- When did you last **feel sick**? What did you do?\n- What makes people **feel dizzy**: a roller coaster, the sun, no breakfast…? 🎢\n- What **hurts** after a long day at school or after sport?"),
+    suggested("**Sample answers:**\n- *Last month — I had a stomachache. I stayed at home and drank tea.*\n- *Roller coasters! And sometimes no breakfast.*\n- *My back hurts after a long day. My legs hurt after football.*"),
   ]),
 
   section("Useful phrases: You should rest", [
@@ -205,7 +207,7 @@ export default lesson("a2-7.4", "Practical: At the doctor's", () => [
       write("You're sick and you can't come to your English lesson tomorrow. Write a message to your teacher: what's the matter, how long you've had it, what the doctor said. (35+ words)", 35, {
         read: "*Example:* Hi! I'm sorry, but I can't come to the lesson tomorrow. I've got the flu — I've had a temperature since Tuesday. 🤒 The doctor said I should stay in bed for a few days. Can we move our lesson to next week? Thank you! 🙏",
       }),
-      record("Record your answer: What do you do to stay healthy? What advice would you give a friend with a cold? (1 minute)", 60),
+      record("Record your answer: What do you do to stay healthy? What advice can you give a friend with a cold? (1 minute)", 60),
     ],
     "Homework: Writing and speaking",
   ),

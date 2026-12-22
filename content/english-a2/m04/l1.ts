@@ -71,6 +71,8 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
       "Complete.",
       "1. I want to be healthy, so I'm going to get [fit]. 🏃\n2. I'm saving [money] for a new laptop. 💰\n3. She's going to take [up] the guitar. 🎸\n4. He wants to give [up] fast food. 🍔❌\n5. I spend too much time [on] my phone. 📱\n6. My goal is to [pass] the exam in June. 🎓\n7. It's easy to start a diet, but difficult to [stick] to it. 💪\n8. Every evening I write in my [diary/journal]. 📓",
     ),
+    text("Use the new words. 🗣️", "- What hobby are you going to **take up** this year?\n- What bad habit are you going to **give up**?\n- When are you going to **learn to drive**? Is it a good idea at 18? 🚗\n- What exam are you going to **pass** this year?"),
+    suggested("**Sample answers:**\n- *I'm going to take up tennis.*\n- *I'm going to give up sweets at night.*\n- *I'm going to learn to drive at 18 — then I can drive my grandma.*\n- *I'm going to pass my English exam in May!*"),
   ]),
 
   section("Reading: My goals for this year", [
@@ -166,8 +168,8 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
       ["Arman is going to write down all the money he spends.", true],
       ["Kate and Arman are going to come back to the podcast in a week.", false],
     ]),
-    text("Talk about the listening.", "- What's Kate's challenge? What's she going to do with the extra time?\n- What's Arman's challenge? What's he going to do with the money?\n- Which challenge is more difficult? Which would you try?"),
-    suggested("**Answers:** *Waking up at six every day — yoga, a real breakfast and reading. Not buying anything he doesn't need for 30 days, to save 50,000 tenge for a concert ticket.*\n\n**Sample opinion:** *Kate's is more difficult — I love sleeping! I'd try Arman's.*"),
+    text("Talk about the listening.", "- What's Kate's challenge? What's she going to do with the extra time?\n- What's Arman's challenge? What's he going to do with the money?\n- Which challenge is more difficult? Which one do you want to try?"),
+    suggested("**Answers:** *Waking up at six every day — yoga, a real breakfast and reading. Not buying anything he doesn't need for 30 days, to save 50,000 tenge for a concert ticket.*\n\n**Sample opinion:** *Kate's is more difficult — I love sleeping! I want to try Arman's.*"),
   ]),
 
   section("Let's talk: Goal coach", [
@@ -178,9 +180,9 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
     suggested("**Your coach questions:** *How are you going to do it? When are you going to start? What's going to be difficult? Who's going to help you? How are you going to feel when you do it?*\n\n**Sample student goals:** *I'm going to run 5 km. I'm going to start on Monday. Getting up early is going to be difficult. My friend is going to run with me.*\n\n**Then change:** tell the student your 3 goals."),
     text(
       "Talk to your teacher.",
-      "- What time do you go to bed and get up? Are you going to change anything? 😴\n- What's your screen time? How much is “too much” for you? 📱\n- Did you ever try a challenge (no sugar, 10,000 steps, a new word every day)? How did it go?\n- What are you going to do this weekend? Is it a plan or a dream? 😄",
+      "- What time do you go to bed and get up? Are you going to change anything? 😴\n- What's one bad habit you're going to stop this month? 📱\n- Did you ever try a challenge (no sugar, 10,000 steps, a new word every day)? How did it go?\n- What are you going to do this weekend? Is it a plan or a dream? 😄",
     ),
-    suggested("**Sample answers:**\n- *I go to bed at 1 and get up at 7. I'm going to go to bed earlier.* 😴\n- *Five hours. More than three is too much.* 📱\n- *Yes — no sugar for a month. It was hard, but I did it!*\n- *I'm going to visit my grandma. It's a plan!*"),
+    suggested("**Sample answers:**\n- *I go to bed at 1 and get up at 7. I'm going to go to bed earlier.* 😴\n- *I'm going to stop eating sweets at night!* 🍫\n- *Yes — no sugar for a month. It was hard, but I did it!*\n- *I'm going to visit my grandma. It's a plan!*"),
     tip("*If you have time:* “Prediction time” 🔮 — look out of the window or at photos on your phone: *It's going to rain. That bus is going to be late. My cat is going to jump on the table!* Use *going to* for things you can see."),
   ]),
 

@@ -114,7 +114,7 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
       ["You need cooking experience for Sushi Master.", false],
       ["Desert Night finishes the next morning.", true],
     ]),
-    text("Talk to your teacher.", "- Which experience would you choose? Who would you take with you? 🎁\n- What's the best present you've ever got — a thing or an experience?"),
+    text("Talk to your teacher.", "- Which experience do you want to choose? Who do you want to take with you? 🎁\n- What's the best present you've ever got — a thing or an experience?"),
     suggested("**Sample answers:**\n- *A cooking class — with my mom.* 🎁\n- *A trip to the mountains with my family — an experience!*"),
   ]),
 
@@ -138,8 +138,8 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
       ["Arman tried Georgian wine.", false],
       ["Mia is sure she will go skiing with Arman.", false],
     ]),
-    text("Talk about the listening.", "- Where did Arman go in Georgia? What did he eat every day?\n- What went wrong on the last day? How did it end?\n- Would you like to go to Georgia? What would you do there?"),
-    suggested("**Answers:** *Tbilisi, then the mountains — Kazbegi. Khachapuri. He left his jacket in a taxi, but the driver brought it back to the hotel.*\n\n**Sample opinion:** *Yes — I'd go skiing in Gudauri!*"),
+    text("Talk about the listening.", "- Where did Arman go in Georgia? What did he eat every day?\n- What went wrong on the last day? How did it end?\n- Do you want to go to Georgia? What do you want to do there?"),
+    suggested("**Answers:** *Tbilisi, then the mountains — Kazbegi. Khachapuri. He left his jacket in a taxi, but the driver brought it back to the hotel.*\n\n**Sample opinion:** *Yes — I want to go skiing in Gudauri!*"),
   ]),
 
   section("Writing", [

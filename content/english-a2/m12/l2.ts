@@ -64,10 +64,12 @@ export default lesson("a2-12.2", "Choices", () => [
       "Complete.",
       "1. Let's write the pros and [cons] of each option. 👍👎\n2. Moving to another country is a big [risk/decision], but it's exciting. 🎲\n3. I don't want to [regret] it when I'm 80! 😔\n4. She worked hard and got [into] a great university. 🎓\n5. He traveled a lot, but at 35 he wanted to [settle] down. 🏡\n6. Meeting my best friend was a [turning] point in my life. ↪️\n7. I can't tell you what to do — it's [up] to you. 🫵\n8. Don't be afraid — follow your [dreams]! 🌟",
     ),
+    text("Use the new words. 🗣️", "- What are **the pros and cons** of a big city?\n- Which university do you want to **get into**? What do you need to do?\n- When did you last **change your mind** about something important?"),
+    suggested("**Sample answers:**\n- *Pros: jobs, cafés, cinemas. Cons: traffic and pollution.*\n- *I want to get into a university in Astana. I need good grades.*\n- *I wanted to study law, but I changed my mind — now I want to be a designer.*"),
   ]),
 
   section("Reading: Choose Aliya's path 🛤️", [
-    tip("Read the start, then STOP and vote: *Which option should Aliya choose? Why?* Then read all three endings — which one would you choose for yourself?"),
+    tip("Read the start, then STOP and vote: *Which option should Aliya choose? Why?* Then read all three endings — which one do you want for yourself?"),
     trueFalse(
       "Read the story and the three paths. True or false?",
       [

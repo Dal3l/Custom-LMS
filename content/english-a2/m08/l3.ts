@@ -64,11 +64,13 @@ export default lesson("a2-8.3", "Rules around the world", () => [
       "Complete.",
       "1. In Japan, people often [bow] to say hello. 🙇\n2. In Kazakhstan, you should [take] off your shoes at home. 👟\n3. In the USA, you have to leave a [tip] for the waiter. 💵\n4. It's [rude] to talk with your mouth full! 😬\n5. Saying “please” and “thank you” is [polite]. 😊\n6. When you visit someone, you should bring a [gift]. 🎁\n7. I eat sushi with [chopsticks]. 🥢\n8. The [host] cooked a big dinner for all the guests. 🏠",
     ),
+    text("Use the new words. 🗣️", "- What **good manners** do children learn at home in your country?\n- In your country, do people **kiss on the cheek** when they meet? Who does it?\n- What **custom** or **tradition** do you like most in your country?\n- How can a tourist **offend** someone in your country — by mistake? 😬"),
+    suggested("**Sample answers:**\n- *To say thank you, to stand up for older people, to take off your shoes.*\n- *Women sometimes kiss on the cheek. Men shake hands.*\n- *Nauryz — we cook nauryz kozhe and visit our relatives.*\n- *If he doesn't eat at the table or doesn't take off his shoes.*"),
   ]),
 
   section("Reading: A guest's guide to the world", [
     picture("Two customs from Japan", ["photos/rules-genkan.jpg", "photos/rules-chopsticks.jpg"], "Shoes stay at the entrance (the dog stays too!) — and chopsticks"),
-    tip("Read one country at a time. Ask: *Is it the same in your country? Would it be difficult for you?* The student marks the most surprising rule ⭐."),
+    tip("Read one country at a time. Ask: *Is it the same in your country? Is it difficult for you?* The student marks the most surprising rule ⭐."),
     trueFalse(
       "Read the guide. True or false?",
       [
@@ -96,12 +98,14 @@ export default lesson("a2-8.3", "Rules around the world", () => [
       { q: "How much do people usually tip in the USA?", options: ["*15–20%", "5%", "50%"] },
       { q: "Why do tips matter so much in the USA?", options: ["*Waiters get a low salary.", "The food is cheap.", "It's the law."] },
     ]),
+    text("Talk about the guide.", "- Which rule is the most surprising for you? Why?\n- A friend from Japan is visiting your home. What does he have to know? Give 3 rules. 🏠\n- Which rule from the guide is the same in Kazakhstan?"),
+    suggested("**Sample answers:**\n- *Not touching someone's head in Thailand — I didn't know that!*\n- *You have to take off your shoes. You should try everything on the table. You shouldn't leave too early.*\n- *Taking off shoes — the same as in Japan.*"),
   ]),
 
   section("Video: Polite or rude?", [
     video("Watch a short video about manners around the world. Which rule surprised you most?", "HLtI3PoRzPI"),
-    text("Talk to your teacher.", "- Which customs from the video are the same in your country?\n- Which one would be the most difficult for you to remember? 😅"),
-    suggested("**Help (answers depend on the video):**\n- *Taking off your shoes at home is the same in Kazakhstan.*\n- *The rule about… would be difficult for me to remember.* 😅"),
+    text("Talk to your teacher.", "- Which customs from the video are the same in your country?\n- Which one is the most difficult for you to remember? 😅"),
+    suggested("**Help (answers depend on the video):**\n- *Taking off your shoes at home is the same in Kazakhstan.*\n- *The rule about… is difficult for me to remember.* 😅"),
   ]),
 
   section("Listening: Kenji in Kazakhstan", [
@@ -122,7 +126,7 @@ export default lesson("a2-8.3", "Rules around the world", () => [
       ["Taking off shoes is different in Japan.", false],
       ["In Japan, people arrive before the meeting starts.", true],
     ]),
-    text("Talk about the listening.", "- What surprised Kenji about food and greetings in Kazakhstan?\n- What's the same as in Japan? What's difficult for him?\n- What would surprise a foreigner in your home?"),
+    text("Talk about the listening.", "- What surprised Kenji about food and greetings in Kazakhstan?\n- What's the same as in Japan? What's difficult for him?\n- What surprises foreigners in homes in your country?"),
     suggested("**Answers:** *There's so much food, and you should leave a little on the plate; men shake hands with everyone, but not across the door. Taking off shoes is the same. People are often late.*\n\n**Sample opinion:** *How much tea we drink!*"),
   ]),
 
@@ -160,9 +164,9 @@ export default lesson("a2-8.3", "Rules around the world", () => [
   section("Let's talk: Culture clash", [
     text(
       "Talk to your teacher.",
-      "- Which custom from today would be the most difficult for you? Why? 🤔\n- What are the rules for guests in your family? (food, gifts, shoes, time…) 🏠\n- Are young people in your country more relaxed about manners than their grandparents? Give examples.\n- Have you ever felt offended by someone from another culture — or offended someone by mistake? 😬",
+      "- Which custom from today is the most difficult for you? Why? 🤔\n- What are the rules for guests in your family? (food, gifts, shoes, time…) 🏠\n- Are young people in your country more relaxed about manners than their grandparents? Give examples.\n- Have you ever felt offended by someone from another culture — or offended someone by mistake? 😬",
     ),
-    suggested("**Sample answers:**\n- *Not tipping in Japan — I'd forget!* 🤔\n- *Guests always get the best food. You should bring a small gift.* 🏠\n- *Yes — young people don't always stand up for older people.*\n- *Yes — a tourist laughed at our food. I felt offended.*"),
+    suggested("**Sample answers:**\n- *Not tipping in Japan — I always forget!* 🤔\n- *Guests always get the best food. You should bring a small gift.* 🏠\n- *Yes — young people don't always stand up for older people.*\n- *Yes — a tourist laughed at our food. I felt offended.*"),
     tip("*If you have time:* “Explain my country” 🗺️ — you play a tourist who knows nothing. The student explains 5 customs, and you ask *Why? What happens if I don't?*"),
   ]),
 

@@ -70,6 +70,8 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
       "Complete.",
       "1. I forgot my pen. Can I [borrow] yours? ✏️\n2. Sure, I'll [lend] you mine. 🤲\n3. You promised! Don't [break] your promise! 💔\n4. It's late. I'll give you a [lift/ride] home. 🚗\n5. What time will you pick me [up]? 👋\n6. Please [remind] me — I always forget! 🔔\n7. Will you come? — I don't know. It [depends] on my work. 🤔\n8. I wanted the red one, but I changed my [mind]. 🔁",
     ),
+    text("Use the new words. 🗣️", "- Will you go to the cinema this weekend? Answer with *maybe / perhaps / it depends on… / I doubt it*.\n- When did you last **change your mind**? What happened?\n- Who **reminds** you about homework or important things?"),
+    suggested("**Sample answers:**\n- *It depends on the weather. / I doubt it — I have a lot of homework.*\n- *I wanted a red phone, but I changed my mind and got a black one.*\n- *My mum reminds me every morning!* 😄"),
   ]),
 
   section("Reading: Weekend at the lake?", [
@@ -105,6 +107,8 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
       { q: "What does Aigerim promise?", options: ["*not to play K-pop all day", "to bring sandwiches", "to drive"] },
       { q: "What's the good news from Arman?", options: ["*He doesn't have to work on Saturday.", "It won't rain.", "He has a new car."] },
     ]),
+    text("Talk about the chat.", "- Who's the most helpful friend in the chat? Why?\n- It's Saturday morning and it's raining. What will the friends do? What do you think?\n- Your class is planning a picnic. What will you bring? *I'll bring…* 🧺"),
+    suggested("**Sample answers:**\n- *Leo — he'll give Mia a lift. / Arman — he'll bring the barbecue.*\n- *They'll go to the café near the lake. / They might stay at home and watch a film.*\n- *I'll bring sandwiches and juice. / I'll bring a ball and a speaker.*"),
   ]),
 
   section("Grammar: might", [
@@ -191,7 +195,7 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
       "Game: I'll help! 🦸",
       "Your teacher says a problem — offer help fast with **I'll…**!\n\n*I'm hungry. · My car won't start. · I can't find my keys. · I don't understand my homework. · I'm bored. · My cat is on the roof! 🐈*\n\nThen you say a problem, and your teacher offers help. The funniest offer wins! 😄",
     ),
-    suggested("**Sample offers:** *I'm hungry. — I'll make you a sandwich! · My car won't start. — I'll give you a lift. · I can't find my keys. — I'll help you look. · I don't understand my homework. — I'll explain it. · I'm bored. — I'll tell you a joke! · My cat is on the roof! — I'll call the fire brigade!* 🐈\n\n**Your problems for the student:** *I've lost my phone. · I'm cold. · I'm late for work. · My bag is too heavy.*"),
+    suggested("**Sample offers:** *I'm hungry. — I'll make you a sandwich! · My car won't start. — I'll give you a lift. · I can't find my keys. — I'll help you look. · I don't understand my homework. — I'll explain it. · I'm bored. — I'll tell you a joke! · My cat is on the roof! — I'll call the fire brigade!* 🐈\n\n**Your problems for the student:** *I lost my phone. · I'm cold. · I'm late for work. · My bag is too heavy.*"),
     text(
       "Talk to your teacher.",
       "- Who do you call first when you have a problem? Why that person? 📞\n- Did you ever break a promise? What happened? 😬\n- What's a promise you made to yourself this year? Are you keeping it? 🤞\n- What might you do this weekend? What will you definitely do?",

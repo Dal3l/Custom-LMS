@@ -69,6 +69,8 @@ export default lesson("a2-3.4", "Practical: Shopping for clothes", () => [
       "Complete.",
       "1. Can I [try] these jeans on? 👖\n2. Where's the fitting [room], please? 🚪\n3. It's too small. Have you got it in a [bigger] size?\n4. What [size] are you? — Medium.\n5. This dress is 50% off — it's a [bargain]! 🤑\n6. I'd like to [return] this shirt. ↩️\n7. Have you got the [receipt]? 🧾\n8. Can I [exchange] it for a smaller size? 🔁",
     ),
+    text("Use the new words. 🗣️", "- What was your best **bargain**? How much was it?\n- Which color **suits you** best? 👕\n- Do you like long queues at **the checkout**? What do you do while you wait?"),
+    suggested("**Sample answers:**\n- *Sneakers — 70% off!*\n- *Blue suits me best.*\n- *No! I look at my phone or chat with my friend.*"),
   ]),
 
   section("Useful phrases: It looks great!", [
@@ -155,7 +157,7 @@ export default lesson("a2-3.4", "Practical: Shopping for clothes", () => [
     suggested("**Your lines (the shop assistant):** *Hi! Can I help you? — What size are you? — The fitting rooms are over there. — How is it? — Here's a bigger size. — That's 15,000 tenge. — Have you got the receipt? — Would you like your money back or a different size?*\n\n**Sample student lines (the customer):** *Hi, I'm looking for a hoodie. Have you got it in black? Can I try it on? It's too tight — have you got a bigger size? It fits perfectly. I'll take it. — I'd like to return this hoodie. It doesn't fit. Here's the receipt.*"),
     text("Talk to your teacher.", "- Do you like shopping for clothes? Why / why not? 🛍️\n- What was your best bargain? 🤑\n- Do you return things to shops? What was the last thing?\n- Online or in a shop: where do you buy clothes? Why? 💻🏬"),
     suggested("**Sample answers:**\n- *Yes, I love it! / No, it's boring.* 🛍️\n- *Sneakers for 70% off!* 🤑\n- *Yes — jeans. They were too big.*\n- *Online — it's easier. / In a shop — I can try things on.*"),
-    tip("*If you have time:* “Fashion police” 🚓 — show 3 outfits (photos from a shop website); the student says what looks good, what doesn't and what suits the teacher! *That jacket would look great on you!*"),
+    tip("*If you have time:* “Fashion police” 🚓 — show 3 outfits (photos from a shop website); the student says what looks good, what doesn't and what suits the teacher! *That jacket looks great on you!*"),
   ]),
 
   section("Wrap-up", [

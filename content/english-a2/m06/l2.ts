@@ -35,7 +35,7 @@ export default lesson("a2-6.2", "Bucket list", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- A **bucket list** = a list of things you want to do in your life. Do you have one — on paper or in your head? 📝\n- Which of these places would you choose first? Why?\n- What's the most beautiful place you've seen with your own eyes? 👀\n- Is there a place everyone loves, but you don't understand why? 😄",
+      "- A **bucket list** = a list of things you want to do in your life. Do you have one — on paper or in your head? 📝\n- Which of these places do you want to see first? Why?\n- What's the most beautiful place you've seen with your own eyes? 👀\n- Is there a place everyone loves, but you don't understand why? 😄",
     ),
     suggested("**Sample answers:**\n- *Yes — in my head! / No, I don't.* 📝\n- *Iceland — I want to see the northern lights.*\n- *The Kolsai Lakes — I've been there and they're beautiful.* 👀\n- *Paris — it's crowded and expensive!*"),
     tip("Share one thing from your own bucket list — and one thing you've already done. Students love to hear that their teacher has dreams too."),
@@ -74,6 +74,8 @@ export default lesson("a2-6.2", "Bucket list", () => [
       "Complete.",
       "1. Seeing the northern lights is on my bucket [list]. 📝\n2. We went [sightseeing] in Rome — the Colosseum was amazing! 🏛️\n3. You need a [visa] to visit some countries. 🛂\n4. I bought a [souvenir] for my mom — a small plate. 🧲\n5. After the flight to New York, I had terrible jet [lag]. 😴\n6. In Georgia we stayed with [locals] — they cooked for us! 🏠\n7. We crossed the [border] by car. 🚧\n8. My grandparents went on a [cruise] around the Mediterranean. 🛳️",
     ),
+    text("Use the new words. 🗣️", "- Have you ever bought a funny **souvenir**? What was it?\n- What's better for you: **going sightseeing** or relaxing on the beach? Why?\n- Have you ever **crossed the border** — by car, by train or by plane?\n- What do you want to see on **a once-in-a-lifetime trip**? 🌍"),
+    suggested("**Sample answers:**\n- *Yes — a magnet with a camel from Dubai!* 😄\n- *Going sightseeing — I love old cities.*\n- *Yes, I've crossed the border to Kyrgyzstan by car.*\n- *The northern lights in Norway!*"),
   ]),
 
   section("Reading: My bucket list — so far", [
@@ -102,6 +104,8 @@ export default lesson("a2-6.2", "Bucket list", () => [
       { q: "How long did Ben walk to Machu Picchu?", options: ["*four days", "four hours", "two weeks"] },
       { q: "What did Ben learn in Vietnam?", options: ["*to cook pho", "to surf", "to speak Vietnamese"] },
     ]),
+    text("Talk about the posts.", "- Whose bucket list is more interesting — Aliya's or Ben's? Why?\n- Ben has never seen snow! What can he do in Almaty in winter? ❄️\n- What's one thing on your bucket list? Have you done anything from it?"),
+    suggested("**Sample answers:**\n- *Aliya's — the northern lights and a balloon! / Ben's — four days to Machu Picchu.*\n- *He can go skiing at Shymbulak, skate at Medeu and make a snowman!* ⛄\n- *I want to see Japan. I've never been there, but I've learned some Japanese words!*"),
   ]),
 
   section("Grammar: I've been… — I went…", [
@@ -166,7 +170,7 @@ export default lesson("a2-6.2", "Bucket list", () => [
       ["Leo went to Uzbekistan last spring.", true],
       ["Kenji has been to Uzbekistan.", false],
     ]),
-    text("Talk about the listening.", "- Where has Kenji been in Kazakhstan? What hasn't he tried yet?\n- What was Kenji's favorite country? Where has Leo been?\n- Which place in your country would you show Kenji? Why?"),
+    text("Talk about the listening.", "- Where has Kenji been in Kazakhstan? What hasn't he tried yet?\n- What was Kenji's favorite country? Where has Leo been?\n- Which place in your country can you show Kenji? Why?"),
     suggested("**Answers:** *Big Almaty Lake; he hasn't tried kumys. Iceland — he saw a volcano. Leo has been to Turkey and Uzbekistan.*\n\n**Sample opinion:** *Charyn Canyon — it's breathtaking.*"),
   ]),
 

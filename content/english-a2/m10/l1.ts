@@ -70,6 +70,8 @@ export default lesson("a2-10.1", "Fast or slow?", () => [
       "👍 drive": ["carefully", "slowly near schools", "patiently in traffic", "confidently"],
       "👎 drive": ["fast in the rain", "angrily", "carelessly", "while you text"],
     }),
+    text("Use the new words. 🗣️", "- Do you do your homework **carefully** or quickly? 📝\n- Are you a **patient** person? When is it difficult to wait **patiently**?\n- What can you do **perfectly**? 😄"),
+    suggested("**Sample answers:**\n- *Quickly — and then I make mistakes!*\n- *Not really — waiting for the bus is difficult.*\n- *I can make pancakes perfectly!*"),
   ]),
 
   section("Grammar: quickly, well, hard", [
@@ -116,7 +118,7 @@ export default lesson("a2-10.1", "Fast or slow?", () => [
   ]),
 
   section("Listening: Talent show", [
-    tip("Three contestants, three judges' comments. Before listening: *Who would you vote for?* While listening, the student notes one adverb for each contestant."),
+    tip("Three contestants, three judges' comments. Before listening: *Who do you want to vote for?* While listening, the student notes one adverb for each contestant."),
     ...listening(
       "Listen. A TV talent show: the host and the judge talk about three contestants.",
       "**Host:** Welcome back to “Star Search”! Our judge tonight is the famous singer Laura Bell. Laura, what did you think of our first contestant, Arman, the dancer?\n\n**Laura:** Wow! Arman danced brilliantly. He moved so quickly and so lightly — like a cat! 🐈 But he looked at the floor all the time. Arman, smile and look at the audience confidently!\n\n**Host:** Our second contestant was Mia, who sang a song by Adele.\n\n**Laura:** Mia sang beautifully, but very quietly — I couldn't hear her at the back! You have a lovely voice, Mia. Sing loudly — be proud of it! 🎤\n\n**Host:** And finally, Leo, the comedian.\n\n**Laura:** Leo, I laughed loudly — everyone did! 😂 But you spoke too fast, and I didn't understand some of your jokes. Speak slowly and clearly, and you'll be a star.\n\n**Host:** So, who's the winner tonight?\n\n**Laura:** It's a difficult decision… All three worked very hard. But tonight's winner is… Arman! 🏆\n\n**Host:** Congratulations, Arman! See you next week on “Star Search”!",
@@ -139,7 +141,7 @@ export default lesson("a2-10.1", "Fast or slow?", () => [
       "Listen again. Complete the judge's comments.",
       "1. Arman danced [brilliantly].\n2. Look at the audience [confidently]!\n3. Mia sang beautifully, but very [quietly].\n4. Sing [loudly] — be proud of it!\n5. You spoke too [fast].\n6. Speak slowly and [clearly].",
     ),
-    text("Talk about the listening.", "- What did the judge say about Arman, Mia and Leo?\n- Who won?\n- Do you agree with the judge? Would you go on a talent show? 🎤"),
+    text("Talk about the listening.", "- What did the judge say about Arman, Mia and Leo?\n- Who won?\n- Do you agree with the judge? Do you want to go on a talent show? 🎤"),
     suggested("**Answers:** *Arman danced brilliantly but should look at the audience; Mia sang beautifully but too quietly; Leo was funny but spoke too fast. Arman won.*\n\n**Sample opinion:** *No way — I'm too shy!*"),
   ]),
 

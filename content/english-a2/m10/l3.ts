@@ -69,6 +69,8 @@ export default lesson("a2-10.3", "Learning hacks", () => [
       "Complete.",
       "1. I don't know this word — I'll look it [up]. 🔍\n2. Everyone makes [mistakes] — it's normal! ❌\n3. She speaks Spanish [fluently] — she lived in Madrid for 5 years. 🗣️\n4. I [review/revise] my new words every evening. 🔁\n5. I watch series in English with English [subtitles]. 💬\n6. He has a strong Russian [accent], but people understand him. 🌍\n7. Don't give [up]! You're making great progress! 💪\n8. I write new words on [flashcards]. 🃏",
     ),
+    text("Use the new words. 🗣️", "- How do you **memorize** new words? Does it work?\n- How often do you **review** old words?\n- Do you want to speak English **fluently**? What do you need to do?\n- Have you ever talked to a **native speaker**? How did it go?"),
+    suggested("**Sample answers:**\n- *I write them on cards and say them out loud.*\n- *Once a week, before the lesson.*\n- *Yes! I need to speak every day and watch series.*\n- *Yes — a tourist in Almaty. I was nervous, but he understood me!*"),
   ]),
 
   section("Listening: The polyglot podcast", [
@@ -96,8 +98,8 @@ export default lesson("a2-10.3", "Learning hacks", () => [
       "Listen again. Complete Kenji's phrases.",
       "1. I was really [bad] at English at school.\n2. I started to [enjoy] English when I was sixteen.\n3. I listened to songs again and [again].\n4. Little and [often]!\n5. You never feel [ready]!\n6. You've made more [progress] than you think!",
     ),
-    text("Talk about the listening.", "- How did Kenji start learning English? What are his hacks?\n- What didn't work for him?\n- Which hack will you try? Why?"),
-    suggested("**Answers:** *With rock songs — he sang along and looked up words. Little and often (20 minutes a day), speak from the first week. Using only apps — he couldn't have a real conversation.*\n\n**Sample opinion:** *20 minutes a day — it's realistic.*"),
+    text("Talk about the listening.", "- How did Kenji start learning English? What are his hacks?\n- What didn't work for him?\n- Kenji says: compare yourself with you one year ago. What can you do in English now that you couldn't do a year ago?"),
+    suggested("**Answers:** *With rock songs — he sang along and looked up words. Little and often (20 minutes a day), speak from the first week. Using only apps — he couldn't have a real conversation.*\n\n**Sample opinion:** *Now I can watch YouTube videos in English. A year ago I couldn't!*"),
   ]),
 
   section("Reading: 6 hacks that work", [
@@ -136,6 +138,8 @@ export default lesson("a2-10.3", "Learning hacks", () => [
       { q: "a person who has nobody to talk to", options: ["*talking to yourself", "flashcards", "changing your phone language"] },
       { q: "a person who knows words but can't use them in conversations", options: ["*learning phrases, not single words", "sleeping well", "changing your phone language"] },
     ]),
+    text("Talk about the hacks.", "- Which hack is the easiest for you? Which one is the most useful?\n- Do you use any of these hacks already? How?\n- Your friend learns words from a list and forgets them. What hack can you give him?"),
+    suggested("**Sample answers:**\n- *Changing my phone to English is the easiest. Learning phrases is the most useful.*\n- *Yes — I talk to myself in English in the shower!* 😄\n- *Use flashcards and learn phrases — not single words.*"),
   ]),
 
   section("Review: Module 10", [

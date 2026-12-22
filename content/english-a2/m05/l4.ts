@@ -65,6 +65,8 @@ export default lesson("a2-5.4", "Practical: Making arrangements", () => [
       "Complete.",
       "1. Sorry, I can't come tonight — something came [up]. 😬\n2. I'm running [late]! See you in 15 minutes. 🏃\n3. Don't worry, I'm on my [way]! 🚶\n4. Are you up [for] a pizza tonight? 🍕\n5. Let's get [together] at the weekend! 👥\n6. It's raining, so they called [off] the match. ❌\n7. Let's catch [up] — I want to hear all your news! ☕\n8. Pizza at 7? — Sounds [good]! 👍",
     ),
+    text("Use the new words. 🗣️", "- Where do you usually **hang out** with friends?\n- Your friend texts: *Are you up for a film tonight?* Accept or **turn down** the invitation politely.\n- You're late to meet a friend. Write a text: *I'm running late… I'm on my way!* 📱\n- What can you **suggest** for a rainy Saturday?"),
+    suggested("**Sample answers:**\n- *At the mall or in the park near my house.*\n- *Sure, I'm up for it! / Sorry, I can't tonight — maybe tomorrow?*\n- *Sorry, I'm running late! I'm on my way — 10 minutes!*\n- *Let's go to the cinema or play board games.*"),
   ]),
 
   section("Useful phrases: Shall we…?", [

@@ -70,6 +70,8 @@ export default lesson("a2-7.2", "How long…?", () => [
       "Complete.",
       "1. We've been friends since we were five. She's my [childhood] friend. 👧\n2. We both love music and football — we have a lot in [common]. 🎯\n3. I get [on] well with my colleagues. 😊\n4. We moved to different cities, but we keep in [touch]. 📞\n5. After school, I lost [touch] with many classmates. 😕\n6. They had an argument and fell [out]. 💢\n7. The next day they said sorry and made [up]. 🤝\n8. I haven't seen my cousin for [ages]! ⏳",
     ),
+    text("Use the new words. 🗣️", "- Who's your oldest **childhood friend**? How long have you known them?\n- Who do you **get on well with** in your family?\n- Have you ever **fallen out with** a friend? How did you make up?\n- Is it easy for you to **get to know** new people? Why?"),
+    suggested("**Sample answers:**\n- *Dana — I've known her since I was five.*\n- *I get on well with my brother.*\n- *Yes — about a game. We said sorry the next day.*\n- *Not really — I'm a bit shy at first.*"),
   ]),
 
   section("Reading: Friends for life?", [
@@ -171,8 +173,8 @@ export default lesson("a2-7.2", "How long…?", () => [
       ["Ruslan didn't talk to Daniyar for a month after the wedding.", false],
       ["Daniyar came to apologize with a cake.", true],
     ]),
-    text("Talk about the listening.", "- How long have Daniyar and Ruslan been friends? How did they meet?\n- What was their big argument about? How did they make up?\n- What's their secret of a long friendship? Do you agree?"),
-    suggested("**Answers:** *For 25 years — since they were seven; Daniyar asked the new kid to play football. Daniyar missed Ruslan's wedding (his flight was canceled). He came with a cake and a long apology. Keep in touch and forgive.*\n\n**Sample opinion:** *Yes — and be honest.*"),
+    text("Talk about the listening.", "- How long have Daniyar and Ruslan been friends? How did they meet?\n- What was their big argument about? How did they make up?\n- Daniyar and Ruslan talk every Sunday. How often do you talk to your best friend? How — call, chat or in person?"),
+    suggested("**Answers:** *For 25 years — since they were seven; Daniyar asked the new kid to play football. Daniyar missed Ruslan's wedding (his flight was canceled). He came with a cake and a long apology. Keep in touch and forgive.*\n\n**Sample opinion:** *Every day — we chat on Telegram and meet at weekends.*"),
   ]),
 
   section("Let's talk: My people", [
@@ -183,7 +185,7 @@ export default lesson("a2-7.2", "How long…?", () => [
     suggested("**Sample answer:** *My best friend is Madina. I've known her for ten years. We met at school. We both love music and travelling. We talk every day and see each other at weekends. We had an argument once about a boy! We made up after a week.* 👫\n\n**Ask more:** *What do you like most about them? Have they changed?*"),
     text(
       "Talk to your teacher.",
-      "- How long have you lived in your city? Do you want to stay? 🏙️\n- How long have you had your favorite hobby? How did you start? 🎸\n- Have you ever lost touch with a good friend? Why? Would you like to find them again?\n- What's the secret of a long friendship for you? 🔑",
+      "- How long have you lived in your city? Do you want to stay? 🏙️\n- How long have you had your favorite hobby? How did you start? 🎸\n- Have you ever lost touch with a good friend? Why? Do you want to find them again?\n- What's the secret of a long friendship for you? 🔑",
     ),
     suggested("**Sample answers:**\n- *I've lived here for 5 years. Yes, I want to stay.* 🏙️\n- *I've played the guitar since I was 12. My dad taught me.* 🎸\n- *Yes, my friend moved abroad. Yes, I'd like to find her.*\n- *Honesty and time.* 🔑"),
     tip("*If you have time:* “Life timeline” 📈 — the student draws a line from birth to now with 5 events (moved, started school, met a best friend, got a pet, started English…). You ask *How long have you…? When did you…?*"),

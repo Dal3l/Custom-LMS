@@ -71,6 +71,8 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       { q: "🇬🇧 a queue = 🇺🇸 …", options: ["*a line", "a row", "a group"] },
       { q: "🇬🇧 have a shower = 🇺🇸 …", options: ["*take a shower", "make a shower", "do a shower"] },
     ]),
+    text("Use the new words. 🗣️", "- What were you doing at 8 o'clock this morning? *I was having a shower / waiting for the bus…*\n- Which job at home do you hate: doing the washing-up or taking out the rubbish? Who usually does it in your family?\n- Do you prefer to chat online or to talk face to face? Why?\n- Where do people often stand in a queue in your city? 😩"),
+    suggested("**Sample answers:**\n- *At 8 I was having breakfast. / I was waiting for the bus in the rain!*\n- *I hate doing the washing-up. My dad usually does it.*\n- *Face to face — but I chat online every evening.*\n- *At the bank and in the supermarket on Saturday.*\n\n**Check:** the student uses 3–4 phrases from the list."),
   ]),
 
   section("Reading: Blackout!", [
@@ -162,7 +164,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       ["Mr. Hall was eating a chicken sandwich.", true],
       ["Ms. Park was very hungry, she said.", false],
     ]),
-    text("Talk about the listening.", "- Where was Mr. Hall between 1 and 2? What was he doing?\n- Who ate the cake? How did the detective know?\n- Would you be a good detective? Why? 🕵️"),
+    text("Talk about the listening.", "- Where was Mr. Hall between 1 and 2? What was he doing?\n- Who ate the cake? How did the detective know?\n- Are you a good detective? Did you guess who ate the cake? 🕵️"),
     suggested("**Answers:** *He was having lunch at the café across the street with Jen. Ms. Park ate it — there was chocolate on her keyboard.*\n\n**Sample opinion:** *Yes — I notice small things!*"),
   ]),
 

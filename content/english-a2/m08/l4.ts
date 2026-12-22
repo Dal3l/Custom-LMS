@@ -165,7 +165,7 @@ export default lesson("a2-8.4", "Revision 7–8", () => [
   section("Speaking", [
     text(
       "Speaking: talk for 1 minute about each topic 🗣️",
-      "1. Your life updates: *What have you done recently? What haven't you done yet?*\n2. Someone important: *How long have you known them? How did you meet?*\n3. Rules and advice: *What rules do you have at work / school? What advice would you give a new student or colleague?*",
+      "1. Your life updates: *What have you done recently? What haven't you done yet?*\n2. Someone important: *How long have you known them? How did you meet?*\n3. Rules and advice: *What rules do you have at work / school? What advice can you give a new student or colleague?*",
     ),
     suggested("**Sample answers:**\n1. *I've started a new course. I've moved to a new flat. I haven't found a job yet.*\n2. *My best friend is Aidana. I've known her for 8 years. We met at university.*\n3. *At work we have to come at 9. We don't have to wear a suit. A new colleague should ask questions and shouldn't be shy.*\n\n**Check:** the Present Perfect with *for / since, already / yet*; *have to / should*."),
     order("Make questions.", [

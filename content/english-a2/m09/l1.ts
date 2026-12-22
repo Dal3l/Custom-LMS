@@ -73,6 +73,8 @@ export default lesson("a2-9.1", "How much sugar?", () => [
       "Find the words in the text.",
       "1. sugar you can't see: [hidden] sugar\n2. the information on a food package: a [label]\n3. the maximum: the daily [limit]\n4. 🥣 a breakfast food with milk: [cereal/cereals]\n5. 🍅 ketchup and barbecue sauce are [sauces]\n6. a part of fruit that is good for your stomach: [fiber/fibre]\n7. “glucose” and “fructose” end in [-ose/ose]\n8. ⚡ what food gives your body: [energy]",
     ),
+    text("Talk about the article.", "- Which food in the text has the most hidden sugar? Were you surprised?\n- How many teaspoons of sugar did you eat yesterday, do you think? 🥄\n- Your friend drinks three glasses of juice a day. What do you tell him?"),
+    suggested("**Answers:** *A can of cola — about 9 teaspoons. Fruit juice, ketchup and \"healthy\" cereals have a lot too.*\n\n**Sample answers:**\n- *Maybe 15 — I had tea with sugar and a chocolate bar.*\n- *Eat an orange — not juice! Juice has a lot of sugar.*"),
   ]),
 
   section("Vocabulary: Food and nutrition", [
@@ -102,6 +104,8 @@ export default lesson("a2-9.1", "How much sugar?", () => [
       ["a big", "portion"],
       ["home-cooked", "meals"],
     ]),
+    text("Use the new words. 🗣️", "- Do you **have a sweet tooth**? What's your favorite **snack**? 🍫\n- Do you ever **skip a meal**? Which one? Why?\n- Which is better: **fresh** or **frozen** vegetables? Why?\n- Which food has a lot of **salt** or **fat**? How much of it do you eat?"),
+    suggested("**Sample answers:**\n- *Yes, I do! I love chocolate. My favorite snack is nuts.*\n- *Sometimes I skip breakfast — I don't have time.*\n- *Fresh — but frozen is OK in winter.*\n- *Chips and fast food. I eat a lot of chips… not a good idea!* 😅"),
   ]),
 
   section("Grammar: a few, a little, not much, not many", [
@@ -128,7 +132,7 @@ export default lesson("a2-9.1", "How much sugar?", () => [
   ]),
 
   section("Reading: What I eat in a day", [
-    tip("Three food diaries. The student reads and decides: *Who eats the healthiest? Who has the most hidden sugar? What advice would you give each person?*"),
+    tip("Three food diaries. The student reads and decides: *Who eats the healthiest? Who has the most hidden sugar? What advice can you give each person? You should…*"),
     match(
       "Read the food diaries. Who…? Match.",
       [

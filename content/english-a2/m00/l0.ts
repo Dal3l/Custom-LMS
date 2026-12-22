@@ -75,8 +75,8 @@ export default lesson("a2-0.1", "Entry test: A1 check", () => [
       { q: "Where do they meet?", options: ["*at the bus stop", "in the park", "at Leo's house"] },
       { q: "Who can drive them?", options: ["*Leo's brother", "Dana's mom", "Leo"] },
     ]),
-    text("Talk about the listening.", "- Where is the festival and what time does it start?\n- Why should Dana bring money?\n- Do you like food festivals? What would you eat there? 🍔"),
-    suggested("**Answers:** *In the park, at 12. Because the food isn't free.*\n\n**Sample opinion:** *Yes! I'd try street food from different countries.*"),
+    text("Talk about the listening.", "- Where is the festival and what time does it start?\n- Why does Dana need to bring money?\n- Do you like food festivals? What do you want to eat there? 🍔"),
+    suggested("**Answers:** *In the park, at 12. Because the food isn't free.*\n\n**Sample opinion:** *Yes! I want to try street food from different countries.*"),
   ]),
 
   section("Vocabulary", [

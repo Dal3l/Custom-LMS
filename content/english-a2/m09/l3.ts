@@ -27,7 +27,7 @@ export default lesson("a2-9.3", "Blue zones", () => [
     box("Today you will…", "- read about the places where people live the longest 🌍👵👴\n- talk about healthy habits — and your grandparents' secrets\n- write advice for a long and happy life ✍️"),
     text(
       "Talk to your teacher.",
-      "- Who's the oldest person you know or knew? How old? What were they like? 👵\n- What's the secret of a long life, do you think? Guess 3 things!\n- Would you like to live to 100? Why / why not? 🎂\n- What did your grandparents eat and do every day that people don't do now?",
+      "- Who's the oldest person you know or knew? How old? What were they like? 👵\n- What's the secret of a long life, do you think? Guess 3 things!\n- Do you want to live to 100? Why / why not? 🎂\n- What did your grandparents eat and do every day that people don't do now?",
     ),
     suggested("**Sample answers:**\n- *My great-grandma — she was 96. She was very funny.* 👵\n- *Good food, a lot of walking and no stress.*\n- *Yes — if I'm healthy! / No — it's too long.* 🎂\n- *They ate home food and walked everywhere.*"),
     tip("Write the student's 3 guesses about the secrets of a long life on the board — after the reading, check how many were right! 🏆"),
@@ -59,6 +59,8 @@ export default lesson("a2-9.3", "Blue zones", () => [
       "Complete.",
       "1. My great-grandmother lived to 100 — she was a [centenarian]! 🎂\n2. Walking every day is a healthy [habit]. 🔁\n3. Her diet is [plant-based] — mostly vegetables and beans. 🥦\n4. Grandpa grows [vegetables] in his garden. 🥕\n5. In a village, people know and help each other — it's a strong [community]. 🏘️\n6. My grandma says her [purpose] in life is her family. 🎯\n7. A short sleep after lunch is a [nap]. 😴\n8. What's the [secret] of a happy life? 🤫",
     ),
+    text("Use the new words. 🗣️", "- Do you know any **centenarians** — people over 100? What's their secret?\n- Can you eat **plant-based** food for a week? What will you miss?\n- What's your **purpose** in life right now — school, sport, family…? 🎯"),
+    suggested("**Sample answers:**\n- *No, but my great-grandma was 98. She worked in her garden every day.*\n- *Maybe — but I'll miss meat and cheese!*\n- *My family and my football team.*"),
   ]),
 
   section("Reading: The secrets of the blue zones", [
@@ -136,11 +138,13 @@ export default lesson("a2-9.3", "Blue zones", () => [
       { q: "She meets her moai every week. →", options: ["*She has a strong community.", "She has a purpose.", "She sleeps a lot."] },
       { q: "“Every morning, the vegetables are waiting for me!” →", options: ["*She has a purpose — ikigai.", "She's lonely.", "She's stressed."] },
     ]),
+    text("Talk about the story.", "- Which of Kama's habits is the healthiest, in your opinion?\n- Kama has met her moai every week for 70 years. Who are your \"moai\"? How often do you see them?\n- Which of Kama's habits can you start this week? 🌱"),
+    suggested("**Sample answers:**\n- *Walking every day. / Stopping before she's full.*\n- *My school friends — we meet every weekend.*\n- *I can walk to school and drink less sugar.*"),
   ]),
 
   section("Video: What are the secrets?", [
     video("Watch a short news report about the blue zones (under 4 minutes). Write down 2 habits you hear.", "xC893QsGWAs"),
-    text("Talk to your teacher.", "- What habits from the video are the same as in the article? What's new?\n- Which habit would you like to start this week?"),
+    text("Talk to your teacher.", "- What habits from the video are the same as in the article? What's new?\n- Which habit do you want to start this week?"),
     suggested("**Sample answers:**\n- *The same: walking, family, eating vegetables. New: gardening and naps.*\n- *I'd like to walk more — 30 minutes every day.*"),
   ]),
 
@@ -178,9 +182,9 @@ export default lesson("a2-9.3", "Blue zones", () => [
   section("Let's talk: Your habits", [
     text(
       "Talk to your teacher.",
-      "- How many of the blue zone habits do you have already? Count them! 🔢\n- Do you have a “moai” — friends who will support you all your life? 👫\n- What's your ikigai — your reason to get up in the morning? 🎯\n- Would you like to live in a blue zone? What would you miss from your life now? 🏝️",
+      "- How many of the blue zone habits do you have already? Count them! 🔢\n- Do you have a “moai” — friends who will support you all your life? 👫\n- What's your ikigai — your reason to get up in the morning? 🎯\n- Do you want to live in a blue zone? What do you need to change in your life? 🏝️",
     ),
-    suggested("**Sample answers:**\n- *Three — I walk, I have a big family and I don't smoke.* 🔢\n- *Yes — my school friends.* 👫\n- *My family. / Music.* 🎯\n- *Maybe! I'd miss my city and my friends.* 🏝️"),
+    suggested("**Sample answers:**\n- *Three — I walk, I have a big family and I don't smoke.* 🔢\n- *Yes — my school friends.* 👫\n- *My family. / Music.* 🎯\n- *Maybe! But I love my city and my friends.* 🏝️"),
     tip("*If you have time:* “Blue zone in Kazakhstan” 🇰🇿 — the student designs a healthy town in their country: *There's a lot of… There isn't much… People don't… Everyone has…*"),
   ]),
 

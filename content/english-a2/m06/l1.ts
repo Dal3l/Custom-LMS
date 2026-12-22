@@ -25,16 +25,16 @@ import {
 
 // 6.1 Have you ever…? — G: Present Perfect for experiences (ever / never), the 3rd form. V: adventures and active free time. Say it right: 's = is or has? S: "Never have I ever". Main format: photos + reading (an adventurous grandma) + listening (a game with friends). No video in class.
 export default lesson("a2-6.1", "Have you ever…?", () => [
-  section("Warm-up: Would you dare?", [
+  section("Warm-up: Do you dare?", [
     box("Today you will…", "- talk about your experiences: *I've been… I've never…* 🌍\n- ask *Have you ever…?* and find out more\n- play “Never have I ever” 🙈"),
     picture(
-      "Would you dare? 😱",
+      "Do you dare? 😱",
       ["photos/exp-bungee.jpg", "photos/exp-diving.jpg", "photos/exp-climbing.jpg", "photos/exp-paragliding.jpg"],
       "Bungee jumping in Norway, scuba diving in Florida, rock climbing in Thailand, paragliding in France",
     ),
     text(
       "Talk to your teacher.",
-      "- Which of these would you try tomorrow? Which one never? Why? 😬\n- What's the most adventurous thing you did in your life? How did you feel?\n- Are you a person who loves risk or a person who loves comfort? 🛋️🪂\n- Who's the most adventurous person in your family? What do they do?",
+      "- Which of these do you want to try? Which one never? Why? 😬\n- What's the most adventurous thing you did in your life? How did you feel?\n- Are you a person who loves risk or a person who loves comfort? 🛋️🪂\n- Who's the most adventurous person in your family? What do they do?",
     ),
     suggested("**Sample answers:**\n- *Scuba diving — yes! Skydiving — never, I'm scared of heights.* 😬\n- *I went paragliding in Turkey. I was scared but happy.*\n- *Comfort — I love my sofa!* 🛋️\n- *My uncle — he climbs mountains.*"),
     tip("Tell your own story first — the scariest or most exciting thing you did. The student will naturally say *I went… I tried…*; later today you'll show them how to talk about experiences without a time: *I've tried it!*"),
@@ -71,6 +71,8 @@ export default lesson("a2-6.1", "Have you ever…?", () => [
       "Complete.",
       "1. I went [scuba] diving in Egypt and saw a shark! 🤿\n2. We slept in a [tent] by the lake. ⛺\n3. She rode a [camel] in the desert. 🐪\n4. He fell and [broke] his leg. 🦴\n5. Have you ever [tried] Korean food? 😋\n6. They [won] a prize for their video. 🏆\n7. I want to go [rock] climbing in the mountains. 🧗\n8. We went [rafting] on a fast river. 🚣",
     ),
+    text("Use the new words. 🗣️", "- Have you ever **tried** a new sport? Which one?\n- What's more scary: **rock climbing** or **paragliding**? Why? 🧗🪂\n- Have you ever **swum with dolphins** or seen them? Do you want to?"),
+    suggested("**Sample answers:**\n- *Yes, I've tried surfing in Turkey.*\n- *Paragliding — I'm scared of heights!*\n- *No, I haven't — but I want to! I've seen them at the aquarium.*"),
   ]),
 
   section("Reading: Meet Grandma Rosa", [

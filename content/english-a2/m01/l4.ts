@@ -132,7 +132,7 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
       "Listen again. Complete the phrases.",
       "1. I'm sorry, but there's a [problem].\n2. The air conditioning doesn't [work].\n3. [Could] I have a late checkout?\n4. Oh, I'm [sorry] about that.\n5. Could you [wait] ten minutes?\n6. We'll bring some towels right [away].",
     ),
-    text("Talk about the listening.", "- What problems does Aigerim have in her room?\n- Why does she want a late checkout? What time can she leave?\n- Have you ever had a problem in a hotel? What happened?"),
+    text("Talk about the listening.", "- What problems does Aigerim have in her room?\n- Why does she want a late checkout? What time can she leave?\n- Did you or your family have a problem in a hotel? What happened?"),
     suggested("**Answers:** *The air conditioning doesn't work and there aren't any towels. Her flight is at 6 p.m., so she asks for a late checkout — she can check out at 2.*\n\n**Sample opinion:** *Yes — the Wi-Fi didn't work. They gave me a new room.*"),
   ]),
 

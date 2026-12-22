@@ -144,7 +144,7 @@ export default lesson("a2-10.4", "Revision 9–10", () => [
       ["Phones aren't allowed at all.", false],
       ["The first meeting this month is on 5 March.", true],
     ]),
-    text("Talk about the listening.", "- When and where does the club meet? How much is it?\n- What do they do at the meetings?\n- Would you go to a club like this? Why / why not?"),
+    text("Talk about the listening.", "- When and where does the club meet? How much is it?\n- What do they do at the meetings?\n- Do you want to go to a club like this? Why / why not?"),
     suggested("**Answers:** *Every Thursday at seven, room 12, second floor of the city library. It's free (register on the website). They play games, watch videos and talk.*\n\n**Sample opinion:** *Yes — it's free and there are cookies!* 😄"),
   ]),
 

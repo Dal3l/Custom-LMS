@@ -30,9 +30,9 @@ export default lesson("a2-3.1", "Which is better?", () => [
     picture("A phone from 2000 and a phone today", ["photos/phone-old.jpg", "photos/phone-new.jpg"], "Nokia 3310 (2000) and a modern smartphone"),
     text(
       "Talk to your teacher.",
-      "- How old were you when you got your first phone? What was it like? 📱\n- Is your phone now better than your first one? What's better — and what was better before?\n- Some people buy simple, old-style phones today. Why, do you think? Would you? 🤔\n- A 10-year-old wants a phone. Smartphone or a simple phone — what's better? Why?",
+      "- How old were you when you got your first phone? What was it like? 📱\n- Is your phone now better than your first one? What's better — and what was better before?\n- Some people buy simple, old-style phones today. Why, do you think? Do you want an old phone too? 🤔\n- A 10-year-old wants a phone. Smartphone or a simple phone — what's better? Why?",
     ),
-    suggested("**Sample answers:**\n- *I was 11. It was an old Samsung with a small screen.* 📱\n- *Yes — the camera is better. But the battery was better before!*\n- *They want less screen time. Maybe I would try it for a week.* 🤔\n- *A simple phone — it's safer.*"),
+    suggested("**Sample answers:**\n- *I was 11. It was an old Samsung with a small screen.* 📱\n- *Yes — the camera is better. But the battery was better before!*\n- *They want less screen time. I want to try it for a week!* 🤔\n- *A simple phone — it's safer.*"),
     tip("Answer the questions too — tell about your first phone! Write 2–3 of the student's comparisons on the board as they say them (*My first phone was small… my phone now is big*) — after the grammar, make them better together: *My first phone was smaller than my phone now.*"),
   ]),
 
@@ -100,7 +100,7 @@ export default lesson("a2-3.1", "Which is better?", () => [
       { q: "What is NOT a smartphone in your pocket, says the writer?", options: ["*a kitchen", "a camera", "a bank"] },
     ]),
     text("Talk to your teacher.", "- Old phone or smartphone: which is better for you? Why?\n- Can you live one week with a “dumb phone”? 😅"),
-    suggested("**Sample answers:**\n- *A smartphone — it's more useful. / An old phone — the battery is better.*\n- *No, I can't! / Yes — it would be relaxing.* 😅"),
+    suggested("**Sample answers:**\n- *A smartphone — it's more useful. / An old phone — the battery is better.*\n- *No, I can't! / Yes — it's relaxing.* 😅"),
   ]),
 
   section("Grammar: bigger, more expensive, better", [
@@ -164,8 +164,8 @@ export default lesson("a2-3.1", "Which is better?", () => [
       ["Grandma often forgets to charge her phone.", true],
       ["Leo and Mia buy the Pixel.", false],
     ]),
-    text("Talk about the listening.", "- Which phone is cheaper? Which has a better camera?\n- Why did they choose the Galaxy for their grandma?\n- What's the most important thing for you in a phone? 📱"),
-    suggested("**Answers:** *The Galaxy A is cheaper ($150); the Pixel has a better camera. The Galaxy has a bigger screen, bigger buttons, a longer battery life, and it's easier to use and lighter.*\n\n**Sample opinion:** *The battery — I'm always out!*"),
+    text("Talk about the listening.", "- Which phone is cheaper? Which has a better camera?\n- Why did they choose the Galaxy for their grandma?\n- What's a good present for your grandma or grandpa? Why? 🎁"),
+    suggested("**Answers:** *The Galaxy A is cheaper ($150); the Pixel has a better camera. The Galaxy has a bigger screen, bigger buttons, a longer battery life, and it's easier to use and lighter.*\n\n**Sample opinion:** *A warm scarf or a photo book — grandmas love photos!*"),
   ]),
 
   section("Video: Comparative adjectives", [

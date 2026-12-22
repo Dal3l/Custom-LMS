@@ -72,6 +72,8 @@ export default lesson("a2-8.1", "School and work rules", () => [
       "Complete.",
       "1. Nurses often work at night. They have night [shifts]. 🌙\n2. In our school, everyone wears the same clothes — a [uniform]. 👔\n3. I worked 10 hours yesterday — 2 hours [overtime]. ⏳\n4. Tomorrow is my day [off]! 🛋️\n5. Our teacher is very [strict] — no phones, no talking! 😠\n6. Smoking isn't [allowed] in the building. 🚭\n7. If you park here, you'll get a [fine]. 💸\n8. Please be on [time] — the meeting starts at 9! ⏰",
     ),
+    text("Use the new words. 🗣️", "- What are you **allowed** and **not allowed** to do at school? 📵\n- When do you need to **get permission** from your parents?\n- Do your parents **work overtime**? Is it OK to work late every day?"),
+    suggested("**Sample answers:**\n- *We're allowed to drink water in class. We're not allowed to use phones.*\n- *When I want to go to a friend's party.*\n- *My dad sometimes works overtime. No — people need rest!*"),
   ]),
 
   section("Reading: Rules at work", [
@@ -101,7 +103,7 @@ export default lesson("a2-8.1", "School and work rules", () => [
       { q: "What's Max's dog's name?", options: ["*Pixel", "Max", "Bo"] },
       { q: "What do pilots have to do before every flight?", options: ["*check the plane with a checklist", "do a medical test", "train in a simulator"] },
     ]),
-    text("Talk to your teacher.", "- Which job has the most rules? Which rules are the most important?\n- Would you like to work in Max's company? Why / why not? 🐶💻"),
+    text("Talk to your teacher.", "- Which job has the most rules? Which rules are the most important?\n- Do you want to work in Max's company? Why / why not? 🐶💻"),
     suggested("**Sample answers:**\n- *The pilot has the most rules. Safety rules are the most important.*\n- *Yes! You can bring your dog and you don't have to wear a suit.* 🐶💻"),
   ]),
 
@@ -173,7 +175,7 @@ export default lesson("a2-8.1", "School and work rules", () => [
       ["When people work from home, they don't have to answer messages.", false],
       ["The new recipes are a secret.", true],
     ]),
-    text("Talk about the listening.", "- What time can Mia start work? How many coffees can she have?\n- What's the most important rule?\n- Which rule do you like? Which would you change?"),
+    text("Talk about the listening.", "- What time can Mia start work? How many coffees can she have?\n- What's the most important rule?\n- Which rule do you like? Which one do you want to change?"),
     suggested("**Answers:** *Between eight and ten (8 hours a day). Three cups a day. She mustn't share the recipes; and she mustn't be late for the Monday meeting at ten.*\n\n**Sample opinion:** *I like working from home on Wednesdays!*"),
   ]),
 
@@ -234,7 +236,7 @@ export default lesson("a2-8.1", "School and work rules", () => [
   ),
   homework(
     [
-      write("Write about the rules at your work or school (or your last school): 3 things you have to do, 2 things you don't have to do and 2 things you mustn't do. Which rule would you change? (60+ words)", 60, {
+      write("Write about the rules at your work or school (or your last school): 3 things you have to do, 2 things you don't have to do and 2 things you mustn't do. Which rule do you want to change? (60+ words)", 60, {
         read: "*Example:* At my university, we have to be on time for lectures and we have to wear a student card. We have to write a lot of essays! 📚 We don't have to wear a uniform, and we don't have to go to every lecture. We mustn't use our phones in exams, and we mustn't eat in the library. I'd change the library rule — studying is hungry work! 😄",
       }),
       record("Record your answer: What's the strangest rule you've ever had at school, at work or at home? (1 minute)", 60),

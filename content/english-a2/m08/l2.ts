@@ -71,6 +71,8 @@ export default lesson("a2-8.2", "Good advice", () => [
       "Complete.",
       "1. I have three exams this week. I'm really [stressed]. 😫\n2. I have no money until Friday — I'm [broke]! 💸\n3. I moved to a new city and I don't know anyone. I feel [lonely]. 😔\n4. My brother plays loud music all night — he gets on my [nerves]! 😠\n5. Can I ask you for some [advice]? 🙋\n6. Here's a [tip]: drink water before you check your phone in the morning. 💡\n7. You should [avoid] sugar before bed. 🙅🍬\n8. Don't shout. Sit down and [calm] down. 😌",
     ),
+    text("Use the new words. 🗣️", "- When are you **stressed out**? What helps you **calm down**?\n- What **gets on your nerves**: a noisy brother, slow Wi-Fi, homework…? 😤\n- Your friend is **broke** before a birthday party. What should he do?\n- Give your best **tip** for exams. *You should… You should avoid…*"),
+    suggested("**Sample answers:**\n- *Before exams. Music and a walk help me calm down.*\n- *Slow Wi-Fi gets on my nerves!*\n- *He should make a present — or cook a cake.*\n- *You should sleep well. You should avoid energy drinks.*"),
   ]),
 
   section("Reading: Ask Anna", [
@@ -103,8 +105,8 @@ export default lesson("a2-8.2", "Good advice", () => [
       { q: "What does Anna suggest for Zarina?", options: ["*Make a cleaning plan together.", "Move out tomorrow.", "Wash the dishes herself."] },
       { q: "How long has Ben lived in Almaty?", options: ["*for three months", "for three years", "since last week"] },
     ]),
-    text("Talk to your teacher.", "- Which advice is the best, do you think? Which one would you change?\n- Have you ever had a problem like Arman's, Zarina's or Ben's? What did you do?"),
-    suggested("**Sample answers:**\n- *The advice for Ben is the best — clubs are a great way to meet people. For Zarina I'd say: wash the dishes together once and talk.*\n- *Yes, like Arman — I play games at night and can't sleep. I'm trying to stop an hour before bed.*"),
+    text("Talk to your teacher.", "- Which advice is the best, do you think? Which one do you want to change?\n- Have you ever had a problem like Arman's, Zarina's or Ben's? What did you do?"),
+    suggested("**Sample answers:**\n- *The advice for Ben is the best — clubs are a great way to meet people. For Zarina my advice is: wash the dishes together once and talk.*\n- *Yes, like Arman — I play games at night and can't sleep. I'm trying to stop an hour before bed.*"),
   ]),
 
   section("Grammar: should / shouldn't", [
@@ -169,8 +171,8 @@ export default lesson("a2-8.2", "Good advice", () => [
       ["The host says Dana should sleep with her phone next to her.", false],
       ["Dana should put her phone in another room when she studies.", true],
     ]),
-    text("Talk about the listening.", "- What's Tom's problem? What advice does the host give?\n- What's Dana's problem? What should she do?\n- Which advice is the best? Would you follow it?"),
-    suggested("**Answers:** *His parents want him to study law, but he wants to be a chef. Talk calmly, cook them a special dinner, find a cooking course. Dana checks her phone all the time: turn off notifications, buy an alarm clock, put the phone in another room.*\n\n**Sample opinion:** *Cooking dinner for parents — it's clever!*"),
+    text("Talk about the listening.", "- What's Tom's problem? What advice does the host give?\n- What's Dana's problem? What should she do?\n- Tom wants to be a chef, but his parents want him to study law. Who should decide — Tom or his parents? Why?"),
+    suggested("**Answers:** *His parents want him to study law, but he wants to be a chef. Talk calmly, cook them a special dinner, find a cooking course. Dana checks her phone all the time: turn off notifications, buy an alarm clock, put the phone in another room.*\n\n**Sample opinion:** *Tom should decide — it's his life. But he should listen to his parents too.*"),
   ]),
 
   section("Let's talk: Advice circle", [
@@ -181,7 +183,7 @@ export default lesson("a2-8.2", "Good advice", () => [
     suggested("**Sample problem:** *I can't get up in the morning. I go to bed at 2.*\n\n**Your advice:** *You should put your phone in another room. You shouldn't drink coffee in the evening.*\n\n**Your problem for the student:** *I want to learn to cook, but I haven't got time.* → *You should cook on weekends. / You should watch short videos.*"),
     text(
       "Talk to your teacher.",
-      "- What advice would you give your 15-year-old self? 🧒\n- What advice do your parents always give you? Do you follow it? 😄\n- What should a person do to learn English faster? Give 3 tips! 🇬🇧\n- Is it better to ask friends or the internet for advice? Why?",
+      "- What advice can you give your 15-year-old self? *You should…* 🧒\n- What advice do your parents always give you? Do you follow it? 😄\n- What should a person do to learn English faster? Give 3 tips! 🇬🇧\n- Is it better to ask friends or the internet for advice? Why?",
     ),
     suggested("**Sample answers:**\n- *Don't worry so much — everything will be OK.* 🧒\n- *\"Eat breakfast!\" — No, I don't!* 😄\n- *You should watch series in English, talk to native speakers and learn new words every day.* 🇬🇧\n- *Friends — they know you.*"),
     tip("*If you have time:* “Bad advice” game 😈 — give terrible advice to problems: *I'm broke. — You should buy a Ferrari!* The student corrects it with good advice."),

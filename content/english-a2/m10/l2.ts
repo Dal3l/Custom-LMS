@@ -30,9 +30,9 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
     picture("New York, 7 February 1964 ✈️", ["photos/beatles-jfk.jpg"], "Four young men from England arrive at JFK Airport. Do you know who they are?"),
     text(
       "Talk to your teacher.",
-      "- Who are they, do you think? Why are so many people at the airport? 🤔\n- What music did your parents or grandparents love when they were young? Do you like it? 🎶\n- Have you ever been to a big concert? How did you feel — excited, tired, deaf? 😄\n- Is there a band or singer you'd scream for? 😱",
+      "- Who are they, do you think? Why are so many people at the airport? 🤔\n- What music did your parents or grandparents love when they were young? Do you like it? 🎶\n- Have you ever been to a big concert? How did you feel — excited, tired, deaf? 😄\n- Who's the most famous singer in your country? Do you like their music? 🎤",
     ),
-    suggested("**Sample answers:**\n- *They're a famous band. People are waiting for them.* 🤔\n- *My mom loved Russian pop. I like some songs.* 🎶\n- *Yes — I felt excited, but my ears hurt!* 😄\n- *Yes — for Imagine Dragons!* 😱"),
+    suggested("**Sample answers:**\n- *They're a famous band. People are waiting for them.* 🤔\n- *My mom loved Russian pop. I like some songs.* 🎶\n- *Yes — I felt excited, but my ears hurt!* 😄\n- *Dimash! Yes, I love his voice.* 🎤"),
     tip("If the student doesn't know — it's the Beatles! Let them guess first. If they know a Beatles song, ask them to hum it. 🎵 A little secret: this lesson is the course author's small tribute to a favorite band. 🎸"),
   ]),
 
@@ -71,6 +71,8 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
       "Find the words in the text.",
       "1. songs that are easy to remember: [catchy] songs 🎵\n2. the people who watch a show: the [audience] 👥\n3. a trip with many concerts in different cities: a [tour] 🚌\n4. the place where musicians record songs: a [studio] 🎙️\n5. a very big sports place for concerts too: a [stadium] 🏟️\n6. stop being a band: [break] up 💔\n7. the top of a building: the [roof] 🏠\n8. very loud shouting: [screaming] 😱",
     ),
+    text("Talk about the article.", "- How did the fans feel at the concerts? How did the Beatles feel?\n- The Beatles couldn't hear their own music. Why did they stop touring, do you think?\n- Is there a singer today with fans like this? What do the fans do?"),
+    suggested("**Answers:** *The fans were very excited — they screamed for the whole show. The Beatles were surprised at first, and later tired: they couldn't hear their music.*\n\n**Sample answers:**\n- *Because it was boring and frustrating to play when nobody can hear.*\n- *BTS or Taylor Swift — the fans wait for hours and know all the songs.*"),
   ]),
 
   section("Grammar: bored or boring?", [
@@ -140,9 +142,9 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
   section("Let's talk: Exciting or boring?", [
     text(
       "Tell your teacher about a film, a series or a concert 🎬🎤",
-      "Choose one — the best or the worst!\n\n- What was it? When did you watch / go?\n- Was it exciting, boring, frightening, surprising…? Why?\n- How did you feel at the end — amazed, disappointed, confused? 🤔\n- Would you recommend it? *I enjoyed… I didn't enjoy…*\n\nYour teacher asks questions and then tells you about theirs!",
+      "Choose one — the best or the worst!\n\n- What was it? When did you watch / go?\n- Was it exciting, boring, frightening, surprising…? Why?\n- How did you feel at the end — amazed, disappointed, confused? 🤔\n- Do you recommend it? *I enjoyed… I didn't enjoy…*\n\nYour teacher asks questions and then tells you about theirs!",
     ),
-    suggested("**Sample answer:** *I watched the film Inception last month. It was exciting and surprising. At the end I felt confused but amazed! I'd recommend it — I enjoyed the story, but I didn't enjoy the long fights.* 🎬\n\n**Your questions:** *Who was in it? What was the best moment? Was it frightening?*\n\n**Check:** *-ed* (feelings) vs *-ing* (the thing): *bored / boring*."),
+    suggested("**Sample answer:** *I watched the film Inception last month. It was exciting and surprising. At the end I felt confused but amazed! I recommend it — I enjoyed the story, but I didn't enjoy the long fights.* 🎬\n\n**Your questions:** *Who was in it? What was the best moment? Was it frightening?*\n\n**Check:** *-ed* (feelings) vs *-ing* (the thing): *bored / boring*."),
     text(
       "Talk to your teacher.",
       "- What do you enjoy doing at the weekend? What do you hate doing? 😄\n- What's something you want to learn this year? Something you hope to do one day? 🎯\n- What's the most boring thing you have to do every week? 😴\n- What music makes you feel excited? Relaxed? Sad? 🎶",

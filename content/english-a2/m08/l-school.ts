@@ -82,6 +82,8 @@ export default lesson("a2-8.school", "School subjects", () => [
       "Complete.",
       "1. I got an A in my maths test — the best [grade/mark] in the class! 🏆\n2. Look at the [timetable/schedule] — what's our first lesson on Monday?\n3. In [chemistry], we mixed two liquids and they changed color. 🧪\n4. I studied all night, so I [passed] the exam. ✅\n5. In [geography], we learned about the rivers of Kazakhstan. 🌍\n6. My favorite lesson was [PE] — we played basketball every Friday. 🏀",
     ),
+    text("Use the new words. 🗣️", "- Which do you prefer: **art** or **music**? Why? 🎨🎵\n- Which **foreign language** do you want to learn after English?\n- What's your **timetable** like on Monday? Is it a hard day?\n- Do you like **PE**? What do you do in PE lessons?"),
+    suggested("**Sample answers:**\n- *Art — I love drawing.*\n- *Korean / Spanish / Chinese.*\n- *On Monday I have maths, literature, PE and English — it's a long day!*\n- *Yes! We play basketball and run.*"),
   ]),
 
   section("Grammar: good at, interested in", [
@@ -133,6 +135,8 @@ export default lesson("a2-8.school", "School subjects", () => [
       { q: "What do first-graders in Kazakhstan bring on September 1st?", options: ["*flowers", "cakes", "books"] },
       { q: "Finnish children start school at the age of…", options: ["*seven", "five", "six"] },
     ]),
+    text("Talk about the article.", "- Which school rule is the most surprising for you? Why?\n- Do you want to clean your classroom like students in Japan? Why / why not? 🧹\n- What's special about schools in Kazakhstan? Tell a foreign student."),
+    suggested("**Sample answers:**\n- *Planes stop for an exam in Korea — amazing!* ✈️\n- *Yes — it teaches you to be responsible. / No — I don't have time!*\n- *On September 1st we bring flowers, and an older student rings the first bell. We have to wear a uniform.*"),
   ]),
 
   section("Listening: My school days", [

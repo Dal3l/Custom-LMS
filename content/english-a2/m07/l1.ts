@@ -35,7 +35,7 @@ export default lesson("a2-7.1", "What's new?", () => [
       "Talk to your teacher.",
       "- What's the best news you've had this month? 🎉\n- Who do you tell good news first? Why that person?\n- Do you share your news online, or do you keep it private? 🔒\n- How do you react when a friend tells you big news by text and not in person? 🤔",
     ),
-    suggested("**Sample answers:**\n- *I've passed my exam!* 🎉\n- *My best friend — she's always happy for me.*\n- *I keep it private. / I post big news online.* 🔒\n- *It's a bit strange — big news should be in person.* 🤔"),
+    suggested("**Sample answers:**\n- *I've passed my exam!* 🎉\n- *My best friend — she's always happy for me.*\n- *I keep it private. / I post big news online.* 🔒\n- *It's a bit strange — I like big news in person.* 🤔"),
     tip("Guessing the stories is the fun part — accept any answer. The student will say *Dana passed her driving test* (Past Simple) — perfect. Later today: *She's just passed it!*"),
   ]),
 
@@ -70,6 +70,8 @@ export default lesson("a2-7.1", "What's new?", () => [
       "Complete.",
       "1. Arman and Zarina are going to get married! They got [engaged] last week. 💍\n2. My sister had a [baby] — a little girl! 👶\n3. We've moved [house] — come and see our new flat! 📦\n4. He's [graduated] from university! 🎓\n5. I've passed my driving [test]! 🚗\n6. She got a [promotion] — now she's the boss! 📈\n7. They broke [up] after three years. 💔\n8. — I've got a new job! — [Congratulations]! 🎉",
     ),
+    text("Use the new words. 🗣️", "- Has anyone in your family **got a pet** or **had a baby** this year?\n- Have you **got a haircut** this month? Do you like it? 💇\n- When are you going to **graduate from** school or university?"),
+    suggested("**Sample answers:**\n- *Yes — my aunt has just had a baby girl!*\n- *Yes, I've just got a haircut. I love it!*\n- *I'm going to graduate from school in 2028.*"),
   ]),
 
   section("Reading: Life updates", [
@@ -99,6 +101,8 @@ export default lesson("a2-7.1", "What's new?", () => [
       { q: "What has the puppy already eaten?", options: ["*a sneaker", "a sandwich", "a book"] },
       { q: "What has Aigerim already done in the new flat?", options: ["*painted the bedroom", "unpacked all the boxes", "had a party"] },
     ]),
+    text("Talk about the posts.", "- Whose news is the best, in your opinion? Why?\n- Leo hasn't chosen a name for the puppy yet. Help him: give 3 ideas! 🐶\n- What's your news this month? Tell your teacher: *I've just… I haven't… yet.*"),
+    suggested("**Sample answers:**\n- *Dana's — she's finally passed her test! / Leo's — a puppy!*\n- *Sneaker — he loves sneakers! 😄 / Max / Lucky*\n- *I've just finished my exams. I haven't been to the new mall yet.*"),
   ]),
 
   section("Grammar: just, already, yet", [
@@ -163,8 +167,8 @@ export default lesson("a2-7.1", "What's new?", () => [
       ["Mia has sent her CV to three museums.", true],
       ["Two museums have already answered.", false],
     ]),
-    text("Talk about the listening.", "- What are Mia's two big news?\n- What hasn't happened yet with her job?\n- How do you tell friends your big news — call, text or in person?"),
-    suggested("**Answers:** *She's finished her exams, and she and Kenji have got engaged. She's sent her CV to three museums, but nobody has answered yet.*\n\n**Sample opinion:** *In person — I want to see their face!*"),
+    text("Talk about the listening.", "- What are Mia's two big news?\n- What hasn't happened yet with her job?\n- Mia's mom has already made a list of 200 guests! How many people do you want at a big party — your birthday or a wedding?"),
+    suggested("**Answers:** *She's finished her exams, and she and Kenji have got engaged. She's sent her CV to three museums, but nobody has answered yet.*\n\n**Sample opinion:** *Not many — maybe 30. I don't like big parties.*"),
   ]),
 
   section("Let's talk: Life update", [

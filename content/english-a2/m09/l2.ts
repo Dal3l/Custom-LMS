@@ -32,7 +32,7 @@ export default lesson("a2-9.2", "Too much screen time", () => [
     suggested("**Sample answer:** *Sleep — 4. I go to bed too late. Sport — 6. Screen time — 3. Food — 7. Friends and family — 9. Work — 5. Hobbies — 6.* ⚖️\n\n**Your follow-ups:** *Why only 4 for sleep? What's the problem? What's going well?*"),
     text(
       "Talk to your teacher.",
-      "- Which part of your life has the lowest score? Why? 🤔\n- What time did you go to bed yesterday? What were you doing before you slept? 🌙\n- When do you feel the most stressed in your week? 😫\n- What one small change would make your week better?",
+      "- Which part of your life has the lowest score? Why? 🤔\n- What time did you go to bed yesterday? What were you doing before you slept? 🌙\n- When do you feel the most stressed in your week? 😫\n- What one small change can make your week better?",
     ),
     suggested("**Sample answers:**\n- *Sleep — I watch series until 2.* 🤔\n- *At midnight. I was scrolling on my phone.* 🌙\n- *On Monday — so much work!* 😫\n- *Going for a walk every evening.*"),
     tip("Do the wheel yourself too and share your scores — it makes the conversation real. Keep notes: you'll use the student's problems later in the role-play."),
@@ -65,6 +65,8 @@ export default lesson("a2-9.2", "Too much screen time", () => [
       "Complete.",
       "1. I watched a series until 3 a.m. — I stayed [up] too late. 🌙\n2. I [overslept] and missed my bus! ⏰😱\n3. My grandpa takes a [nap] after lunch every day. 🛋️\n4. I sit at my desk all day — I don't get enough [exercise]. 🪑\n5. I used to run, but now I'm out of [shape]. 🫠\n6. You've worked for 5 hours. Take a [break]! ☕\n7. She worked 70 hours a week and [burned/burnt] out. 🔥\n8. My morning [routine]: coffee, shower, a short walk. 🔁",
     ),
+    text("Use the new words. 🗣️", "- Do you **take a nap** after school? How long?\n- How many hours do you **sit** every day? Are you **in shape** or **out of shape**?\n- When do you **take a break** from studying? What do you do in your break?\n- What's your evening **routine**? Is it a good **balance**?"),
+    suggested("**Sample answers:**\n- *No, I don't. / Yes, 20 minutes after lunch.*\n- *About 8 hours! I'm a bit out of shape.*\n- *Every hour — I walk or eat a snack.*\n- *Homework, dinner, a series, bed. Not much sport!*"),
   ]),
 
   section("Listening: Ask the sleep doctor", [

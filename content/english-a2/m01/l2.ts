@@ -100,8 +100,8 @@ export default lesson("a2-1.2", "Famous firsts", () => [
       ["Neil Papworth sent the first text message from a phone.", false],
       ["Bell's first words on the phone were to Mr. Watson.", true],
     ]),
-    text("Talk about the reading.", "- Which “first” on the timeline is the most important, do you think? Why?\n- Which one surprised you? (12 seconds! “Merry Christmas”!) 😮\n- Gagarin's rocket took off from Kazakhstan. Do you want to see a rocket launch at Baikonur? Why / why not? 🚀"),
-    suggested("**Sample answers:**\n- *The telephone — without it, we don't have smartphones today.* / *Gagarin's flight — it opened space for everyone.*\n- *That the first flight was only 12 seconds! / That the first text message was “Merry Christmas”.*\n- *Yes! I want to see a rocket take off one day.*\n\n**Ask more:** *What famous “first” do you want to see in your life? (the first person on Mars?)*"),
+    text("Talk about the reading.", "- Which “first” on the timeline do you want to see with your own eyes? Why?\n- Which one surprised you? (12 seconds! “Merry Christmas”!) 😮\n- Gagarin's rocket took off from Kazakhstan. Do you want to see a rocket launch at Baikonur? Why / why not? 🚀"),
+    suggested("**Sample answers:**\n- *Gagarin's rocket — I love space! / The first flight — 12 seconds, it's so funny.*\n- *That the first flight was only 12 seconds! / That the first text message was “Merry Christmas”.*\n- *Yes! I want to see a rocket take off one day.*\n\n**Ask more:** *What famous “first” do you want to see in your life? (the first person on Mars?)*"),
   ]),
 
   section("Grammar: Irregular verbs", [
@@ -163,8 +163,8 @@ export default lesson("a2-1.2", "Famous firsts", () => [
       "Make 3 questions about the timeline for your teacher: *Who…? What…? When…?*\n\n*Who flew for 12 seconds? What did Papworth send?*\n\nThen your teacher asks you. Who gets more points? 🏆",
     ),
     suggested("**Sample questions:** *Who flew for 12 seconds? (the Wright brothers) — What did Papworth send? (the first text message) — When did Gagarin fly into space? (in 1961) — Who made the first phone call? (Bell)*\n\n**Your questions for the student:** *Who walked on the Moon first? What did people upload in 2005? When did the first plane fly?*"),
-    text("Talk to your teacher.", "- What's the most important invention of the last 20 years? 📱🤖\n- What “first” do you remember in your life? (first phone, first trip, first concert…)\n- What do you want to be the first in your family to do? 🥇"),
-    suggested("**Sample answers:**\n- *The smartphone. / AI — it can do a lot.* 📱🤖\n- *My first phone — I was 10. / My first concert.*\n- *I want to be the first in my family to study abroad.* 🥇"),
+    text("Talk to your teacher.", "- What invention do you want to have in the future? (a robot for homework? a flying car?) 🤖\n- What “first” do you remember in your life? (first phone, first trip, first concert…)\n- What do you want to be the first in your family to do? 🥇"),
+    suggested("**Sample answers:**\n- *A robot for homework! / A flying car — no traffic!* 🤖\n- *My first phone — I was 10. / My first concert.*\n- *I want to be the first in my family to study abroad.* 🥇"),
   ]),
 
   section("Wrap-up", [

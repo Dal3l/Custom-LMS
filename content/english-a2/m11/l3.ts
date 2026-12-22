@@ -34,10 +34,10 @@ export default lesson("a2-11.3", "Amazing places", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- Which place would you like to visit first? Why? ✈️\n- What's the most amazing place you've ever seen with your own eyes?\n- Do you prefer nature or cities when you travel? 🏞️🏙️\n- Is there a place in your country that foreigners don't know about — but should? 🤫",
+      "- Which place do you want to visit first? Why? ✈️\n- What's the most amazing place you've ever seen with your own eyes?\n- Do you prefer nature or cities when you travel? 🏞️🏙️\n- Is there a place in your country that foreigners don't know about — but should? 🤫",
     ),
     suggested("**Sample answers:**\n- *Iceland — I want to see the volcanoes.* ✈️\n- *The Charyn Canyon.*\n- *Nature — it's more relaxing.* 🏞️\n- *Yes — the Altyn-Emel park with the singing dune!* 🤫"),
-    tip("Let the student guess the countries before checking. One is close to home — Charyn Canyon is about 200 km from Almaty. Ask: *Have you been there? Would you go?*"),
+    tip("Let the student guess the countries before checking. One is close to home — Charyn Canyon is about 200 km from Almaty. Ask: *Have you been there? Do you want to go?*"),
   ]),
 
   section("Vocabulary: Landscapes", [
@@ -67,10 +67,12 @@ export default lesson("a2-11.3", "Amazing places", () => [
       "Complete.",
       "1. The river made a deep [canyon] over millions of years. 🏜️\n2. After the rain, you can see the sky's [reflection] in the water. 🪞\n3. The view from the top was [breathtaking/stunning]! 😮\n4. People swim in the [hot] spring even in winter. ♨️\n5. This place is [unique] — there's nothing like it in the world. 1️⃣\n6. Animals live safely in the national [park]. 🦌\n7. The Alps are a [mountain] range in Europe. 🏔️\n8. Tourists must [protect] nature — don't leave rubbish! 🛡️",
     ),
+    text("Use the new words. 🗣️", "- What's the biggest **mountain range** in Kazakhstan? Have you been there?\n- Which place in your country is **unique**? Why?\n- Where can you see a beautiful **reflection** — in a lake, in a mirror, in a window? 🪞"),
+    suggested("**Sample answers:**\n- *The Tian Shan. Yes — I've been to Shymbulak.*\n- *The Singing Dune in Altyn-Emel — it sings!*\n- *In Kolsai Lake — the mountains are in the water!*"),
   ]),
 
   section("Reading: Four places from another planet", [
-    tip("A long text (about 330 words). Read one place at a time. After each one, the student says in one sentence why it's unique. Then: *Which place would you choose for your holiday?*"),
+    tip("A long text (about 330 words). Read one place at a time. After each one, the student says in one sentence why it's unique. Then: *Which place do you want to visit on holiday?*"),
     trueFalse(
       "Read the article. True or false?",
       [
@@ -106,6 +108,8 @@ export default lesson("a2-11.3", "Amazing places", () => [
       ["about 3,650 meters high", "Salar de Uyuni"],
       ["about 200 km from Almaty", "Charyn Canyon"],
     ]),
+    text("Talk about the article.", "- Which place is the most unusual, in your opinion? Why?\n- Which place do you want to visit first? What do you want to do there?\n- A tourist wants to see Charyn Canyon. What can you tell him about it?"),
+    suggested("**Sample answers:**\n- *Salar de Uyuni — the sky is under your feet!*\n- *Zhangjiajie — I want to see the \"Avatar\" mountains.*\n- *It's about 200 km from Almaty. Go in spring or autumn — summer is very hot. Wear good shoes!*"),
   ]),
 
   section("Grammar: the Andes, Lake Baikal", [
@@ -147,8 +151,8 @@ export default lesson("a2-11.3", "Amazing places", () => [
       ["Ben says you don't need sunglasses.", false],
       ["Ben advises drinking a lot of water.", true],
     ]),
-    text("Talk about the listening.", "- When should you visit Charyn Canyon? Why?\n- What's special about Salar de Uyuni? What's Ben's advice?\n- Which place would you choose? Why?"),
-    suggested("**Answers:** *In spring or autumn — summer is too hot. In the rainy season it's like a mirror — the sky above and below. Drink a lot of water and bring sunglasses.*\n\n**Sample opinion:** *Salar de Uyuni — the photos would be amazing!*"),
+    text("Talk about the listening.", "- When should you visit Charyn Canyon? Why?\n- What's special about Salar de Uyuni? What's Ben's advice?\n- Ben says: bring sunglasses to Salar de Uyuni. What do people need on a trip to the mountains — or to the desert?"),
+    suggested("**Answers:** *In spring or autumn — summer is too hot. In the rainy season it's like a mirror — the sky above and below. Drink a lot of water and bring sunglasses.*\n\n**Sample opinion:** *Water, a hat, sunglasses and good shoes.*"),
   ]),
 
   section("Review: Module 11", [
@@ -185,7 +189,7 @@ export default lesson("a2-11.3", "Amazing places", () => [
   section("Let's talk: Your amazing place", [
     text(
       "Talk to your teacher.",
-      "- Describe a place which you love — your teacher guesses where it is. 🗺️\n- Should famous places limit the number of tourists? Why / why not? 🎟️\n- Would you visit a place only because it looks great on Instagram? 📸\n- What's one place in your country that every foreigner should see? Why?",
+      "- Describe a place which you love — your teacher guesses where it is. 🗺️\n- Should famous places limit the number of tourists? Why / why not? 🎟️\n- Do you visit places only because they look great on Instagram? 📸\n- What's one place in your country that every foreigner should see? Why?",
     ),
     suggested("**Sample answers:**\n- *It's a place where there are mountains and a lake which is very blue.* → *Kolsai!* 🗺️\n- *Yes — too many tourists destroy nature.* 🎟️\n- *No — I want real experiences.* 📸\n- *Turkestan — it's very old and beautiful.*"),
     tip("*If you have time:* “Travel agent” role-play — the student sells a trip to Charyn Canyon (or another place) to you, a very difficult customer: *Is it safe? Is it expensive? Why not the Grand Canyon?* 😄"),

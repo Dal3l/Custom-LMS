@@ -154,8 +154,8 @@ export default lesson("a2-1.1", "What did you do?", () => [
       ["Sara didn't take any photos.", false],
       ["Leo had a lie-in on Saturday.", false],
     ]),
-    text("Talk about the listening.", "- What did Sara do at the weekend? What about Leo?\n- What was the best part of Leo's weekend?\n- Whose weekend is more like your weekends? Why?"),
-    suggested("**Answers:** *Sara went to an Imagine Dragons concert and got home at 2 a.m. Leo stayed at home, cleaned the flat and did the shopping. The best part — a lie-in until 11 on Sunday.*\n\n**Sample opinion:** *Leo's — I usually stay at home and clean!* 😄"),
+    text("Talk about the listening.", "- What did Sara do at the weekend? What about Leo?\n- What was the best part of Leo's weekend?\n- Sara got home at 2 a.m. before Monday. Is it OK for you to go to bed so late? Why / why not?"),
+    suggested("**Answers:** *Sara went to an Imagine Dragons concert and got home at 2 a.m. Leo stayed at home, cleaned the flat and did the shopping. The best part — a lie-in until 11 on Sunday.*\n\n**Sample opinion:** *No — on Monday I'm a zombie! / Yes, sometimes — a concert is more important.* 😄"),
   ]),
 
   section("Video: Last weekend", [

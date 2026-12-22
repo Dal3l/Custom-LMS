@@ -62,6 +62,8 @@ export default lesson("a2-2.3", "Urban legends", () => [
       "Complete.",
       "1. The video went [viral] — 10 million views in one day! 📈\n2. It wasn't a real photo. It was [fake]. ❌\n3. Scientists can [prove] it with tests. 🔬\n4. I don't [believe] you! 🤨\n5. Is it true or just a [rumor/rumour]? 🗣️\n6. The photo of the monster was a [hoax] — a trick! 🎭\n7. A [scientist] tested the goldfish. 👩‍🔬\n8. Everyone believes it, but it's wrong. It's a [myth]. ❌",
     ),
+    text("Use the new words. 🗣️", "- Did you ever **believe** a **rumor** about a famous person? What was it?\n- What was the last video that **went viral** in your country? Was it **real** or **fake**?\n- How can you **prove** that a photo is fake? 🔍"),
+    suggested("**Sample answers:**\n- *Yes — that a famous singer was in Almaty. It was fake!*\n- *A video of a cat on a horse — it was real!* 🐈\n- *Look for the same photo on other websites. / Check the date.*"),
   ]),
 
   section("Reading: Myth busters", [

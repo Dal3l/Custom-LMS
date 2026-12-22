@@ -23,12 +23,12 @@ import {
 
 // 3.3 City vs country — skills lesson: reading opinions, a radio phone-in, a debate, writing an email with an opinion (A2 Key style); review of module 3.
 export default lesson("a2-3.3", "City vs country", () => [
-  section("Warm-up: Would you rather…?", [
+  section("Warm-up: This or that?", [
     box("Today you will…", "- read and listen to opinions: city or country? 🏙️🌳\n- give your opinion with reasons: *I think… because…*\n- have a debate and write an email"),
     picture("City or country?", ["photos/city-astana.jpg", "photos/country-village.jpg"], "Astana, Kazakhstan — and a village in Devon, England"),
     text(
-      "Game: Would you rather…? 🤔",
-      "Choose and say why — fast!\n\n- … live in a flat in the center or in a house in a village? 🏢🏡\n- … go to work by metro or by bike through a forest? 🚇🚲\n- … have 100 neighbours or 2 neighbours and 10 cows? 🐄😄\n- … hear cars at night or birds at 5 a.m.? 🚗🐦\n- … have 50 cafés near your home or 1 shop that closes at 6? ☕🏪",
+      "Game: This or that? 🤔",
+      "Choose and say why — fast! Do you prefer to…\n\n- … live in a flat in the center or in a house in a village? 🏢🏡\n- … go to work by metro or by bike through a forest? 🚇🚲\n- … have 100 neighbours or 2 neighbours and 10 cows? 🐄😄\n- … hear cars at night or birds at 5 a.m.? 🚗🐦\n- … have 50 cafés near your home or 1 shop that closes at 6? ☕🏪",
     ),
     suggested("**Sample answers:**\n- *A flat in the center — it's more convenient.* 🏢\n- *By bike through a forest — it's healthier!* 🚲\n- *Two neighbours and ten cows — it's quieter!* 🐄😄\n- *Birds — they're nicer than cars.*\n- *Fifty cafés — I love coffee!*"),
     tip("Answer the questions too — and choose differently from the student sometimes. Ask *Why?* after every answer, so the student starts giving reasons."),
@@ -65,9 +65,11 @@ export default lesson("a2-3.3", "City vs country", () => [
       "Complete.",
       "1. There are too many people on the bus. It's very [crowded]. 👥\n2. I can't sleep — the street is so [noisy]! 📢\n3. The air in the city is [polluted]. 🏭\n4. I go to the mountains for some fresh [air]. 🌬️\n5. We were in a traffic [jam] for an hour! 🚗🚗\n6. The village is quiet and [peaceful]. 🕊️\n7. My [neighbours/neighbors] are very friendly. 🏠👋\n8. There's nothing to do here. It's so [boring]! 😴",
     ),
+    text("Use the new words. 🗣️", "- Is your city **crowded**? When is it the most crowded?\n- Where is the air fresher: in your city or in your grandparents' village? Is there **pollution** in your city? 🌫️\n- What **entertainment** is there for teenagers in your town?\n- Is **the cost of living** higher in the city or in the country? Why?"),
+    suggested("**Sample answers:**\n- *Yes — the metro is very crowded at 8 a.m.*\n- *The air is fresher in the village. In winter there's a lot of pollution in Almaty.*\n- *Cinemas, a skate park, cafés and shopping centers.*\n- *It's higher in the city — flats are more expensive.*"),
   ]),
 
-  section("Reading: Where would you rather live?", [
+  section("Reading: Where do you prefer to live?", [
     tip("Three posts from a forum. Read one at a time, and after each ask: *City or country? What are their reasons?* Write the reasons in two columns on the board: 👍 and 👎."),
     trueFalse(
       "Read the posts. True or false?",
@@ -81,7 +83,7 @@ export default lesson("a2-3.3", "City vs country", () => [
       ],
       {
         read: [
-          "## 🏙️🌳 Forum: City or country — where would you rather live?",
+          "## 🏙️🌳 Forum: City or country — where do you prefer to live?",
           "**aliya_almaty:** I grew up in a small village near Taraz. It was beautiful and peaceful, but there was nothing to do for teenagers! 😴 The nearest cinema was 40 kilometers away. Now I live in Almaty. It's more expensive and the traffic is terrible, but life is much more exciting — concerts, cafés, my university… I'm a city girl now! 🎉",
           "**mark_in_wales:** I lived in London for 15 years. Then, two years ago, my family moved to a small village in Wales. 🏴 Best decision ever! The air is cleaner, the houses are cheaper, and I don't sit in traffic jams for two hours a day. I work online from home. The internet is slower than in London, but the view from my window is much better! 🐑",
           "**kenji_tokyo:** Tokyo is one of the biggest cities in the world, but it's not as noisy as people think — and it's very safe and clean. Public transport is the best I know: the trains are never late! 🚄 My flat is tiny — only 20 m² — but I don't care. Everything I need is a 5-minute walk away. 🍜",
@@ -172,7 +174,7 @@ export default lesson("a2-3.3", "City vs country", () => [
     ),
     suggested("**Team City:** *There are more jobs. Transport is better. There are more cafés, cinemas and shops.*\n\n**Team Country:** *The air is cleaner. Life is cheaper and quieter. People are friendlier.*\n\n**Answering:** *That's true, but the city is noisier. / I don't agree, because…*"),
     tip("Take the other side and argue a little harder than the student — it makes them speak more. At the end, say what the student said well and 2 useful phrases they can add: *That's a good point, but… On the other hand…*"),
-    text("Talk to your teacher.", "- Where do you want to live in 10 years? Why? 🏡\n- What's the best and the worst thing about your city?\n- What would make your city better? 🛠️"),
+    text("Talk to your teacher.", "- Where do you want to live in 10 years? Why? 🏡\n- What's the best and the worst thing about your city?\n- What does your city need to be better? 🛠️"),
     suggested("**Sample answers:**\n- *In a big city abroad. / In a house near the mountains.* 🏡\n- *The best — the mountains. The worst — the traffic.*\n- *More parks and a better metro.* 🛠️"),
   ]),
 
@@ -221,7 +223,7 @@ export default lesson("a2-3.3", "City vs country", () => [
   ),
   homework(
     [
-      write("Write a forum post: “Where would you rather live — in a city or in the country?” Give 3 reasons and compare. (60+ words)", 60),
+      write("Write a forum post: “Where do you prefer to live — in a city or in the country?” Give 3 reasons and compare. (60+ words)", 60),
       record("Record your opinion: city or country? Give 3 reasons. (1 minute)", 60),
     ],
     "Homework: Writing and speaking",

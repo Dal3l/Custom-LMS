@@ -72,6 +72,8 @@ export default lesson("a2-3.2", "The best in the world", () => [
       "Complete.",
       "1. Everest is a very high [mountain]. 🏔️\n2. The Sahara is a hot, dry [desert]. 🏜️\n3. Baikal is a very [deep] lake. ⬇️\n4. The Amazon is a [river] in South America. 🌊\n5. Bali is an [island] in Indonesia. 🏝️\n6. Niagara Falls is a famous [waterfall]. 💦\n7. The Pacific is the biggest [ocean]. 🌊\n8. It never rains here. It's very [dry]. ☀️",
     ),
+    text("Use the new words. 🗣️", "- Which is more interesting for you: a **rainforest**, an **island** or a **waterfall**? Why?\n- What's the tallest **skyscraper** in your city? Is it taller than the Burj Khalifa? 😄\n- Is your city **dry** or **wet** in summer? Which season is the best?"),
+    suggested("**Sample answers:**\n- *An island — I love the sea.*\n- *In Almaty it's the Esentai Tower. It's much smaller than the Burj Khalifa!*\n- *It's dry and hot in summer. Autumn is the best.*"),
   ]),
 
   section("Reading: Planet of records", [
@@ -104,6 +106,8 @@ export default lesson("a2-3.2", "The best in the world", () => [
       { q: "The Sahara is almost as big as…", options: ["*the USA", "Kazakhstan", "Europe and Asia together"] },
       { q: "What is still a question for scientists?", options: ["*Is the Amazon longer than the Nile?", "How tall is the Burj Khalifa?", "Is the Caspian Sea a lake?"] },
     ]),
+    text("Talk about the article.", "- Which record is the most amazing, in your opinion? Why?\n- Which place do you want to see: Everest, the Burj Khalifa or Baikal? Why?\n- Make a record for your city: *the oldest…, the tallest…, the most beautiful…*"),
+    suggested("**Sample answers:**\n- *Baikal — it's 25 million years old! / The Burj Khalifa — you can see it from 95 km.*\n- *Baikal — I want to drive on the ice!* 🧊\n- *The tallest building in Almaty is… The oldest park is… The most beautiful place is Kok-Tobe at night.*"),
   ]),
 
   section("Grammar: the biggest, the most beautiful", [
@@ -123,7 +127,7 @@ export default lesson("a2-3.2", "The best in the world", () => [
     ),
     drag(
       "Complete the travel post.",
-      "Kazakhstan is [the] biggest country in Central Asia. [The] most beautiful place for me is Kolsai Lakes — the water is [the] clearest I've ever seen! 💙 Almaty is [the] biggest city. Summer is the [best] time to visit, but winter is the [cheapest]. The [most] amazing thing? The people — they are the [friendliest] in the world! 😊",
+      "Kazakhstan is [the] biggest country in Central Asia. [The] most beautiful place for me is Kolsai Lakes — the water is [the] clearest in Kazakhstan! 💙 Almaty is [the] biggest city. Summer is the [best] time to visit, but winter is the [cheapest]. The [most] amazing thing? The people — they are the [friendliest] in the world! 😊",
       ["a", "good", "more", "friendlier"],
     ),
   ]),
@@ -174,7 +178,7 @@ export default lesson("a2-3.2", "The best in the world", () => [
       ["The winner had three points.", false],
       ["The last question was the most difficult.", true],
     ]),
-    text("Talk about the listening.", "- What's the biggest ocean? Which is longer — the Volga or the Danube?\n- Who won and why wasn't Arman surprised?\n- Would you like to be on a quiz show? What topic? 🏆"),
+    text("Talk about the listening.", "- What's the biggest ocean? Which is longer — the Volga or the Danube?\n- Who won and why wasn't Arman surprised?\n- Do you want to be on a quiz show? What topic? 🏆"),
     suggested("**Answers:** *The Pacific. The Volga — it's the longest river in Europe. Dana won with two points; her mom is a geography teacher.*\n\n**Sample opinion:** *Yes — about films!*"),
   ]),
 
@@ -192,9 +196,9 @@ export default lesson("a2-3.2", "The best in the world", () => [
     suggested("**Sample questions:** *What's the biggest city in Kazakhstan? (Almaty) — What's the longest river in the world? (the Nile) — Who's the oldest person in your family? — What's the most expensive thing in your home?*\n\n**Your questions for the student:** *What's the highest mountain in Kazakhstan? What's the smallest country in the world? What's the most popular sport in your country?*"),
     text(
       "Talk to your teacher.",
-      "- What's the best place you've ever visited? Why? 🌍\n- What's the most beautiful place in your city?\n- Is your city as big as Almaty? As old? As green? 🌳\n- What's the most useful thing in your bag right now? 🎒",
+      "- What's the most interesting place you visited — with your family or your school? Why? 🌍\n- What's the oldest building in your city?\n- Is your city as big as Almaty? As old? As green? 🌳\n- What's the most useful thing in your bag right now? 🎒",
     ),
-    suggested("**Sample answers:**\n- *Istanbul — it's the most interesting city.* 🌍\n- *The park by the river.*\n- *No, it isn't as big as Almaty, but it's greener.* 🌳\n- *My phone!* 🎒"),
+    suggested("**Sample answers:**\n- *Istanbul — it's the most interesting city I know.* 🌍 / *The museum in Astana — we went there with our class.*\n- *The old theater in the center — it's 100 years old!*\n- *No, it isn't as big as Almaty, but it's greener.* 🌳\n- *My phone!* 🎒"),
     tip("*If you have time:* “The most… in my life”: the student finishes 4 sentences — *The best day… The scariest moment… The most delicious food… The worst trip…* — and you ask one more question about each."),
   ]),
 
@@ -261,7 +265,7 @@ export default lesson("a2-3.2", "The best in the world", () => [
       write("Write about the records of your country or city: the biggest, the oldest, the most beautiful, the most popular… (50+ words)", 50, {
         read: "*Example:* Almaty is the biggest city in Kazakhstan. The most famous place is Medeu — it's one of the highest skating rinks in the world. The most popular food is beshbarmak. The most beautiful time of the year is spring, when the apple trees are in flower. 🍎 Almaty isn't as cold as Astana in winter!",
       }),
-      record("Record your answer: What's the best place you've ever visited? Why is it the best? (1 minute)", 60),
+      record("Record your answer: What's the most interesting place you know? Why is it the best? (1 minute)", 60),
     ],
     "Homework: Writing and speaking",
   ),

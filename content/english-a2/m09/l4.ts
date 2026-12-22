@@ -27,7 +27,7 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
     box("Today you will…", "- read job ads and choose a job 💼\n- answer interview questions: *Tell me about yourself. Why do you want this job?* 🎤\n- have a real interview with your teacher!"),
     text(
       "Talk to your teacher.",
-      "- Have you ever had a job interview (or an interview for a school, a club, a visa)? How did you feel? 😰\n- What's the worst thing you can do at an interview? 😱 (be late? check your phone?)\n- What was your first job — or what job would you like to try for the summer? 🍦☕🏕️\n- Do you like talking about yourself? Is it easy or difficult? Why?",
+      "- Have you ever had a job interview (or an interview for a school, a club, a visa)? How did you feel? 😰\n- What's the worst thing you can do at an interview? 😱 (be late? check your phone?)\n- What was your first job — or what job do you want to try in the summer? 🍦☕🏕️\n- Do you like talking about yourself? Is it easy or difficult? Why?",
     ),
     suggested("**Sample answers:**\n- *Yes, for a visa. I was very nervous.* 😰\n- *Be late or not know anything about the company.* 😱\n- *I worked in a café. / I'd like to work at a summer camp.* 🍦☕🏕️\n- *No — I don't like talking about myself.*"),
     tip("Share a funny or scary interview story of your own — it relaxes the student. Write their “interview nightmares” on the board; you'll use them later as *Don'ts*."),
@@ -53,7 +53,7 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
         ].join("\n\n"),
       },
     ),
-    text("Talk to your teacher.", "- Which job would you choose? Why? Which one isn't for you?\n- Is it a good idea to work for free as a volunteer? Why / why not? 🤔"),
+    text("Talk to your teacher.", "- Which job do you want to choose? Why? Which one isn't for you?\n- Is it a good idea to work for free as a volunteer? Why / why not? 🤔"),
     suggested("**Sample answers:**\n- *The summer camp — I love kids. Not the café — I'm bad at early mornings.*\n- *Yes — you get experience. / No — people need money.* 🤔"),
   ]),
 
@@ -88,6 +88,8 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
       "Complete.",
       "1. I want to [apply] for the job at the café. 📝\n2. Please send us your [CV/résumé] by email. 📄\n3. I don't have any [experience], but I learn fast. 🧳\n4. My biggest [strength] is that I'm good with people. 💪\n5. She always finishes on time — she's very [reliable]. ✅\n6. I like working with others — I'm a team [player]. 🤝\n7. It's a [part-time] job — only 20 hours a week. ⏰\n8. Congratulations! You got the [job]! 🎉",
     ),
+    text("Use the new words. 🗣️", "- Are you **organized**? Give an example.\n- Are you **a team player**? When did you work in a team?\n- What's more important for your first job: the **salary** or the experience? Why?"),
+    suggested("**Sample answers:**\n- *Yes — I always plan my week in my notebook.*\n- *Yes — we did a school project together and won!*\n- *The experience — I'm young, I need to learn.*"),
   ]),
 
   section("Useful phrases: Tell me about yourself", [
@@ -133,7 +135,7 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
 
   section("Video: A job interview", [
     video("Watch an example job interview in easy English. Write down 2 questions and 2 good answers.", "0k0Uc9uAJwk"),
-    text("Talk to your teacher.", "- Which question from the video is the most difficult for you? Why?\n- How would you answer it?"),
+    text("Talk to your teacher.", "- Which question from the video is the most difficult for you? Why?\n- How can you answer it?"),
     suggested("**Sample answers:**\n- *\"What's your weakness?\" — it's difficult to be honest.*\n- *\"Sometimes I'm too slow, because I check everything twice. I'm learning to work faster.\"*"),
   ]),
 

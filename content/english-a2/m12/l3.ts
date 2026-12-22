@@ -169,7 +169,7 @@ export default lesson("a2-12.3", "A2 Key practice", () => [
       ["You can watch the crossing on a webcam.", true],
       ["The guide says you can write on the cars.", false],
     ]),
-    text("Talk about the listening.", "- When did the Beatles take the famous photo? How many photos did the photographer take?\n- What's strange about Paul McCartney on the cover?\n- Is there a famous photo place in your city? Would you take this photo? 📸"),
+    text("Talk about the listening.", "- When did the Beatles take the famous photo? How many photos did the photographer take?\n- What's strange about Paul McCartney on the cover?\n- Is there a famous photo place in your city? Do you want to take this photo? 📸"),
     suggested("**Answers:** *On 8 August 1969, at about 11:30. Six — the fifth became the cover. He isn't wearing any shoes.*\n\n**Sample opinion:** *Yes — the Baiterek tower in Astana!*"),
   ]),
 

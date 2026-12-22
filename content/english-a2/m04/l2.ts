@@ -70,6 +70,8 @@ export default lesson("a2-4.2", "My week ahead", () => [
       "Complete.",
       "1. I'm going to the dentist. I have an [appointment] at 10. 🩺\n2. The [deadline] for the project is Friday! ⏰\n3. Are you [free] on Saturday evening? 🟢\n4. Sorry, I can't. I'm very [busy] this week. 🔴\n5. It's raining, so they [canceled/cancelled] the match. ❌\n6. Let's [book] a table at the new café. 📞\n7. My cousin is getting married — I'm going to her [wedding]! 💍\n8. Can we [move] the meeting to Tuesday? 📅",
     ),
+    text("Use the new words. 🗣️", "- What **appointments** do you have this week? *I'm seeing the dentist on…*\n- Are you going to a **match** or a **wedding** soon? Who's playing / getting married?\n- Your friend **invites** you to a party on Saturday, but you're busy. What do you say? Can you **move** it to Sunday?"),
+    suggested("**Sample answers:**\n- *I'm seeing the dentist on Thursday. I'm having a haircut on Saturday.*\n- *I'm going to a football match on Sunday — Kairat is playing!*\n- *Sorry, I'm busy on Saturday. Can we move it to Sunday?*"),
   ]),
 
   section("Reading: Aigerim's week", [
@@ -104,6 +106,8 @@ export default lesson("a2-4.2", "My week ahead", () => [
       ["She's going to Istanbul alone.", false],
       ["She's taking a boat trip on Sunday.", true],
     ]),
+    text("Talk about the calendar.", "- Is Aigerim's week busy or relaxed? Which day is the busiest?\n- Aigerim's friend wants to meet her this week. When can they meet? What can they do?\n- What's on your calendar this week? Tell your teacher about 3 plans: *On Tuesday I'm…*"),
+    suggested("**Answers:** *It's busy! Thursday or Monday is the busiest — the dentist and the interview. She's free on Wednesday evening.*\n\n**Sample answers:**\n- *They can meet on Wednesday evening — maybe they're going to the cinema.*\n- *On Tuesday I'm playing football. On Thursday I'm visiting my grandma. On Saturday I'm going to a birthday party.*"),
   ]),
 
   section("Grammar: I'm meeting Ali on Friday", [
