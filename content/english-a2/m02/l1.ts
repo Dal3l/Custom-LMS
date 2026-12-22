@@ -76,6 +76,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
   ]),
 
   section("Reading: Blackout!", [
+    ...listening("Listen and read. 🎧", "Green Street, Building 5\n\nMrs: Hi, everyone! The power went off at 8:15! Is it the same in your flat? I was baking a cake for my grandson's birthday. Now it's half a cake!\n\nTom: Yes, the same here! I was having a shower — with shampoo in my hair! Now I'm sitting in the dark with a towel on my head.\n\nAliya: We weren't playing games, we were doing homework — honestly! OK, my friends were doing homework. I was scrolling through Instagram. Now my phone is at 5%!\n\nMr: I wasn't at home. I was walking my dog, Max, in the park. When we came back, the elevator wasn't working! We walked to the 9th floor. Max was not happy.\n\nMrs: The power is back! Who wants cake? Half a cake, but it's free!"),
     tip("A group chat of neighbours after a power cut. Read it in roles: the student is one person, you are another. Ask after each message: *What was she doing?*"),
     trueFalse(
       "Read the chat. True or false?",

@@ -68,6 +68,7 @@ export default lesson("a2-5.3", "Jobs of the future", () => [
   ]),
 
   section("Reading: Will a robot take your job?", [
+    ...listening("Listen and read. 🎧", "Will a robot take your job?\n\nEvery week there's a new headline: “AI will take our jobs!” Is it true? Experts don't agree, but most of them think some jobs will change a lot, some might disappear, and many new jobs will appear.\n\nWhich jobs are at risk? Jobs where people do the same tasks again and again. Machines can already scan products in shops, answer simple questions in call centers and drive trucks in some places. In the future, many of these jobs might be automated.\n\nWhich jobs are safer? Jobs that need people: care workers, nurses, teachers and psychologists. A robot can give you medicine, but can it hold your hand? Jobs with your hands are also safer — plumbers and electricians will probably be in demand for a long time. Every house is different!\n\nNew jobs. Ten years ago, nobody was an “AI trainer”. Today it's a real job! In 2040 there will probably be jobs we can't imagine now — maybe space tourism guide or robot repairer?\n\nSo what can you do? Never stop learning. Creative thinking, communication and languages — like English! — will always be useful."),
     tip("Read the article in parts. After each part, ask: *Do you agree? Do you know someone with a job like this?* Ask the student to find all the predictions with *will* and *might*."),
     trueFalse(
       "Read the article. True or false?",

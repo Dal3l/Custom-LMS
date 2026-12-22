@@ -79,6 +79,7 @@ export default lesson("a2-2.2", "And then…", () => [
   ]),
 
   section("Reading: The wrong door", [
+    ...listening("Listen and read. 🎧", "The wrong door\n\nIt was a cold night in January. Dan was coming home late after a long day at work. It was snowing, and he was very tired.\n\nAt first, everything was normal. He went into his building, walked up to the third floor and tried to open his door. But his key didn't work! He tried again and again.\n\nSuddenly, the door opened. A woman in pajamas was standing there. Behind her, Dan noticed a big dog. The dog was looking at him… and it wasn't smiling.\n\n“What are you doing in my flat?” Dan asked. The woman was very surprised. “Your flat? This is MY flat!” she said.\n\nThen Dan realized his mistake. All the buildings on his street look the same — he was in building 7, not building 9! He was so embarrassed.\n\nLuckily, the woman laughed. “It's OK,” she said. “It happens! Come in, have a cup of tea — it's cold outside.” Now Dan and Olga are good friends. And the dog likes him too!"),
     tip("Before reading, look at the title and ask: *What happened, do you think?* After reading, ask: *How did Dan feel at the beginning? And at the end?*"),
     order(
       "Read the story. Then put the events in order.",

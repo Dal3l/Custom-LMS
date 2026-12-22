@@ -77,6 +77,7 @@ export default lesson("a2-3.2", "The best in the world", () => [
   ]),
 
   section("Reading: Planet of records", [
+    ...listening("Listen and read. 🎧", "Planet of records\n\nThe highest mountain. Mount Everest, between Nepal and China, is 8,849 meters high. It's the highest place on Earth — planes fly only a little higher! The first people on the top were Edmund Hillary and Tenzing Norgay in 1953.\n\nThe tallest building. The Burj Khalifa in Dubai is 828 meters tall. It has more than 160 floors. On a clear day, you can see it from 95 kilometers away!\n\nThe biggest hot desert. The Sahara in Africa is almost as big as the USA. In summer it's one of the hottest places on the planet, but at night it can be very cold.\n\nThe deepest lake. Lake Baikal in Russia is 1,642 meters deep. It's also the oldest lake in the world — about 25 million years old! In winter the ice is so thick that cars can drive on it.\n\nThe biggest lake. The Caspian Sea is called a sea, but it's really a lake — the biggest in the world. Kazakhstan, Russia, Azerbaijan, Iran and Turkmenistan are on its coast.\n\nThe biggest river. The Amazon carries more water than any other river — more than the next seven biggest rivers together! Is it longer than the Nile? Scientists still argue about it."),
     tip("Read one record at a time. Ask: *Is it bigger / higher / older than something in your country?* Find the superlatives (*the highest, the deepest…*) and underline them."),
     trueFalse(
       "Read the article. True or false?",

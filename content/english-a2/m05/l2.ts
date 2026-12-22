@@ -75,6 +75,7 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
   ]),
 
   section("Reading: Weekend at the lake?", [
+    ...listening("Listen and read. 🎧", "Lake Trip (5 members)\n\nDana: OK, who's coming to the lake on Saturday? I'm definitely going!\n\nArman: I might come… My boss might ask me to work on Saturday. I'll tell you on Friday.\n\nMia: I'd love to come! But I don't have a car.\n\nLeo: No problem — I'll give you a lift! I'll pick you up at 8.\n\nMia: You're the best! Then I'll make the sandwiches for everyone.\n\nAigerim: I'm coming too! I'll bring my speaker for music. Don't worry, I won't play K-pop all day… I promise.\n\nDana: Haha, we'll see! The weather app says it might rain in the afternoon.\n\nLeo: Then we'll go in the morning and come back early. Or we might go to a café near the lake.\n\nArman: Good news — no work on Saturday! I'll bring the tea and the barbecue."),
     tip("Read the chat in roles — the student is one friend, you are the others. After reading, ask: *Who is definitely coming? Who might come? What will each person bring?*"),
     trueFalse(
       "Read the group chat. True or false?",

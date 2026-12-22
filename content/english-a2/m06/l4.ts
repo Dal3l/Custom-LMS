@@ -88,6 +88,7 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
   ]),
 
   section("Reading: Experience days", [
+    ...listening("Listen and read. 🎧", "Give an experience, not a thing!\n\nIndoor Skydiving — $60. Have you ever wanted to fly? Try skydiving in a wind tunnel — no plane, no danger! The class is 1 hour: 45 minutes of training and two 1-minute “flights”. No experience needed. Age 7+.\n\nDesert Night — $180. Ride a camel to our camp in the desert, cook dinner on a fire and sleep in a tent under millions of stars. You've never seen a sky like this! Start: 5 p.m., finish: 10 a.m. the next day. No experience needed.\n\nSushi Master — $75. Learn to make sushi with a chef from Tokyo. In 3 hours you'll make 4 kinds of sushi — and then eat them! Great for birthdays: groups of up to 12. No cooking experience needed."),
     tip("A2 Key, Reading Part 2 style: three short texts and questions — *Which experience…?* Read the questions first, then find the answers."),
     quiz(
       "Read about three experience days. Which one…? Choose.",

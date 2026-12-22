@@ -75,6 +75,7 @@ export default lesson("a1-4.4", "Revision 3–4", () => [
   ]),
 
   section("Reading", [
+    ...listening("Listen and read. 🎧", "My family & my home — by Mia\n\nHi! I'm Mia. I'm 16 and I'm from Berlin, Germany. My family is small: my mom, my dad, me and our hamster, Pepper. I don't have brothers or sisters — I'm an only child.\n\nMy mom is a doctor. She has short dark hair and she's very kind. My dad is tall and funny. He's a Millennial, but he has old cassettes!\n\nWe live in a flat in the city. There are two bedrooms, a living room and a kitchen. There's a smart speaker in the kitchen — Dad loves it! My room is small. There's a bed, a desk and a big poster of BTS.\n\nOn Sunday, my grandparents come to us at 2 o'clock. We have lunch together. It's my favorite day!"),
     trueFalse(
       "Read the post. True or false?",
       [

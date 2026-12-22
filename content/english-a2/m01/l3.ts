@@ -62,6 +62,7 @@ export default lesson("a2-1.3", "Travel fails", () => [
   ]),
 
   section("Reading: My worst trip", [
+    ...listening("Listen and read. 🎧", "Forum: Tell us about your worst trip!\n\nAli: Last year I flew to Istanbul. I arrived at the airport early, so I sat down near my gate… and I fell asleep! I forgot to set an alarm. When I woke up, my plane wasn't there. I missed my flight! Luckily, there was another flight three hours later. I didn't sleep on that one!\n\nSofia: In Rome, I used a map app to find my hotel. Then my phone died — 0%! I didn't know the address, and I couldn't speak Italian. I got lost and walked for two hours — and the heel of my shoe broke! In the end, a kind old man helped me — he called the hotel and walked with me!\n\nBen: My flight to Barcelona was fine. But the airline lost my luggage — my suitcase went to Moscow! I waited three days for it. I bought new clothes, and when the suitcase came back, I had two of everything!"),
     tip("Three stories from a travel forum. Read one at a time; ask *What went wrong? How did it end?* Then vote: which trip was the worst? 🏆"),
     quiz(
       "Read the stories. Choose.",

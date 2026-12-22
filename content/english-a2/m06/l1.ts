@@ -76,6 +76,7 @@ export default lesson("a2-6.1", "Have you ever…?", () => [
   ]),
 
   section("Reading: Meet Grandma Rosa", [
+    ...listening("Listen and read. 🎧", "Meet Grandma Rosa, 78 — the most adventurous grandma in the world?\n\nQ: Rosa, people say you're not a normal grandma. Is that true?\n\nRosa: Well, I've jumped out of a plane three times! I did my first skydive when I was 70. My family thought I was crazy.\n\nQ: What else have you done?\n\nRosa: I've been scuba diving in Egypt — I've swum with sharks, small ones! I've ridden a camel in Morocco, and I've slept in a tent in the Sahara. I've also been bungee jumping in New Zealand.\n\nQ: Have you ever been scared?\n\nRosa: Of course! And I've broken my arm — on a ski holiday in the Alps. But I've never said “I'm too old”.\n\nQ: Is there anything you haven't done yet?\n\nRosa: Lots! I've never seen the northern lights, and I've never been to Antarctica. Next year I'm going to Norway with my grandchildren. They've done a lot of things with me — last summer we went rafting together!"),
     tip("Before reading: *What do grandmothers usually do?* After reading: *Is Rosa like your grandma? Would you like a grandma like her?* 😄"),
     trueFalse(
       "Read the interview. True or false?",

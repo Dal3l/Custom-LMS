@@ -75,6 +75,7 @@ export default lesson("a2-4.2", "My week ahead", () => [
   ]),
 
   section("Reading: Aigerim's week", [
+    ...listening("Listen and read. 🎧", "Aigerim's week\n\nMonday · 9:00 — dentist (don't be late!) · 18:00 — English lesson\n\nTuesday · 19:00 — tennis with Dana\n\nWednesday · 17:00 — project deadline ⏰ · evening — free!\n\nThursday · 11:00 — job interview at TechHub (wear the blue jacket!)\n\nFriday · 20:00 — dinner with Mom and Dad at Café Saya (table booked)\n\nSaturday · 7:30 — flight to Istanbul with Madina — 3 days!\n\nSunday · Istanbul — boat trip on the Bosphorus"),
     tip("Read the calendar together like a real phone screen. Ask fast questions: *What's she doing on Tuesday evening? When is she free?* Then compare with the student's real week."),
     quiz(
       "Read Aigerim's calendar. Choose.",

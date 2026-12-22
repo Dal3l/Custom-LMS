@@ -74,6 +74,7 @@ export default lesson("a2-6.3", "Extreme sports", () => [
   ]),
 
   section("Reading: A jump from the edge of space", [
+    ...listening("Listen and read. 🎧", "The jump from the edge of space\n\nOn 14 October 2012, an Austrian skydiver, Felix Baumgartner, did something completely new. He went up in a small capsule under a giant balloon from Roswell, in the USA. After more than two hours, he was about 39 kilometers above the Earth — four times higher than planes fly. Below him, he could see the curve of our planet.\n\nThen he stepped out — and jumped.\n\nHe fell for more than four minutes before he opened his parachute. At one moment, he was falling at 1,357 km/h — faster than the speed of sound! He was the first person to break the sound barrier without a plane or a car.\n\nWas it dangerous? Very. Felix wore a special suit, like an astronaut's. Without it, he couldn't survive — there's almost no air up there. He and his team trained for years.\n\nMore than eight million people watched the jump live on YouTube. When he landed in the desert, he fell to his knees and lifted his hands.\n\nHas anyone jumped from higher? Yes — two years later, in 2014, an American engineer, Alan Eustace, jumped from about 41 km. But people remember Felix's jump best."),
     tip("Read in parts. After each part ask: *Do you want to do it? How did he feel, do you think?* At the end — vote: brave or crazy? 🗳️"),
     trueFalse(
       "Read the article. True or false?",

@@ -70,6 +70,7 @@ export default lesson("a2-1.2", "Famous firsts", () => [
   ]),
 
   section("Reading: Famous firsts", [
+    ...listening("Listen and read. 🎧", "Famous firsts\n\n1876 — the telephone. Alexander Graham Bell invented the telephone and made the first phone call. His first words were: “Mr. Watson, come here — I want to see you.”\n\n1903 — the first flight. The Wright brothers, Orville and Wilbur, built a plane in the USA. It flew for only 12 seconds — but it was a world record, and it changed the world.\n\n1961 — the first person in space. On 12 April, Yuri Gagarin became the first person to fly into space. His spaceship, Vostok 1, took off from Baikonur, in Kazakhstan. He said “Poyekhali!” — “Let's go!” He flew around the Earth, and after 108 minutes he landed in a field. Overnight, he became the most famous man in the world.\n\n1969 — people on the Moon. Neil Armstrong and Buzz Aldrin walked on the Moon. Armstrong was the first.\n\n1992 — the first text message. Neil Papworth sent it from a computer to a phone. It said: “Merry Christmas.”\n\n▶ 2005 — the first YouTube video. Jawed Karim, one of the founders of YouTube, uploaded “Me at the zoo”. It's 19 seconds long — about elephants!"),
     tip("Read the timeline one fact at a time. Ask: *When did it happen? Who did it?* The student finds all the irregular verbs."),
     quiz(
       "Read the timeline. Choose.",

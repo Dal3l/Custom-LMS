@@ -76,6 +76,7 @@ export default lesson("a1-6.4", "Revision 5–6", () => [
   ]),
 
   section("Reading", [
+    ...listening("Listen and read. 🎧", "My upside-down day — by Marat\n\nI'm a nurse in a hospital in Almaty. I work at night, so my day is upside down!\n\nI start work at 8 p.m. and I finish at 7 a.m. At 8 a.m. I come home and have breakfast — but for me it's dinner!\n\nThen I sleep from 9 a.m. to 3 p.m. My family is very quiet in the day.\n\nIn the afternoon, I go to the gym or I cook. I usually have lunch with my wife at 5.\n\nI work four nights a week. On my free days, I always go to the mountains with my friends."),
     trueFalse(
       "Read the post. True or false?",
       [

@@ -75,6 +75,7 @@ export default lesson("a2-7.1", "What's new?", () => [
   ]),
 
   section("Reading: Life updates", [
+    ...listening("Listen and read. 🎧", "Life updates\n\ndana.k I've just passed my driving test!!! Third time lucky! I haven't bought a car yet — I'm saving money. But I've already borrowed my dad's car for the weekend. Mountains, here I come!\n\nleo_m Meet the newest member of our family! We've just got a puppy from the animal shelter. He's already eaten one of my sneakers and he hasn't slept at night yet. We haven't chosen a name yet — help me! Ideas in the comments!\n\naigerim.b Big news: I've moved! My new flat is on the 7th floor and the view is amazing. I've already painted the bedroom, but I haven't unpacked all my boxes yet — there are 23! Housewarming party next Saturday — you're all invited!"),
     tip("Read the posts like a real social feed. After each one, the student reacts like a friend: *Congratulations! Oh no! No way!* Then ask: *What has happened? What hasn't happened yet?*"),
     trueFalse(
       "Read the posts. True or false?",
