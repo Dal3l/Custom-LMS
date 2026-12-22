@@ -1,5 +1,4 @@
 import {
-  listening,
   box,
   choose,
   drag,
@@ -63,7 +62,6 @@ export default lesson("a1-6.1", "Streamer life", () => [
   ]),
 
   section("Reading: Meet a streamer", [
-    ...listening("Listen and read. 🎧", "Streamer of the week: Nova\n\nNova is 24. She's from Toronto, Canada, and she's a full-time streamer. She has 200,000 followers!\n\nNova gets up at 11 a.m. — very late! She has breakfast and checks her messages. In the afternoon, she practices new games and edits videos for YouTube.\n\nShe goes live at 7 p.m. She plays games, talks to her viewers and answers questions in the chat. Her streams finish at midnight.\n\nNova's cat, Pixel, always sits on her desk during streams. The viewers love him!\n\nAfter the stream, she relaxes, watches a series and goes to bed at 2 a.m."),
     tip("Read the profile together. The student underlines every verb with -s / -es — that's today's grammar!"),
     quiz(
       "Read Nova's profile. Choose.",

@@ -70,7 +70,6 @@ export default lesson("a2-3.1", "Which is better?", () => [
   ]),
 
   section("Reading: Old phone vs smartphone", [
-    ...listening("Listen and read. 🎧", "Old phone vs smartphone: which is better?\n\nThe Nokia 3310 came out in 2000. It was one of the most popular phones ever — people bought about 126 million of them! But is it better than a smartphone today? Let's compare.\n\nSize and weight. The Nokia weighs only 133 grams. Most smartphones today are bigger and heavier — about 170–230 grams. Point to Nokia!\n\nBattery life. The Nokia's battery can last for days — some people charged it once a week! A smartphone usually needs charging every day. Another point to Nokia.\n\nStrength. People joke that the Nokia is “unbreakable”. Smartphones are much more fragile — one fall, and the screen breaks.\n\nCamera, apps, internet. Here the smartphone wins easily. The Nokia has no camera and no internet. A smartphone is a camera, a map, a bank and a cinema in your pocket!\n\nThe result? The smartphone is more useful, of course. But the old phone is lighter, stronger and more reliable. Some people even buy “dumb phones” today — they want a simpler life with less screen time."),
     tip("Read paragraph by paragraph. After each one ask: *Which is better here — the old phone or the new one?* Count the points: old phone vs smartphone 🏆"),
     trueFalse(
       "Read the article. True or false?",

@@ -1,5 +1,4 @@
 import {
-  listening,
   box,
   choose,
   drag,
@@ -68,7 +67,6 @@ export default lesson("a1-5.1", "A day in the life", () => [
   ]),
 
   section("Reading: A day in my life", [
-    ...listening("Listen and read. 🎧", "A day in my life — by Daniyar, 17\n\nHi! Welcome to a day in my life! I wake up at 6:30. I know, it's early! I don't like mornings, but I go to the gym before school.\n\nAt 7:30, I have breakfast with my parents. We usually have eggs and tea. Then I go to school by bus.\n\nMy lessons start at 8:30 and finish at 2:00. My friends and I have lunch in the school café.\n\nI come home at 3. First I do homework, then I play games or chat with friends.\n\nWe have dinner at 7. In the evening, my sister and I watch a series. I go to bed at 11. Good night!"),
     tip("Read the post together. The student finds all the times in the text."),
     gaps(
       "Read Daniyar's post. Complete his day.",

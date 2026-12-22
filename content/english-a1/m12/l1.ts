@@ -76,7 +76,6 @@ export default lesson("a1-12.1", "Where were you?", () => [
   ]),
 
   section("Reading: Weekend chat", [
-    ...listening("Listen and read. 🎧", "Class chat — Monday morning\n\nDana: Hi, guys! Where were you last weekend? I was at the beach with my family! It was sunny and hot — 30 degrees!\n\nArman: Lucky you! I was at a concert on Saturday. It was amazing! There were 20,000 people!\n\nLeo: I wasn't at a concert or at the beach… I was at my grandma's on Sunday. It was her birthday — she was 80!\n\nDana: Aww! Was it a big party?\n\nLeo: Yes, it was! There were 30 people. The cake was delicious!"),
     picture("Last weekend…", ["photos/w-sun.jpg", "photos/fan-concert.jpg"]),
     trueFalse(
       "Read the group chat. True or false?",

@@ -1,5 +1,4 @@
 import {
-  listening,
   box,
   choose,
   drag,
@@ -61,7 +60,6 @@ export default lesson("a1-12.3", "Life before smartphones", () => [
   ]),
 
   section("Reading: 20 years ago", [
-    ...listening("Listen and read. 🎧", "⏪ Life before smartphones\n\nImagine your life 20–30 years ago. There weren't any smartphones!\n\nPhones: The phone was at home — a landline on the wall or on a table. In the street, there were phone boxes. If your friend wasn't at home, you were unlucky!\n\nMaps: People found new places with paper maps. They often asked people in the street for directions: “Excuse me, where's the station?”\n\nMusic: Music was on cassettes and CDs. Films were on VHS tapes — or on TV at a fixed time. If you weren't at home at 8 p.m., you missed the film!\n\nPhotos: Cameras had film. You waited a few days for your photos — they were a surprise! Some photos were terrible, but people loved them.\n\nWas life worse then? Not always! People talked more, wrote letters and remembered phone numbers."),
     tip("Read the article. Ask: *What was there then? What is there now? Which is better?*"),
     quiz(
       "Read the article. Choose.",

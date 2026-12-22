@@ -85,7 +85,6 @@ export default lesson("a1-9.2", "Getting around", () => [
   ]),
 
   section("Reading: Ask the app", [
-    ...listening("Listen and read. 🎧", "Route to: City Zoo\n\n35 min · 1 change · ticket: $2\n\n1. Walk 3 minutes to the bus stop Park Street.\n\n2. Take bus 12. Get off at Central Station (4 stops, 10 min).\n\n3. Change to the metro, green line. Get off at Zoo Gate (3 stops, 12 min).\n\n4. Walk 5 minutes. Go straight and turn left. The zoo is opposite the station, next to a big park.\n\nTip: buy a travel card — it's cheaper!"),
     tip("Read the route like a real map app. Ask: *How many minutes? How many stops? Where does she change?*"),
     quiz(
       "Aigerim asks a map app: How do I get to the zoo? Read the route. Choose.",

@@ -67,7 +67,6 @@ export default lesson("a2-2.3", "Urban legends", () => [
   ]),
 
   section("Reading: Myth busters", [
-    ...listening("Listen and read. 🎧", "Myth busters: 5 famous stories\n\nGoldfish have a 3-second memory. MYTH! Scientists tested goldfish many times. The fish learned to find food, push buttons and swim through small mazes. They remembered these things for weeks and even months.\n\nLightning never strikes the same place twice. MYTH! Lightning often hits tall buildings again and again. The Empire State Building in New York gets hit more than 20 times every year!\n\nYou can see the Great Wall of China from the Moon. MYTH! The wall is very long, but it's not very wide. In 2003, Yang Liwei, the first Chinese astronaut, was flying around the Earth. He looked for the wall, but he couldn't see it.\n\nAn alligator lived in a New York sewer. TRUE — once! In February 1935, some teenagers in Harlem were shoveling snow into a sewer when they noticed something moving. It was an alligator! The New York Times wrote about it the next day. Nobody knows how it got there.\n\nThere's a monster in Loch Ness. Probably a MYTH. In 1934, a photo of “Nessie” — a long neck in a Scottish lake — became world-famous. But in 1994, people learned the truth: it was a toy submarine with a model head! People are still looking for Nessie today."),
     tip("Read one fact at a time and come back to the votes from the warm-up. Count the points: how many did the student guess? 🏆"),
     trueFalse(
       "Read the article. True or false?",

@@ -62,7 +62,6 @@ export default lesson("a1-8.2", "Fans", () => [
   ]),
 
   section("Reading: My fandom", [
-    ...listening("Listen and read. 🎧", "Why I love Nova Seven — by aruzhan.fan\n\nNova Seven is a K-pop band from Seoul. There are seven members, and I love them all! My favorite member is Jin-ho. He's the main dancer — I love watching him on stage!\n\nI follow them on Instagram and YouTube. Every day I listen to their new album. My little sister is a fan too — she sings their songs with me.\n\nMy parents don't mind listening to Nova Seven. My dad says: “I don't understand them, but I like the music!”\n\nAnd the big news: Nova Seven has a world tour! The concert in Almaty is in June, and I have a ticket! I can't wait to see them!"),
     tip("The band in the text is made up. Ask the student about real bands and singers after reading."),
     trueFalse(
       "Read Aruzhan's post. True or false?",

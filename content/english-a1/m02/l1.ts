@@ -1,5 +1,4 @@
 import {
-  listening,
   box,
   choose,
   drag,
@@ -79,7 +78,6 @@ export default lesson("a1-2.1", "What's in my bag?", () => [
   ]),
 
   section("Reading: What's in my bag?", [
-    ...listening("Listen and read. 🎧", "What's in my bag? — by Aigerim\n\nHi, everyone! This is my bag. It's small, but my life is in it!\n\nThis is my phone. It's in a pink case. And this is my power bank — very important!\n\nThese are my earbuds. My headphones aren't in the bag — they're big.\n\nThis is my wallet, and this is my ID card. My keys are on a keychain with a little panda.\n\nAnd what's that? Oh, it's a lip balm and an old chocolate bar!"),
     tip("Read the post together. Then the student finds the things in the picture task above (or in your bag)."),
     trueFalse(
       "Read Aigerim's post. True or false?",

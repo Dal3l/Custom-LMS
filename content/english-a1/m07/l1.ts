@@ -1,5 +1,4 @@
 import {
-  listening,
   box,
   choose,
   gaps,
@@ -80,7 +79,6 @@ export default lesson("a1-7.1", "I can do it!", () => [
   ]),
 
   section("Reading: Skill swap", [
-    ...listening("Listen and read. 🎧", "Skill Swap — teach a skill, learn a skill!\n\nArman, 17 I can code — I make apps and websites. I can't play any music, but I really want to learn the guitar!\n\nMia, 16 I can play the guitar and sing. I can't edit videos, and I need it for my YouTube channel! Can you help me?\n\nSofia, 19 I can cook very well — Italian, Japanese, Kazakh food! I can't swim at all. Can you teach me?"),
     tip("A “skill swap” is when people teach each other: I teach you guitar, you teach me cooking. Read the posts and find a good pair!"),
     quiz(
       "Read the posts from a skill swap app. Choose.",

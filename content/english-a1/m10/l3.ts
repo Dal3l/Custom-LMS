@@ -86,7 +86,6 @@ export default lesson("a1-10.3", "How are you feeling?", () => [
   ]),
 
   section("Reading: Weather and mood", [
-    ...listening("Listen and read. 🎧", "Weather and mood: tips for grey days\n\nIs it cold, dark and rainy outside? Are you feeling tired or a bit sad? You're not alone! In winter, many people feel tired and sad. The days are short and there isn't much sun.\n\nHere:\n\n1. Go outside every day — also when it's cloudy. Daylight is good for your mood.\n\n2. Move! Dance, walk, play sport. 20 minutes is great.\n\n3. Talk to a friend or family. Say how you're feeling — it helps!\n\n4. Sleep 8 hours and don't scroll in bed.\n\nAnd remember: if you feel sad for a long time, talk to an adult you trust or a doctor."),
     tip("Keep the talk light — the student doesn't have to share personal problems. Focus on the tips."),
     quiz(
       "Read the article. Choose.",

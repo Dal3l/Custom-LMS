@@ -1,5 +1,4 @@
 import {
-  listening,
   box,
   choose,
   drag,
@@ -64,7 +63,6 @@ export default lesson("a1-5.3", "Screen time", () => [
   ]),
 
   section("Reading: My screen time report", [
-    ...listening("Listen and read. 🎧", "Weekly report — Aidar's phone\n\nDaily average: 6 hours ⬆ 20% from last week\n\nTop: 1. TikTok — 2 h 30 min 2. YouTube — 1 h 30 min ▶ 3. Telegram — 1 h 4. Games — 1 h\n\nMost: Saturday — 9 hours Least screen time: Wednesday — 3 hours\n\nPickups: 95 times a day Notifications: 210 a day\n\nFirst: 6:45 in the morning"),
     tip("Read the report like a real phone screen. Ask: *How many hours? What app is number 1?*"),
     quiz(
       "Read Aidar's weekly report. Choose.",

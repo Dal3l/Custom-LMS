@@ -76,7 +76,6 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
   ]),
 
   section("Reading: My goals for this year", [
-    ...listening("Listen and read. 🎧", "Goal Up — this year's goals\n\ntimur_runs Last year I couldn't run for 5 minutes. This year I'm going to run a half marathon — 21 km! It's in October in Almaty. I'm going to run three times a week and I'm going to stop eating chips. My sister is going to run with me, so I can't stop!\n\nmadina_saves I'm going to visit Japan next spring! I need $2,000, so I'm saving money. I'm not going to buy coffee in cafés anymore — I'm going to make it at home. And I'm going to sell my old clothes online. So far I have $640!\n\njake.offline My screen time was 7 hours a day. So I'm going to delete TikTok and Instagram — not all apps, just these two! I'm going to read before bed and keep my phone in the kitchen at night. Am I going to miss it? Probably. Ask me in a month!"),
     tip("Three posts from a goals app. Before reading, ask the student to guess: *What goals do people usually have?* After reading: *Whose goal is the most difficult? Whose is the most useful?*"),
     trueFalse(
       "Read the posts. True or false?",

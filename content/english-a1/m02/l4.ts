@@ -88,7 +88,6 @@ export default lesson("a1-2.4", "Revision 1–2", () => [
   ]),
 
   section("Reading", [
-    ...listening("Listen and read. 🎧", "Sofia_draws\n\nHi! I'm Sofia. I'm 19 and I'm from Spain — from Barcelona.\n\nI'm a design student. My favorite thing is my laptop. It's new and it's silver. My drawing app is on it.\n\nThese are my favorite headphones — they're pink and very big! And that's my old backpack in the photo. It's green.\n\nThese people are my friends, Ana and Luis. They're from Mexico.\n\nDM me!"),
     trueFalse(
       "Read the profile. True or false?",
       [

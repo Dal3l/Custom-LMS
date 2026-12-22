@@ -1,5 +1,4 @@
 import {
-  listening,
   box,
   choose,
   drag,
@@ -56,7 +55,6 @@ export default lesson("a1-6.3", "Celebrity routines", () => [
   ]),
 
   section("Reading: How do they start the day?", [
-    ...listening("Listen and read. 🎧", "⏰ How famous people start the day\n\nDwayne “The Rock” Johnson is an actor. He gets up very early — at about 4 a.m. First he does cardio, then he works out in the gym. He calls his gym the “Iron Paradise”. He often posts his workouts online.\n\nTim Cook is the CEO of Apple. In interviews, he says he gets up before 4 a.m. He reads emails and messages from Apple customers first. Then he goes to the gym.\n\nCristiano Ronaldo is a famous footballer. Newspapers say he doesn't sleep one long time at night. He sleeps a few times a day — about 90 minutes each time. He eats healthy food and trains every day.\n\nBarack Obama was the US president from 2009 to 2017. He's a “night owl” — he likes working late in the evening. As president, his day usually finished late — at about 1 a.m."),
     tip("These are facts from interviews and news articles — famous people's routines can change. Read one person at a time and ask: *What time does he get up? What does he do first?*"),
     quiz(
       "Read about four famous people. Choose.",

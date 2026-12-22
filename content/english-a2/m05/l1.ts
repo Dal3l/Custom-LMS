@@ -80,7 +80,6 @@ export default lesson("a2-5.1", "In 2050", () => [
   ]),
 
   section("Reading: The future — from 1900", [
-    ...listening("Listen and read. 🎧", "What will happen in the next 100 years? (1900)\n\nIn December 1900, an American engineer, John Elfreth Watkins, wrote an article for a magazine: “What May Happen in the Next Hundred Years”. He made 28 predictions about the year 2000. How many came true? Let's look at some of them.\n\n“Photographs will be telegraphed from any distance.” He meant: you will send photos to the other side of the world. Today we send them in a second!\n\n“Man will see around the world.” Cameras will connect people thousands of kilometers away. Video calls, anyone?\n\n“Automobiles will be cheaper than horses are today.” In 1900, a car was a toy for rich people. Today, millions of families have one.\n\nReady-cooked meals will be bought from shops. Hello, food delivery!\n\n“There will be no C, X or Q in our everyday alphabet.” He thought we wouldn't need them. We still have all 26 letters!\n\nMosquitoes and flies will practically disappear. Sorry, John — they are still here.\n\nPeople say about half of his predictions came true. Not bad for 1900! So what will people think about our predictions in 2125?"),
     tip("Before reading, ask: *What did people in 1900 think about the year 2000?* Read one prediction at a time and vote: came true or not? 🗳️"),
     trueFalse(
       "Read the article. True or false?",

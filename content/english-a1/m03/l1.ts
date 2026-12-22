@@ -1,5 +1,4 @@
 import {
-  listening,
   box,
   choose,
   drag,
@@ -91,7 +90,6 @@ export default lesson("a1-3.1", "Modern families", () => [
   ]),
 
   section("Reading: Meet the families", [
-    ...listening("Listen and read. 🎧", "My Family\n\nAruzhan: My family is big! I have two brothers and a sister. My grandparents live with us too. And we have a cat, Barsik. He's the boss!\n\nTom: I'm an only child. I live with my mom and our dog, Biscuit. Biscuit has a red ball — it's his favorite thing. He's my best friend!\n\nMei: We're twins! We have a little brother, and our grandma has a parrot, Kiwi. Kiwi says “Hello!” to everyone."),
     tip("Read one post at a time. After each post ask: *How many people? Any pets?*"),
     quiz(
       "Read the posts. Choose.",

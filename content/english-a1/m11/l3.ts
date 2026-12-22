@@ -64,7 +64,6 @@ export default lesson("a1-11.3", "Food trends", () => [
   ]),
 
   section("Reading: Viral food", [
-    ...listening("Listen and read. 🎧", "Food that went viral\n\nBubble tea comes from Taiwan. It's sweet milk tea with little black “pearls” — tapioca balls. You drink it with a big straw. Now there are bubble tea shops all over the world! It's delicious, but there's a lot of sugar in it.\n\nAvocado toast is very popular on Instagram. It's bread with avocado, salt and lemon — sometimes with an egg on top. It's healthy and easy to make at home. People love taking photos of it!\n\nDubai chocolate is a big chocolate bar with pistachio cream and crispy pastry inside. A video about it went viral on TikTok — millions of people watched it! Now a lot of shops make it, but sometimes there isn't much in the shops and there are long queues. Is it worth it? People say it slaps!"),
     tip("Read one trend at a time. Ask: *Where is it from? What's in it? Is it healthy? Do you want to try it?*"),
     quiz(
       "Read the article. Choose.",

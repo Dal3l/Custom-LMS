@@ -70,7 +70,6 @@ export default lesson("a2-3.3", "City vs country", () => [
   ]),
 
   section("Reading: Where do you prefer to live?", [
-    ...listening("Listen and read. 🎧", "Forum: City or country — where do you prefer to live?\n\nAliya: I grew up in a small village near Taraz. It was beautiful and peaceful, but there was nothing to do for teenagers! The nearest cinema was 40 kilometers away. Now I live in Almaty. It's more expensive and the traffic is terrible, but life is much more exciting — concerts, cafés, my university… I'm a city girl now!\n\nMark: I lived in London for 15 years. Then, two years ago, my family moved to a small village in Wales. Best decision ever! The air is cleaner, the houses are cheaper, and I don't sit in traffic jams for two hours a day. I work online from home. The internet is slower than in London, but the view from my window is much better!\n\nKenji: Tokyo is one of the biggest cities in the world, but it's not as noisy as people think — and it's very safe and clean. Public transport is the best I know: the trains are never late! My flat is tiny — only 20 m² — but I don't care. Everything I need is a 5-minute walk away."),
     tip("Three posts from a forum. Read one at a time, and after each ask: *City or country? What are their reasons?* Write the reasons in two columns on the board: 👍 and 👎."),
     trueFalse(
       "Read the posts. True or false?",

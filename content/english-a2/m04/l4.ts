@@ -88,7 +88,6 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
   ]),
 
   section("Reading: Summer courses", [
-    ...listening("Listen and read. 🎧", "Summer courses for 15–19 year olds\n\nMountain Adventure (Almaty) — 1 week, $300. Hiking, climbing and rafting in the Tian Shan mountains. You sleep in tents and cook on a fire. You need to be fit! No phones for the whole week — are you ready?\n\nCoding Camp (Astana) — 4 weeks, $900. Learn to make your own app or game. Lessons from 10 to 4, and in the evenings — films and board games. Bring your own laptop. At the end, you present your app to real tech companies!\n\nEnglish in London — 3 weeks, $2,500 with flights. English lessons every morning; visits to museums, markets and football stadiums in the afternoons. You live with a host family — the best way to speak English every day!"),
     tip("A2 Key, Reading Part 2 style: three short texts and questions — *Which course…?* Read the questions first, then find the answers."),
     quiz(
       "Read about three summer courses. Which course…? Choose.",

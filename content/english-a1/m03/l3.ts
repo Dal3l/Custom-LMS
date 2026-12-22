@@ -1,5 +1,4 @@
 import {
-  listening,
   box,
   choose,
   drag,
@@ -58,7 +57,6 @@ export default lesson("a1-3.3", "Generations", () => [
   ]),
 
   section("Reading: Every generation has…", [
-    ...listening("Listen and read. 🎧", "Every generation has its thing\n\nBaby Boomers (born 1946–1964) are the grandparents of today. Their favorite music is on records. They have a TV, but it's black and white!\n\nGen X (born 1965–1980) has cassettes and a Walkman. Their music is in their pocket for the first time.\n\nMillennials (born 1981–1996) have the first mobile phones — small flip phones. They have the internet at home, and it's very slow!\n\nGen Z (born 1997–2012) has smartphones and social media. Their favorite apps are TikTok, Instagram and YouTube.\n\nGen Alpha (born 2013–2024) is very young. They have tablets from the age of 2 or 3! They're the first generation with AI from childhood."),
     tip("Read the text together, one generation at a time. Ask: *What do they have? What's their favorite thing?*"),
     matchPictures(
       "Read the text. Match the generation and the thing.",

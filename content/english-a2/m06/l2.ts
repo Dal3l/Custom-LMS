@@ -79,7 +79,6 @@ export default lesson("a2-6.2", "Bucket list", () => [
   ]),
 
   section("Reading: My bucket list — so far", [
-    ...listening("Listen and read. 🎧", "My bucket list — so far\n\naliya.travels I made my bucket list when I was 16. I've done 6 of the 20 things! I've seen the northern lights — I went to Tromsø, in Norway, in 2023. It was −20°C, but I didn't feel the cold. I've flown in a hot-air balloon in Cappadocia — we went up at 6 a.m. for the sunrise. I've never been on a cruise, and I've never been to America. Next on my list: Japan in cherry blossom season!\n\nben_on_the_road I'm from Sydney, so I've been to a lot of beaches , but I've never seen snow! Crazy, right? My biggest adventure: I've walked to Machu Picchu. I did it two years ago with my brother — four days on foot! I've also stayed with locals in Vietnam. They taught me to cook pho. What haven't I done? I've never been to Central Asia. Aliya, you've invited me to Almaty — I'm coming!"),
     tip("Two travelers share their bucket lists. While reading, the student marks ✅ (done) and ⬜ (not yet). Then ask: *When did they do it? Where?* — notice how the past forms give the details."),
     trueFalse(
       "Read the posts. True or false?",

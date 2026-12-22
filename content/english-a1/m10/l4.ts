@@ -75,7 +75,6 @@ export default lesson("a1-10.4", "Revision 9–10", () => [
   ]),
 
   section("Reading", [
-    ...listening("Listen and read. 🎧", "arman.travels — Stories\n\nStory 1 · 9:00 Good morning from Almaty! It's sunny and cold — 3 degrees. I'm waiting for the bus to the mountains.\n\nStory 2 · 9:40 We're on bus 12. It's full! A man next to me is reading a newspaper, and two kids are singing.\n\nStory 3 · 11:00 We're walking up the mountain. My friends are wearing big jackets and hats. I'm not cold — I'm excited!\n\nStory 4 · 12:30 At the top! We're drinking hot tea and taking a lot of photos. The view is amazing!"),
     trueFalse(
       "Read Arman's stories. True or false?",
       [

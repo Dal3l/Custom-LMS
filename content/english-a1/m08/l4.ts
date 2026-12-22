@@ -77,7 +77,6 @@ export default lesson("a1-8.4", "Revision 7–8", () => [
   ]),
 
   section("Reading", [
-    ...listening("Listen and read. 🎧", "About me — by dana.reads\n\nHi! I'm Dana, I'm 16. I can't sing and I can't play the guitar , but I can edit videos! I love making TikToks about books.\n\nI have 5,000 followers now. They love my book reviews, and I love them! I always read the comments — they're so kind.\n\nMy favorite app is CapCut — I can edit a video in 10 minutes with it. I don't mind getting up early on Saturday to film, because the light is great in the morning.\n\nMy dream: a book club with my followers. Can you help me? Follow me!"),
     trueFalse(
       "Read the post. True or false?",
       [

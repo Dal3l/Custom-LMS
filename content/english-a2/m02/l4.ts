@@ -96,7 +96,6 @@ export default lesson("a2-2.4", "Revision 1–2", () => [
   ]),
 
   section("Reading: Notices and messages", [
-    ...listening("Listen and read. 🎧", "A morning I'll never forget\n\nLast August, my brother and I went hiking in the mountains. We left home at 5 a.m. because we wanted to see the sunrise from the top.\n\nWe walked for three hours. At about 8, we stopped near a beautiful lake. We were having breakfast and talking about the trip when my brother suddenly stopped. “Don't move,” he said quietly. A bear was walking along the other side of the lake!\n\nWe stayed very quiet. We didn't run — that's the rule with bears. The bear looked at us, drank some water and slowly walked into the forest.\n\nA few minutes later, we started breathing again! We didn't go to the top that day — we went home. But I was happy and very relieved. And now I have the best story for every party! — Marta"),
     tip("A2 Key, Reading Part 1: short texts — notices, messages, emails. Read the text and choose what it says."),
     quiz("Read the notices and messages. What do they say? Choose.", [
       { q: "🏨 “Breakfast is served from 7 to 10 a.m. Please show your key card.” — Guests…", options: ["*need their key card for breakfast", "can have breakfast at 11", "must pay for breakfast"] },

@@ -75,7 +75,6 @@ export default lesson("a2-1.1", "What did you do?", () => [
   ]),
 
   section("Reading: #Weekend", [
-    ...listening("Listen and read. 🎧", "My Weekend\n\ndana.k I went camping with my friends! We went hiking — 12 km to a lake — and made a fire. We didn't sleep much — it was cold and a dog barked all night! But the stars were amazing.\n\narman.games Lazy weekend! I stayed in, had a lie-in and binge-watched a new series — 9 episodes! I didn't cook, I ordered pizza. Twice. I just chilled. No regrets.\n\nmia_sunny On Saturday I caught up with my best friend at a café. On Sunday I visited my grandparents. Grandma made her famous apple pie — I ate three pieces!"),
     trueFalse(
       "Read the posts. True or false?",
       [

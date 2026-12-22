@@ -57,7 +57,6 @@ export default lesson("a1-7.3", "There's an app for that", () => [
   ]),
 
   section("Reading: App reviews", [
-    ...listening("Listen and read. 🎧", "Top apps this week\n\nFocusTree Great for studying! You can't use your phone for 25 minutes — and a tree grows. If you open Instagram, your tree dies! Now I can do my homework fast. — Dana\n\nSnapChef So useful! You take a photo of the food in your fridge, and the app can find recipes. It can't cook for you, of course! The free version has ads. — Leo\n\nTrainNow It can count your steps and make a plan for the gym. But it isn't free — and the free version has too many ads! You can't use it without the internet. — Arman"),
     tip("Read the reviews like in an app store. Ask: *How many stars? What can the app do? What's the problem?*"),
     quiz(
       "Read the reviews. Choose.",

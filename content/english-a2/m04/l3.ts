@@ -76,7 +76,6 @@ export default lesson("a2-4.3", "Gap year", () => [
   ]),
 
   section("Reading: Was it worth it?", [
-    ...listening("Listen and read. 🎧", "A gap year: was it worth it?\n\nLucas, 20, Brazil — After school, I didn't know what to study. So I went to New Zealand on a working holiday. I picked kiwis on a farm for four months — it was hard work, but I earned enough money to travel around the country for two months. I came back more independent, and now I know what I want: I'm studying agriculture!\n\nAruzhan, 19, Kazakhstan — I spent ten months in Japan. I lived with a host family in Osaka and taught English to children as a volunteer. The first two months were difficult: I was homesick and I couldn't understand anything! But then I made friends and started speaking Japanese. Now I'm more confident, and I'm going to study international relations.\n\nSam, 21, the UK — Honestly? My gap year wasn't a great idea. I wanted to travel, but I didn't have a plan or much money. I spent most of the year at home, playing video games and working a few hours a week in a supermarket. My friends are now in their second year at university. I'm starting next year. My advice: have a plan!"),
     tip("Three people talk about their gap years. Read one story at a time. After each, ask: *Was it a good idea for them? Why?* At the end, the student chooses the best gap year."),
     trueFalse(
       "Read the stories. True or false?",

@@ -71,7 +71,6 @@ export default lesson("a1-4.2", "Smart home", () => [
   ]),
 
   section("Reading: A smart flat", [
-    ...listening("Listen and read. 🎧", "SMART FLAT FOR RENT — Astana\n\nThis is a new flat on the 15th floor. There are two bedrooms, a living room, a kitchen and a bathroom. There's a big balcony with a city view!\n\nIt's:\n\n- There's a smart lock — the door opens with your phone.\n\n- There are smart lights in every room. They change color!\n\n- In the living room, there's a big TV and a smart speaker. The speaker is between the TV and the window.\n\n- There's a robot vacuum. It lives under the sofa.\n\n- There's a dishwasher in the kitchen, but there isn't a microwave.\n\nThere aren't any pets in the flat now, but pets are OK!"),
     tip("Read the ad together. Ask: *Is there a…? Are there any…?* — the student answers from the text."),
     quiz(
       "Read the ad. Choose.",

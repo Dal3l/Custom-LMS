@@ -69,7 +69,6 @@ export default lesson("a1-11.2", "How much is it?", () => [
   ]),
 
   section("Reading: Online shop", [
-    ...listening("Listen and read. 🎧", "Teen Style — online shop\n\nWireless headphones — was $80 → now $60 · SALE −25% · (420 reviews)\n\nOversized hoodie — $35 · 3 colors: black, grey, pink · \n\nPhone case with glitter — was $15 → now $10 · SALE · \n\nBackpack — $45 · only 2 left! · \n\nFree delivery for orders over $50! Delivery takes 3–5 days."),
     tip("Read the shop page like a real website. Ask: *How much is…? How many… are there? What's on sale?*"),
     quiz(
       "Read the online shop page. Choose.",

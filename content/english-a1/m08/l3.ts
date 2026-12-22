@@ -1,5 +1,4 @@
 import {
-  listening,
   box,
   choose,
   drag,
@@ -67,7 +66,6 @@ export default lesson("a1-8.3", "From hobby to business", () => [
   ]),
 
   section("Reading: Hobby to business", [
-    ...listening("Listen and read. 🎧", "From hobby to business\n\nAsel, 15, Almaty — I love animals, and I love making things! I make collars and toys for dogs and cats. I sell them on Instagram. My customers send me photos of their pets with my toys — I love it! I don't earn a lot of money, but I'm proud of my little business.\n\nTim, 22, Manchester — I love playing video games. I have a YouTube channel about games, and I have 300,000 followers! People watch me, and companies pay me for ads. I don't mind editing videos at night — it's my dream job.\n\nRosa, 67, Barcelona — I'm a grandma, and I love knitting. My granddaughter says: “Grandma, your sweaters are amazing! Sell them online!” She helps me with the online shop. Now I have customers in the USA, Japan and Germany! I'm 67, and I'm a businesswoman!"),
     tip("Three stories, three ages. Read one at a time and ask: *What does she / he love doing? What does she / he sell?* These are example stories, not real people."),
     quiz(
       "Read the stories. Choose.",
