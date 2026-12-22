@@ -89,6 +89,7 @@ export default lesson("a1-1.2", "Where are you from?", () => [
   ]),
 
   section("Reading: Meet Team Nova", [
+    ...listening("Listen and read. 🎧", "Meet Team Nova\n\nTeam Nova is an online gaming team. The team is from four countries.\n\nDaniyar is from Kazakhstan. He's Kazakh. He's seventeen.\n\nYuki and Ren are from Japan. They're Japanese. They're brothers.\n\nSofia is from Brazil. She's Brazilian. Her nickname is Rocket.\n\nEmma is from the UK. She's British. She isn't a player — she's the team coach.\n\nOur team chat is in English!"),
     trueFalse(
       "Read about Team Nova. True or false?",
       [

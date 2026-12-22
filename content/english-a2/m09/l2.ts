@@ -131,6 +131,7 @@ export default lesson("a2-9.2", "Too much screen time", () => [
       "🗣️ Say it right",
       "**too · to · two** — they can sound the same: /tuː/!\n\n*I've got **two** brothers.* · *It's **too** hot.* · *I want **to** go.* (in fast speech **to** is weak: /tə/)\n\n**enough** — the **gh** sounds like **f**: /ɪˈnʌf/ — like **tough** /tʌf/ and **laugh** /lɑːf/ 😄",
     ),
+    ...listening("Listen and repeat. 🎧", "I've got two brothers.\n\nIt's too hot.\n\nI want to go.\n\nI haven't got enough money.\n\ntough. laugh. enough."),
     quiz("too, to or two? Choose the word you need.", [
       { q: "I have ___ cats.", options: ["*two", "too", "to"] },
       { q: "It's ___ late.", options: ["*too", "two", "to"] },

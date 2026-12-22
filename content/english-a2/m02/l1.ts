@@ -136,6 +136,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       "🗣️ Say it right",
       "In sentences, **was** and **were** are short and weak:\n\n*I* **was** */wəz/ reading.* · *They* **were** */wə/ playing.*\n\nIn short answers they are strong:\n\n*Yes, I* **was** */wɒz/*. · *Yes, they* **were** */wɜː/*.",
     ),
+    ...listening("Listen and repeat. 🎧", "I was reading.\n\nThey were playing.\n\nWas she sleeping? Yes, she was.\n\nWere they working? Yes, they were.\n\nWe were having dinner at eight."),
     quiz("Weak or strong? Choose.", [
       { q: "I was watching TV. → was is…", options: ["*weak /wəz/", "strong /wɒz/"] },
       { q: "Were you sleeping? — Yes, I was. → was is…", options: ["*strong /wɒz/", "weak /wəz/"] },

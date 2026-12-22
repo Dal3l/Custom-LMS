@@ -104,6 +104,7 @@ export default lesson("a1-1.3", "My profile", () => [
   ]),
 
   section("Reading: Three profiles", [
+    ...listening("Listen and read. 🎧", "School App Aigerim Bekova Age: 16 · City: Astana Bio: I'm a student. My favorite subject is English!\n\nNova Games Rocket (Sofia Lima) Age: 19 · City: São Paulo, Brazil Bio: Gamer and streamer. GG!\n\nWorkHub Chen Wei Age: 32 · City: Shanghai, China Bio: I'm a designer. Apps and websites. Email: chen.wei@workhub.com"),
     quiz(
       "Read the profiles. Who is it?",
       [

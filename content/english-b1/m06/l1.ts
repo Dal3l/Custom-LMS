@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -166,6 +167,7 @@ export default lesson("b1-6.1", "Made in…", () => [
       "🗣️ Say it right",
       "In passive sentences, **was** and **were** are weak:\n\n**was** → /wəz/ · **were** → /wə/\n\n*It **was** made in China.* → “It **wəz** made in China.”\n*They **were** built in 1900.* → “They **wə** built…”\n\nThe stress goes on the **main verb**: *It was MADE in CHINA.*",
     ),
+    ...listening("Listen and repeat. 🎧", "It was made in China.\n\nThey were built in 1900.\n\nThe song was written in a day.\n\nThe photos were taken last year."),
     quiz("Where's the main stress? Choose.", [
       { q: "It was invented in 1876.", options: ["*inVENted and 1876", "was"] },
       { q: "They were built by hand.", options: ["*BUILT and HAND", "were"] },

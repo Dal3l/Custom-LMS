@@ -142,6 +142,7 @@ export default lesson("b1-8.1", "If I won a million", () => [
       "🗣️ Say it right",
       "**would** is usually short: **'d** /d/\n\n*I would go* → **I'd go** /aɪd ɡəʊ/ · *she would* → **she'd** · *we would* → **we'd**\n\n**wouldn't** /ˈwʊdənt/ — the **l** is silent!\n\nCareful: **I'd** can be *I would* OR *I had* — the next word tells you: I'd **go** (would) · I'd **gone** (had).",
     ),
+    ...listening("Listen and repeat. 🎧", "I'd go.\n\nShe'd stay.\n\nI wouldn't do that.\n\nIf I won the lottery, I'd travel the world."),
     quiz("Listen to your teacher. Is “'d” = would or had?", [
       { q: "I'd buy a house.", options: ["*would", "had"] },
       { q: "She'd already left.", options: ["*had", "would"] },

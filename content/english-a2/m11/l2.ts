@@ -139,6 +139,7 @@ export default lesson("a2-11.2", "Whose is it?", () => [
       "🗣️ Say it right",
       "**whose** and **who's** sound **the same**: /huːz/ 🤯\n\n*Whose bag is this?* (= it belongs to who?)\n*Who's that?* (= who **is** that?)\n\nThe **w** is silent in both! Not “w-hose” — just /huːz/.",
     ),
+    ...listening("Listen and repeat. 🎧", "Whose bag is this?\n\nWho's that?\n\nWhose phone is ringing?\n\nWho's coming to the party?"),
     quiz("whose or who's? Choose.", [
       { q: "___ phone is ringing?", options: ["*Whose", "Who's"] },
       { q: "___ coming to the party?", options: ["*Who's", "Whose"] },

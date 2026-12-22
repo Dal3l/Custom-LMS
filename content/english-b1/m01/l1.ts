@@ -151,6 +151,7 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
       "🗣️ Say it right",
       "In fast speech, **been** is weak: **/bɪn/** — short, like *bin*.\n\n*I've been working.* → “I've **bin** working.”\n\nAnd **have / has** become short: *I've, you've, she's, we've*.\n\n*What have you been doing?* → “What've you bin doing?” — almost one word!",
     ),
+    ...listening("Listen and repeat. 🎧", "I've been working.\n\nWhat have you been doing?\n\nShe's been learning Korean.\n\nWe've been waiting for an hour."),
     quiz("Listen to your teacher. Which is natural in fast speech?", [
       { q: "I have been waiting.", options: ["*I've /bɪn/ waiting", "I have /biːn/ waiting"] },
       { q: "She has been working.", options: ["*She's /bɪn/ working", "She has /biːn/ working"] },

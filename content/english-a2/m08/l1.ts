@@ -145,6 +145,7 @@ export default lesson("a2-8.1", "School and work rules", () => [
       "🗣️ Say it right",
       "**have to** sounds like **“hafta”** /ˈhæftə/ — the **v** becomes **f**!\n\n**has to** → **“hasta”** /ˈhæstə/\n\n**had to** → **“hadta”** /ˈhættə/\n\n*I have to go!* → “I **hafta** go!” · *She has to work.* → “She **hasta** work.”",
     ),
+    ...listening("Listen and repeat. 🎧", "I have to go!\n\nShe has to work.\n\nWe had to wait.\n\nYou don't have to come."),
     quiz("How does it sound? Choose.", [
       { q: "I have to leave.", options: ["*I hafta leave.", "I hav-to leave.", "I have-too leave."] },
       { q: "He has to work.", options: ["*He hasta work.", "He haz-to work.", "He has-two work."] },

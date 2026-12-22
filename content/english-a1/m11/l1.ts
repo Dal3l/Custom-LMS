@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   gaps,
@@ -74,6 +75,7 @@ export default lesson("a1-11.1", "What's in your fridge?", () => [
   ]),
 
   section("Reading: The fridge challenge", [
+    ...listening("Listen and read. 🎧", "Fridge Challenge — What's in your fridge?\n\nasel.cooks My fridge is full! There are some tomatoes, carrots and a big cucumber. There's some chicken and some yogurt. There isn't any bread, but there's some rice. Dinner idea: chicken and rice with vegetables!\n\ntim_student Help! There isn't any food in my fridge. There's some cola, there's a bottle of water and… ketchup. There aren't any eggs. I think it's pizza delivery again!\n\ndana.k There are six eggs, there's some cheese and some milk. There aren't any vegetables, but there's a tomato. I can make an omelette with cheese and tomato! Easy!"),
     tip("“Fridge challenge” = cook something only with the food in your fridge. Read the posts and decide who can cook the best dinner."),
     quiz(
       "Read the posts. Choose.",

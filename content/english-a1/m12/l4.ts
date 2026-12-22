@@ -84,6 +84,7 @@ export default lesson("a1-12.4", "Final revision", () => [
   ]),
 
   section("Reading", [
+    ...listening("Listen and read. 🎧", "One year in Kazakhstan — by Leo\n\nHi! I'm Leo, I'm 19 and I'm from São Paulo, Brazil. A year ago, I was a student in Brazil. Now I live in Astana! I study IT at university here.\n\nMy life is very different now. In Brazil, it was hot all year. Here, it's −25° in winter! But I love the snow.\n\nI can speak Portuguese, English and a little Russian. I usually go to university by bus, and on Saturday I play football with my friends.\n\nRight now, I'm sitting in a café near the Baiterek. It's snowing outside, and I'm drinking hot chocolate. Life is good!"),
     trueFalse(
       "Read Leo's post. True or false?",
       [

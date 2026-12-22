@@ -140,6 +140,7 @@ export default lesson("a2-11.1", "The person who…", () => [
       "🗣️ Say it right",
       "**that** has two sounds:\n\n**/ðæt/** — strong, when we point: *Look at **that**! 👉*\n\n**/ðət/** — weak, in the middle of a sentence: *the song **that** made them famous* → “the song **thət** made…”\n\nThe weak **that** is fast and quiet — the important words are the noun and the verb.",
     ),
+    ...listening("Listen and repeat. 🎧", "Look at that!\n\nthe song that made them famous.\n\nthe man that lives next door.\n\nI like the film that you showed me."),
     quiz("Strong /ðæt/ or weak /ðət/? Choose.", [
       { q: "Is THAT your bag? 👉", options: ["*strong /ðæt/", "weak /ðət/"] },
       { q: "It's the phone THAT I bought.", options: ["*weak /ðət/", "strong /ðæt/"] },

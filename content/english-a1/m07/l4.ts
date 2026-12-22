@@ -103,7 +103,7 @@ export default lesson("a1-7.4", "Practical: Tech support", () => [
       { q: "What does Leo do?", options: ["*restarts the router", "buys a new router", "charges his phone"] },
     ]),
     text("Talk about the listening.", "- What's Leo's problem? What color is the light first, and then?\n- What does Sara say to do?\n- Is the support person helpful? What does she say?"),
-    suggested("**Answers:**\n- *His internet doesn't work. The light is red, then green.*\n- *Turn off the router, wait one minute and turn it on again.*\n- *Yes, she is. She says: restart the router.*"),
+    suggested("**Answers:**\n- *His internet doesn't work. The light is red, then green.*\n- *Turn off the router, wait one minute and turn it on again.*\n- *Yes, she is. She says what to do, step by step.*"),
   ]),
 
   section("Let's talk: Tech support role-play", [

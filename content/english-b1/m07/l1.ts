@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -166,6 +167,7 @@ export default lesson("b1-7.1", "I'll never forget meeting…", () => [
       "🗣️ Say it right",
       "In phrasal verbs, the words **link** together, and the stress is usually on the **particle** (the small word):\n\nget **ON** with → “ge-**ton**-with” · fall **OUT** → “fa-**lout**” · make **UP** → “may-**kup**” · look **UP** to\n\nA consonant + a vowel link: **ge_ton**, **fa_lout**, **ma_kup**.",
     ),
+    ...listening("Listen and repeat. 🎧", "get on with. fall out. make up. look up to.\n\nI get on with my sister.\n\nWe fell out last year, but we made up.\n\nI look up to my grandma."),
     quiz("Where's the main stress? Choose.", [
       { q: "We fell out.", options: ["*fell OUT", "FELL out"] },
       { q: "Let's make up.", options: ["*make UP", "MAKE up"] },

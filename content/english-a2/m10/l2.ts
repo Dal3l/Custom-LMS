@@ -131,6 +131,7 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
       "🗣️ Say it right: -ed has 3 sounds",
       "**/d/** — bore**d**, surprise**d**, tire**d**, amaze**d**\n\n**/t/** — relax**ed**, shock**ed**, impress**ed**\n\n**/ɪd/** — only after **t** or **d**: excit**ed**, interest**ed**, disappoint**ed**\n\n⚠️ *bored* = **one** syllable: /bɔːd/ — not “bor-ed”!",
     ),
+    ...listening("Listen and repeat. 🎧", "bored, surprised, tired, amazed.\n\nrelaxed, shocked, impressed.\n\nexcited, interested, disappointed.\n\nI'm bored.\n\nI was really excited."),
     sort("/d/, /t/ or /ɪd/? Sort. 🗣️", {
       "/d/": ["bored", "surprised", "tired"],
       "/t/": ["relaxed", "shocked", "impressed"],

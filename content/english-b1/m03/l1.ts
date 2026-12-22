@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -159,6 +160,7 @@ export default lesson("b1-3.1", "I used to…", () => [
       "🗣️ Say it right",
       "**used to** sounds like one word: **/ˈjuːstə/** — “*yoostuh*”.\n\nThe **d** is silent, and **to** is weak!\n\n*I used to live there.* → “I **yoostuh** live there.”\n\nCompare: *I **used** /juːzd/ my phone.* (the verb *use* in the past — different sound!)",
     ),
+    ...listening("Listen and repeat. 🎧", "I used to live there.\n\nWe used to play outside.\n\nDid you use to have long hair?\n\nI used my phone."),
     quiz("Listen to your teacher. Which sound do you hear?", [
       { q: "I used to play tennis.", options: ["*/juːstə/", "/juːzd/"] },
       { q: "I used my phone to pay.", options: ["*/juːzd/", "/juːstə/"] },

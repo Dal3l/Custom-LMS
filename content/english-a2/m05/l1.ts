@@ -153,6 +153,7 @@ export default lesson("a2-5.1", "In 2050", () => [
       "🗣️ Say it right",
       "In speech, **will** is short: *I'll /aɪl/ · you'll · she'll · we'll · it'll /ˈɪtəl/*\n\n**won't** /wəʊnt/ sounds like “**oh**” + nt — not like **want** /wɒnt/!\n\n*I won't go.* = I will not go. · *I want to go.* = I'd like to go. 🤯",
     ),
+    ...listening("Listen and repeat. 🎧", "I'll, you'll, she'll, we'll, it'll.\n\nI won't go.\n\nI want to go.\n\nIt'll be sunny tomorrow.\n\nWe won't be late."),
     quiz("won't or want? Choose what you hear (your teacher says it).", [
       { q: "“I ___ to go.” (I'd like to)", options: ["*want", "won't"] },
       { q: "“I ___ go.” (I will not)", options: ["*won't", "want"] },

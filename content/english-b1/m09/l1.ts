@@ -183,6 +183,7 @@ export default lesson("b1-9.1", "She said she was…", () => [
       "🗣️ Say it right",
       "In reported speech, **that** is weak: **/ðət/** — very short, or we leave it out!\n\n*She said **that** she was tired* → “She said ðət she was tired” or “She said she was tired”.\n\nThe stress goes on the important words: *She SAID she was TIRED.*",
     ),
+    ...listening("Listen and repeat. 🎧", "She said that she was tired.\n\nShe said she was tired.\n\nHe told me he was busy.\n\nThey said they would come."),
     quiz("Which sounds more natural in fast speech?", [
       { q: "He said that he was busy.", options: ["*He said /ðət/ he was busy.", "He said /ðæt/ he was busy."] },
       { q: "She told me she was leaving.", options: ["*She TOLD me she was LEAVING.", "SHE told ME SHE was leaving."] },

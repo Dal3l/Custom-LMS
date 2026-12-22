@@ -148,6 +148,7 @@ export default lesson("a2-2.2", "And then…", () => [
       "🗣️ Say it right: linking",
       "When a word ends with a consonant and the next word starts with a vowel, we join them:\n\n**was_eating** → /wəˈziːtɪŋ/ · **were_on** → /wərɒn/ · **woke_up** → /wəʊˈkʌp/\n\n*I was_eating an_apple when_I heard_it.*",
     ),
+    ...listening("Listen and repeat. 🎧", "was eating. were on. woke up.\n\nI was eating an apple when I heard it.\n\nWe were on the bus.\n\nShe woke up at seven."),
     quiz("Which word links with the word before it? Choose.", [
       { q: "I was + …", options: ["*eating", "running"] },
       { q: "She woke + …", options: ["*up", "late"] },

@@ -140,6 +140,7 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
       "🗣️ Say it right",
       "In fast, informal English, **going to** + verb often sounds like **“gonna”** /ˈɡʌnə/:\n\n*I'm going to call you.* → “I'm **gonna** call you.”\n\n*What are you going to do?* → “Whatcha **gonna** do?”\n\nYou can **say** it and **hear** it in songs and films — but **write** *going to* in emails and exams. ✍️",
     ),
+    ...listening("Listen and repeat. 🎧", "I'm going to call you.\n\nWhat are you going to do?\n\nWe're going to watch a film.\n\nShe's going to start a new job."),
     gaps(
       "Write it the full way.",
       "1. “I'm gonna call you.” → I'm [going to] call you.\n2. “She's gonna be late.” → She's [going to] be late.\n3. “We're gonna win!” → We're [going to] win!\n4. “Are you gonna eat that?” → Are you [going to] eat that?\n5. “It's gonna rain.” → It's [going to] rain.\n6. “I'm not gonna lie…” → I'm not [going to] lie…",

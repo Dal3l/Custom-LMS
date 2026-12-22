@@ -139,6 +139,7 @@ export default lesson("a2-7.1", "What's new?", () => [
       "🗣️ Say it right",
       "**already** — the stress is in the middle: al-**READ**-y /ɔːlˈredi/\n\n**yet** /jet/ — like **yes**, not like **jet** ✈️ /dʒet/!\n\n**just** /dʒʌst/ — short and fast: *I've **just** arrived.*",
     ),
+    ...listening("Listen and repeat. 🎧", "already. yet. just.\n\nI've already finished.\n\nHave you done it yet?\n\nI've just arrived.\n\nShe hasn't called yet."),
     quiz("Where's the stress? Choose.", [
       { q: "already", options: ["*al-READ-y", "AL-read-y", "al-read-Y"] },
       { q: "congratulations", options: ["*con-gra-tu-LA-tions", "CON-gra-tu-la-tions", "con-GRA-tu-la-tions"] },

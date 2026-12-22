@@ -173,6 +173,7 @@ export default lesson("b1-10.1", "It must be…", () => [
       "🗣️ Say it right",
       "**must be** — the **t** almost disappears: “*mus-be*” /ˈmʌs bi/\n\n**can't be** — stress on **can't**, and the **t** is short: “*KAHN-be*”\n\nIn British English: /kɑːnt/ · In American English: /kænt/\n\nTo sound sure, stress the modal: *It **MUST** be Laura's!* · *It **CAN'T** be true!*",
     ),
+    ...listening("Listen and repeat. 🎧", "It must be Laura's!\n\nIt can't be true!\n\nHe must be at home.\n\nShe can't be serious."),
     quiz("Which word is stressed when you're very sure?", [
       { q: "It must be Laura's phone!", options: ["*MUST", "phone"] },
       { q: "That can't be true!", options: ["*CAN'T", "That"] },

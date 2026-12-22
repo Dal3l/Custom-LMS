@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -60,6 +61,7 @@ export default lesson("a1-9.3", "Dream city", () => [
   ]),
 
   section("Reading: Cities for digital nomads", [
+    ...listening("Listen and read. 🎧", "Top places for digital nomads\n\nDigital nomads work online — they only need a laptop and Wi-Fi! Where do they like to live?\n\nLisbon, Portugal. Lisbon is the capital of Portugal. It's an old and beautiful city on hills, near the ocean. It's sunny almost all year. There's a famous old yellow tram — number 28. There are a lot of cafés and coworking spaces. But it's not cheap now — flats are expensive!\n\nTokyo, Japan. Tokyo is very big and very busy — millions of people live there! But it's very safe and very clean. The metro is fast, and the trains are always on time. The food is amazing. Is it expensive? Some things are, but you can eat cheap and tasty food too.\n\nBali, Indonesia. Bali is an island with beaches, rice fields and temples. It's warm all year. A lot of digital nomads work from cafés near the beach. Life there is cheaper than in Europe. But in the rainy season, it rains every day!"),
     picture("Lisbon, Tokyo and a beach office 🌍", ["photos/c-lisbon.jpg", "photos/c-tokyo.jpg", "photos/c-nomad.jpg"]),
     tip("Read one city at a time. Ask: *Is it cheap or expensive? Busy or quiet? What can you do there?*"),
     quiz(

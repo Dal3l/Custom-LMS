@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -62,6 +63,7 @@ export default lesson("a1-10.2", "Outfit of the day", () => [
   ]),
 
   section("Reading: #OOTD", [
+    ...listening("Listen and read. 🎧", "OOTD — Outfit of the day\n\naruzhan_style It's −15° in Astana today! I'm wearing my long black coat, a big white scarf and warm boots. I usually love bright colors, but today it's all black and white.\n\nleo.fits I usually wear a hoodie and jeans — every day! But today I'm wearing a blue shirt and black pants. Why? I'm going to a job interview! Wish me luck!\n\nmia_sunny Beach day! I'm wearing shorts, a white T-shirt and my new sunglasses. I'm not wearing a jacket — it's 30°! I usually wear sneakers, but today I'm wearing sandals."),
     tip("Read the posts. The student finds the clothes in each post. Then compare *usually* (🔁) and *today* (▶️)."),
     quiz(
       "Read the posts. Choose.",

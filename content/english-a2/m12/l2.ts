@@ -145,6 +145,7 @@ export default lesson("a2-12.2", "Choices", () => [
       "🗣️ Say it right",
       "When we correct someone or compare, we stress the **important** (new) word:\n\n— *Are you going to study medicine?*\n— *No, I'm going to study **DESIGN**!* 🎨\n\n— *Is she moving to Almaty?*\n— *No, she's moving to **SEOUL**!*",
     ),
+    ...listening("Listen and repeat. 🎧", "Are you going to study medicine?\n\nNo, I'm going to study design!\n\nIs she moving to Almaty?\n\nNo, she's moving to Seoul!"),
     quiz("Which word is stressed in the answer? Choose.", [
       { q: "— Is the flight on Monday? — No, it's on TUESDAY.", options: ["*Tuesday", "it's", "on"] },
       { q: "— Are you meeting Leo? — No, I'm meeting DANA.", options: ["*Dana", "I'm", "meeting"] },

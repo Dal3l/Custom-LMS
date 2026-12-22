@@ -129,6 +129,7 @@ export default lesson("a2-1.1", "What did you do?", () => [
 
   section("Say it right: did you", [
     box("🗣️ Say it right", "In fast English, **did you** sounds like **“didja”** /dɪdʒə/.\n\n*Did you go out?* → “**Didja** go out?”\n\n*What did you do?* → “What **didja** do?”"),
+    ...listening("Listen and repeat. 🎧", "Did you go out?\n\nWhat did you do?\n\nWhere did you go?\n\nDid you like it?\n\nWho did you meet?\n\nWhen did you get home?"),
     tip("Say the questions slowly, then fast. The student repeats. Make it a race: who can say *What did you do last weekend?* fastest and clearest? 😄"),
     gaps(
       "Write the full words (the slow way).",

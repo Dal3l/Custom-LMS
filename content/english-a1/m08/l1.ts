@@ -97,7 +97,7 @@ export default lesson("a1-8.1", "Love it or hate it", () => [
       ["Leo takes photos of his dog.", false],
     ]),
     text("Talk about the listening.", "- What does Dana love? What does Leo hate?\n- K-pop dance challenges, reality shows, old cameras — what do you think about them?\n- Are you like Dana or like Leo? Why?"),
-    suggested("**Answers:**\n- *Dana loves dance challenges and her old camera. Leo hates dancing and reality shows.*\n- *I love K-pop challenges! / Reality shows are cringe. / Old cameras are cool.*\n- *Like Dana — I love K-pop too!*"),
+    suggested("**Answers:**\n- *Dana loves dance challenges and her old camera. Leo hates dancing and reality shows.*\n- *I love K-pop challenges! / Reality shows are cringe. / Old cameras are cool.*\n- *Like Dana — we love the same things! / Like Leo — I hate it too!*"),
   ]),
 
   section("Video: Music genres", [

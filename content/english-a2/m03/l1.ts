@@ -137,6 +137,7 @@ export default lesson("a2-3.1", "Which is better?", () => [
       "🗣️ Say it right",
       "**than** is short and weak in a sentence: **/ðən/**, not /ðæn/.\n\n*It's bigger than mine.* → “bigger **thn** mine”\n\nThe stress is on the adjective: It's **BIG**ger than mine. It's **CHEA**per than yours.",
     ),
+    ...listening("Listen and repeat. 🎧", "It's bigger than mine.\n\nIt's cheaper than yours.\n\nMy phone is better than yours.\n\nThe city is more expensive than the village."),
     quiz("Where's the stress? Choose the strong word.", [
       { q: "It's cheaper than my phone.", options: ["*CHEAper", "than", "my"] },
       { q: "This one is more expensive.", options: ["*exPENsive", "more", "one"] },

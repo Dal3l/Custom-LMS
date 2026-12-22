@@ -143,6 +143,7 @@ export default lesson("a2-7.2", "How long…?", () => [
       "🗣️ Say it right",
       "In fast speech, **have** in questions is weak: **/əv/**\n\n*How long have you lived here?* → “How long **əv** you lived here?”\n\nLink the words: *How long_əv_you…* — it sounds almost like one word!\n\nIn short answers, **have** is strong: *Have you met her? — Yes, I **have** /hæv/.*",
     ),
+    ...listening("Listen and repeat. 🎧", "How long have you lived here?\n\nHow long have you known her?\n\nHave you met her? Yes, I have.\n\nI've lived here for ten years."),
     quiz("Weak /əv/ or strong /hæv/? Choose.", [
       { q: "How long HAVE you known her?", options: ["*weak /əv/", "strong /hæv/"] },
       { q: "Have you seen it? — Yes, I HAVE.", options: ["*strong /hæv/", "weak /əv/"] },

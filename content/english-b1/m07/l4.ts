@@ -140,6 +140,7 @@ export default lesson("b1-7.4", "Practical: Agreeing and disagreeing", () => [
       "🗣️ Say it right",
       "HOW you say it matters as much as WHAT you say!\n\n😊 Soft: *I'm not **sure** about that…* ↘ — slow, low voice, a small pause\n😠 Sharp: *I'm NOT sure about THAT!* ↗ — loud, fast, high\n\nA little **hmm…** or **well…** before you disagree makes it softer.",
     ),
+    ...listening("Listen and repeat. 🎧", "I'm not sure about that.\n\nWell… I see your point, but…\n\nHmm, I'm not sure that's a good idea."),
     quiz("Listen to your teacher. Does it sound polite or rude?", [
       { q: "“I see what you mean, but…” (teacher says it softly)", options: ["*polite", "rude"] },
       { q: "“I see what you MEAN, BUT…” (teacher says it sharply)", options: ["*rude", "polite"] },

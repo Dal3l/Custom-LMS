@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -90,6 +91,7 @@ export default lesson("a1-3.1", "Modern families", () => [
   ]),
 
   section("Reading: Meet the families", [
+    ...listening("Listen and read. 🎧", "My Family\n\nAruzhan: My family is big! I have two brothers and a sister. My grandparents live with us too. And we have a cat, Barsik. He's the boss!\n\nTom: I'm an only child. I live with my mom and our dog, Biscuit. Biscuit has a red ball — it's his favorite thing. He's my best friend!\n\nMei: We're twins! We have a little brother, and our grandma has a parrot, Kiwi. Kiwi says “Hello!” to everyone."),
     tip("Read one post at a time. After each post ask: *How many people? Any pets?*"),
     quiz(
       "Read the posts. Choose.",
@@ -114,8 +116,8 @@ export default lesson("a1-3.1", "Modern families", () => [
       ["Biscuit has a red ball.", true],
       ["Mei and Jin have a big sister.", false],
     ]),
-    text("Talk to your teacher.", "- Which family is like your family?\n- Which family in the text is like your family? Why? 🏠\n- Big family or small family — what's better? 🤔"),
-    suggested("**Sample answers:**\n- *The big family is like my family. I have two brothers and a sister.*\n- *Aliya's family — we're a big family too!*\n- *A big family — it's fun. / A small family — it's quiet.*"),
+    text("Talk to your teacher.", "- Which family is like your family?\n- Which pet from the posts do you like most? Why? 🐾\n- Big family or small family — what's better? 🤔"),
+    suggested("**Sample answers:**\n- *The big family is like my family. I have two brothers and a sister.*\n- *Kiwi the parrot — he says \"Hello!\" to everyone!* 🦜\n- *A big family — it's fun. / A small family — it's quiet.*"),
   ]),
 
   section("Grammar: have / has", [

@@ -143,6 +143,7 @@ export default lesson("a2-8.2", "Good advice", () => [
       "🗣️ Say it right: silent letters",
       "In **should**, **could** and **would**, the **l** is silent! 🤫\n\n*should* /ʃʊd/ · *could* /kʊd/ · *would* /wʊd/\n\n**shouldn't** /ˈʃʊdnt/ — almost no sound between **d** and **n**.\n\nMore silent letters: *lis**t**en, **w**rite, **k**now, ha**l**f, We**d**nesday* 🤯",
     ),
+    ...listening("Listen and repeat. 🎧", "should, could, would.\n\nYou should rest.\n\nYou shouldn't worry.\n\nlisten, write, know, half, Wednesday."),
     quiz("Which letter is silent? Choose.", [
       { q: "should", options: ["*l", "d", "h"] },
       { q: "listen", options: ["*t", "s", "n"] },

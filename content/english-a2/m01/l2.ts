@@ -145,6 +145,7 @@ export default lesson("a2-1.2", "Famous firsts", () => [
 
   section("Say it right: bought, thought", [
     box("🗣️ Say it right", "These past forms rhyme — they have the same long sound **/ɔː/** (like in *door*):\n\n**bought · thought · brought · taught · caught · fought**\n\nThe letters **-ought / -aught** are silent “gh”: *thought* = /θɔːt/"),
+    ...listening("Listen and repeat. 🎧", "bought, thought, brought, taught, caught.\n\nI bought a new phone.\n\nShe taught me to swim.\n\nI thought it was easy.\n\nHe caught the last bus."),
     sort("Same sound /ɔː/ or not? Sort. 🗣️", {
       "/ɔː/ like door": ["bought", "thought", "taught", "caught", "brought"],
       "different sound": ["flew", "said", "made", "found", "wrote"],

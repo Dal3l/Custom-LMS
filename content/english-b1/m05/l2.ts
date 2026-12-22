@@ -150,6 +150,7 @@ export default lesson("b1-5.2", "I managed to…", () => [
       "🗣️ Say it right",
       "**managed** has 2 syllables: **/ˈmæn.ɪdʒd/** — “*MAN-idged*”, not “*man-ay-ged*”.\n\nIn fast speech: *I managed to* → “I **MAN-idge-tuh**”.\n\nAlso **able** → **/ˈeɪbəl/** — “*AY-bl*”.",
     ),
+    ...listening("Listen and repeat. 🎧", "managed. able.\n\nI managed to finish it.\n\nShe was able to help.\n\nWe managed to catch the train."),
     quiz("Which pronunciation is right?", [
       { q: "managed", options: ["*MAN-idged (2 syllables)", "man-AY-ged (3 syllables)"] },
       { q: "able", options: ["*AY-bl", "AH-ble"] },

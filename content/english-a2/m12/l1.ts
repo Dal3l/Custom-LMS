@@ -109,6 +109,7 @@ export default lesson("a2-12.1", "If it rains…", () => [
       "🗣️ Say it right",
       "An if-sentence has two parts — and two tunes:\n\n*If it **RAINS** ↗️ | we'll **STAY** home ↘️.*\n\nThe voice goes **up** at the end of the if-part (the comma), makes a small **pause**, then goes **down** at the end.\n\nIt sounds like: “there's more coming…” ↗️ | “…finished!” ↘️",
     ),
+    ...listening("Listen and repeat. 🎧", "If it rains, we'll stay home.\n\nIf you're tired, go to bed.\n\nIf I see her, I'll tell her.\n\nIf it's sunny, we'll go to the lake."),
     quiz("Where's the pause? Choose.", [
       { q: "If it's sunny we'll go to the beach.", options: ["*after “sunny”", "after “we'll”", "after “go”"] },
       { q: "If you call me I'll come.", options: ["*after “me”", "after “you”", "after “I'll”"] },

@@ -142,6 +142,7 @@ export default lesson("a2-6.2", "Bucket list", () => [
       "🗣️ Say it right — and say it right!",
       "**been** in a sentence is short: **/bɪn/** (🇺🇸 /bɪn/, 🇬🇧 also /biːn/)\n\n*I've been to Rome* → “I've **bin** to Rome”\n\n⚠️ **been to** vs **gone to**:\n\n*She's **been** to Paris.* ✈️➡️🔙 she went and came back\n*She's **gone** to Paris.* ✈️➡️ she's there now!",
     ),
+    ...listening("Listen and repeat. 🎧", "I've been to Rome.\n\nShe's been to Paris.\n\nShe's gone to Paris.\n\nHave you ever been to Japan?"),
     quiz("been or gone? Choose.", [
       { q: "“Where's Dana?” — “She's ___ to the shop. She'll be back in 10 minutes.”", options: ["*gone", "been"] },
       { q: "I've ___ to Turkey three times. I love it!", options: ["*been", "gone"] },

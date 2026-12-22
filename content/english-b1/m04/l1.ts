@@ -154,6 +154,7 @@ export default lesson("b1-4.1", "This time next year", () => [
       "🗣️ Say it right",
       "**I'll** = /aɪl/ — like *aisle* or *isle*. Don't say “I will” every time — it sounds very formal or very strong!\n\n**won't** /wəʊnt/ ≠ **want** /wɒnt/ — be careful!\n\n*I **won't** go.* = I will not go. · *I **want** to go.* = I'd like to go.\n\nThe vowel in **won't** is like in **don't** and **go**.",
     ),
+    ...listening("Listen and repeat. 🎧", "I'll call you later.\n\nI won't go.\n\nI want to go.\n\nI'll be working at eight."),
     quiz("Listen to your teacher. Which word do you hear?", [
       { q: "I ___ go to the party.", options: ["*won't", "want to"] },
       { q: "They ___ be working on Sunday.", options: ["*won't", "want"] },

@@ -153,6 +153,7 @@ export default lesson("a2-3.2", "The best in the world", () => [
       "🗣️ Say it right",
       "**the** has two sounds:\n\n**/ðə/** before a consonant sound: *the biggest, the best, the most*\n\n**/ði/** before a vowel sound: *the oldest, the easiest, the Amazon*",
     ),
+    ...listening("Listen and repeat. 🎧", "the biggest, the best, the most.\n\nthe oldest, the easiest, the Amazon.\n\nIt's the highest mountain in the world.\n\nIt's the oldest lake on Earth."),
     sort("/ðə/ or /ði/? Sort. 🗣️", {
       "/ðə/ the + consonant": ["the biggest", "the best", "the most famous", "the deepest"],
       "/ði/ the + vowel": ["the oldest", "the easiest", "the Amazon", "the ocean"],

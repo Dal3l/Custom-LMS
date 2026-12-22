@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   gaps,
@@ -168,6 +169,7 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
       "🗣️ Say it right",
       "Long adjectives have **one strong syllable**:\n\nre**LI**able · am**BI**tious · **SEN**sitive · **GEN**erous · **CU**rious · out**GO**ing\n\nPrefixes don't change it: un-re**LI**able · im-**PA**tient · dis-**HON**est",
     ),
+    ...listening("Listen and repeat. 🎧", "reliable, ambitious, sensitive, generous, curious, outgoing.\n\nunreliable, impatient, dishonest.\n\nShe's very ambitious.\n\nHe's a bit sensitive."),
     quiz("Where's the stress? Choose.", [
       { q: "ambitious", options: ["*am-BI-tious", "AM-bi-tious", "am-bi-TIOUS"] },
       { q: "generous", options: ["*GEN-er-ous", "gen-ER-ous", "gen-er-OUS"] },

@@ -135,6 +135,7 @@ export default lesson("b1-11.4", "Practical: Giving a presentation", () => [
       "🗣️ Say it right",
       "Good speakers **pause** — it gives the audience time to think.\n\n*Today I'm going to talk about… ⏸️ parks. ⏸️*\n\nStress the **key words**: *We need MORE green SPACES.*\n\nAnd go **down** ↘ at the end of a point — it sounds confident.",
     ),
+    ...listening("Listen and repeat. 🎧", "Today I'm going to talk about… parks.\n\nWe need more green spaces.\n\nThat's my first point."),
     quiz("Where would you pause? Choose the best version.", [
       { q: "My presentation has three parts.", options: ["*My presentation has three parts. ⏸️", "My ⏸️ presentation has ⏸️ three ⏸️ parts."] },
       { q: "First of all, why do we need it?", options: ["*First of all, ⏸️ why do we need it?", "First ⏸️ of ⏸️ all why do we need it?"] },

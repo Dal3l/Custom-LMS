@@ -78,6 +78,7 @@ export default lesson("a1-12.2", "Throwback", () => [
   ]),
 
   section("Reading: #Throwback", [
+    ...listening("Listen and read. 🎧", "Throwback\n\naigerim.b Me, 6 years old! When I was small, I lived in a small village with my grandparents. I played outside all day and I helped my grandma in the garden. I loved it!\n\ntom.plays Throwback to 2012! I had a big red bike and I loved it! Here I'm 7. I wanted to be a pilot!\n\nmia_sunny Me and my brother, 2010. We watched cartoons every day after kindergarten. Our favorite was Peppa Pig! Last year we went to a Peppa Pig park — and I was so happy!"),
     tip("Read the posts. The student finds all the past verbs. Which are “different” (went, had, saw)?"),
     quiz(
       "Read the #throwback posts. Choose.",

@@ -146,6 +146,7 @@ export default lesson("a2-6.1", "Have you ever…?", () => [
       "🗣️ Say it right",
       "**'s** can be **is** or **has**! Look at the next word:\n\n*She's tired.* → she **is** (+ adjective)\n*She's going.* → she **is** (+ -ing)\n*She's **been** to Rome.* → she **has** (+ 3rd form)\n\nAnd **I've** /aɪv/ — the **v** is short but don't lose it: *I've been* — not “I been”.",
     ),
+    ...listening("Listen and repeat. 🎧", "She's tired.\n\nShe's going.\n\nShe's been to Rome.\n\nI've been to Paris.\n\nHe's never seen snow."),
     quiz("is or has? Choose.", [
       { q: "He's been to Spain.", options: ["*has", "is"] },
       { q: "She's happy today.", options: ["*is", "has"] },

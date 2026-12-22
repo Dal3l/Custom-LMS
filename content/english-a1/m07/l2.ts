@@ -67,6 +67,7 @@ export default lesson("a1-7.2", "Can AI do it?", () => [
   ]),
 
   section("Reading: What can AI do?", [
+    ...listening("Listen and read. 🎧", "What can AI do — and what can't it do?\n\nAI is everywhere today. Chatbots can answer questions, translate texts and write emails in seconds. AI apps can make pictures, music and videos. Your phone can recognize your face.\n\nRobots can work in factories, and in some hospitals robots can help doctors. Self-driving cars can drive in some cities.\n\nBut AI can't do everything. It can't feel happy or sad. It can't give you a real hug. And AI can make mistakes — it can give wrong answers! So you always need to check them.\n\nSo, can AI do your homework? Yes, it can… but can you learn from it?"),
     tip("Read the article together. The student finds every *can* and *can't* in the text."),
     quiz(
       "Read the article. Choose.",

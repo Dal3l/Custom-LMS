@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -122,6 +123,7 @@ export default lesson("a1-1.1", "Nice to meet you", () => [
   ]),
 
   section("Reading: A new group chat", [
+    ...listening("Listen and read. 🎧", "English Online — Group 7\n\nMs: Hi, everyone! I'm Ms. Lee. I'm your teacher.\n\nAigerim: Hello! I'm Aigerim. I'm sixteen.\n\nLeo: Hey! My name is Leo. I'm twenty.\n\nMia: Hi! I'm Mia. Nice to meet you!\n\nMs: Nice to meet you too, Mia! You're in Group 7. You're number twelve.\n\nMia: Thank you!"),
     tip("Read the chat together. Ask: *Who is the teacher? How old is Aigerim?* Then do the tasks."),
     trueFalse(
       "Read the chat. True or false?",

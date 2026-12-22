@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -56,6 +57,7 @@ export default lesson("a1-4.3", "Tiny houses", () => [
   ]),
 
   section("Reading: Life in a tiny house", [
+    ...listening("Listen and read. 🎧", "My life in 15 m²\n\nHi! I'm Kate. I'm 28 and I'm a designer. I live in a tiny house — it's only 15 square meters! It's on wheels, and now it's in the forest, next to a small lake.\n\nInside, there's a kitchen, a small bathroom and a sofa. There isn't a bedroom — my bed is in the loft, under the roof. There's a ladder to the loft.\n\nThere are big windows, so the house is light. There's a desk between two windows — that's my office!\n\nThere aren't any shelves for books. My books are on my tablet!\n\nMy dog, Bo, has a bed under the stairs. He loves the forest!\n\nIs it small? Yes. But it's cheap, it's cozy, and I'm happy!"),
     picture("Two tiny houses in Oregon, USA 🇺🇸", ["photos/tiny-portland.jpg", "photos/tiny-oregon.jpg"]),
     trueFalse(
       "Read the article. True or false?",

@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -157,6 +158,7 @@ export default lesson("b1-2.1", "It had already started", () => [
       "🗣️ Say it right",
       "In speech, **had** is usually short: **'d** /d/.\n\n*I had left* → **I'd** left · *She had gone* → **she'd** gone · *We had eaten* → **we'd** eaten\n\nThe /d/ is very small — listen carefully! *I'd left* sounds almost like *I left*. The context helps you hear it.",
     ),
+    ...listening("Listen and repeat. 🎧", "I'd left.\n\nShe'd gone.\n\nWe'd eaten.\n\nWhen I arrived, the train had left.\n\nI'd never seen anything like it."),
     quiz("Listen to your teacher. Which sentence do you hear?", [
       { q: "🔊 (teacher reads one)", options: ["*I'd lost my keys.", "I lost my keys."] },
       { q: "🔊 (teacher reads one)", options: ["*We'd seen the film.", "We've seen the film."] },

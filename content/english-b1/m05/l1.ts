@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -161,6 +162,7 @@ export default lesson("b1-5.1", "What does it take?", () => [
       "🗣️ Say it right",
       "The first **t** in **mustn't** is silent: **/ˈmʌsənt/** — “*MUS-ent*”.\n\nIn **needn't** — **/ˈniːdənt/** — the final **t** is very soft, often you hardly hear it.\n\n*You **mustn't** be late.* · *You **needn't** worry.*",
     ),
+    ...listening("Listen and repeat. 🎧", "You mustn't be late.\n\nYou needn't worry.\n\nYou mustn't touch it.\n\nYou needn't bring anything."),
     quiz("Listen to your teacher. Which is natural?", [
       { q: "mustn't", options: ["*/ˈmʌsənt/ — MUS-ent", "/ˈmʌstənt/ — MUST-ent"] },
       { q: "You needn't worry.", options: ["*/ˈniːdənt/ — soft t", "/ˈniːd nɒt/ — need not (very formal)"] },

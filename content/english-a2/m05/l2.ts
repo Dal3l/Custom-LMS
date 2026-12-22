@@ -159,6 +159,7 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
       "🗣️ Say it right",
       "**'ll** is very short — listen carefully!\n\n*I **call** you.* (every day) · *I'**ll** call you.* (the future, a promise)\n\n*We **go** there.* · *We'**ll** go there.*\n\nSay **I'll** like “**aisle**” /aɪl/ — with a dark L at the end.",
     ),
+    ...listening("Listen and repeat. 🎧", "I call you every day.\n\nI'll call you tomorrow.\n\nWe go there on Sundays.\n\nWe'll go there next week.\n\nI'll help you!"),
     quiz("Your teacher says one sentence. What do you hear? Choose.", [
       { q: "a promise for tonight:", options: ["*I'll call you.", "I call you."] },
       { q: "every Saturday:", options: ["*We go to the gym.", "We'll go to the gym."] },

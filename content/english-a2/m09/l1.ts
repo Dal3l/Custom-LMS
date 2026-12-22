@@ -168,6 +168,7 @@ export default lesson("a2-9.1", "How much sugar?", () => [
       "🗣️ Say it right: lost syllables",
       "Some words are shorter than they look — a syllable disappears!\n\n**vegetable** → /ˈvedʒtəbəl/ “**VEJ**-ta-bl” (not ve-ge-ta-ble)\n\n**chocolate** → /ˈtʃɒklət/ “**CHOK**-let”\n\n**interesting** → “**IN**-tres-ting” · **comfortable** → “**KUMF**-ta-bl”",
     ),
+    ...listening("Listen and repeat. 🎧", "vegetable. chocolate. interesting. comfortable.\n\nI eat a lot of vegetables.\n\nThis chair is very comfortable."),
     quiz("How many syllables do we say? Choose.", [
       { q: "vegetable", options: ["*3", "4", "2"] },
       { q: "chocolate", options: ["*2", "3", "4"] },

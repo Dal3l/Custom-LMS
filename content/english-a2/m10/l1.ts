@@ -108,6 +108,7 @@ export default lesson("a2-10.1", "Fast or slow?", () => [
       "🗣️ Say it right",
       "Adding **-ly** doesn't change the stress:\n\n**QUICK** → **QUICK**ly · **CARE**ful → **CARE**fully · **HAP**py → **HAP**pily\n\nThe **-ly** is short and light: /li/\n\n**carefully** — 3 syllables: **CARE**-fu-lly (not care-FUL-ly)",
     ),
+    ...listening("Listen and repeat. 🎧", "quick, quickly.\n\ncareful, carefully.\n\nhappy, happily.\n\nShe drives carefully.\n\nHe speaks quickly."),
     quiz("Where's the stress? Choose.", [
       { q: "carefully", options: ["*CARE-fu-lly", "care-FU-lly", "care-fu-LLY"] },
       { q: "politely", options: ["*po-LITE-ly", "PO-lite-ly", "po-lite-LY"] },

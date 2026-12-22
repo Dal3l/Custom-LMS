@@ -143,6 +143,7 @@ export default lesson("a2-4.2", "My week ahead", () => [
       "🗣️ Say it right",
       "In questions, **are** is weak and short: **/ə/**.\n\n*What are you doing?* → “What-**ə**-you doing?” → fast: “**Whatcha** doing?”\n\n*Where are you going?* → “Where-**ə**-you going?”\n\nIn short answers, it's strong: *Are you coming? — Yes, I **am**! /æm/*",
     ),
+    ...listening("Listen and repeat. 🎧", "What are you doing?\n\nWhere are you going?\n\nWho are you meeting?\n\nAre you coming? Yes, I am!"),
     quiz("Weak or strong? Choose.", [
       { q: "What ARE you doing tonight? → are is…", options: ["*weak /ə/", "strong /ɑː/"] },
       { q: "Are you coming? — Yes, we ARE. → are is…", options: ["*strong /ɑː/", "weak /ə/"] },
