@@ -75,6 +75,8 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
       { q: "OK, I told a little ___ — I said I was ill, but I was just tired.", options: ["*fib", "truth", "spade"] },
       { q: "Politicians are often accused of ___ the truth.", options: ["*bending", "folding", "breaking"] },
     ]),
+    text("Use the new words. 🗣️", "- When is it acceptable to sugar-coat bad news?\n- Do you know anyone who goes to great lengths to keep up appearances?\n- A colleague is being economical with the truth in a meeting. Do you speak up?"),
+    suggested("**Sample answers:**\n- *With children or someone grieving.*\n- *A neighbor who rents a fancy car for weddings!*\n- *Privately afterwards, not in front of everyone.*"),
   ]),
 
   section("Grammar: Showing your attitude", [
@@ -143,6 +145,8 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
       "Find words and phrases in the article.",
       "1. completely unreasonable, silly: [absurd]\n2. extremely, in a way that shocks or upsets: [devastatingly]\n3. making you look less attractive (about clothes): [unflattering]\n4. a good quality in a person: a [virtue]\n5. well known for something bad: [notorious]\n6. choosing carefully: [selective]",
     ),
+    text("Talk about the text.", "- What three white lies had Laura told before nine o'clock? Were they justified?\n- Where would you draw the line between kindness and dishonesty?\n- A friend asks whether you like the expensive coat they've just bought — and you don't. What do you say?"),
+    suggested("**Sample answers:**\n- *She praised a haircut, said she'd love to go to a concert and called a weak essay \"promising\". The first two seem harmless; the essay one is more questionable.*\n- *When the truth could still help the person, kindness means telling it.*\n- *\"The color really suits you!\" — if the receipt's long gone. If not, I'd gently be honest.*"),
   ]),
 
   section("Listening: The honest cake test", [

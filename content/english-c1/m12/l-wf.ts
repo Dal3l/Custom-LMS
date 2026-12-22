@@ -66,6 +66,8 @@ export default lesson("c1-12.wf", "Word formation at C1", () => [
       ["The report should be clear and", "jargon-free."],
       ["The etymology of a word", "tells you where it comes from."],
     ]),
+    text("Use the new words. 🗣️", "- Give a word whose etymology surprised you.\n- Name a misnomer you use every day.\n- Which words in your field are becoming obsolete?"),
+    suggested("**Sample answers:**\n- *\"Salary\" comes from salt.*\n- *\"Peanut\" — it isn't a nut!*\n- *\"Fax\" and \"floppy disk\".*"),
   ]),
 
   section("Grammar: When the root changes", [

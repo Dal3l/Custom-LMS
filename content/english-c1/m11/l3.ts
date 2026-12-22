@@ -121,6 +121,8 @@ export default lesson("c1-11.3", "Lost in translation", () => [
       "Find words and phrases in the column.",
       "1. clearly and in detail, leaving nothing unclear: [explicitly]\n2. not obvious; delicate: [subtle]\n3. very cold and unfriendly (about a reply): [icy]\n4. extremely funny: [hilarious]\n5. unfriendly and aggressive: [hostile]\n6. awkward, not done skillfully: [clumsy]",
     ),
+    text("Talk about the text.", "- According to Dana, what usually gets lost in translation, if not words?\n- Is your culture more high-context or low-context? Give an example.\n- Have you ever been misunderstood because of context rather than language? What happened?"),
+    suggested("**Sample answers:**\n- *Everything around the words — context, implications and what's left unsaid.*\n- *Fairly high-context — a lot is understood without being said, especially with older relatives.*\n- *I said \"maybe\" to a German colleague, meaning \"no\" — she took it literally.*"),
   ]),
 
   section("Word building: Prefixes across cultures", [

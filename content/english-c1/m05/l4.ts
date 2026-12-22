@@ -88,6 +88,8 @@ export default lesson("c1-5.4", "Practical: Presenting data", () => [
       "Find words in the column.",
       "1. happening every three months: [quarterly]\n2. sad, without hope: [gloomier/gloomy]\n3. exact, accurate: [precise]\n4. make something look nicer (not useful): [decorate]\n5. embarrassing, difficult to deal with: [awkward]\n6. the quality of being easy to understand: [clarity]",
     ),
+    text("Talk about the text.", "- What did Aliya learn from Hans Rosling about presenting numbers?\n- What makes a statistic memorable rather than forgettable?\n- Choose one number about your city or country. How would you present it so people remember it?"),
+    suggested("**Sample answers:**\n- *To turn numbers into a story — his moving bubbles made 200 years of data exciting.*\n- *A comparison, a human scale and a surprise.*\n- *\"Almaty's air on a bad winter day equals smoking several cigarettes\" — with a picture of a cigarette.*"),
   ]),
 
   section("Video: 200 countries, 200 years, 4 minutes", [
@@ -143,6 +145,8 @@ export default lesson("c1-5.4", "Practical: Presenting data", () => [
       ["July was an outlier…", "…because we closed for ten days."],
       ["It's only a ballpark…", "…figure — the exact number comes on Friday."],
     ]),
+    text("Use the new words. 🗣️", "- Give a ballpark figure: how many hours a week do you spend online?\n- Why can one outlier skew an average?\n- What accounts for the lion's share of your monthly spending?"),
+    suggested("**Sample answers:**\n- *About 30 hours — roughly.*\n- *One billionaire in a room makes everyone \"rich\" on average.*\n- *Rent, by far.*"),
   ]),
 
   section("Listening: A year at Asel's Bakery", [

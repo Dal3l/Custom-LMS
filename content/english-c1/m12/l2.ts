@@ -75,6 +75,8 @@ export default lesson("c1-12.2", "Writing at C1", () => [
       "1. Your second paragraph is excellent, but could you [elaborate] on the example?\n2. A good essay presents a [coherent] argument, not a list of random ideas.\n3. “The government is completely stupid” is too strong — [tone] it down.\n4. Your [thesis] statement should appear at the end of the introduction.\n5. Linking words make a text more [cohesive].\n6. Keep your summary [concise]: two or three sentences.",
     ),
     tip("Pronunciation: *coHERent, coHEsive, COUNterargument, conCISE, eLABorate (verb: /ɪˈlæbəreɪt/), subSTANtiate, PARaphrase, CLIché*. *Coherent* is about logic; *cohesive* is about the links between sentences — a text can be one without the other."),
+    text("Use the new words. 🗣️", "- What's the difference between coherent and cohesive writing?\n- When should you tone down your language in writing?\n- Elaborate on one idea you hold strongly — in three concise sentences."),
+    suggested("**Sample answers:**\n- *Coherent: the ideas make sense together; cohesive: the sentences are linked.*\n- *In formal emails and complaints.*\n- *Cities should be built for people. Cars take space. People make cities alive.*"),
   ]),
 
   section("Reading: One task, two essays", [
@@ -120,6 +122,8 @@ export default lesson("c1-12.2", "Writing at C1", () => [
       "🅰️ Essay A": ["In today's modern world", "Also, the government will get money.", "Thirdly, campaigns…", "At the end of the day", "all these methods are good"],
       "🅱️ Essay B": ["Few would dispute that…", "That said, critics argue that…", "albeit at a cost to…", "Not only do they remove…", "On balance, I would argue that…"],
     }),
+    text("Talk about the text.", "- Which essay answers the task better? Give three specific reasons.\n- What exactly would you change in the weaker essay's introduction?\n- Which of the two methods do you find more effective, and why?"),
+    suggested("**Sample answers:**\n- *Essay B: it discusses only two methods as asked, takes a clear position and supports it with reasons.*\n- *Cut \"In today's modern world\" and state which method is more effective.*\n- *Free sports facilities — they remove barriers rather than punishing choices.*"),
   ]),
 
   section("Language: The examiner's toolkit", [

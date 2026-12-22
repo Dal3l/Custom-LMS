@@ -114,6 +114,8 @@ export default lesson("b2-7.1", "She accused me of lying", () => [
       "Find words in the article.",
       "1. a feeling that someone is worthless: [contempt]\n2. saying the opposite of what you mean to hurt someone: [sarcasm]\n3. laughing at someone in an unkind way: [mocking]\n4. not accepting blame: [defensiveness]\n5. honest, really meant: [sincere]\n6. a disagreement or fight: a [conflict]",
     ),
+    text("Talk about the text.", "- What did Gottman discover in his \"love lab\"? What matters more than the number of arguments?\n- Which of his warning signs do you see most often in real life?\n- Two friends have fallen out over money. What advice from the article do you give them?"),
+    suggested("**Sample answers:**\n- *The way people argue matters more — especially how they repair things afterwards.*\n- *Criticism instead of complaining about the specific problem.*\n- *Talk about the problem, not the person — and make a small gesture to show you care.*"),
   ]),
 
   section("Grammar: She accused me of lying", [

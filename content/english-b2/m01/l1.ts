@@ -73,6 +73,8 @@ export default lesson("b2-1.1", "So, tell me about yourself", () => [
       "👎 usually negative": ["narrow-minded", "short-tempered", "big-headed", "two-faced"],
     }),
     tip("*Strong-willed* and *self-confident* can be positive or negative — ask the student when. Pronunciation: the stress is usually on the second part: *open-MINDed, easy-GOing* (but *HARD-working*)."),
+    text("Use the new words. 🗣️", "- Choose three adjectives from the list for yourself and one that your family would choose for you. 🙂\n- Which quality is the hardest to live with: short-tempered, big-headed or narrow-minded? Why?\n- You're choosing a flatmate. Which two qualities matter most?"),
+    suggested("**Sample answers:**\n- *Easy-going, hard-working, a bit absent-minded. My mum would say strong-willed!*\n- *Big-headed — I can't stand people who never listen.*\n- *Level-headed and open-minded.*"),
   ]),
 
   section("Reading: The science of first impressions", [
@@ -112,6 +114,8 @@ export default lesson("b2-1.1", "So, tell me about yourself", () => [
       "Find words in the article.",
       "1. able to be trusted: [trustworthy]\n2. able to do something well: [competent]\n3. easy to like: [likeable/likable]\n4. without sound: [silent]\n5. correct, exact: [accurate]\n6. real and honest: [genuine]",
     ),
+    text("Talk about the text.", "- What did the Princeton study show about how fast we judge faces? How accurate are those judgments?\n- Has a first impression of someone ever turned out to be completely wrong? What happened?\n- You have a job interview tomorrow. Based on the article, what will you do in the first ten seconds?"),
+    suggested("**Sample answers:**\n- *We decide in a tenth of a second whether someone looks trustworthy — and later judgments barely change, though they're often not accurate.*\n- *My best friend seemed arrogant at first — she was just shy.*\n- *Smile, make eye contact, and not look at my phone while I wait.*"),
   ]),
 
   section("Video: Should you trust your first impression?", [

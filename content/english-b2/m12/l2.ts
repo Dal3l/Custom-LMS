@@ -114,6 +114,8 @@ export default lesson("b2-12.2", "Writing that works", () => [
       "Essay A says it simply. Find the better phrases in Essay B.",
       "1. “Also…” → [Furthermore], …\n2. “It is good because you can get money.” → It can help students [financially].\n3. “But…” → On the other [hand], …\n4. “So I think it is good and bad.” → In [conclusion], despite some risks, …\n5. “I think…” → I am [convinced] that…\n6. “You can see a lot of things.” → It gives young people [valuable] experience.",
     ),
+    text("Talk about the text.", "- Which essay is better? Give three reasons.\n- What exactly would you change in Essay A to improve it?\n- What's your own opinion on the essay question?"),
+    suggested("**Sample answers:**\n- *Essay B: it's organized in paragraphs, uses linking words, and gives examples.*\n- *Remove repetition, add a clear opinion and use examples.*\n- *A gap year is useful if you have a plan — otherwise it's a waste of time.*"),
   ]),
 
   section("Language: The examiner's checklist", [

@@ -74,6 +74,8 @@ export default lesson("c1-2.2", "It's high time we…", () => [
       { q: "Artists and scientists both push the ___.", options: ["*boundaries", "borders", "edges"] },
       { q: "My uncle has tried every extreme sport — he loves to live on the ___.", options: ["*edge", "border", "side"] },
     ]),
+    text("Use the new words. 🗣️", "- What do you get a buzz out of?\n- Tell about a close shave you or someone you know had.\n- Are daredevils brave, or just playing with fire?"),
+    suggested("**Sample answers:**\n- *Public speaking, oddly enough.*\n- *I passed an exam by the skin of my teeth — one point!*\n- *Both — courage and recklessness are close neighbors.*"),
   ]),
 
   section("Grammar: The unreal past", [
@@ -142,6 +144,8 @@ export default lesson("c1-2.2", "It's high time we…", () => [
       "Find words and phrases in the column.",
       "1. suggesting that someone has done something wrong: [accusing]\n2. becomes less: [declines/decline]\n3. a dangerous fall in body temperature: [hypothermia]\n4. ready to accept something: [willingness]\n5. a person who isn't brave: a [coward]\n6. not willing to forgive mistakes: [unforgiving]",
     ),
+    text("Talk about the text.", "- Why does Ruslan reject the idea that thrill-seekers are simply foolish?\n- Where would you draw the line between a calculated risk and a reckless one?\n- Who should pay for a rescue when someone ignores warnings — the climber or the state?"),
+    suggested("**Sample answers:**\n- *The ones he knows train for years, check the weather constantly and carry more safety equipment than anyone else.*\n- *Calculated risk: you've prepared and you can turn back. Reckless: you ignore warnings.*\n- *The climber, at least partly — otherwise people stop taking warnings seriously.*"),
   ]),
 
   section("Listening: Aliya wants to fly", [

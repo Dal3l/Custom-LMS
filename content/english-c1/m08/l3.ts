@@ -72,6 +72,8 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
       "Complete with a word or phrase from the list above.",
       "1. Using the song in an advert without permission would [infringe] the band's copyright.\n2. The university pays for a [license] so students can use the software.\n3. More and more journals now publish research as open [access].\n4. In the early 2000s, illegal [file-sharing] was everywhere.\n5. The author still owns the [copyright] to her first novel.\n6. Patents protect inventions; copyright protects creative work — both are intellectual [property].",
     ),
+    text("Use the new words. 🗣️", "- Where is the line between inspiration and plagiarism?\n- Should famous works enter the public domain sooner?\n- Is it fair to use AI trained on artists' work without a license?"),
+    suggested("**Sample answers:**\n- *Copying the structure is fine; copying the words is not.*\n- *Yes — 70 years after death is too long.*\n- *Not without consent or payment.*"),
   ]),
 
   section("Reading: Metal, music and the mouse click", [
@@ -113,6 +115,8 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
       "Find words and phrases in the article.",
       "1. being passed from person to person: [circulating]\n2. laughed at in an unkind way: [mocked]\n3. a strong desire for more money than you need: [greed]\n4. on a very large scale (two words): on a [massive] scale\n5. something that helps you survive in a difficult situation: a [lifeline]\n6. a decision made by a court: a court [judgment]",
     ),
+    text("Talk about the text.", "- What was Napster, and why did Metallica object so publicly?\n- Was Metallica right — or on the wrong side of history?\n- How do you pay for music now? Do artists get a fair share?"),
+    suggested("**Sample answers:**\n- *A free file-sharing program; an unfinished Metallica song was circulating on it before release.*\n- *Right about artists being paid, wrong about stopping the technology.*\n- *A streaming subscription — artists still get very little per play.*"),
   ]),
 
   section("Video: Laws that choke creativity", [

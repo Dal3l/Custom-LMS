@@ -73,6 +73,8 @@ export default lesson("c1-11.2", "Little by little", () => [
       "1. Millions of people still live below the poverty [line].\n2. The new tax will [redistribute] wealth from the richest to the poorest.\n3. Expensive private tutors only [widen] the gap between rich and poor students.\n4. The city is divided into the haves and the [have-nots].\n5. She grew up in an [affluent] suburb with excellent schools.\n6. Going to university abroad is still a [privilege] for most young people.",
     ),
     tip("Pronunciation: *disPARity, AFfluent, underPRIVileged, MARginalized, meriTOCracy, PRIVilege*. Collocations: *a growing disparity, an affluent area, social mobility is falling, live below the poverty line, a gap widens / narrows*."),
+    text("Use the new words. 🗣️", "- Is social mobility easier or harder in your country than a generation ago?\n- What disparity worries you most: income, education or health?\n- What's one practical way to help underprivileged students?"),
+    suggested("**Sample answers:**\n- *Easier through education, harder because of housing costs.*\n- *Education — it decides everything else.*\n- *Free tutoring and laptops.*"),
   ]),
 
   section("Reading: Better and worse at the same time", [
@@ -113,6 +115,8 @@ export default lesson("c1-11.2", "Little by little", () => [
       "Find words and phrases in the column.",
       "1. no longer correct or modern (three words): out of [date]\n2. a short phrase that expresses a belief: a [motto]\n3. makes someone confused: [puzzles]\n4. given a funny name (past participle): [nicknamed]\n5. a connection between two things that change together: a [correlation]\n6. not clear or exact: [vague]",
     ),
+    text("Talk about the text.", "- What does Laura's quiz reveal about her students' views of the world?\n- Why do we assume things are getting worse, even when data shows progress?\n- Name one way the world is better and one way it's worse than twenty years ago."),
+    suggested("**Sample answers:**\n- *Most pick the most pessimistic answers, though extreme poverty has nearly halved and literacy is above 80%.*\n- *News focuses on disasters; slow progress isn't news.*\n- *Better: child mortality. Worse: climate change.*"),
   ]),
 
   section("Grammar: Comparing and quantifying at C1", [

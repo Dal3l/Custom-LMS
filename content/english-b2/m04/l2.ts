@@ -69,6 +69,8 @@ export default lesson("b2-4.2", "I was going to…", () => [
       "Complete with a word from the list.",
       "1. Sorry, I can't come tonight — something came [up]. 😕\n2. I was going to buy the car, but then I had second [thoughts].\n3. We booked the flights on the spur of the [moment].\n4. The sale of the house fell [through] because the bank said no.\n5. Don't keep putting it [off] — just do it!\n6. She changed her [mind] and stayed in Almaty.",
     ),
+    text("Use the new words. 🗣️", "- When did something come up and ruin your plans? What happened?\n- Your boss wants to bring a deadline forward by a week. How do you respond?\n- Do you often change your mind at the last minute?"),
+    suggested("**Sample answers:**\n- *My car broke down on the day of a concert.*\n- *\"I can do it if we drop one task — which one is less important?\"*\n- *All the time, especially with restaurants!*"),
   ]),
 
   section("Reading: Plans that fell through", [
@@ -104,6 +106,8 @@ export default lesson("b2-4.2", "I was going to…", () => [
       "Find words in the stories.",
       "1. always supporting someone: [loyal]\n2. money you pay in advance to book something: a [deposit]\n3. without money to pay debts (a company): [bankrupt]\n4. a party when someone is leaving: a [farewell] dinner/party\n5. extremely shocked and sad: [devastated]\n6. the feeling of having no hope: [desperation]",
     ),
+    text("Talk about the text.", "- Why did Nurlan's plan fall through? How did things turn out in the end?\n- Which story has the best \"plan B\"?\n- Tell about a plan of yours that didn't work out. Are you glad now?"),
+    suggested("**Sample answers:**\n- *He realized he loved working with computers, not medicine. His father didn't speak to him for a month, but today he runs a small software company.*\n- *Nurlan's — he found something he truly loves.*\n- *I was going to study abroad, but I stayed — and met my best friends here.*"),
   ]),
 
   section("Grammar: The future in the past", [

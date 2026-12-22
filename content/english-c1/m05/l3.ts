@@ -71,6 +71,8 @@ export default lesson("c1-5.3", "Mind over matter?", () => [
       "Complete with a word from the list above.",
       "1. Ten minutes of [mindfulness] every morning helps me focus.\n2. Long-term stress makes you more [susceptible] to colds.\n3. If you keep working every weekend, you'll work yourself into the [ground].\n4. Night shifts can wreak [havoc] on your sleep.\n5. Our clinic takes a [holistic] approach: body, mind and lifestyle.\n6. Telling patients that a pill is strong can make it work better — that's the power of [suggestion].",
     ),
+    text("Use the new words. 🗣️", "- Have you seen a self-fulfilling prophecy in action?\n- Does mindfulness work for you, or is it overhyped?\n- How can stress wreak havoc on the body?"),
+    suggested("**Sample answers:**\n- *A student told he was bad at maths stopped trying — and got worse.*\n- *It helps me, but it's not magic.*\n- *Headaches, poor sleep, stomach problems.*"),
   ]),
 
   section("Reading: The pill that isn't a pill", [
@@ -111,6 +113,8 @@ export default lesson("c1-5.3", "Mind over matter?", () => [
       "Find words in the article.",
       "1. a feeling that you are going to be sick: [nausea]\n2. great tiredness: [fatigue]\n3. a short, memorable phrase used in advertising or politics: a [slogan]\n4. not large or impressive; limited: [modest]\n5. tell someone not to worry: [reassures/reassure]\n6. having the right to do something: [entitled]",
     ),
+    text("Talk about the text.", "- What did Beecher claim in 1955? How did later researchers view his figure?\n- Is it ever ethical to prescribe a placebo knowingly?\n- Would an \"honest placebo\" — one you know is fake — work on you?"),
+    suggested("**Sample answers:**\n- *About 35% of patients improved on placebo — later researchers thought his figure was exaggerated.*\n- *Perhaps, if it's honest and there's no effective alternative.*\n- *Possibly — the ritual of taking something seems to matter.*"),
   ]),
 
   section("Video: The power of the placebo effect", [

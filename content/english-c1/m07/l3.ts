@@ -72,6 +72,8 @@ export default lesson("c1-7.3", "Twenty minutes at Wembley", () => [
       "Complete with a word or phrase from the list above.",
       "1. The last song was so [spine-tingling] that I had goosebumps.\n2. Fireworks, costumes and jokes — the band's [showmanship] was outstanding.\n3. The dancer was [mesmerizing]; I couldn't look away.\n4. With one gesture, he held the audience in the [palm] of his hand.\n5. The atmosphere in the stadium was [electrifying].\n6. Great leaders and great singers often share one quality: [charisma].",
     ),
+    text("Use the new words. 🗣️", "- Describe a spine-tingling moment at a concert or event.\n- When are you most in your element?\n- What makes a performer bring the house down?"),
+    suggested("**Sample answers:**\n- *When the whole stadium sang the chorus — the crowd erupted.*\n- *Teaching a group that's really engaged.*\n- *Energy, connection and a surprise.*"),
   ]),
 
   section("Word building: performance", [
@@ -119,6 +121,8 @@ export default lesson("c1-7.3", "Twenty minutes at Wembley", () => [
       "Find words and phrases in the article.",
       "1. very full of people: [packed]\n2. a period of time given to someone in a schedule: a [slot]\n3. keep under control: [contain]\n4. decided that someone would fail (two words): written [off]\n5. without stopping, very determinedly: [relentlessly]\n6. needing no effort (or looking that way): [effortless]",
     ),
+    text("Talk about the text.", "- What do most people remember about Live Aid? Why?\n- What makes a live performance unforgettable, as opposed to merely good?\n- Describe a live moment — a concert, match or speech — you'll never forget."),
+    suggested("**Sample answers:**\n- *Queen's twenty-minute set — not the cause or the list of stars.*\n- *Connection with the crowd — that sense that everyone is sharing one moment.*\n- *A local concert where the whole crowd sang the chorus a cappella.*"),
   ]),
 
   section("Video: Queen at Live Aid", [

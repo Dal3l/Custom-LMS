@@ -79,6 +79,8 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
       "Complete with a word from the list above.",
       "1. After months of 70-hour weeks, she was running on [empty].\n2. A week by the sea helped me to recharge my [batteries].\n3. Every marriage goes through a rough [patch] now and then.\n4. It took him years to come to [terms] with his father's death.\n5. People are most [vulnerable] to illness when they're exhausted.\n6. The company weathered the [storm] and is now growing again.",
     ),
+    text("Use the new words. 🗣️", "- What's your coping strategy when you're running on empty?\n- Who's in your support network?\n- Tell about a rough patch you weathered. What helped?"),
+    suggested("**Sample answers:**\n- *A long walk and an early night.*\n- *My partner, two old friends and my sister.*\n- *When I lost my job, my friends helped me pick up the pieces.*"),
   ]),
 
   section("Coping strategies", [
@@ -151,6 +153,8 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
       "Find words and phrases in the article.",
       "1. look at something for a long time: [stare]\n2. related to work or a job: [occupational]\n3. feel very worried about something in the future: [dread]\n4. impossible to break: [unbreakable]\n5. a trained person who helps people with personal problems: a [counselor/counsellor]\n6. (of the mind) suddenly empty, unable to think: went [blank]",
     ),
+    text("Talk about the text.", "- What were the signs of Madina's burnout? Why didn't she notice them?\n- Why do people often see burnout in others before they see it in themselves?\n- A colleague is working fourteen-hour days and producing less. How do you raise it with them?"),
+    suggested("**Sample answers:**\n- *Her mind went blank, she answered emails instead of drawing, worked fourteen hours and produced less. She thought she was just tired.*\n- *From the inside, exhaustion feels normal; from outside, the change is obvious.*\n- *Privately and gently — like her grandmother: bring soup, describe what you see, don't lecture.*"),
   ]),
 
   section("Listening: After the results", [

@@ -73,6 +73,8 @@ export default lesson("c1-9.2", "As it were…", () => [
       "Complete with a word or phrase from the list above.",
       "1. Writing to a new client, it's hard to strike the right [tone].\n2. His reply was [tongue-in-cheek] — he didn't really mean that we're all fired.\n3. The textbook dialogue sounded [stilted]; nobody talks like that.\n4. “Gonna” and “wanna” are [colloquial] — fine in chat, not in an essay.\n5. She didn't mean to [come] across as rude; she was just tired.\n6. He explained the idea in a [condescending] way, as if we were all stupid.",
     ),
+    text("Use the new words. 🗣️", "- Tell about a faux pas you made abroad or in a new workplace.\n- How do you strike the right tone in an email to a new client?\n- When does friendly become overfamiliar?"),
+    suggested("**Sample answers:**\n- *I used a first name with a senior manager on day one.*\n- *Polite but warm, mirroring their style.*\n- *When you joke about personal things too early.*"),
   ]),
 
   section("Reading: The email that started a war", [
@@ -116,6 +118,8 @@ export default lesson("c1-9.2", "As it were…", () => [
       "Find words and phrases in the column.",
       "1. worried and nervous: [anxious]\n2. explain the meaning of something: [interpret]\n3. too much, excessive (four words): over the [top]\n4. pleasantly new and different: [refreshing]\n5. on very good terms: excellent [terms]\n6. stopped using (about a word, jokingly): [retired]",
     ),
+    text("Talk about the text.", "- Why did \"Noted.\" cause such a problem?\n- Is it the writer's or the reader's responsibility to avoid misunderstandings in short messages?\n- Rewrite \"Noted.\" so that the client feels heard — in one or two sentences."),
+    suggested("**Sample answers:**\n- *The developer meant \"efficient\"; the client read it as curt, even passive-aggressive.*\n- *Mostly the writer's — tone is invisible in text, so we need to add warmth.*\n- *\"Thanks for the detailed list — all clear. We'll have the changes ready by Thursday.\"*"),
   ]),
 
   section("Video: Formal and informal English", [

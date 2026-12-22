@@ -82,6 +82,8 @@ export default lesson("b2-10.3", "Happy cities", () => [
       { q: "Parks and clean air improve the quality of ___.", options: ["*life", "living", "city"] },
       { q: "It's safer to ride in a cycle ___.", options: ["*lane", "line", "way"] },
     ]),
+    text("Use the new words. 🗣️", "- How bad is traffic congestion in your city at rush hour?\n- Which street would you pedestrianize? Who would object?\n- Is urban sprawl a problem where you live?"),
+    suggested("**Sample answers:**\n- *Terrible — 40 minutes for 5 km.*\n- *Arbat in Almaty is already pedestrian — I'd add Tole Bi; drivers would object.*\n- *Yes — new suburbs grow but without schools or transport.*"),
   ]),
 
   section("Reading: Streets for people", [
@@ -119,6 +121,8 @@ export default lesson("b2-10.3", "Happy cities", () => [
       "Find words in the article.",
       "1. compensate for: make [up] for\n2. given to someone: [handed] back\n3. very angry: [furious]\n4. very quickly and strongly (to fall): [sharply]\n5. easy and comfortable to use: [convenient]\n6. long passages that connect places: [corridors]",
     ),
+    text("Talk about the text.", "- What is the commuting paradox?\n- How long is your journey to work or school? How does it affect your day?\n- Your city wants to close one street to cars. Which one would you choose? Who would complain?"),
+    suggested("**Sample answers:**\n- *People with longer commutes are less satisfied, even with higher salaries or bigger homes.*\n- *An hour each way — I'm tired before I start.*\n- *A street in the center — drivers and some shops would complain at first.*"),
   ]),
 
   section("Video: Giving streets back to people", [

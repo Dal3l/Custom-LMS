@@ -84,6 +84,8 @@ export default lesson("c1-3.4", "Practical: Negotiating", () => [
       "Find words and phrases in the column.",
       "1. a contest where two people try to push each other's arm down: [arm-wrestling]\n2. press fruit to get the juice: [squeeze]\n3. come into conflict, disagree strongly: [clash]\n4. a building for storing goods: a [warehouse]\n5. things you give up to reach an agreement: [concessions]\n6. impossible to accept: [unacceptable]",
     ),
+    text("Talk about the text.", "- How did Asel use to think about negotiation? Why didn't that work at the bakery?\n- What is the point of the orange story, in your view?\n- Use the ideas from Getting to Yes: your neighbor wants to cut down a tree you love. How do you negotiate?"),
+    suggested("**Sample answers:**\n- *As polite arm-wrestling — but she needs her supplier next month too, so \"winning\" every time isn't sustainable.*\n- *That focusing on interests, not positions, can give both sides what they really want.*\n- *Ask why: if it's about light, maybe we trim it instead of cutting it down.*"),
   ]),
 
   section("Language: Firm but friendly", [
@@ -138,6 +140,8 @@ export default lesson("c1-3.4", "Practical: Negotiating", () => [
       { q: "She got a great price because she…", options: ["*drove a hard bargain", "made a sticking point", "lost her BATNA"] },
       { q: "Keep a little flexibility in your price — leave yourself some…", options: ["*wiggle room", "non-negotiable", "deal-breaker"] },
     ]),
+    text("Use the new words. 🗣️", "- What's a deal-breaker for you in a job offer?\n- When did you last meet someone halfway? What was the sticking point?\n- You're renting a flat and the price is non-negotiable. Where else might there be wiggle room?"),
+    suggested("**Sample answers:**\n- *No flexibility at all on working hours.*\n- *With my brother about the car — the sticking point was weekends.*\n- *The deposit, the start date or who pays for repairs.*"),
   ]),
 
   section("Listening: Friends, business and a new logo", [

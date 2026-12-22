@@ -75,6 +75,8 @@ export default lesson("b2-9.3", "The perfect heist", () => [
       { q: "Somebody ___ my wallet on the bus!", options: ["*stole", "robbed", "broke"] },
       { q: "The ___ planned everything, but never entered the building.", options: ["*mastermind", "security guard", "witness"] },
     ]),
+    text("Use the new words. 🗣️", "- Which heist film or story do you find most impressive?\n- Why are cold cases sometimes solved decades later?\n- If you were disguised as someone, who would be the easiest person to imitate?"),
+    suggested("**Sample answers:**\n- *Ocean's Eleven — the planning is brilliant.*\n- *New technology like DNA tests.*\n- *A delivery driver — nobody looks twice!*"),
   ]),
 
   section("Reading: Thirteen empty frames", [
@@ -120,6 +122,8 @@ export default lesson("b2-9.3", "The perfect heist", () => [
       "The thieves spent 81 minutes taking thirteen works of art.",
       "They loaded everything into a car and drove away.",
     ].join("\n")], "lines"),
+    text("Talk about the text.", "- How did the thieves get into the museum? What did they take?\n- Why does the museum still hang the empty frames?\n- If you were in charge of the museum's security, what would you change?"),
+    suggested("**Sample answers:**\n- *Dressed as police officers, they tricked the guard, tied him up and took thirteen works of art.*\n- *As a reminder — and in the hope that the paintings will come back.*\n- *A rule that nobody is let in at night without a phone check.*"),
   ]),
 
   section("Video: When half a billion dollars' worth of art vanished", [

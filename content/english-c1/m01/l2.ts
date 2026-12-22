@@ -103,6 +103,8 @@ export default lesson("c1-1.2", "She will keep doing that", () => [
       "Word formation. Complete with the right form of the word in brackets.",
       "1. I admire her [resourcefulness] — she can solve any problem. (resourceful)\n2. His [tactlessness] has upset a lot of people. (tactless)\n3. She checked the numbers [meticulously]. (meticulous)\n4. He's very [opinionated] about football. (opinion)\n5. Thank you for being so [conscientious] about the deadlines. (conscience)\n6. Some people mistake shyness for [arrogance]. (arrogant)",
     ),
+    text("Use the new words. 🗣️", "- Which is worse in a colleague: tactless or overbearing? Why?\n- Is being outspoken a strength or a weakness in your culture?\n- Describe someone resourceful you know — what did they do?"),
+    suggested("**Sample answers:**\n- *Overbearing — tactless people at least mean well.*\n- *It depends on age — young people being outspoken can seem disrespectful.*\n- *My cousin fixed a broken car with a hairpin in the middle of nowhere.*"),
   ]),
 
   section("Reading: Small habits, big feelings", [
@@ -145,6 +147,8 @@ export default lesson("c1-1.2", "She will keep doing that", () => [
       "Find words and phrases in the column.",
       "1. caused a strong reaction: touched a [nerve]\n2. the act of being disloyal to someone: [betrayal]\n3. strong dislike, the feeling of being annoyed: [irritation]\n4. happy because a worry has gone: [relieved]\n5. accepted something unpleasant: put [up] with it\n6. very valuable, important to you: [precious]",
     ),
+    text("Talk about the text.", "- Why does Zarina find it striking that the habits were so small?\n- Why do tiny habits irritate us more than big problems, in your view?\n- Your flatmate has a habit that drives you mad. How do you raise it without starting a war?"),
+    suggested("**Sample answers:**\n- *Nobody wrote about lies or betrayal — they wrote about spoons and phrases like \"no worries\".*\n- *Because they're repeated every day, so they come to stand for something bigger — not being listened to.*\n- *Pick a calm moment, use humor, and talk about one habit, not their whole character.*"),
   ]),
 
   section("Listening: On the road with the band", [

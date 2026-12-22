@@ -134,6 +134,8 @@ export default lesson("b2-2.3", "Survivors", () => [
       ].join("\n")],
       "lines",
     ),
+    text("Talk about the text.", "- How did Juliane survive in the rainforest? What had she learned from her parents that helped her?\n- What do you think was the hardest moment for her?\n- If you were lost in a forest with no phone, what would you do first?"),
+    suggested("**Sample answers:**\n- *She followed a stream downhill, as her father had taught her, until she found people.*\n- *Realizing her mother was gone.*\n- *I'd stay calm, look for water and follow it downstream.*"),
   ]),
 
   section("Video: How to stay calm under pressure", [

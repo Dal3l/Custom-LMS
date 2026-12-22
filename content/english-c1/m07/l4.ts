@@ -83,6 +83,8 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
       "Complete with a word or phrase from the list above.",
       "1. After two hours, the committee finally reached a [consensus].\n2. It's getting late — let's [adjourn] and continue on Monday.\n3. I'm sorry to [digress], but I have to mention the parking problem.\n4. Who would like to take the [floor] first?\n5. Her job was to [facilitate] the workshop, not to give her own opinions.\n6. Kenji has agreed to [chair] tomorrow's meeting.",
     ),
+    text("Use the new words. 🗣️", "- How do you stop one person dominating a discussion?\n- Is sitting on the fence ever the right choice in a meeting?\n- How long should it take to reach a consensus before someone just decides?"),
+    suggested("**Sample answers:**\n- *Thank them and invite someone else by name.*\n- *When you genuinely don't have enough information.*\n- *One meeting — then the leader should decide.*"),
   ]),
 
   section("Reading: The quiet power of the chair", [
@@ -123,6 +125,8 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
       "Find words and phrases in the column.",
       "1. reserved a room in advance: [booked]\n2. what people think of you, based on what you've done: a [reputation]\n3. too strict, not flexible: [rigid]\n4. tasks that someone must do after a meeting: action [points]\n5. not necessarily shy or uninterested: not [necessarily]\n6. what's your opinion? → what's your [take] on this?",
     ),
+    text("Talk about the text.", "- What went wrong when Laura first chaired a discussion?\n- What does a good chair do that participants often don't notice?\n- You're chairing a meeting where one person won't stop talking. What exactly do you say?"),
+    suggested("**Sample answers:**\n- *One person took over, two argued off-topic, the youngest said nothing, and nobody knew what had been decided.*\n- *Keeps time, brings in quiet voices and summarizes decisions.*\n- *\"That's a really useful point — let's hear from someone who hasn't spoken yet.\"*"),
   ]),
 
   section("Language: The chair's toolkit", [

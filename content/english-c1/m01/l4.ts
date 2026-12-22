@@ -85,6 +85,8 @@ export default lesson("c1-1.4", "Practical: Networking with confidence", () => [
       "Find words and phrases in the column.",
       "1. a way of thinking about something: [perspective]\n2. trying too hard to make people do what you want: [pushy]\n3. contact someone again after meeting them: [follow] up\n4. exchange (phone numbers, emails): [swap] details\n5. become happy and excited: [light] up\n6. continue to communicate: stay in [touch]",
     ),
+    text("Talk about the text.", "- How did Kenji behave at his first big conference? What changed his mind about networking?\n- Is networking a skill everyone needs, or something introverts can reasonably avoid?\n- You're at an event where you know nobody. What's your opening line — and your exit line?"),
+    suggested("**Sample answers:**\n- *He hid by the wall, pretending to read messages on his phone.*\n- *Everyone needs some of it, but it can be done in a quieter, one-to-one way.*\n- *\"How do you know the organizers?\" … \"It's been great talking — I'm going to grab another coffee.\"*"),
   ]),
 
   section("Language: The four moves", [
@@ -138,6 +140,8 @@ export default lesson("c1-1.4", "Practical: Networking with confidence", () => [
       { q: "At a party, you walk around and talk to different people. You…", options: ["*mingle", "touch base", "hit it off"] },
       { q: "A colleague recommends you to her boss. She…", options: ["*puts in a good word for you", "strikes up a conversation", "drops you a line"] },
     ]),
+    text("Use the new words. 🗣️", "- How do you strike up a conversation with someone you don't know?\n- Have you ever hit it off with someone immediately? Where?\n- Write a cold email in two sentences to someone you admire professionally."),
+    suggested("**Sample answers:**\n- *I ask about something we have in common — the event, the food.*\n- *At a conference — we talked for three hours.*\n- *\"I loved your talk on urban design. Could I ask you two quick questions about starting out in the field?\"*"),
   ]),
 
   section("Listening: At the book fair", [

@@ -75,6 +75,8 @@ export default lesson("b2-6.3", "Selling dreams", () => [
       { q: "Nike is one of the world's best-known ___.", options: ["*brands", "jingles", "commercials"] },
       { q: "Can you ___ me to buy it? Give me one good reason!", options: ["*persuade", "endorse", "advertise"] },
     ]),
+    text("Use the new words. 🗣️", "- Which jingle can't you get out of your head?\n- Does a celebrity endorsement make you more likely to buy something?\n- Spot the product placement in a film or series you've watched recently."),
+    suggested("**Sample answers:**\n- *An old juice advert from my childhood!*\n- *Only if the celebrity seems to really use it.*\n- *Everyone uses one brand of phone in that series — obvious product placement.*"),
   ]),
 
   section("Reading: Selling dreams", [
@@ -113,6 +115,8 @@ export default lesson("b2-6.3", "Selling dreams", () => [
       "Find words in the article.",
       "1. a person who writes the words of adverts: a [copywriter]\n2. lasting forever: [eternal]\n3. a substance that kills bacteria: an [antiseptic]\n4. very much: [enormously]\n5. acceptable in society: socially [acceptable]\n6. controlled or influenced in an unfair way: [manipulated]",
     ),
+    text("Talk about the text.", "- How did \"A Diamond Is Forever\" change what people believed they needed?\n- Which advert from your childhood do you still remember? Why did it work?\n- Write a slogan in four words or fewer for a product from your country. What dream does it sell?"),
+    suggested("**Sample answers:**\n- *It made an engagement ring seem essential and a diamond a symbol of eternal love.*\n- *A juice advert with a happy family — it sold warmth, not juice.*\n- *\"Kumis: taste the steppe.\" It sells freedom and tradition.*"),
   ]),
 
   section("Video: The hidden codes of media", [

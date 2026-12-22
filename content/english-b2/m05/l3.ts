@@ -76,6 +76,8 @@ export default lesson("b2-5.3", "Rich and happy?", () => [
       { q: "Her grandfather left her $10,000 — a real ___.", options: ["*windfall", "well-being", "bargain"] },
       { q: "They're not rich, but they're quite well-___.", options: ["*off", "on", "up"] },
     ]),
+    text("Use the new words. 🗣️", "- Is it possible to be well-off and still stuck in the rat race?\n- What gives you the most life satisfaction?\n- How can successful people give something back to their community?"),
+    suggested("**Sample answers:**\n- *Yes — many wealthy people work non-stop.*\n- *Time with family and doing work I care about.*\n- *Mentoring, funding scholarships, volunteering.*"),
   ]),
 
   section("Reading: Can money buy happiness?", [
@@ -114,6 +116,8 @@ export default lesson("b2-5.3", "Rich and happy?", () => [
       "Find words in the article.",
       "1. a short, well-known saying: a [proverb]\n2. on average, typically: on [average]\n3. a situation that seems impossible but is true: a [paradox]\n4. studied something in detail: [analyzed]\n5. very happy: [joyful]\n6. the feeling of having your heart broken: [heartbreak]",
     ),
+    text("Talk about the text.", "- What is the Easterlin paradox? How does the article explain it?\n- What's the difference between spending money on things and on experiences?\n- If you had an extra 100,000 tenge this month, what would make you happiest — and why?"),
+    suggested("**Sample answers:**\n- *Richer people are happier, but when whole countries get richer, happiness doesn't rise much — we compare ourselves with others.*\n- *Experiences make us happier for longer.*\n- *A trip with friends — not another gadget.*"),
   ]),
 
   section("Video: How to buy happiness", [

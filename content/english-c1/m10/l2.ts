@@ -73,6 +73,8 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       "1. If you want to grow, you need to [delegate] some of your tasks.\n2. Leaders must be held [accountable] for their decisions.\n3. Our new manager is very hands-[off]: she trusts us to organize our own time.\n4. The training aims to [empower] young staff to make decisions.\n5. Don't blame the team — take [ownership] of the mistake.\n6. In an emergency, everyone must follow the chain of [command].",
     ),
     tip("Pronunciation: *DELegate* (verb: /ˈdelɪɡeɪt/, noun: /ˈdelɪɡət/), *microMANage, acCOUNTable, emPOWer, BOTTleneck*. Collocations: *delegate tasks / authority, be held accountable, a major bottleneck, get buy-in from, take full ownership of*."),
+    text("Use the new words. 🗣️", "- Do you prefer a hands-off manager or one who checks everything?\n- How can a leader get buy-in for an unpopular change?\n- How can you be kind without being a pushover?"),
+    suggested("**Sample answers:**\n- *Hands-off, as long as they're available.*\n- *Involve people early and explain the why.*\n- *Be warm with people and firm with standards.*"),
   ]),
 
   section("Reading: What the mountains taught me about leading", [
@@ -113,6 +115,8 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       "Find words and phrases in the column.",
       "1. a deep, narrow valley between mountains: a [gorge]\n2. a kind of bed for carrying an injured person: a [stretcher]\n3. say that someone is wrong: [contradicting]\n4. a meeting after an event to discuss what happened: a [debriefing]\n5. get involved when you're not wanted: [interfere]\n6. stop working or collapse (three words): fall [apart]",
     ),
+    text("Talk about the text.", "- What kind of leader was Ruslan at first? Why was he \"the biggest bottleneck\"?\n- Is it harder to lead people who know more than you or less than you?\n- Describe a leader you've worked or studied with. What did they do that you'd copy — and avoid?"),
+    suggested("**Sample answers:**\n- *He called all the shots and had people redo things his way, so everything depended on him.*\n- *More than you — you have to trust instead of control.*\n- *My coach: she delegated well, but avoided difficult conversations.*"),
   ]),
 
   section("Grammar: Causatives at C1", [

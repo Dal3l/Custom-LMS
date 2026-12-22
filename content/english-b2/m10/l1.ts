@@ -106,6 +106,8 @@ export default lesson("b2-10.1", "The city in which I live", () => [
       "Find words in the article.",
       "1. a person who campaigns for change: an [activist]\n2. destroy (a building): knock [down]\n3. people walking past: [passers-by]\n4. quicker routes: [shortcuts]\n5. with many people or buildings close together: [dense]\n6. worries: [concerns]",
     ),
+    text("Talk about the text.", "- What did Jane Jacobs believe about cities? What was she against?\n- Does your neighborhood have \"eyes on the street\"? Give examples.\n- You can add one thing to your street. What do you choose and why?"),
+    suggested("**Sample answers:**\n- *She believed in busy, mixed streets where people walk — she was against big highways through neighborhoods.*\n- *Yes — the old men on the bench and the shop owners see everything!*\n- *A small café with tables outside — people would stop and talk.*"),
   ]),
 
   section("Grammar: The street on which I live", [

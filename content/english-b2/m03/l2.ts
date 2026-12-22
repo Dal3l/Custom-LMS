@@ -71,6 +71,8 @@ export default lesson("b2-3.2", "Worth trying", () => [
       "Word formation: complete with the right form of the word in brackets.",
       "1. It was a truly [memorable] evening. (memory)\n2. My grandad is getting quite [forgetful]. (forget)\n3. The film was so [forgettable] — I can't remember the plot. (forget)\n4. She's a very [attentive] listener. (attend)\n5. Was the meeting [productive]? (produce)\n6. I need a [reliable] way to remember passwords. (rely)\n7. Thank you for being so [helpful]. (help)\n8. Our [concentration] drops after about 45 minutes. (concentrate)",
     ),
+    text("Use the new words. 🗣️", "- Are you forgetful? What do you most often forget?\n- What helps you concentrate — and what makes you get distracted?\n- What can jog your memory when you've forgotten a name?"),
+    suggested("**Sample answers:**\n- *Very — keys and birthdays.*\n- *Silence helps; my phone distracts me.*\n- *Thinking about where I met the person.*"),
   ]),
 
   section("Reading: Five myths about your brain", [
@@ -109,6 +111,8 @@ export default lesson("b2-3.2", "Worth trying", () => [
       "Find words in the article.",
       "1. almost completely: [virtually]\n2. about space and position (a task): [spatial]\n3. suggested officially: [proposed]\n4. a very clever person: a [genius]\n5. exactness, being correct: [accuracy]\n6. absolutely necessary: [essential]",
     ),
+    text("Talk about the text.", "- Which myth did you believe before reading? What's the truth?\n- Why do brain myths spread so easily, in your opinion?\n- A friend says they're \"right-brained\", so they can't do maths. What do you say?"),
+    suggested("**Sample answers:**\n- *That we only use 10% of our brain. In fact we use almost all of it, even when we sleep.*\n- *Films and adverts love them — they're simple and exciting.*\n- *That's a myth — both sides work together. You just need more practice.*"),
   ]),
 
   section("Video: How memories form", [
@@ -184,8 +188,8 @@ export default lesson("b2-3.2", "Worth trying", () => [
       "Complete what they said. Listen again if you need.",
       "1. Saule: Her name was on the [tip] of my tongue.\n2. Saule: Is it [worth] doing those brain-training games?\n3. Daniyar: Is there any [point] doing that?\n4. Gulnara: I'd [encourage] you to do the opposite.\n5. Daniyar: I'll try to [persuade] my friends to sleep too.\n6. Kenji: I'm proud of [being] good at multitasking.",
     ),
-    text("Talk about the listening.", "- Should Saule be worried about forgetting names? What does the doctor advise?\n- Are brain-training games worth it?\n- Which advice will you use?"),
-    suggested("**Answers:** *No — it's very common at every age; names are random. Stay active and social, walk, learn new things, say new names out loud. The games mostly make you better at the games themselves.*\n\n**Sample opinion:** *Saying names out loud — I always forget them.*"),
+    text("Talk about the listening.", "- Should Saule be worried about forgetting names? What does the doctor advise?\n- Are brain-training games worth it?\n- Which piece of advice do you disagree with? Why?"),
+    suggested("**Answers:** *No — it's very common at every age; names are random. Stay active and social, walk, learn new things, say new names out loud. The games mostly make you better at the games themselves.*\n\n**Sample opinion:** *The one about brain games — I think they train my focus a little, not only the game.*"),
   ]),
 
   section("Let's talk: The best advice for learning", [

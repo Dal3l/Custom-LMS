@@ -74,6 +74,8 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
       "1. Losing that job was a blessing in [disguise] — I found a much better one.\n2. Deep [down], I always knew I wanted to be a teacher.\n3. Joining the choir gave her a real sense of [belonging].\n4. Don't change for other people — stay [true] to yourself.\n5. I'm not perfect yet. I'm a work in [progress]!\n6. Social media can damage teenagers' self-[image].",
     ),
     tip("Pronunciation: *HIND-sight* (stress on the first part), *re-in-VENT*, *out-GROW*. Ask the student to use three phrases about their own life."),
+    text("Use the new words. 🗣️", "- Describe a defining moment in your life. How did it change you?\n- Was there a setback that turned out to be a blessing in disguise?\n- Are you a creature of habit, or do you reinvent yourself regularly?"),
+    suggested("**Sample answers:**\n- *Moving to Almaty at 17 — I became independent.*\n- *Failing to get into my first-choice university — I found a better course.*\n- *A creature of habit, deep down — same café, same seat.*"),
   ]),
 
   section("Reading: You're not finished yet", [
@@ -116,6 +118,8 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
       "Find words and phrases in the article.",
       "1. very shocked and upset: [horrified]\n2. very happy: [delighted]\n3. in an unusual and surprising way, very: [remarkably]\n4. making you feel good about yourself: [flattering]\n5. for another person, in their place: on [behalf] of\n6. easy to remember: [memorable]",
     ),
+    text("Talk about the text.", "- What did Dana assume ten years ago, and how wrong did she turn out to be?\n- Do you agree that we underestimate how much we will change? Why do you think we do that?\n- Picture yourself ten years from now. Which of your current certainties is most likely to turn out wrong?"),
+    suggested("**Sample answers:**\n- *She assumed she'd work in an office, hate cooking and never live somewhere cold — now she works from home, bakes bread and lives in snowy Almaty.*\n- *Yes — the present feels finished, so we imagine we've already become who we'll be.*\n- *That I'll never move abroad — I'd bet on that being wrong.*"),
   ]),
 
   section("Video: The psychology of your future self", [

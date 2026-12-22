@@ -72,6 +72,8 @@ export default lesson("b2-4.1", "By 2050, we'll have…", () => [
       "Complete with a word from the list.",
       "1. Cassette players are almost [obsolete] now. 📼\n2. Many factories have [automated] their production lines.\n3. The new battery is a real [breakthrough] in science.\n4. It's hard for my grandma to keep [up] with new apps.\n5. Some countries plan to phase [out] coal completely.\n6. The UN's [projection] is that cities will keep growing.\n7. My smart watch is a type of [wearable] technology. ⌚\n8. Who should protect our data [privacy] — governments or companies?",
     ),
+    text("Use the new words. 🗣️", "- Do you use any wearable technology? Is it worth it?\n- What technology will be phased out by 2040, do you think?\n- How worried are you about data privacy? What do you do to protect it?"),
+    suggested("**Sample answers:**\n- *A smartwatch — it reminds me to move.*\n- *Cash, plastic cards and maybe passwords.*\n- *Quite worried — I use different passwords and don't share my location.*"),
   ]),
 
   section("Reading: 2050 — what we can (almost) be sure about", [
@@ -111,6 +113,8 @@ export default lesson("b2-4.1", "By 2050, we'll have…", () => [
       "Find words in the article.",
       "1. become smaller: [shrink]\n2. a number (often a percentage): a [figure]\n3. having a lot of difficulties: [struggling]\n4. money people receive after they stop working: [pensions]\n5. a situation when many people have no job: mass [unemployment]\n6. found a new home in a place: [settled]",
     ),
+    text("Talk about the text.", "- Which prediction in the text seems the most certain? Which one is \"anyone's guess\"?\n- How will these trends have changed your country by 2050?\n- How old will you be in 2050? What will you have achieved by then, do you think?"),
+    suggested("**Sample answers:**\n- *Population growth — the UN projects about 9.7 billion. Technology is anyone's guess.*\n- *Cities will have grown and summers will be hotter.*\n- *I'll be 45. I'll have started my own business, I hope!*"),
   ]),
 
   section("Grammar: By 2050, we'll have…", [

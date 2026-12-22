@@ -73,6 +73,8 @@ export default lesson("b2-3.1", "It came to me in a dream", () => [
       "Complete with a word from the list.",
       "1. I had a very [vivid] dream last night — I remember every color.\n2. Stop [daydreaming] and listen to me! ☁️\n3. Her paintings are so [original] — nobody paints like her.\n4. I've had [writer's block] for weeks. I can't write a single line.\n5. The answer came to me in a sudden [eureka] moment in the shower. 🚿\n6. The new vaccine was a medical [breakthrough].\n7. Some scientists believe our [subconscious] keeps working on problems while we sleep.\n8. Where do you get your [inspiration] from?",
     ),
+    text("Use the new words. 🗣️", "- When did you last have a flash of inspiration? Where were you?\n- What do you do when you have writer's block — or any creative block?\n- Do you daydream a lot? Is it a waste of time or useful?"),
+    suggested("**Sample answers:**\n- *In the shower — I suddenly knew how to finish my project.*\n- *I go for a walk and stop trying.*\n- *A lot! I think it's useful — my best ideas come then.*"),
   ]),
 
   section("Reading: Ideas from the night", [
@@ -111,6 +113,8 @@ export default lesson("b2-3.1", "It came to me in a dream", () => [
       "Find words in the article.",
       "1. breathing noisily while sleeping: [snoring]\n2. something used for now, until the real thing is ready: a [placeholder]\n3. knew because you had seen or heard it before: [recognized/recognised]\n4. a great work of art: a [masterpiece]\n5. found something new: [discover/discovered]\n6. not solved: [unsolved]",
     ),
+    text("Talk about the text.", "- How was \"Satisfaction\" created? What other examples of night-time ideas does the text give?\n- Why might our brains be more creative when we're half asleep?\n- Do you keep anything by your bed to catch ideas? Will you start after reading this?"),
+    suggested("**Sample answers:**\n- *Keith Richards woke up, recorded the riff and fell asleep again — forty minutes of snoring followed!*\n- *Because the brain is relaxed and connects ideas more freely.*\n- *Not yet — but I'm going to keep a notebook there.*"),
   ]),
 
   section("Grammar: Perfect and passive forms", [
@@ -176,14 +180,14 @@ export default lesson("b2-3.1", "It came to me in a dream", () => [
       "Complete what they said. Listen again if you need.",
       "1. Leo: He's said to have [woken] up in the middle of the night.\n2. Leo: I was so afraid of [forgetting] it.\n3. Leo: I hate [being] told that musicians just wait for inspiration.\n4. Madina: I saw her [shaping] it into a spiral.\n5. Leo: I came [up] with a riff that I'd never have written otherwise.\n6. Zarina: Is there an idea you regret not having [written] down?",
     ),
-    text("Talk about the listening.", "- How did \"Satisfaction\" begin, according to the story?\n- Where do Leo's and Madina's ideas come from?\n- Where do your best ideas come from?"),
-    suggested("**Answers:** *Keith Richards is said to have woken up, recorded the riff and gone back to sleep — then forty minutes of snoring! Leo: mostly from playing every day (one line from a 4 a.m. recording became their best song). Madina: not at her desk, but when she's doing something else.*\n\n**Sample opinion:** *In the shower or on long walks.*"),
+    text("Talk about the listening.", "- How did \"Satisfaction\" begin, according to the story?\n- Where do Leo's and Madina's ideas come from?\n- Which tip from the listening for catching ideas are you most likely to try? Why?"),
+    suggested("**Answers:** *Keith Richards is said to have woken up, recorded the riff and gone back to sleep — then forty minutes of snoring! Leo: mostly from playing every day (one line from a 4 a.m. recording became their best song). Madina: not at her desk, but when she's doing something else.*\n\n**Sample opinion:** *Madina's — I'll stop staring at my desk and go for a walk when I'm stuck.*"),
   ]),
 
   section("Let's talk: My creative process", [
     text(
       "How do you get ideas? 💡",
-      "Talk to your teacher for 2–3 minutes. Then ask the same questions back.\n\n- Where and when do you have your best ideas? Give an example.\n- What do you do when you're stuck? *I hate being… / I love being…*\n- Tell me about an idea you regret not having followed.\n- Someone you know who is said to be very creative — what makes them special?\n\nFinally: **is creativity a talent, or a habit?** 🤔 (Keep your answer — it's the topic of our first debate in lesson 3.3!)",
+      "Talk to your teacher for 2–3 minutes. Then ask the same questions back.\n\n- Tell your teacher about the best idea you've ever had. How did it come to you — and what happened next?\n- What do you do when you're stuck? *I hate being… / I love being…*\n- Tell me about an idea you regret not having followed.\n- Someone you know who is said to be very creative — what makes them special?\n\nFinally: **is creativity a talent, or a habit?** 🤔 (Keep your answer — it's the topic of our first debate in lesson 3.3!)",
     ),
     suggested("**Sample answers:**\n- *My best ideas come in the shower or on long walks.*\n- *When I'm stuck, I hate being interrupted — I go for a run.*\n- *I regret not having started a blog about food years ago — now everyone has one.*\n- *My cousin is said to be very creative — she makes her own clothes and never follows trends.*\n\n**Check:** perfect and passive infinitives / gerunds: *being interrupted, not having started, is said to be*."),
     tip("Note the student's answer to the last question — use it to choose sides fairly in the debate in 3.3. Correct forms like *I hate to be told* → *I hate being told*."),

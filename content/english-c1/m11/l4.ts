@@ -111,6 +111,8 @@ export default lesson("c1-11.4", "Practical: Oxford-style debate", () => [
       { q: "How should a speaker deal with a difficult Point of Information?", options: ["*Answer briefly and calmly, then return to the plan.", "Refuse it.", "Spend a minute answering it."] },
       { q: "Why does Laura care more about the change in the vote than the final number?", options: ["*It shows who actually persuaded the room.", "Final numbers are often counted wrongly.", "Audiences never change their minds."] },
     ]),
+    text("Talk about the text.", "- What are matter, manner and method?\n- Why does Laura say \"who was right\" and \"who debated better\" are different things?\n- Which of the three is your strongest area, and which needs the most work?"),
+    suggested("**Sample answers:**\n- *What you say, how you say it and how you organize it.*\n- *Judges assess the debating, not the truth of the motion.*\n- *Matter is strongest; manner — eye contact and voice — needs work.*"),
   ]),
 
   section("Language: The reply speech", [

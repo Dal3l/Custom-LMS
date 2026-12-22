@@ -69,6 +69,8 @@ export default lesson("b2-11.1", "What I love about it is…", () => [
       "Complete with a word from the list.",
       "1. A good teacher gets the message [across] without long speeches.\n2. Please get to the [point] — we only have five minutes.\n3. Smiling while saying “no” sends a [mixed] message.\n4. Doctors should avoid medical [jargon] with patients.\n5. It wasn't a lie, just a [misunderstanding].\n6. She's so [articulate] that everyone listens when she speaks.",
     ),
+    text("Use the new words. 🗣️", "- Who are you on the same wavelength with? How do you know?\n- When did a misunderstanding cause problems for you?\n- How do you get your message across when your listener isn't paying attention?"),
+    suggested("**Sample answers:**\n- *My sister — we finish each other's sentences.*\n- *A colleague thought \"ASAP\" meant this week!*\n- *Shorter sentences, an example and a question.*"),
   ]),
 
   section("Reading: The curse of knowledge", [
@@ -108,6 +110,8 @@ export default lesson("b2-11.1", "What I love about it is…", () => [
       "Find words in the article.",
       "1. the pattern of beats in music: [rhythm]\n2. the tune of a song: the [melody]\n3. a code of short and long signals: [Morse] code\n4. short forms of words (e.g. IT, ASAP): [abbreviations]\n5. general, not about real things: [abstract]\n6. about real, specific things: [concrete]",
     ),
+    text("Talk about the text.", "- What happened in Elizabeth Newton's tapping experiment? Why were the tappers so wrong?\n- When has someone explained something to you with the curse of knowledge?\n- Explain your job or favorite hobby to your teacher as if they were ten years old."),
+    suggested("**Sample answers:**\n- *They expected 50%, but only 2.5% of songs were guessed — tappers heard the music in their heads.*\n- *My IT teacher — he used words nobody understood.*\n- *I help companies find good people — like a matchmaker, but for jobs!*"),
   ]),
 
   section("Grammar: What I need is…", [

@@ -114,6 +114,8 @@ export default lesson("b2-9.2", "Innocent until proven guilty", () => [
       "Find words in the article.",
       "1. making you believe something is true: [convincing]\n2. guessed a number or amount: [estimated]\n3. a row of people the witness looks at to find the criminal: a [line-up]\n4. extremely upset: [devastated]\n5. stopped being angry with someone: [forgave]\n6. officially cancelled (a decision of a court): [overturned]",
     ),
+    text("Talk about the text.", "- What did Elizabeth Loftus's car-crash experiment show?\n- Should courts still trust eyewitnesses? What else should they use?\n- You witness a minor accident. What can you do to make your memory more reliable?"),
+    suggested("**Sample answers:**\n- *The words in the question (\"smashed\" vs \"hit\") changed what people remembered.*\n- *Yes, but with cameras, DNA and other evidence.*\n- *Write everything down immediately, before talking to anyone.*"),
   ]),
 
   section("Grammar: It should have been prevented", [

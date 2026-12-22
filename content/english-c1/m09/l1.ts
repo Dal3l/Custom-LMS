@@ -72,6 +72,8 @@ export default lesson("c1-9.1", "I hope so — I'd rather not", () => [
       "1. The report was [verbose]: forty pages that could have been four.\n2. A good summary should be [succinct].\n3. His speech was [rambling] — he kept changing the subject.\n4. The message was [ambiguous]: “Meet me at the bank” — which bank?\n5. Music can [convey] emotions that words cannot.\n6. She used simple examples to get her point [across].",
     ),
     tip("Pronunciation: *amBIGuous, sucCINCT, verBOSE, conVEY*. Collocations: *deeply ambiguous, a succinct summary, a rambling speech, convey a message / a feeling*."),
+    text("Use the new words. 🗣️", "- Are you succinct or verbose when you write emails?\n- When were you last lost for words?\n- Do you know someone who doesn't mince their words? Do you like it?"),
+    suggested("**Sample answers:**\n- *Verbose, I'm afraid — I'm working on it.*\n- *When my colleagues threw me a surprise party.*\n- *My boss — refreshing, but it can hurt.*"),
   ]),
 
   section("Reading: Why my best students sound like textbooks", [
@@ -114,6 +116,8 @@ export default lesson("c1-9.1", "I hope so — I'd rather not", () => [
       "Find words and phrases in the column.",
       "1. understand after thinking (two words): work [out]\n2. pieces of sentences, not complete: [fragments]\n3. stop yourself from doing something you want to do: [resist]\n4. not tidy or organized: [messy]\n5. giving up, leaving: [abandoning]\n6. complete what is missing (three words): fill in the [gaps]",
     ),
+    text("Talk about the text.", "- What's the problem with Laura's best students? Give her example.\n- Is sounding \"natural\" actually important, or is correct English enough?\n- Answer naturally, in three words or fewer: \"Fancy a coffee?\" \"Did you finish the report?\" \"Coming tonight?\""),
+    suggested("**Sample answers:**\n- *They say too much: \"Yes, I am planning to come to the party on Friday\" instead of \"Hope so\".*\n- *Correct English works, but natural English builds rapport.*\n- *\"Love one.\" \"Almost done.\" \"Wouldn't miss it.\"*"),
   ]),
 
   section("Grammar: Ellipsis and substitution", [

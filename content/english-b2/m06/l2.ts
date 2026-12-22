@@ -71,6 +71,8 @@ export default lesson("b2-6.2", "I'm having it fixed", () => [
       "Complete with a word from the list.",
       "1. My dad loves [DIY] — he built our kitchen himself. 🔨\n2. Before you start, ask for a [quote] so you know the price.\n3. The screen was broken, so they [replaced] it.\n4. We need someone to [install] the new air conditioner.\n5. You should [service] your car once a year.\n6. A [handyman] can fix the door, the shelves and the tap in one visit.",
     ),
+    text("Use the new words. 🗣️", "- What do you do yourself, and what do you call a handyman for?\n- When do you ask for several quotes before choosing someone?\n- How often should you have your car serviced?"),
+    suggested("**Sample answers:**\n- *I change light bulbs; I call a handyman for anything electrical.*\n- *For anything over 50,000 tenge.*\n- *Once a year or every 10,000 km.*"),
   ]),
 
   section("Reading: Fix it or pay for it?", [
@@ -110,6 +112,8 @@ export default lesson("b2-6.2", "I'm having it fixed", () => [
       "Find words in the article.",
       "1. put the parts of something together: [assembled]\n2. exactly the same: [identical]\n3. annoyed because you can't do something: [frustrated]\n4. (a tap) letting out drops of water: [dripping]\n5. companies that make products: [manufacturers]\n6. things that are thrown away because they are not wanted: [waste]",
     ),
+    text("Talk about the text.", "- What is the IKEA effect? How did the researchers test it?\n- What do you prefer to do yourself, and what do you have done for you?\n- Your chair is broken. Do you fix it yourself, have it repaired or buy a new one? Why?"),
+    suggested("**Sample answers:**\n- *We value things more when we build them ourselves — people paid more for boxes they'd assembled.*\n- *I cook myself, but I have my hair cut and my car repaired.*\n- *I'd try to fix it myself — then I'd love it more!*"),
   ]),
 
   section("Grammar: I'm having it fixed", [

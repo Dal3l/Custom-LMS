@@ -76,6 +76,8 @@ export default lesson("b2-4.3", "Predictions that went wrong", () => [
       { q: "We ___ the problem — it was much bigger than we thought.", options: ["*underestimated", "overestimated", "foresaw"] },
       { q: "Is online shopping a fad, or is it here to ___?", options: ["*stay", "last", "remain"] },
     ]),
+    text("Use the new words. 🗣️", "- What technology or trend is a fad, in your opinion — and what is here to stay?\n- What do we take for granted today that our grandparents couldn't foresee?\n- What's a long shot you'd still like to try?"),
+    suggested("**Sample answers:**\n- *Some social apps are fads; AI is here to stay.*\n- *Video calls with family abroad.*\n- *Getting a scholarship at a top university.*"),
   ]),
 
   section("Reading: We were so sure…", [
@@ -115,6 +117,8 @@ export default lesson("b2-4.3", "Predictions that went wrong", () => [
       "Find words in the article.",
       "1. very silly, deserving to be laughed at: [ridiculous]\n2. in a terrible, disastrous way: [catastrophically]\n3. people who are very interested in something: [enthusiasts]\n4. trustworthy, that you can believe: [reliable]\n5. said that something is not true: [denied]\n6. not proud, aware of your limits: [humble]",
     ),
+    text("Talk about the text.", "- Which prediction looks the most ridiculous today? Was it really as silly as it sounds?\n- What does the article say we can learn from wrong predictions?\n- Make a bold prediction about technology in 30 years. What could make it wrong?"),
+    suggested("**Sample answers:**\n- *Ken Olsen's — but he meant computers that controlled the whole house.*\n- *Experts are often too sure; new technology changes the rules.*\n- *Nobody will drive their own car — unless people refuse to trust machines.*"),
   ]),
 
   section("Reading: Real or fake?", [

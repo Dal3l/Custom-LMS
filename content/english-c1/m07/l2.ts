@@ -77,6 +77,8 @@ export default lesson("c1-7.2", "Strange though it may seem…", () => [
       { q: "Blue cheese, jazz and opera are often described as…", options: ["*an acquired taste", "a standing ovation", "an ad-lib"] },
     ]),
     tip("Collocations: *get / receive a standing ovation, suffer from stage fright, attract a cult following, be typecast as (a villain)*. *Ad-lib* can be a verb or a noun."),
+    text("Use the new words. 🗣️", "- Which actor has been typecast, in your view?\n- Have you ever had stage fright? How did you deal with it?\n- Name a film that was a box-office flop but critically acclaimed — or the other way round."),
+    suggested("**Sample answers:**\n- *Actors who always play villains.*\n- *At school concerts — breathing slowly helped.*\n- *Blade Runner flopped at first and is now a classic.*"),
   ]),
 
   section("Grammar: Fronting for effect", [
@@ -141,6 +143,8 @@ export default lesson("c1-7.2", "Strange though it may seem…", () => [
       "Find words and phrases in the column.",
       "1. spreading quickly from person to person (about energy or laughter): [infectious]\n2. ask in a desperate way: [beg]\n3. appeared, arrived (two words): turning [up]\n4. being well known or common to you: [familiarity]\n5. the quality of not thinking you are better than others: [humility]\n6. a group that decides the result in a court: a [jury]",
     ),
+    text("Talk about the text.", "- How was \"Bus Number Nine\" written and recorded? Why is the band slightly embarrassed by it?\n- Why do audiences sometimes love what artists themselves consider minor?\n- Have you ever done something quickly that turned out better than your careful work?"),
+    suggested("**Sample answers:**\n- *In ten minutes after an argument, recorded with twenty spare minutes — three chords and a silly chorus.*\n- *Because simplicity and honesty connect more than polish.*\n- *Yes — a quick speech I improvised was better received than my rehearsed one.*"),
   ]),
 
   section("Listening: Unpopular opinions", [

@@ -107,6 +107,8 @@ export default lesson("b2-12.1", "Despite everything", () => [
       "Find words in the article.",
       "1. made people come: [attracted]\n2. a glass container for jam: a [jar]\n3. worried and nervous: [anxious]\n4. approximately: [roughly]\n5. draw a line through: cross [out]\n6. lasting forever: [permanent]",
     ),
+    text("Talk about the text.", "- What happened in the jam experiment? What is the paradox of choice?\n- Where in your life do you have too much choice?\n- Are you a \"maximizer\" or a \"satisficer\"? Give an example."),
+    suggested("**Sample answers:**\n- *More people stopped at 24 jams, but far fewer bought — too much choice stops us choosing.*\n- *Streaming services — I spend 30 minutes choosing a film!*\n- *A maximizer — I read every review before buying anything.*"),
   ]),
 
   section("Grammar: Although, despite, whereas…", [

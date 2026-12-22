@@ -119,6 +119,8 @@ export default lesson("b2-1.3", "What's in a name?", () => [
       ["Kazakhstan", "Some people now use -uly and -kyzy in their names."],
       ["Belgium", "A psychologist found the name-letter effect here."],
     ]),
+    text("Talk about the text.", "- What is \"nominative determinism\"? Give an example from the text.\n- Do you think your name has influenced your life in any way?\n- Some countries have lists of banned baby names. Should governments be allowed to decide that? Why / why not?"),
+    suggested("**Sample answers:**\n- *The idea that people end up in jobs that fit their names — Daniel Snowman writing about polar exploration.*\n- *Maybe — people always remember my name because it's unusual.*\n- *Only to protect children from really cruel names — otherwise it's the parents' choice.*"),
   ]),
 
   section("Video: Birth of a nickname", [

@@ -67,6 +67,8 @@ export default lesson("b2-5.1", "I needn't have bought it", () => [
       "Complete with a word from the list.",
       "1. Only $10 for these boots? What a [bargain]! 🥾\n2. I always [overspend] at the end of the month.\n3. That jacket was an [impulse] buy — I didn't need it at all.\n4. The hotel was cheap but clean — great value for [money].\n5. We can't [afford] to eat out every day.\n6. If you're not happy with it, you can ask for a [refund].",
     ),
+    text("Use the new words. 🗣️", "- What was your worst impulse buy? Was it value for money?\n- When did you last splash out on something? Did you regret it?\n- What could you cut back on this month without missing it?"),
+    suggested("**Sample answers:**\n- *A bread machine — I used it twice.*\n- *A concert ticket — no regrets!*\n- *Food delivery and coffee to go.*"),
   ]),
 
   section("Reading: Why do we regret what we buy?", [
@@ -105,6 +107,8 @@ export default lesson("b2-5.1", "I needn't have bought it", () => [
       "Find words in the article.",
       "1. bright red: [scarlet]\n2. old and in bad condition: [shabby]\n3. a feeling of being sorry after buying something: buyer's [remorse]\n4. becomes weaker and disappears: [fades]\n5. things you have bought: [purchases]\n6. breaks into pieces (of clothes, furniture): falls [apart]",
     ),
+    text("Talk about the text.", "- What is the \"Diderot effect\"? How did one present change Diderot's whole study?\n- Have you ever bought something that made you want to buy more? What happened?\n- You've just bought a new phone. Your friend says you now \"need\" new headphones and a smartwatch. What do you say?"),
+    suggested("**Sample answers:**\n- *One new thing makes our old things look shabby, so we keep replacing them.*\n- *Yes — new sneakers, then a new jacket to match!*\n- *I'll wait a month — if I still want them, then maybe.*"),
   ]),
 
   section("Grammar: I needn't have bought it", [

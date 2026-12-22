@@ -82,6 +82,8 @@ export default lesson("b2-5.2", "You're supposed to…", () => [
       { q: "She ___ because she found a better job.", options: ["*resigned", "was laid off", "was promoted"] },
       { q: "Jeans are not allowed — there's a dress ___.", options: ["*code", "rule", "law"] },
     ]),
+    text("Use the new words. 🗣️", "- Which perk would matter most to you: flexible hours, a gym, free lunch, remote work?\n- What does a healthy work-life balance look like for you?\n- A friend has been offered a pay rise but much more overtime. What do you advise?"),
+    suggested("**Sample answers:**\n- *Flexible hours.*\n- *No emails after 7 and free weekends.*\n- *Check if the extra money is worth the lost evenings.*"),
   ]),
 
   section("Reading: Work less, do more?", [
@@ -121,6 +123,8 @@ export default lesson("b2-5.2", "You're supposed to…", () => [
       "Find words in the article.",
       "1. stop working because you are old: [retire]\n2. how much work someone produces: [productivity]\n3. organizations that help people, not for profit: [charities]\n4. lasting forever, not temporary: [permanent]\n5. a period of work time, e.g. in a hospital: a [shift]\n6. very interested and excited: [enthusiastic]",
     ),
+    text("Talk about the text.", "- What were the rules of the British four-day-week experiment? What were the results?\n- Which jobs would find a four-day week hardest? Why?\n- Your company offers you a choice: a 10% pay rise or a four-day week. Which do you take?"),
+    suggested("**Sample answers:**\n- *100% pay, 80% time, 100% productivity. Most companies kept it — people were less stressed.*\n- *Doctors, nurses, shop workers — someone has to be there every day.*\n- *The four-day week — time is worth more than money.*"),
   ]),
 
   section("Grammar: You're supposed to…", [

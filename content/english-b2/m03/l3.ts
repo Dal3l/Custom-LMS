@@ -77,6 +77,8 @@ export default lesson("b2-3.3", "Genius or hard work?", () => [
       "Complete with a word from the list.",
       "1. Mozart was a child [prodigy] — he composed music at five. 🎹\n2. You won't improve unless you put in the [hours].\n3. She only started painting at 50 — a real late [bloomer]. 🌸\n4. Being tall is an [advantage] in basketball.\n5. With [perseverance], he finally passed the exam on his fourth try.\n6. Good teachers help students reach their [potential].",
     ),
+    text("Use the new words. 🗣️", "- Do you know a child prodigy or a late bloomer? Tell their story.\n- Have you ever put in the hours and seen real progress? In what?\n- What stops people from reaching their potential?"),
+    suggested("**Sample answers:**\n- *My aunt started painting at 50 and now sells her work — a real late bloomer.*\n- *Yes — guitar; after a year of daily practice I can play songs.*\n- *Fear of failure and giving up too early.*"),
   ]),
 
   section("Reading: Born or made?", [
@@ -115,6 +117,8 @@ export default lesson("b2-3.3", "Genius or hard work?", () => [
       "Find words in the article.",
       "1. very noticeable, surprising: [striking]\n2. needing a lot of effort: [effortful]\n3. a short, memorable phrase: a [slogan]\n4. extremely tiring: [exhausting]\n5. a different way of looking at something: an [angle]\n6. extremely large: [enormous]",
     ),
+    text("Talk about the text.", "- What did Ericsson's violin study find? Why is it important?\n- Do you think talent or practice matters more in your own hobbies?\n- Parents ask you: \"Our daughter isn't talented at music — should she stop?\" What do you advise?"),
+    suggested("**Sample answers:**\n- *The best students had practiced far more hours — practice, not just talent, made the difference.*\n- *Practice — I'm not naturally good at drawing, but I've improved a lot.*\n- *If she enjoys it, she shouldn't stop — skill comes from practice.*"),
   ]),
 
   section("Video: How to practice effectively", [

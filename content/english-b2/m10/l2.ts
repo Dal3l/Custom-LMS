@@ -69,6 +69,8 @@ export default lesson("b2-10.2", "Having lived abroad…", () => [
       "Complete with a word from the list.",
       "1. Her grandparents [emigrated] from Korea to Kazakhstan.\n2. It's hard to [fit] in when you don't speak the language.\n3. Many [expats] in Dubai work in banking.\n4. Every country has its own [customs] — for example, how to greet people.\n5. The school helps immigrant children [integrate].\n6. As a [newcomer], I didn't know where anything was.",
     ),
+    text("Use the new words. 🗣️", "- Do you know any expats in your city? How well have they fitted in?\n- What's the hardest custom for a newcomer to your country?\n- Is it the newcomer's job to integrate, or the community's job to welcome?"),
+    suggested("**Sample answers:**\n- *Yes — an American teacher; she's learned Kazakh and loves our food.*\n- *Refusing food at a guest's table is seen as rude.*\n- *Both — it's a two-way process.*"),
   ]),
 
   section("Reading: “Where are you from?” — It's complicated", [
@@ -107,6 +109,8 @@ export default lesson("b2-10.2", "Having lived abroad…", () => [
       "Find words in the article.",
       "1. brought up (as a child): [raised]\n2. able to speak three languages: [trilingual]\n3. people who live in a place: [locals]\n4. all the time: [constantly]\n5. people who don't belong to a group: [outsiders]\n6. the earth in which plants grow: the [soil]",
     ),
+    text("Talk about the text.", "- Why is \"Where are you from?\" difficult for Selin to answer?\n- Is it a polite question, in your opinion? When can it be rude?\n- How do you answer \"Where are you from?\" — and does your answer change depending on who's asking?"),
+    suggested("**Sample answers:**\n- *She was born in Almaty, raised in Dubai and studied in Singapore — every answer feels wrong.*\n- *It's usually polite, but asking \"Where are you really from?\" can be rude.*\n- *To foreigners I say Kazakhstan; at home I name my town.*"),
   ]),
 
   section("Grammar: Having lived abroad…", [

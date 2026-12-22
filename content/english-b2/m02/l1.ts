@@ -72,6 +72,8 @@ export default lesson("b2-2.1", "I'd been walking for hours", () => [
       "Complete with the right form of a word from the list.",
       "1. We [set] off before sunrise to see the mountains.\n2. The hotel was [overbooked], so they sent us to another one.\n3. We took a wrong [turn] and ended up in a field full of cows. 🐄\n4. Because our first flight was late, we [missed] our connection.\n5. We got [stuck] in the snow for six hours.\n6. From the top, the view was absolutely [breathtaking].",
     ),
+    text("Use the new words. 🗣️", "- Have you ever been stranded or stuck somewhere because of transport? What happened?\n- Your flight is overbooked and you're offered €300 to take the next one tomorrow. Do you accept?\n- What's the best way to survive a missed connection?"),
+    suggested("**Sample answers:**\n- *We got stuck at the airport for 12 hours because of snow.*\n- *Yes, if I'm not in a hurry — a free night and money!*\n- *Stay calm, go to the desk first and know your rights.*"),
   ]),
 
   section("Reading: Holidays from hell", [
@@ -109,6 +111,8 @@ export default lesson("b2-2.1", "I'd been walking for hours", () => [
       "Find words in the stories.",
       "1. a quicker way to get somewhere: a [shortcut]\n2. not wide: [narrow/narrower]\n3. stop for a moment because you're not sure: [hesitate]\n4. said no, didn't accept: [refused]\n5. sad because something didn't happen as you hoped: [disappointed]\n6. the bags you carry onto a plane: hand [luggage]",
     ),
+    text("Talk about the text.", "- Which of the three trips was the worst, in your opinion? Why?\n- Which traveler handled the situation best?\n- Your suitcase has been sent to another country and you have a wedding tomorrow. What do you do?"),
+    suggested("**Sample answers:**\n- *Marta's — three days in the same jeans in Lisbon!*\n- *The one who stayed calm and found a solution, not the one who panicked.*\n- *I'd go straight to the airline desk, ask for compensation and buy an outfit — and keep the receipts.*"),
   ]),
 
   section("Grammar: Past Perfect Continuous", [

@@ -71,6 +71,8 @@ export default lesson("c1-11.1", "All things considered…", () => [
       "1. Smartphones have become [ubiquitous] — even shepherds use them.\n2. One broken link in the supply [chain] can stop a whole factory.\n3. Student programs encourage cultural [exchange] between countries.\n4. The internet has turned the world into a global [village].\n5. His views are rather [parochial]: he judges everything by his hometown.\n6. In an [interconnected] world, a crisis in one region quickly spreads.",
     ),
     tip("Pronunciation: *interconNECted, hoMOGenize, cosmoPOLitan, INsular, paROchial, uBIQuitous*. Collocations: *a deeply interconnected world, a cosmopolitan city, fragile supply chains, have a knock-on effect on, become ubiquitous*."),
+    text("Use the new words. 🗣️", "- Is your city cosmopolitan or insular? Give examples.\n- Which jobs in your country are commonly outsourced?\n- What's ubiquitous today that didn't exist twenty years ago?"),
+    suggested("**Sample answers:**\n- *Increasingly cosmopolitan — cafés from everywhere.*\n- *IT support and call centers.*\n- *Smartphones and QR codes.*"),
   ]),
 
   section("Reading: The vanilla crisis", [
@@ -112,6 +114,8 @@ export default lesson("c1-11.1", "All things considered…", () => [
       "Find words and phrases in the column.",
       "1. easily broken or damaged: [fragile]\n2. delayed (two words): held [up]\n3. transfer pollen to a flower so it produces fruit: [pollinate]\n4. smelling sweet and pleasant: [fragrant]\n5. all are sold, none are left (two words): sells [out]\n6. places where fruit trees are grown: [orchards]",
     ),
+    text("Talk about the text.", "- How many countries are \"in\" a slice of Asel's honey cake? What did the vanilla crisis teach her?\n- What everyday product of yours depends on a long global chain?\n- If a key ingredient suddenly tripled in price, how should a small business respond?"),
+    suggested("**Sample answers:**\n- *At least five — honey and flour from Kazakhstan, butter imported, cinnamon from Sri Lanka, vanilla from Madagascar, cocoa from West Africa. How interconnected her bakery is.*\n- *My phone — materials from dozens of countries.*\n- *Find substitutes, be honest with customers and diversify suppliers.*"),
   ]),
 
   section("Grammar: Participles and absolute constructions", [

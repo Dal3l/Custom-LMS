@@ -68,6 +68,8 @@ export default lesson("b2-2.2", "Such a strange day", () => [
       "Complete with a word from the list.",
       "1. Finding that ticket on the street was a real [stroke] of luck. 🍀\n2. I met my wife by [coincidence] — we sat next to each other on a train.\n3. He got the job because he was in the right place at the right [time].\n4. Some people believe it was [fate] that they met.\n5. Against all [odds], the team won the final.\n6. We caught the last train in the [nick] of time.",
     ),
+    text("Use the new words. 🗣️", "- Tell about a stroke of luck or a narrow escape you've had.\n- When did something happen \"out of the blue\" and change your plans?\n- Have you ever said \"It's a small world!\"? Where and why?"),
+    suggested("**Sample answers:**\n- *I missed a bus that later broke down — a narrow escape!*\n- *A job offer came out of the blue, so I moved city.*\n- *In Istanbul I bumped into my school teacher!*"),
   ]),
 
   section("Reading: Amazing — or just maths?", [
@@ -107,6 +109,8 @@ export default lesson("b2-2.2", "Such a strange day", () => [
       "Find words in the article.",
       "1. made to live apart: [separated]\n2. things that are the same or alike: [similarities]\n3. impossible to sink (a ship): [unsinkable]\n4. how likely something is (a noun): [probability]\n5. very shocking or unreasonable: [outrageous]\n6. an animal that kills and eats other animals: a [predator]",
     ),
+    text("Talk about the text.", "- Which coincidence in the text is the most surprising? How does the article explain it?\n- Why do we find coincidences so meaningful, even when maths explains them?\n- Tell your teacher about a coincidence that happened to you or your family. Was it fate — or just maths?"),
+    suggested("**Sample answers:**\n- *The Jim twins. With millions of people, some amazing matches are almost certain to happen.*\n- *Because our brains look for patterns and stories.*\n- *My parents were born in the same hospital on the same day! Probably just maths…*"),
   ]),
 
   section("Grammar: so / such… that", [

@@ -71,6 +71,8 @@ export default lesson("c1-6.3", "Rewilding", () => [
       "Complete with a word from the list above.",
       "1. New farms continue to [encroach] on the forest.\n2. Snow leopard numbers have [dwindled] in many parts of Asia.\n3. The [population] of saigas has grown to over a million.\n4. Wolves are apex [predators] — nothing hunts them.\n5. A wildlife [corridor] under the highway lets deer cross safely.\n6. [Rewilding] means letting nature manage itself again.",
     ),
+    text("Use the new words. 🗣️", "- Which species in your country is on the brink of extinction?\n- Why does losing a keystone species matter so much?\n- How can cities avoid encroaching on wildlife habitats?"),
+    suggested("**Sample answers:**\n- *The snow leopard has been close to it.*\n- *Because the whole ecosystem depends on it.*\n- *Wildlife corridors and building upwards, not outwards.*"),
   ]),
 
   section("Word building: nature", [
@@ -118,6 +120,8 @@ export default lesson("c1-6.3", "Rewilding", () => [
       "Find words in the article.",
       "1. very large and wanting to achieve a lot: [ambitious]\n2. moved around freely over a large area: [roamed]\n3. killed completely, removed (two words): wiped [out]\n4. owing a lot of money: [indebted]\n5. farm animals such as cows and sheep: [livestock]\n6. easily broken or damaged: [fragile]",
     ),
+    text("Talk about the text.", "- How is rewilding different from traditional conservation? What happened to the saiga?\n- What makes the saiga's story both hopeful and difficult?\n- Should we bring back species that disappeared long ago? Where would you draw the line?"),
+    suggested("**Sample answers:**\n- *It aims to restore nature, not just protect what's left. The saiga was devastated by poaching after the collapse of the Soviet Union.*\n- *Numbers can recover quickly, but conflicts with farmers and disease remain.*\n- *Recently lost species, yes; mammoths, probably not.*"),
   ]),
 
   section("For or against?", [

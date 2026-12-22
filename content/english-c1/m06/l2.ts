@@ -77,6 +77,8 @@ export default lesson("c1-6.2", "Not only… but…", () => [
       "Complete with a word from the list above.",
       "1. Many old buildings are not energy-[efficient] — they lose a lot of heat.\n2. Speed bumps are a simple form of traffic [calming].\n3. Most suburbs are [car-dependent]: there's no bus and no shop nearby.\n4. Investing in [infrastructure] creates jobs.\n5. The bridge was closed, and the whole city was in [gridlock].\n6. A [walkable] neighborhood has shops, schools and parks within ten minutes on foot.",
     ),
+    text("Use the new words. 🗣️", "- Is your city car-dependent? What would change that?\n- Would a low-emission zone work in your city center?\n- What infrastructure is missing where you live?"),
+    suggested("**Sample answers:**\n- *Very — better buses and bike lanes would help.*\n- *Yes, if public transport improved first.*\n- *Safe cycle lanes and more pedestrian crossings.*"),
   ]),
 
   section("Word building: cities", [
@@ -146,6 +148,8 @@ export default lesson("c1-6.2", "Not only… but…", () => [
       "Find words and phrases in the article.",
       "1. certain to happen; impossible to avoid: [inevitable]\n2. causing a lot of disagreement: [controversial]\n3. a long, narrow area (e.g. of green space): a [corridor]\n4. a strong desire to do something; readiness: [willingness]\n5. too trusting, not realistic: [naive]\n6. something you think is true without proof: an [assumption]",
     ),
+    text("Talk about the text.", "- What did Seoul do with the Cheonggyecheon? Why did it once seem unthinkable?\n- What would your city gain — and lose — by giving space back to people?\n- If you were mayor for a year, which one street would you transform, and how?"),
+    suggested("**Sample answers:**\n- *It removed an elevated highway and uncovered the stream — once, highways seemed modern and inevitable.*\n- *Cleaner air and street life; drivers would lose time at first.*\n- *A central avenue: wider pavements, trees and a protected bike lane.*"),
   ]),
 
   section("Listening: Almaty on the move", [

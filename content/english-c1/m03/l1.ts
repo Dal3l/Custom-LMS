@@ -81,6 +81,8 @@ export default lesson("c1-3.1", "It would appear that…", () => [
       "Complete with a word from the list above.",
       "1. Don't take everything you read online at face [value].\n2. [Disinformation] is false information spread deliberately, often for political reasons.\n3. A good journalist always looks for a [reliable] source.\n4. Editors should [scrutinize] every claim before publication.\n5. The headline was [sensationalist] — the real story was much less dramatic.\n6. The link between the two events is [spurious]: they simply happened at the same time.",
     ),
+    text("Use the new words. 🗣️", "- When did a sensationalist story spread like wildfire in your country?\n- How do you corroborate a story before you believe it?\n- Why do people take headlines at face value?"),
+    suggested("**Sample answers:**\n- *A fake story about a school closure spread in hours.*\n- *Check two independent sources and the original quote.*\n- *They're busy and the headline confirms what they already think.*"),
   ]),
 
   section("Reading: Why lies travel faster", [
@@ -124,6 +126,8 @@ export default lesson("c1-3.1", "It would appear that…", () => [
       "Find words and phrases in the article.",
       "1. said to be written or said by someone: [attributed] to\n2. very noticeable, impressive: [striking]\n3. newness, the quality of being new and unusual: [novelty]\n4. a strong feeling of dislike, almost sickness: [disgust]\n5. able to fight against something: [resistant]\n6. the feeling of not trusting someone: [suspicion]",
     ),
+    text("Talk about the text.", "- What did the MIT study find about false stories? Who spreads them — bots or people?\n- Why might falsehood be more \"shareable\" than truth?\n- What one habit could slow the spread of misinformation in your own circle?"),
+    suggested("**Sample answers:**\n- *False stories spread further and faster than true ones.*\n- *Because it's more novel and surprising, and it triggers strong emotions.*\n- *Waiting a minute before forwarding anything that makes me angry.*"),
   ]),
 
   section("Video: How false news can spread", [

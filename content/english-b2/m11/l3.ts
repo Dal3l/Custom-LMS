@@ -108,6 +108,8 @@ export default lesson("b2-11.3", "Speeches that changed history", () => [
       "Find words in the article.",
       "1. a place where dead people are buried: a [cemetery]\n2. moved people away from a dangerous place: [evacuated]\n3. fight against something: [resist]\n4. the sound of a drum: a [drumbeat]\n5. finishing university: [graduating]\n6. left school or university before finishing: dropped [out]",
     ),
+    text("Talk about the text.", "- What's the secret of each speech in the text?\n- Which speech would you most like to have heard live? Why?\n- Think of the best speech you've heard — at school, a wedding, online. What made it work?"),
+    suggested("**Sample answers:**\n- *Lincoln: be brief. Others: a powerful image, repetition, a personal story.*\n- *Martin Luther King's — the energy must have been incredible.*\n- *My teacher's graduation speech — short, funny and personal.*"),
   ]),
 
   section("Language: Tools of great speakers", [

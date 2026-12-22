@@ -125,6 +125,8 @@ export default lesson("b2-7.4", "Practical: Tactful conversations", () => [
       ].join("\n")],
       "lines",
     ),
+    text("Talk about the text.", "- What's the difference between radical candor and ruinous empathy?\n- Which style do you usually use with friends? And at work or school?\n- A colleague's presentation was confusing, and they ask for your opinion. What exactly do you say?"),
+    suggested("**Sample answers:**\n- *Radical candor: you care and tell the truth. Ruinous empathy: you care but avoid the truth.*\n- *Ruinous empathy, honestly — I hate hurting people.*\n- *\"The topic is great, but the middle part was hard to follow — maybe use fewer slides?\"*"),
   ]),
 
   section("Language: Saying it tactfully", [

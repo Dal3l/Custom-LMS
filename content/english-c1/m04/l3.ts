@@ -71,6 +71,8 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
       "Complete with a word from the list above.",
       "1. Her little bookshop doesn't make much money — it's a labor of [love].\n2. Great nurses go the extra [mile] for every patient.\n3. Research suggests that [autonomy] — freedom to decide — increases motivation.\n4. It takes years of practice to achieve [mastery] in any skill.\n5. Copying the same numbers into a spreadsheet all day is [soul-destroying].\n6. Volunteering gave her a strong sense of [purpose].",
     ),
+    text("Use the new words. 🗣️", "- Have you ever had a job that felt soul-destroying? What made it so?\n- What's your intrinsic motivation for learning English?\n- When do you go the extra mile — and when do you start clock-watching?"),
+    suggested("**Sample answers:**\n- *Data entry — I was just a cog in the machine.*\n- *I love reading in the original.*\n- *Extra mile for people; clock-watching for paperwork.*"),
   ]),
 
   section("Word building: work words", [
@@ -122,6 +124,8 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
       "Find words in the article.",
       "1. free time: [leisure]\n2. became unclear, mixed together: [blurred]\n3. hidden, existing but not obvious: [latent]\n4. intended to make people react or argue: [provocative]\n5. a situation that seems impossible because it has two opposite facts: a [paradox]\n6. needing attention quickly: [urgent]",
     ),
+    text("Talk about the text.", "- What did Keynes predict in 1930? Why hasn't it come true?\n- Besides money, what does work give people?\n- If you could live comfortably working fifteen hours a week, would you? What would you do with the rest?"),
+    suggested("**Sample answers:**\n- *A fifteen-hour week thanks to technology — but people chose to keep working and consume more.*\n- *Structure, identity, social contact and a sense of purpose.*\n- *Probably — though I suspect I'd fill the time with projects that look a lot like work.*"),
   ]),
 
   section("Video: The puzzle of motivation", [

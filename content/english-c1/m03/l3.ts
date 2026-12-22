@@ -71,6 +71,8 @@ export default lesson("c1-3.3", "The science of deception", () => [
       "Complete with a word or phrase from the list above.",
       "1. A blush can be a telltale [sign] that someone is embarrassed.\n2. She has the perfect poker [face] — you never know what she's thinking.\n3. Under pressure, some innocent people make false [confessions].\n4. The spy had a perfect cover [story]: she was “a tourist”.\n5. He gave himself [away] by smiling at the wrong moment.\n6. Thousands of people were taken [in] by the fake bank email.",
     ),
+    text("Use the new words. 🗣️", "- Can you keep a straight face when you're joking? What gives you away?\n- Have you ever been taken in by a scam or a prank?\n- What makes a cover story plausible?"),
+    suggested("**Sample answers:**\n- *No — I always start laughing.*\n- *Yes, a \"bank\" call — luckily I hung up before giving any details.*\n- *Small, boring details — real life is boring.*"),
   ]),
 
   section("Word building: deceive, deception, deceptive", [
@@ -119,6 +121,8 @@ export default lesson("c1-3.3", "The science of deception", () => [
       "Find words in the article.",
       "1. too sure of yourself: [overconfident]\n2. looking away (two words): gaze [aversion]\n3. a fixed, simple idea about a group of people: a [stereotype]\n4. a state of excitement or stress in the body: [arousal]\n5. not clear or detailed: [vague]\n6. aggressive questioning by police: [interrogation]",
     ),
+    text("Talk about the text.", "- What did Bond and DePaulo find about our ability to detect lies?\n- Why are we so confident about \"signs\" like shifty eyes?\n- If lie detection is barely better than chance, what should job interviewers or police rely on instead?"),
+    suggested("**Sample answers:**\n- *On average we're right about 54% of the time — barely better than tossing a coin.*\n- *Television and folk wisdom have taught us those signs.*\n- *Evidence, consistency over time and well-designed questions — not body language.*"),
   ]),
 
   section("Video: The language of lying", [

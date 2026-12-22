@@ -71,6 +71,8 @@ export default lesson("c1-8.1", "They might have been working on…", () => [
       "Complete with a word from the list above.",
       "1. Before publication, every article goes through [peer] review.\n2. The method was [flawed]: the sample was far too small.\n3. Her research is famous for being careful and [rigorous].\n4. The discovery wasn't planned — it was pure [serendipity].\n5. We need [empirical] evidence, not just a good theory.\n6. Scientists test a [hypothesis] by trying to prove it wrong.",
     ),
+    text("Use the new words. 🗣️", "- Have you ever believed a study that later turned out to be flawed?\n- What would you do with an anomaly in your own results?\n- Why is empirical evidence more convincing than expert opinion?"),
+    suggested("**Sample answers:**\n- *Yes — the one about red wine being healthy.*\n- *Check my method, then report it honestly.*\n- *Because it can be tested and repeated.*"),
   ]),
 
   section("Reading: When science can't repeat itself", [
@@ -112,6 +114,8 @@ export default lesson("c1-8.1", "They might have been working on…", () => [
       "Find words in the column.",
       "1. the basic ideas something is built on: [foundations]\n2. very important, marking a turning point (adjective, in quotes): [landmark]\n3. make someone believe something false: [deceive]\n4. stopped doing, given up: [abandoned]\n5. knowing about future events before they happen: [precognition]\n6. something that makes people realize a problem: a wake-up [call]",
     ),
+    text("Talk about the text.", "- What did the Open Science Collaboration try to do, and what does Dr. Hart mean by \"we needn't have been so confident\"?\n- Why might published studies fail to replicate?\n- How should ordinary readers treat a headline that says \"Scientists prove…\"?"),
+    suggested("**Sample answers:**\n- *They tried to repeat 100 published psychology studies — many results didn't hold up.*\n- *Small samples, pressure to publish surprising findings, and chance.*\n- *As one study, not a fact — wait for it to be repeated.*"),
   ]),
 
   section("Video: Is there a reproducibility crisis?", [

@@ -77,6 +77,8 @@ export default lesson("c1-2.1", "Had I known…", () => [
       "Complete with a word from the list above.",
       "1. It wasn't a wild gamble — it was a [calculated] risk.\n2. It was a big risk, but it paid [off]: the café is now full every day.\n3. Moving abroad without a job was a real leap of [faith].\n4. My parents are very risk-[averse] — they've never borrowed money.\n5. Final exams are high-[stakes] — your whole future depends on them.\n6. I'd rather play it [safe] and book the hotel now.",
     ),
+    text("Use the new words. 🗣️", "- When did you last take the plunge? Was it worth it?\n- Do you always have a fallback option, or do you prefer high stakes?\n- In what situations is it wise to play it safe?"),
+    suggested("**Sample answers:**\n- *I quit my job to freelance — scary but worth it.*\n- *Always a fallback — I'm not a gambler.*\n- *With health, and with other people's money.*"),
   ]),
 
   section("Reading: Had I stayed at the bank…", [
@@ -120,6 +122,8 @@ export default lesson("c1-2.1", "Had I known…", () => [
       "Find words and phrases in the article.",
       "1. extremely frightened: [terrified]\n2. calculate costs and income: do the [sums]\n3. a tendency to think in an unfair or unbalanced way: a [bias]\n4. not changing your mind even when it's hard: [stubbornness]\n5. not doing anything: [inaction/inactions]\n6. make something seem better and more exciting than it is: [romanticize/romanticise]",
     ),
+    text("Talk about the text.", "- What did Asel give up when she left the bank? What does she think her life would be like had she stayed?\n- Was her decision brave or reckless? What made it less risky?\n- Think of a fork in your own road. Had you taken the other path, where would you be now?"),
+    suggested("**Sample answers:**\n- *A good salary, a pension, a desk by the window — had she stayed, she'd probably be a branch manager, still baking at midnight.*\n- *Brave rather than reckless — friends were already ordering cakes, so she knew there was demand.*\n- *Had I studied law, I'd probably be earning more — and enjoying it less.*"),
   ]),
 
   section("Video: How good are you at calculating risk?", [

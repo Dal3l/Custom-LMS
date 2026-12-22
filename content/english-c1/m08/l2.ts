@@ -136,6 +136,8 @@ export default lesson("c1-8.2", "Dare we ask…?", () => [
       "Find words and phrases in the article.",
       "1. needing to be dealt with immediately: [urgent]\n2. exact and accurate: [precise]\n3. presented as a model: held [up] as an example\n4. unfriendly, showing strong opposition: [hostile]\n5. extremely important (adverb): [crucially]\n6. a good quality: a [virtue]",
     ),
+    text("Talk about the text.", "- What is CRISPR, and why has it made the old ethical question so urgent?\n- Where would you draw the line: curing disease, preventing disease, enhancement?\n- If you could edit one gene in your future child to prevent a serious illness, would you? What about to make them taller?"),
+    suggested("**Sample answers:**\n- *A cheap, precise tool for editing DNA — so the \"can we\" has suddenly become \"should we\".*\n- *Curing serious disease, yes; enhancement, no.*\n- *To prevent an illness, probably yes. Height — definitely not.*"),
   ]),
 
   section("Listening: The emotion app", [

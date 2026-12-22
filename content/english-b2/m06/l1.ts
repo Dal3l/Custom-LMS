@@ -70,6 +70,8 @@ export default lesson("b2-6.1", "It is believed that…", () => [
       "Complete with a word from the list.",
       "1. Don't believe every [rumor] you hear online.\n2. The newspaper is very [biased] — it only shows one side.\n3. A good journalist never reveals a [source].\n4. The [headline] said “Cat saves town!” — the story was less exciting. 😄\n5. Her dance video [went] viral in two days.\n6. The politician [allegedly] took money from a company.",
     ),
+    text("Use the new words. 🗣️", "- Which news source do you think is the least biased? Why?\n- When did a misleading headline fool you?\n- Why do journalists write \"allegedly\"? When should they?"),
+    suggested("**Sample answers:**\n- *None is completely neutral — I compare several.*\n- *A headline said a celebrity had died — it was a rumor.*\n- *When something isn't proven yet, to be fair and avoid lawsuits.*"),
   ]),
 
   section("Reading: Rumors that fooled the world", [
@@ -108,6 +110,8 @@ export default lesson("b2-6.1", "It is believed that…", () => [
       "Find words in the article.",
       "1. stopped for a short time: [interrupted]\n2. made something seem bigger or worse than it is: [exaggerated]\n3. an unexpected change in a story: a [twist]\n4. not trusting, thinking something is wrong: [suspicious]\n5. a program on radio or TV: a [broadcast]\n6. causing worry: [worrying]",
     ),
+    text("Talk about the text.", "- What happened after The War of the Worlds was broadcast? Was the panic as big as newspapers said?\n- Which rumor in the text is the most surprising? Why did people believe it?\n- A rumor spreads in your city that the water isn't safe to drink. How do you check if it's true?"),
+    suggested("**Sample answers:**\n- *Newspapers reported mass panic, but historians think it was exaggerated.*\n- *The radio drama — it sounded like real news.*\n- *I'd check the official city website and trusted news, not just chats.*"),
   ]),
 
   section("Grammar: It is being built — it has been found", [

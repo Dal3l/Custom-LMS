@@ -153,6 +153,8 @@ export default lesson("c1-4.2", "You are to report…", () => [
       "Find words and phrases in the blog post.",
       "1. in a way that says sorry: [apologetically]\n2. the limits of what is acceptable: [boundaries]\n3. in an unexpected way that seems strange: [ironically]\n4. too strict, impossible to change: [rigid]\n5. too formal and serious, trying to sound important: [pompous]\n6. enter secretly or quietly (two words): sneak [in]",
     ),
+    text("Talk about the text.", "- What happened in France in 2017? Why does Aliya see this as more than a personal problem?\n- Should the right to switch off be a law, or a matter of company culture?\n- Your manager messages at 11 p.m. \"no rush\". Do you reply? What would you like the rule to be?"),
+    suggested("**Sample answers:**\n- *Larger French companies had to agree on rules about out-of-hours emails. Because nobody feels free to ignore messages individually.*\n- *A law sets the minimum; culture does the rest.*\n- *I'd reply in the morning. Ideally, messages after 8 p.m. would be scheduled for the next day.*"),
   ]),
 
   section("Listening: The first day", [

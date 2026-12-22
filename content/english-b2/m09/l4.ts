@@ -71,6 +71,8 @@ export default lesson("b2-9.4", "Practical: A formal debate", () => [
       "Complete with a word from the list.",
       "1. Each side has two minutes for [cross-examination].\n2. Every strong argument needs a [counter-argument] — be ready for it.\n3. Saying “everyone thinks so” is a [fallacy], not evidence.\n4. The [proposition] speaks first and supports the motion.\n5. In the [rebuttal], you answer what the other side said.\n6. A good debater can [concede] a small point and still win.",
     ),
+    text("Use the new words. 🗣️", "- Spot the fallacy: \"Everyone uses it, so it must be good.\"\n- Who has the burden of proof in a debate about banning phones at school?\n- How do you back up an argument when you have no statistics?"),
+    suggested("**Sample answers:**\n- *An appeal to popularity — many people can be wrong.*\n- *The proposition — they want the change.*\n- *With an expert opinion or a concrete example.*"),
   ]),
 
   section("Reading: How to win a debate without shouting", [
@@ -117,6 +119,8 @@ export default lesson("b2-9.4", "Practical: A formal debate", () => [
       ].join("\n")],
       "lines",
     ),
+    text("Talk about the text.", "- What are ethos, pathos and logos? Give an example of each.\n- Which of the three do politicians in your country use most?\n- Prepare one argument using all three tools: \"School should start at 10 a.m.\""),
+    suggested("**Sample answers:**\n- *Credibility, emotion and logic — a doctor's opinion, a personal story, research data.*\n- *Pathos — lots of emotional stories.*\n- *As a student (ethos), I see my friends falling asleep (pathos), and studies show teenagers learn better later (logos).*"),
   ]),
 
   section("How a formal debate works", [

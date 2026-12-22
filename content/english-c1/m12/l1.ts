@@ -124,6 +124,8 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
       "Find words and phrases in the article.",
       "1. not willingly (adverb): [reluctantly]\n2. honestly (four words): to be [honest]\n3. poor, with little money (about a period of time): [lean]\n4. the exact thing (two words, “the ___ thing”): the [very] thing\n5. according to your own rules (three words): on our own [terms]\n6. had a good result (three words): worked [out]",
     ),
+    text("Talk about the text.", "- What did the label want the band to change? Why did they say no?\n- Was it the right decision, in your view? What did they risk losing?\n- Have you ever turned down something attractive because it would have changed who you are?"),
+    suggested("**Sample answers:**\n- *A cleaner sound and a more \"international\" name — they'd have become a different band.*\n- *Yes, if they can make a living — they risked the money and the big audience.*\n- *A well-paid job that would have meant giving up my evenings for music.*"),
   ]),
 
   section("Grammar: Advanced linkers and concession", [

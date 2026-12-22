@@ -71,6 +71,8 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
       "Complete with a word from the list above.",
       "1. Many patients stop taking antibiotics before they finish the full [course].\n2. A warm bath can help to [alleviate] muscle pain.\n3. After two difficult months, he's finally on the [mend].\n4. Her illness has been in [remission] for five years.\n5. Insurance can be expensive if you have a pre-[existing] condition.\n6. Patients who [adhere] to their treatment usually recover faster.",
     ),
+    text("Use the new words. 🗣️", "- What do you do when you feel run-down?\n- What can exacerbate stress or illness in modern life?\n- What's the best thing to say to someone who's on the mend?"),
+    suggested("**Sample answers:**\n- *Sleep, soup and no screens.*\n- *Lack of sleep and constant notifications.*\n- *\"Take it slowly — don't rush back to work.\"*"),
   ]),
 
   section("Word building: health", [
@@ -120,6 +122,8 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
       "Find words and phrases in the article.",
       "1. following a treatment exactly: [adherence]\n2. very noticeable and surprising: [striking]\n3. short forms of words (e.g. “mg”, “2x/d”): [abbreviations]\n4. happy because a worry has gone: [relieved]\n5. very valuable, not to be wasted: [precious]\n6. completely new and different: [revolutionary]",
     ),
+    text("Talk about the text.", "- What did the WHO report conclude about adherence? Why does Dr. Omarov wish he had asked \"why\" sooner?\n- What are the most common reasons people stop taking treatment?\n- How could a doctor — or an app — help patients actually follow their treatment?"),
+    suggested("**Sample answers:**\n- *Only about half of patients with long-term conditions follow their treatment. He assumed laziness instead of looking for the real reasons.*\n- *Side effects, cost, feeling better, or not understanding why it matters.*\n- *Simpler plans, honest conversations about side effects, and reminders.*"),
   ]),
 
   section("Grammar: The subjunctive", [

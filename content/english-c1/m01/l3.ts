@@ -72,6 +72,8 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       "Complete with a word from the list above.",
       "1. The more we retell a story, the more we [distort] it.\n2. Our brain doesn't play back memories like a video — it [reconstructs] them.\n3. When we can't remember details, we fill in the [gaps] with what seems likely.\n4. The interview dredged [up] memories she had tried to forget.\n5. That day is etched in my [memory] — I'll never forget it.\n6. He's sure he met the president, but it's probably a [false] memory.",
     ),
+    text("Use the new words. 🗣️", "- What moment is etched in your memory forever?\n- When did you last draw a blank at the worst possible moment?\n- What smell or song makes memories come flooding back?"),
+    suggested("**Sample answers:**\n- *My first day at school — the smell of new books.*\n- *In an exam — I forgot a word I use every day.*\n- *Baursaks frying — I'm instantly at my grandmother's.*"),
   ]),
 
   section("Vocabulary in context: Remember, remind or recall?", [
@@ -128,6 +130,8 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       ["Talarico and Rubin (2003)", "memories faded but confidence stayed high"],
       ["Roediger and McDermott (1995)", "people “heard” a word that wasn't on the list"],
     ]),
+    text("Talk about the text.", "- What did Bartlett find when students retold The War of the Ghosts?\n- If memory is a storyteller, how much should we trust our own memories of important events?\n- Should courts and families take that into account? How?"),
+    suggested("**Sample answers:**\n- *Each retelling made the story shorter and more familiar — the students reshaped it to fit what they expected.*\n- *Enough to live by, but not enough to win an argument!*\n- *Courts should never rely on memory alone; families could simply accept that two versions can both be sincere.*"),
   ]),
 
   section("Video: How reliable is your memory?", [
@@ -165,8 +169,8 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       "Complete the sentences from the podcast.",
       "1. I'd felt [guilty] about it for twenty years.\n2. A vivid memory isn't necessarily an [accurate] one.\n3. Our brain fills in the [gaps] with details that seem likely.\n4. My brother [will] always take the last biscuit.\n5. In ten years, you'll probably have [changed] several details.\n6. Be careful with [leading] questions, especially with children.",
     ),
-    text("Talk about the listening.", "- Why might both Zarina and her brother \"remember\" breaking the vase?\n- Why isn't a vivid memory always accurate?\n- Do you have a memory that your family remembers differently?"),
-    suggested("**Answers:** *They heard the story so often that both placed themselves in it. The brain fills gaps with likely details; every time we recall a memory, we rebuild it — like retelling a joke.*\n\n**Sample opinion:** *Yes — my parents and I disagree about who got lost at the zoo!*"),
+    text("Talk about the listening.", "- Why might both Zarina and her brother \"remember\" breaking the vase?\n- Why isn't a vivid memory always accurate?\n- Which point about how memory works surprised you most? Why?"),
+    suggested("**Answers:** *They heard the story so often that both placed themselves in it. The brain fills gaps with likely details; every time we recall a memory, we rebuild it — like retelling a joke.*\n\n**Sample opinion:** *That we rebuild a memory every time we recall it — so the memories I'm surest about may be the least accurate.*"),
   ]),
 
   section("Module review: perfect forms and habits", [

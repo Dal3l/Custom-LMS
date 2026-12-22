@@ -75,6 +75,8 @@ export default lesson("b2-7.3", "Back in Black", () => [
       { q: "He was full of ___ after losing his best friend.", options: ["*grief", "tribute", "resilience"] },
       { q: "Don't worry — kids usually bounce ___ quickly.", options: ["*back", "up", "off"] },
     ]),
+    text("Use the new words. 🗣️", "- Who's the most resilient person you know? How did they bounce back?\n- What helps you pick yourself up after a failure?\n- Which famous comeback impresses you most?"),
+    suggested("**Sample answers:**\n- *My dad — he lost his business and started again.*\n- *Talking to friends and making a small plan.*\n- *AC/DC's — they paid tribute to Bon and came back stronger.*"),
   ]),
 
   section("Reading: Back in Black", [
@@ -114,6 +116,8 @@ export default lesson("b2-7.3", "Back in Black", () => [
       "Find words in the article.",
       "1. a little rude but funny: [cheeky]\n2. being disloyal to someone who trusted you: [betraying]\n3. performed a short test to get a part or a job: [auditioned]\n4. very sad because someone has died: [grieving]\n5. great sadness after a death, shown in public: [mourning]\n6. show respect for someone: [honor]",
     ),
+    text("Talk about the text.", "- What happened to AC/DC in February 1980? How did they come back?\n- What made Back in Black such a powerful comeback?\n- Think of a setback in your life or in a team you know. What helped you or them get back on track?"),
+    suggested("**Sample answers:**\n- *Bon Scott died; they found Brian Johnson and recorded Back in Black as a tribute.*\n- *It honored Bon instead of hiding the loss.*\n- *When I failed an exam, my friends helped me make a study plan.*"),
   ]),
 
   section("Language: Retell the story", [

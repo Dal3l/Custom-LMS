@@ -121,6 +121,8 @@ export default lesson("c1-10.3", "The quiet leaders", () => [
       "Find words and phrases in the article.",
       "1. able to do something well: [competent]\n2. taking action and suggesting ideas yourself: [proactive]\n3. extremely good, excellent: [outstanding]\n4. unable to make decisions quickly: [indecisive]\n5. praise someone for what they did (two words): give [credit]\n6. telling everyone how good you are: [self-promotion]",
     ),
+    text("Talk about the text.", "- What made Zarina rethink her idea of leadership?\n- What can quiet leaders do that loud ones can't?\n- In your experience, are quiet people overlooked for leadership? What could change that?"),
+    suggested("**Sample answers:**\n- *A listener's email — the best moments in her episodes were when she said almost nothing.*\n- *Listen, notice what's unsaid and let others shine.*\n- *Yes — interviews and meetings reward talking; written input and structured turns would help.*"),
   ]),
 
   section("Word building: Lead, decide, humble", [

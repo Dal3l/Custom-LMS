@@ -131,6 +131,8 @@ export default lesson("b2-5.4", "Practical: Formal emails and complaints", () =>
       "Find formal phrases in the emails.",
       "1. I'm writing because I'm unhappy about… → I am writing to [complain] about…\n2. Also, … → [Furthermore], …\n3. So… → I would [therefore] be grateful if…\n4. Please answer soon. → I look forward to hearing from you at your earliest [convenience].\n5. We're really sorry. → Please accept our sincere [apologies].\n6. Just call me if you need anything. → Please do not [hesitate] to contact me.",
     ),
+    text("Talk about the text.", "- What went wrong with Asel's order? What does she want the company to do?\n- Is the company's reply good enough? Why / why not?\n- What's the last thing you complained about? Did you complain in writing or in person?"),
+    suggested("**Sample answers:**\n- *The oven was two weeks late and damaged, so she lost orders. She wants a replacement and compensation.*\n- *It's polite, but it should offer more for the lost orders.*\n- *A late delivery — I wrote an email and got a discount.*"),
   ]),
 
   section("Language: Formal emails", [

@@ -70,6 +70,8 @@ export default lesson("b2-12.wf", "Word formation", () => [
       ["a word family", "act, action, active, actor"],
       ["a root", "friend in friendship"],
     ]),
+    text("Use the new words. 🗣️", "- Find a word family in today's lesson: a noun, a verb and an adjective from one root.\n- What English neologism do you use in your own language?\n- Which word in your language is derived from English or another language?"),
+    suggested("**Sample answers:**\n- *Create — creation — creative.*\n- *\"To google\" — we say it in Russian too.*\n- *\"Kompyuter\" comes from English.*"),
   ]),
 
   section("Grammar: Making nouns", [

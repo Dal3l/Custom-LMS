@@ -83,6 +83,8 @@ export default lesson("b2-1.4", "Practical: Making a good impression", () => [
       "Find words in the column.",
       "1. connected to the job or situation: [relevant]\n2. a time by which work must be finished: a [deadline]\n3. say that something is true, often unwillingly: [admit]\n4. a chance that you didn't use: a missed [opportunity]\n5. practiced many times before: [rehearsed]\n6. wanting to know or learn about things: [curious]",
     ),
+    text("Talk about the text.", "- What does Nadia notice that isn't on a CV? What worries her most?\n- Which piece of her advice surprised you? Do you agree with all of it?\n- A friend is going to an interview and admits they've memorized all their answers. What do you tell them, using Nadia's ideas?"),
+    suggested("**Sample answers:**\n- *Whether you listen — candidates who answer a prepared question instead of the one she asked worry her most.*\n- *That nerves are fine — I always thought they were a bad sign.*\n- *Prepare ideas, not scripts — and really listen to the question first.*"),
   ]),
 
   section("Vocabulary: Jobs and applications", [
@@ -116,6 +118,8 @@ export default lesson("b2-1.4", "Practical: Making a good impression", () => [
       { q: "“Can you work with difficult clients?”", options: ["*“Yes — for example, last year I…”", "“Yes, I'm very patient.”", "“I don't like difficult people.”"] },
       { q: "“Do you have any questions?”", options: ["*“Could you tell me what the first project would be?”", "“No, that's all.”", "“How many holidays do I get?”"] },
     ]),
+    text("Use the new words. 🗣️", "- What makes a cover letter stand out?\n- Who would you ask for a reference, and why?\n- You've been shortlisted, but the job has a six-month trial period with lower pay. Do you accept?"),
+    suggested("**Sample answers:**\n- *A specific story about why you want this job, not any job.*\n- *My last manager — she saw my work every day.*\n- *Yes, if I can learn a lot — six months isn't long.*"),
   ]),
 
   section("Language: Sounding confident — but not big-headed", [

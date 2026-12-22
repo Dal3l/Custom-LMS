@@ -72,6 +72,8 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       "Complete with a word from the list above.",
       "1. Gig work can be [precarious]: no contract, no sick pay.\n2. Machines are best at [mundane] tasks that follow clear steps.\n3. After the factory closed, she decided to [reskill] as a nurse.\n4. Self-service checkouts have [displaced] many cashiers.\n5. Our office now works on a [hybrid] model: three days in, two at home.\n6. Some teaching methods have become [outmoded].",
     ),
+    text("Use the new words. 🗣️", "- Is the gig economy freedom or precarious work in disguise?\n- Do you have a side hustle — or would you like one?\n- Which mundane tasks in your work would you happily automate?"),
+    suggested("**Sample answers:**\n- *Both — freedom for some, insecurity for most.*\n- *I translate in the evenings.*\n- *Scheduling meetings and writing reports.*"),
   ]),
 
   section("Reading: Will a robot take your job?", [
@@ -113,6 +115,8 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       "Find words and phrases in the column.",
       "1. jobs, professions (formal): [occupations]\n2. the state of no longer existing (about animals or jobs): [extinction]\n3. a change from one situation to another: [transition]\n4. not caring about something: [indifference]\n5. careful because you don't trust something: [wary]\n6. bringing good results: paying [off]",
     ),
+    text("Talk about the text.", "- What did Frey and Osborne's 2013 study estimate? Why does Kenji think the question is more complicated?\n- Which parts of your own work or studies are most \"automatable\"?\n- If AI took over half your current tasks, how would you want to spend the time it freed up?"),
+    suggested("**Sample answers:**\n- *How easily hundreds of US occupations could be automated — but tasks change more often than whole jobs disappear.*\n- *Routine reports and translation drafts.*\n- *On the human side — talking to clients, mentoring juniors.*"),
   ]),
 
   section("Video: Will automation take away all our jobs?", [
