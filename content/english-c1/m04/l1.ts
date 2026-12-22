@@ -120,13 +120,13 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
   ]),
 
   section("Video: Will automation take away all our jobs?", [
-    video("Watch: David Autor — Will automation take away all our jobs? (TED). Watch at least the first 10 minutes.", "th3nnEpITz0"),
+    video("Watch: David Autor — Will automation take away all our jobs? (TED). Watch the first 5 minutes.", "th3nnEpITz0"),
     text(
       "After the video: talk about it.",
-      "- How does Autor explain the ATM paradox? Is it the same as in Kenji's column?\n- What does he mean when he says machines complement human work?\n- Is he more optimistic or more worried than Kenji? Give examples.\n- What questions would you ask him about AI today?",
+      "- What puzzle does Autor start with? How do ATMs and bank tellers fit in?\n- Is his starting point more optimistic or more worried than Kenji's column?\n- What questions would you ask him about AI today?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *ATMs didn't kill bank teller jobs — banks opened more branches and tellers did more customer service.*\n- *Machines take over routine tasks and make human skills more valuable.*\n- *He's mostly optimistic — he believes new kinds of work appear.*\n- *\"Is AI different from earlier machines?\"*"),
-    tip("Ask the student to summarize one argument from the talk using the grammar of the lesson: *According to Autor, routine jobs are bound to… / New kinds of work are likely to…* The talk is from 2016 — invite the student to discuss whether AI changes his argument."),
+    suggested("**Help (answers depend on the video):**\n- *Why, after so much automation, there are still so many jobs. ATMs didn't kill bank teller jobs — banks opened more branches.*\n- *More optimistic.*\n- *\"Is AI different from earlier machines?\"*"),
+    tip("Ask the student to summarize the ATM example using the grammar of the lesson: *Tellers were bound to disappear, but… / New kinds of work are likely to…* The talk is from 2016 — discuss whether AI changes the argument."),
   ]),
 
   section("Grammar: The future — how sure and how soon?", [

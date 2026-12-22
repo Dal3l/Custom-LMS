@@ -120,12 +120,12 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
   ]),
 
   section("Video: Laws that choke creativity", [
-    video("Watch: Larry Lessig — Laws that choke creativity (TED). Watch at least the first 10 minutes.", "7Q25-S7jzgs"),
+    video("Watch: Larry Lessig — Laws that choke creativity (TED). Watch the first 5 minutes.", "7Q25-S7jzgs"),
     text(
       "After the video: talk about it.",
-      "- What is Lessig's main argument about copyright and the internet?\n- What examples of “remix culture” does he give? Are they creative or just copying?\n- Is the talk (from 2007) still relevant today, in the age of TikTok and AI?\n- Which side of today's debate does it support? How could the other side answer it?",
+      "- Who was John Philip Sousa, and what was he afraid of?\n- How does Lessig use this old story to talk about the internet?\n- Is the talk (from 2007) still relevant in the age of TikTok and AI?\n- Which side of today's debate does it support? How could the other side answer?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Copyright laws made for the age of CDs criminalize ordinary creativity online.*\n- *Video remixes and mash-ups — creative, in my view.*\n- *Even more relevant — TikTok and AI are built on remixing.*\n- *It supports the Proposition; the Opposition could say artists still need to be paid.*"),
+    suggested("**Help (answers depend on the video):**\n- *A composer who feared that \"talking machines\" would kill amateur music-making.*\n- *New technology changes culture — and the law has to decide how.*\n- *Even more relevant — TikTok and AI are built on remixing.*\n- *The Proposition; the Opposition could say artists still need to be paid.*"),
     tip("Help the student turn the talk into debate evidence: *Lessig argues that… However, an opponent could say that…* Remind them to hedge (module 3): *It would appear that…*"),
   ]),
 

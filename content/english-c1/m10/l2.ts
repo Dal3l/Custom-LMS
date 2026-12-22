@@ -157,19 +157,13 @@ export default lesson("c1-10.2", "We had them redo it", () => [
   ]),
 
   section("Video: Why good leaders make you feel safe", [
-    video("Watch: Simon Sinek — Why good leaders make you feel safe (TED, ~12 minutes).", "lmyZMtPVodo"),
-    quiz("Watch and choose.", [
-      { q: "What story does Sinek start with?", options: ["*a soldier who risked his life to save others", "a CEO who fired everyone", "a sports team that lost"] },
-      { q: "According to Sinek, what do good leaders create?", options: ["*a circle of safety, so people trust each other", "competition between employees", "strict rules"] },
-      { q: "How does Sinek describe good leaders?", options: ["*They sacrifice their own interests for their people.", "They always protect themselves first.", "They avoid difficult decisions."] },
-      { q: "Which idea from Ruslan's column is closest to Sinek's talk?", options: ["*People speak up only when they feel safe.", "Rescue teams should vote.", "Budgets should be cut."] },
-    ]),
+    video("Watch: Simon Sinek — Why good leaders make you feel safe (TED). Watch the first 5 minutes (the soldier's story).", "lmyZMtPVodo"),
     text(
       "After the video: talk about it.",
-      "- Do you agree that leaders must sacrifice something for their people? What exactly?\n- Have you ever been in a team where you didn't feel safe to speak? What happened?\n- What could a teacher do to make a class feel safe?",
+      "- What story does Sinek start with? Why did the soldier risk his life?\n- Do you agree that leaders must sacrifice something for their people? What exactly?\n- Have you ever been in a team where you didn't feel safe to speak? What happened?\n- What could a teacher do to make a class feel safe?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Yes — they should put their people's safety and growth before their own interests.*\n- *Yes — in my first job nobody questioned the boss, and a big mistake happened.*\n- *Praise effort, react calmly to mistakes, ask quiet students first.*"),
-    tip("The talk is about 12 minutes. If time is short, watch the first 6 minutes in class and the rest at home. The talk has a quick pace and US military vocabulary — pre-teach *Medal of Honor, a convoy, layoffs*."),
+    suggested("**Help (answers depend on the video):**\n- *A soldier who went back under fire to save his people — because he felt they would do the same for him.*\n- *Yes — they should put their people's safety and growth first.*\n- *Yes — in my first job nobody questioned the boss, and a big mistake happened.*\n- *Praise effort, react calmly to mistakes, ask quiet students first.*"),
+    tip("The talk has a quick pace and US military vocabulary — pre-teach *Medal of Honor, a convoy, under fire*. The rest can be watched at home."),
   ]),
 
   section("Listening: The new team lead", [

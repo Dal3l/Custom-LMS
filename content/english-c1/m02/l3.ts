@@ -128,7 +128,7 @@ export default lesson("c1-2.3", "Calculated risks", () => [
   ]),
 
   section("Video: How I climbed a 3,000-foot vertical cliff", [
-    video("Watch: Alex Honnold — How I climbed a 3,000-foot vertical cliff — without ropes (TED, ~12 minutes).", "6iM6M_7wBMc"),
+    video("Watch: Alex Honnold — How I climbed a 3,000-foot vertical cliff — without ropes (TED). Watch the first 5–6 minutes.", "6iM6M_7wBMc"),
     text(
       "After the video: talk about it.",
       "- How does Honnold describe his preparation? What surprised you?\n- How does he talk about the first attempt that he abandoned?\n- After watching, do you see him as reckless, brave, or something else?\n- Which side of today's debate does the talk help more? How could **both** sides use it?",

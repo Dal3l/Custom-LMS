@@ -167,12 +167,12 @@ export default lesson("b2-12.1", "Despite everything", () => [
   ]),
 
   section("Video: The paradox of choice", [
-    video("Watch: TED — Barry Schwartz, The paradox of choice. Watch at least the first 8 minutes.", "VO6XEQIsCoM"),
+    video("Watch: TED — Barry Schwartz, The paradox of choice. Watch the first 5 minutes.", "VO6XEQIsCoM"),
     text(
       "After the video: talk about it.",
-      "- What examples of “too much choice” does Schwartz give?\n- Why does he say that more choice can make us feel worse, even when we choose well?\n- Are you a maximizer or a satisficer? Give an example. 😄",
+      "- What is the \"official dogma\" Schwartz talks about at the start?\n- What examples of \"too much choice\" does he give from the supermarket and electronics shop?\n- Where in your life do you have too much choice? 😄",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Hundreds of salad dressings, jeans, phone plans…*\n- *Because we imagine the options we didn't choose and expect too much.*\n- *A satisficer — I buy the first jeans that fit.* 😄"),
+    suggested("**Help (answers depend on the video):**\n- *That more freedom means more welfare, and more choice means more freedom.*\n- *Dozens of salad dressings, many kinds of crackers, stereo systems…*\n- *Streaming services — I scroll for half an hour!* 😄"),
     tip("Schwartz is the psychologist from the reading. Ask the student to summarize with linkers: *Although we have more choice than ever, … Despite…, … whereas…*"),
   ]),
 

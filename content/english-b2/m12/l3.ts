@@ -127,7 +127,7 @@ export default lesson("b2-12.3", "B2 First practice", () => [
   ]),
 
   section("Speaking: Watch and practice", [
-    video("Watch: Cambridge English — B2 First Speaking test (Victoria and Edward). Watch at least one part.", "EdeZp0n0JHw"),
+    video("Watch: Cambridge English — B2 First Speaking test (Victoria and Edward). Watch one part (about 3–4 minutes).", "EdeZp0n0JHw"),
     sort("What do good candidates do in the Speaking test? Sort. 🧩", {
       "👍 do": [
         "extend answers with reasons and examples",

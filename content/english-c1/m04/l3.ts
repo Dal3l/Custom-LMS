@@ -129,13 +129,13 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
   ]),
 
   section("Video: The puzzle of motivation", [
-    video("Watch: Dan Pink — The puzzle of motivation (TED). Watch at least the first 10 minutes.", "rrkrvAUbU9Y"),
+    video("Watch: Dan Pink — The puzzle of motivation (TED). Watch the first 5 minutes (the candle problem).", "rrkrvAUbU9Y"),
     text(
       "After the video: talk about it.",
-      "- What is the “candle problem”, and what happened when people were offered money?\n- According to Pink, what three things motivate people in creative work?\n- How does the talk connect with the reading — Jahoda's latent functions, or Graeber's pointless jobs?\n- Think of your own work or studies: what motivates you more — rewards or something else?",
+      "- What is the \"candle problem\", and what happened when people were offered money?\n- Why is that result surprising?\n- How does it connect with the reading — Jahoda's latent functions, or Graeber's pointless jobs?\n- Think of your own work or studies: what motivates you more — rewards or something else?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *People must fix a candle to a wall with a box of tacks; those offered money solved it more slowly.*\n- *Autonomy, mastery and purpose.*\n- *Work gives structure and purpose — not just money — like Jahoda's latent functions.*\n- *I'd like more autonomy over my time.*"),
-    tip("Pink's three elements — autonomy, mastery and purpose — map well onto the vocabulary of the lesson. Ask the student to give one example of each from their own life. Note: Pink's talk is from 2009; some of the studies he mentions have been discussed and debated since — a good point for critical thinking."),
+    suggested("**Help (answers depend on the video):**\n- *People must fix a candle to a wall with a box of tacks; those offered money solved it more slowly.*\n- *We expect rewards to make people work better.*\n- *Work gives more than money — structure and purpose, like Jahoda's latent functions.*\n- *I'd like more autonomy over my time.*"),
+    tip("Pink's talk is from 2009; some of the studies he mentions have been discussed and debated since — a good point for critical thinking. His three elements (autonomy, mastery, purpose) come later — the student can watch the rest at home."),
   ]),
 
   section("Listening: The ideal working week", [

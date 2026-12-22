@@ -156,19 +156,13 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
   ]),
 
   section("Video: How to make hard choices", [
-    video("Watch: Ruth Chang — How to make hard choices (TED, ~15 minutes).", "8GQZuzIdeQQ"),
-    quiz("Watch and choose.", [
-      { q: "What was Ruth Chang's own hard choice?", options: ["*whether to be a lawyer or a philosopher", "where to live", "whether to marry"] },
-      { q: "According to Chang, why are hard choices hard?", options: ["*Neither option is simply better — they're “on a par”.", "We are bad at math.", "We don't have enough information."] },
-      { q: "What does she suggest we do when choices are on a par?", options: ["*create our own reasons — decide who we want to be", "always choose the safer option", "let others decide"] },
-      { q: "How does she see hard choices?", options: ["*as an opportunity, not a curse", "as a sign of failure", "as something to avoid"] },
-    ]),
+    video("Watch: Ruth Chang — How to make hard choices (TED). Watch the first 5 minutes.", "8GQZuzIdeQQ"),
     text(
       "After the video: talk about it.",
-      "- Do you agree that some choices are “on a par”, neither better nor worse?\n- How would Ruth Chang explain Leo's decision?\n- Think of a hard choice you made. Did you choose the safer option, or did you decide who you wanted to be?",
+      "- What was Ruth Chang's own hard choice? How did she decide?\n- Why, according to her, do we find some choices so hard?\n- How would she explain Leo's decision?\n- Think of a hard choice you made. Did you choose the safer option, or did you decide who you wanted to be?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Yes — sometimes options are different but equally good.*\n- *Leo didn't choose the \"better\" option; he chose who he wanted to be — an independent musician.*\n- *I chose a creative job over a well-paid one — I decided who I wanted to be.*"),
-    tip("The talk is about 15 minutes. If time is short, watch the first 8 minutes (her story and the idea of “on a par”). Ask the student to summarize her argument with concession linkers: *Granted, … Even so, … Be that as it may, …*"),
+    suggested("**Help (answers depend on the video):**\n- *Whether to be a lawyer or a philosopher — she chose the safer option, law, at first.*\n- *Because neither option is simply better.*\n- *Leo chose who he wanted to be — an independent musician.*\n- *I chose a creative job over a well-paid one.*"),
+    tip("Ask the student to summarize her argument with concession linkers: *Granted, … Even so, … Be that as it may, …*"),
   ]),
 
   section("Listening: Daniyar's decision", [

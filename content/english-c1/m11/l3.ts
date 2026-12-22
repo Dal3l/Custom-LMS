@@ -139,13 +139,13 @@ export default lesson("c1-11.3", "Lost in translation", () => [
   ]),
 
   section("Video: Cross-cultural communication", [
-    video("Watch: Pellegrino Riccardi — Cross-cultural communication (TEDxBergen, ~20 minutes).", "YMyofREc5Jk"),
+    video("Watch: Pellegrino Riccardi — Cross-cultural communication (TEDxBergen). Watch the first 5 minutes.", "YMyofREc5Jk"),
     text(
       "After the video: talk about it.",
-      "- What examples does Riccardi give of cultural differences? Which one did you find funniest?\n- How does he describe culture — and how can people “cross” it?\n- Which of his ideas connects to Dana's column?\n- Think of your own country: what would Riccardi notice first?",
+      "- How does Riccardi introduce himself and his own mix of cultures?\n- Which example of a cultural difference did you find funniest?\n- Which of his ideas connects to Dana's column?\n- Think of your own country: what would Riccardi notice first?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Gestures, personal space, how people queue or greet. The funniest was…*\n- *Culture is like an iceberg; you cross it with curiosity and humor.*\n- *Both say misunderstandings come from hidden rules.*\n- *He'd notice how much food guests are given!*"),
-    tip("The talk is about 20 minutes. If time is short, watch the first 10 minutes. Ask the student to retell one of his stories using participle clauses: *Having moved to Norway, he noticed… Not knowing the rules, …*"),
+    suggested("**Help (answers depend on the video):**\n- *He's Italian, grew up in England and lives in Norway — so he sees each culture from outside.*\n- *The funniest was…*\n- *Both say misunderstandings come from hidden rules.*\n- *He'd notice how much food guests are given!*"),
+    tip("Ask the student to retell one of his stories using participle clauses: *Having moved to Norway, he noticed… Not knowing the rules, …*"),
   ]),
 
   section("Listening: When “difficult” means “no”", [
@@ -209,7 +209,9 @@ export default lesson("c1-11.3", "Lost in translation", () => [
 
   homework(
     [
-      video("Watch: Erin Meyer — The Culture Map: The Future of Management (~11 minutes).", "qf1ZI-O_9tU"),
+      video("Watch: Erin Meyer — The Culture Map: The Future of Management. Watch the first 5 minutes.", "qf1ZI-O_9tU"),
+      text("After the video: think and answer in the next lesson.", "- What example of a cultural misunderstanding does Erin Meyer give?\n- Is your culture more direct or more indirect in giving negative feedback? Give an example.\n- How should a manager with an international team adapt?"),
+      suggested("**Help (answers depend on the video):**\n- *A manager whose polite, indirect feedback was not understood as criticism by someone from a more direct culture.*\n- *Fairly indirect — we soften criticism, especially with older people.*\n- *Ask how each person prefers feedback and agree on clear rules.*"),
       gaps(
         "Word building. Complete with the right form of the word in brackets.",
         "1. Her silence was [misinterpreted] as agreement. (interpret)\n2. He speaks five languages — he's [multilingual]. (language)\n3. The training focuses on [intercultural] skills. (culture)\n4. Being too direct can be [counterproductive]. (productive)\n5. The company has become truly [international]. (nation)\n6. Don't [underestimate] the role of culture. (estimate)",

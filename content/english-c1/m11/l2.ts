@@ -159,19 +159,13 @@ export default lesson("c1-11.2", "Little by little", () => [
   ]),
 
   section("Video: How economic inequality harms societies", [
-    video("Watch: Richard Wilkinson — How economic inequality harms societies (TED, ~17 minutes).", "cZ7LzE3u7Bw"),
-    quiz("Watch and choose.", [
-      { q: "What does Wilkinson compare?", options: ["*rich countries with different levels of inequality", "rich and poor countries", "cities and villages"] },
-      { q: "What does he find in more unequal rich countries?", options: ["*more health and social problems", "fewer problems", "no difference"] },
-      { q: "According to him, what matters most for these problems among rich countries?", options: ["*how income is distributed, not average income", "average income", "the size of the country"] },
-      { q: "How does this connect to Laura's column?", options: ["*People judge their lives by comparison with those around them.", "The world is getting worse everywhere.", "Statistics can't be trusted."] },
-    ]),
+    video("Watch: Richard Wilkinson — How economic inequality harms societies (TED). Watch the first 5 minutes (the first graphs).", "cZ7LzE3u7Bw"),
     text(
       "After the video: talk about it.",
-      "- Are you convinced by Wilkinson's argument? What would a critic say?\n- Is inequality in your country growing or shrinking? How do you know?\n- Which is more important: making everyone richer, or making the gap smaller?",
+      "- What does Wilkinson compare in his first graphs? What does he find?\n- Are you convinced so far? What would a critic say?\n- Is inequality in your country growing or shrinking? How do you know?\n- Which is more important: making everyone richer, or making the gap smaller?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Partly — more equal societies seem healthier; a critic would say correlation isn't causation.*\n- *I'd say it's growing — prices in big cities have risen much faster than salaries.*\n- *Both — but reducing the gap builds trust.*"),
-    tip("The talk is about 17 minutes. If time is short, watch the first 8–9 minutes (the main graphs). Ask the student to describe one graph using today's language: *Countries like X have nowhere near as many problems as… The more unequal…, the more…*"),
+    suggested("**Help (answers depend on the video):**\n- *Rich countries: above a certain level, average income doesn't make life expectancy or happiness much better — but inequality matters.*\n- *Partly — a critic would say correlation isn't causation.*\n- *I'd say it's growing — prices in big cities have risen faster than salaries.*\n- *Both — but reducing the gap builds trust.*"),
+    tip("Ask the student to describe one graph using today's language: *Countries like X have nowhere near as many problems as… The more unequal…, the more…*"),
   ]),
 
   section("Listening: Two countries, one table", [

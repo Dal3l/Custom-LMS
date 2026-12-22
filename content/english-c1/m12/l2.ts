@@ -156,7 +156,7 @@ export default lesson("c1-12.2", "Writing at C1", () => [
   ]),
 
   section("Video: How to structure a C1 Advanced essay", [
-    video("Watch: SMASH English — How to structure your C1 Advanced (CAE) essay (~12 minutes).", "WfVTpv4OpA8"),
+    video("Watch: SMASH English — How to structure your C1 Advanced (CAE) essay Watch the first 5 minutes.", "WfVTpv4OpA8"),
     text(
       "After the video: talk about it.",
       "- What structure does the video recommend? How many paragraphs?\n- Which tip was new for you? Which do you already use?\n- Compare the video's advice with Essay B. Does Essay B follow it?",

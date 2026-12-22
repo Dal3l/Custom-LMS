@@ -202,12 +202,12 @@ export default lesson("b2-1.2", "I do care!", () => [
 
   homework(
     [
-      video("Watch: Susan Cain — The power of introverts (TED). Watch at least the first 7 minutes.", "c0KYU2j0TM4"),
+      video("Watch: Susan Cain — The power of introverts (TED). Watch the first 5 minutes (her summer camp story).", "c0KYU2j0TM4"),
       text(
         "After the video: think and answer in the next lesson.",
-        "- What does Susan Cain say about schools and group work?\n- Do you agree that the world is designed for extroverts? Give an example from your life.",
+        "- What happened to Susan at summer camp? Why did she put her books away?\n- What was she told about being \"rowdy\"? How did she feel about it?\n- Do you agree that schools and workplaces often reward loud people? Give an example from your life.",
       ),
-      suggested("**Help (answers depend on the video):**\n- *She says schools are designed for group work and talking, which is hard for introverts.*\n- *Yes — open-plan offices and constant meetings are designed for extroverts. / Not really — online work gives introverts more space.*"),
+      suggested("**Help (answers depend on the video):**\n- *She brought a suitcase of books, but the camp was all about being loud and social, so she felt she had to hide them.*\n- *She felt she had to be more outgoing — against her nature.*\n- *Yes — in class, students who speak a lot get better marks for participation.*"),
       choose(
         "Choose.",
         "1. A: I don't like horror films. B: Neither [*do/am/have] I.\n2. A: Kenji was late again. B: [*Was he?/Did he?/Has he?] That's not like him.\n3. A: You can't cook! B: I [*can/do/am] cook — I just don't want to!\n4. A: I'll be there at six. B: So [*will/am/do] I.\n5. It's a lovely day, [*isn't it/is it/doesn't it]?\n6. You haven't seen my keys, [*have you/haven't you/do you]?\n7. A: I've been to Japan twice. B: [*Have you?/Did you?/Are you?] Lucky you!\n8. A: She doesn't eat meat. B: [*Doesn't she?/Isn't she?/Hasn't she?] I didn't know.",

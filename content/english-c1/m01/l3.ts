@@ -135,13 +135,13 @@ export default lesson("c1-1.3", "The unreliable self", () => [
   ]),
 
   section("Video: How reliable is your memory?", [
-    video("Watch: Elizabeth Loftus — How reliable is your memory? (TED). Watch at least the first 10 minutes.", "PB2OegI6wvI"),
+    video("Watch: Elizabeth Loftus — How reliable is your memory? (TED). Watch the first 5 minutes (the Steve Titus case).", "PB2OegI6wvI"),
     text(
       "After the video: talk about it.",
-      "- What real case does Loftus begin with? What went wrong?\n- Which of her experiments from the article does she describe? Did you learn anything new?\n- Loftus says memory works “a little bit more like a Wikipedia page”. What does she mean?\n- Should courts still use eyewitness evidence? With what precautions?",
+      "- What real case does Loftus begin with? What went wrong?\n- How did the victim's certainty grow between the photo line-up and the trial?\n- What does the case suggest about the article's claim that memory is a storyteller?\n- Should courts still use eyewitness evidence? With what precautions?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Steve Titus — he was wrongly convicted after a victim's memory changed; it ruined his life.*\n- *The \"lost in a shopping mall\" study — people remembered events that never happened.*\n- *Memories can be edited by anyone, like a Wikipedia page — they aren't fixed recordings.*\n- *Only with other evidence and careful, neutral questioning.*"),
-    tip("The talk is about 17 minutes — watch the first 10 in class and the rest at home if there's time. Ask the student to retell the first case in 4–5 sentences, using past perfect: *He had been… The victim had…*"),
+    suggested("**Help (answers depend on the video):**\n- *Steve Titus — he was wrongly convicted after a victim's memory changed; it ruined his life.*\n- *From \"he's the closest\" to \"I'm absolutely positive\".*\n- *That memory is rebuilt, not replayed — and confidence isn't accuracy.*\n- *Only with other evidence and careful, neutral questioning.*"),
+    tip("Ask the student to retell the case in 4–5 sentences, using the past perfect: *He had been… The victim had…* The rest of the talk (her experiments) can be watched at home."),
   ]),
 
   section("Listening: The memory detective", [

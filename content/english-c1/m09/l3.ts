@@ -119,10 +119,10 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
   ]),
 
   section("Video: How language shapes the way we think", [
-    video("Watch: Lera Boroditsky — How language shapes the way we think (TED, ~14 minutes).", "RKK7wGAYP6k"),
+    video("Watch: Lera Boroditsky — How language shapes the way we think (TED). Watch the first 5 minutes.", "RKK7wGAYP6k"),
     text(
       "After the video: talk about it.",
-      "- Which examples from the talk are also in the article? Which are new?\n- Which example impressed you most? Do you find it convincing?\n- The article says some findings failed to replicate. Should Boroditsky have mentioned that? Why / why not?\n- Has learning English changed the way you notice anything?",
+      "- Which example from the first minutes is also in the article? Was anything new?\n- Which example impressed you most? Do you find it convincing?\n- The article says some findings failed to replicate. Should Boroditsky have mentioned that? Why / why not?\n- Has learning English changed the way you notice anything?",
     ),
     suggested("**Help (answers depend on the video):**\n- *The Aboriginal community that uses north / south / east / west instead of left / right; grammatical gender changing descriptions of objects.*\n- *The direction example — it's very convincing.*\n- *Yes — it would be more honest to mention failed replications.*\n- *Yes — I notice articles and the difference between \"house\" and \"home\" now.*"),
     tip("Encourage critical reception with hedging: *The talk seems to suggest… However, the article points out that…* This is a good moment to connect with module 8 (replication)."),

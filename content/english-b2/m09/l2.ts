@@ -166,13 +166,13 @@ export default lesson("b2-9.2", "Innocent until proven guilty", () => [
   ]),
 
   section("Video: How reliable is your memory?", [
-    video("Watch: TED — Elizabeth Loftus, How reliable is your memory? Watch at least the first 8 minutes.", "PB2OegI6wvI"),
+    video("Watch: TED — Elizabeth Loftus, How reliable is your memory? Watch the first 5 minutes (the Steve Titus story).", "PB2OegI6wvI"),
     text(
       "After the video: talk about it.",
-      "- What is a “false memory”? Give an example from the talk.\n- Have you ever remembered something that turned out to be wrong? 🤔\n- After this, would you trust an eyewitness if you were on a jury?",
+      "- Who was Steve Titus? What happened to him, and why?\n- How did the victim's memory change over time?\n- After this story, would you trust an eyewitness if you were on a jury?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *A memory of something that never happened — for example, people remembered being lost in a shopping mall as children after researchers suggested it.*\n- *Yes — I was sure my brother broke the vase, but it was me!* 🤔\n- *I'd be more careful — I'd look for other evidence.*"),
-    tip("Loftus is the psychologist from the reading. Ask the student to use modal passives: *Memories can be changed… The witnesses might have been influenced…*"),
+    suggested("**Help (answers depend on the video):**\n- *An innocent man who was convicted of a crime because the victim wrongly identified him.*\n- *At first she said he looked similar; at the trial she was absolutely sure.*\n- *I'd be more careful — I'd look for other evidence.*"),
+    tip("Loftus is the psychologist from the reading. Ask the student to retell the Titus story with modal passives: *He might have been… The witness could have been influenced…*"),
   ]),
 
   section("Listening: Twelve ordinary people", [

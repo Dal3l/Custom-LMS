@@ -125,7 +125,7 @@ export default lesson("c1-12.3", "C1 Advanced practice", () => [
   ]),
 
   section("Speaking: Watch and practice", [
-    video("Watch: Cambridge English — C1 Advanced Speaking test (Raphael and Maude). Watch at least one part.", "5nGESyDgmdw"),
+    video("Watch: Cambridge English — C1 Advanced Speaking test (Raphael and Maude). Watch one part (about 3–4 minutes).", "5nGESyDgmdw"),
     sort("What do strong C1 candidates do in the Speaking test? Sort. 🧩", {
       "👍 do": [
         "develop answers with reasons, examples and qualifications",

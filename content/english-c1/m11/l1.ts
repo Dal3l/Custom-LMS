@@ -156,19 +156,13 @@ export default lesson("c1-11.1", "All things considered…", () => [
   ]),
 
   section("Video: Actually, the world isn't flat", [
-    video("Watch: Pankaj Ghemawat — Actually, the world isn't flat (TED, ~17 minutes).", "KPNn880KWfU"),
-    quiz("Watch and choose.", [
-      { q: "What is Ghemawat's main argument?", options: ["*The world is much less globalized than most people think.", "The world is completely globalized.", "Globalization is ending."] },
-      { q: "How does he support his argument?", options: ["*with data on international calls, travel, investment and trade", "with personal stories only", "with jokes"] },
-      { q: "What does he call people who overestimate globalization?", options: ["*They suffer from “globaloney”.", "globalists", "realists"] },
-      { q: "What does he think about the role of distance and borders?", options: ["*They still matter a lot.", "They don't matter at all.", "Only borders matter."] },
-    ]),
+    video("Watch: Pankaj Ghemawat — Actually, the world isn't flat (TED). Watch the first 5 minutes (the audience quiz).", "KPNn880KWfU"),
     text(
       "After the video: talk about it.",
-      "- Before the talk, how globalized did you think the world was? Did the numbers surprise you?\n- How does his argument connect to Asel's column?\n- How “global” is your own daily life — calls, friends, news, food, money?",
+      "- Before you watch: answer his quiz questions yourself. Then check.\n- Before the talk, how globalized did you think the world was? Did the numbers surprise you?\n- How does his argument connect to Asel's column?\n- How \"global\" is your own daily life — calls, friends, news, food, money?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *I thought it was much more globalized — but most calls, investment and trade are still local.*\n- *Asel's bakery is local, even in a global economy.*\n- *My friends and food are local; my news and entertainment are global.*"),
-    tip("The talk is about 17 minutes. If time is short, watch from the start to around 8 minutes (the quiz and the main data). The audience quiz at the start works well in class: pause and let the student guess first."),
+    suggested("**Help (answers depend on the video):**\n- *I guessed far too high, like most of his audience.*\n- *I thought it was much more globalized — most calls and investment are still local.*\n- *Asel's bakery is local, even in a global economy.*\n- *My friends and food are local; my news and entertainment are global.*"),
+    tip("The audience quiz at the start works well in class: pause and let the student guess first."),
   ]),
 
   section("Listening: Are all cities becoming the same?", [
