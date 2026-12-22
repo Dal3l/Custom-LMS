@@ -174,6 +174,7 @@ export default lesson("a2-4.4", "Revision 3–4", () => [
     ),
     text("Plan your project. Talk to your teacher.", "- What are you most excited about this summer? 🤩\n- What's going to be the most difficult part of your plan?\n- Poster, slide, calendar or video? 🎨📱"),
     suggested("**Sample answers:**\n- *I'm most excited about our trip to the lake.* 🤩\n- *Saving money is going to be the most difficult part.*\n- *A calendar — it's easy to make.* 🎨📱"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- review modules 3 and 4: *comparatives, superlatives, as … as, going to, the Present Continuous for the future*\n- do tasks like in the **A2 Key** exam — and get points! ⭐\n- start your project: **My summer plan** ☀️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

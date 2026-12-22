@@ -34,7 +34,7 @@ export default lesson("b1-6.4", "Revision 5–6", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- Which job from these two modules would you most like to try for one day? 💼🎬\n- Has your attitude to the news changed after the fake news lesson? How?\n- What was the hardest grammar in these modules for you?",
+      "- Which job from these two modules do you most want to try for one day? 💼🎬\n- Has your attitude to the news changed after the fake news lesson? How?\n- What was the hardest grammar in these modules for you?",
     ),
     suggested("**Sample answers:**\n- *A foley artist — making sounds for films sounds fun.* 💼🎬\n- *Yes — now I check the source before I share anything.*\n- *The passive — especially with modals.*"),
     tip("Every task gives points. Don't help during the tasks; check after each part. Score guide: 85%+ excellent; 70–85% good — review the weak topics in the next warm-ups; under 70% — repeat the grammar sections of the weak lessons. Listening Parts 2 and 3 are new for the student: give 30 seconds to read the questions first."),
@@ -161,8 +161,8 @@ export default lesson("b1-6.4", "Revision 5–6", () => [
       "Complete the notes.",
       "1. Dates: 10–[14] June\n2. Place: the Arman [Cinema]\n3. Number of films: more than [40/forty]\n4. Ticket price for students: $[8/eight]\n5. On the last evening: a free [concert] in the park\n6. Volunteers: send an [email] before 1 June",
     ),
-    text("Talk about the listening.", "- When and where is the festival? How much are the tickets?\n- What do volunteers get? What should they do before 1 June?\n- Would you volunteer at a festival? Which kind?"),
-    suggested("**Answers:** *10–14 June, the Arman Cinema in the city center. $15, students $8. A free T-shirt and free entry to all films; they're supposed to email the organizers.*\n\n**Sample opinion:** *Yes — a music festival would be fun!*"),
+    text("Talk about the listening.", "- When and where is the festival? How much are the tickets?\n- What do volunteers get? What should they do before 1 June?\n- Do you want to volunteer at a festival? Which kind?"),
+    suggested("**Answers:** *10–14 June, the Arman Cinema in the city center. $15, students $8. A free T-shirt and free entry to all films; they're supposed to email the organizers.*\n\n**Sample opinion:** *Yes — a music festival is fun!*"),
   ]),
 
   section("Writing Part 1: An email", [
@@ -178,14 +178,14 @@ export default lesson("b1-6.4", "Revision 5–6", () => [
   section("Speaking Parts 3–4: Discuss", [
     text(
       "Part 3: Choose together 🗣️",
-      "Your town wants to make a short film to attract tourists. Talk with your teacher about these ideas. Which **two** would be best?\n\n- 🏔️ the mountains and nature\n- 🍲 local food and markets\n- 🎭 festivals and traditions\n- 🏙️ modern buildings and shopping\n- 👵 interviews with local people\n\n*Useful: I think … should be shown because… That's a good idea, but… What about…?*",
+      "Your town wants to make a short film to attract tourists. Talk with your teacher about these ideas. Which **two** are the best?\n\n- 🏔️ the mountains and nature\n- 🍲 local food and markets\n- 🎭 festivals and traditions\n- 🏙️ modern buildings and shopping\n- 👵 interviews with local people\n\n*Useful: I think … should be shown because… That's a good idea, but… What about…?*",
     ),
     suggested("**Sample discussion:** *I think the mountains should be shown first — they're the most beautiful thing here. — That's true, but local food would also attract tourists. — Interviews with local people could be boring. — I agree. So let's choose nature and food and markets.*\n\n**Useful:** *I think … should be included because… What about…? Let's go for…*"),
     text(
       "Part 4: Your opinion",
-      "- Do you think people believe too much of what they see online?\n- Would you like to work in TV or film? Why / why not?\n- Is it better to have a well-paid job or an interesting job? 💸❤️",
+      "- Do you think people believe too much of what they see online?\n- Do you want to work in TV or film? Why / why not?\n- Is it better to have a well-paid job or an interesting job? 💸❤️",
     ),
-    suggested("**Sample answers:**\n- *Yes — especially videos and photos, which can be edited easily.*\n- *Yes, behind the camera — it would be exciting. / No, the hours are too long.*\n- *An interesting job — you spend most of your life at work.* 💸❤️"),
+    suggested("**Sample answers:**\n- *Yes — especially videos and photos, which can be edited easily.*\n- *Yes, behind the camera — it's exciting. / No, the hours are too long.*\n- *An interesting job — you spend most of your life at work.* 💸❤️"),
     tip("Part 3: about 2–3 minutes, the student should suggest, agree / disagree and reach a decision. Part 4: about 2 minutes, ask *Why?* Give feedback on range, linking and turn-taking."),
   ]),
 
@@ -202,6 +202,7 @@ export default lesson("b1-6.4", "Revision 5–6", () => [
       "📰 Project: Our class news",
       "Create a short news report about your town, school, work or family.\n\n**Include:**\n- 2–3 short news stories (*A new café has been opened… The match was won by…*)\n- one interview with a real person (a friend, a colleague, a neighbor) 🎙️\n- one “Fact or fake?” question for your teacher 🔍\n\n📝 Written: an article of 150+ words · 🎧 or a podcast of 2–3 minutes",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- check what you've learned in modules 5 and 6 ✅\n- try more parts of the **B1 Preliminary** exam 🎓\n- start your project: *Our class news* 📰\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

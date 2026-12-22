@@ -206,6 +206,7 @@ export default lesson("b2-6.4", "Revision 5–6", () => [
       ["I can write a formal email and take part in a debate.", true],
     ]),
     tip("This list is for reflection: if the student wants to say “false”, talk about it and plan review. Count the points from today's tasks together."),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you remember from modules 5–6 🧠\n- try Reading Part 7 and Listening Part 3 of B2 First 📝\n- plan your review of a film, series or podcast 🎬\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

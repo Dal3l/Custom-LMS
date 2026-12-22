@@ -204,6 +204,7 @@ export default lesson("a2-2.2", "And then…", () => [
       { q: "When the phone ___, I answered it.", options: ["*rang", "was ringing", "ringed"] },
     ]),
     box("Word of the day: plot twist", "**a plot twist** 🌀 = something surprising in a story that changes everything.\n\n*Plot twist: the woman in the wrong flat became Dan's best friend!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- tell a story: *I was walking home when suddenly…* ⚡\n- use *when* and *while*\n- use story words: *at first, suddenly, a few minutes later…*\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

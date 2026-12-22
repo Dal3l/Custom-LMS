@@ -38,7 +38,7 @@ export default lesson("b1-4.1", "This time next year", () => [
       "Talk to your teacher.",
       "- Think about this day exactly one year ago. Where were you, and what were you worried about? Did it all turn out OK?\n- What's one thing you really want to be different in your life one year from now? 🌱\n- Do you like making long-term plans, or do you prefer to see what happens? Why?",
     ),
-    suggested("**Sample answers:**\n- *I was preparing for my exams and worried I'd fail. It turned out OK!*\n- *I'd like to have my own flat.* 🌱\n- *I prefer to see what happens — plans change anyway.*"),
+    suggested("**Sample answers:**\n- *I was preparing for my exams and worried that I might fail. It turned out OK!*\n- *I'd like to have my own flat.* 🌱\n- *I prefer to see what happens — plans change anyway.*"),
     tip("Share your own answers — especially a plan that didn't work out the way you expected. Use the Future Continuous naturally (*Next summer I'll probably be teaching online from the mountains…*) but don't explain it yet."),
   ]),
 
@@ -79,6 +79,8 @@ export default lesson("b1-4.1", "This time next year", () => [
       "🎓 study": ["a degree", "a scholarship", "graduate", "an exam", "a lecture"],
       "💼 work": ["get promoted", "a salary", "a colleague", "a job interview", "a contract"],
     }),
+    text("Use the new words. 🗣️", "- What goals have you set for this year? Are you on track?\n- Is an internship more useful than a degree? Why?\n- Do you know someone who made a career change? Was it a good decision? 🎓"),
+    suggested("**Sample answers:**\n- *I've set a goal to pass IELTS. I'm on track — I study every day.*\n- *For some jobs, yes — you get real experience.*\n- *My aunt was a lawyer and now she's a baker. She's much happier!*"),
   ]),
 
   section("Listening: Next year, I'll be…", [
@@ -106,8 +108,8 @@ export default lesson("b1-4.1", "This time next year", () => [
       ["Kenji has been climbing for many years.", false],
       ["Kenji wants to climb a big mountain before he's thirty-five.", true],
     ]),
-    text("Talk about the listening.", "- What will Dana, Daniyar and Kenji be doing this time next year?\n- What's Kenji's advice about plans?\n- What will you be doing this time next year?"),
-    suggested("**Answers:** *Dana will be working as a junior designer. Daniyar will be preparing for his final exams (and applying for a scholarship in Korea). Kenji will be testing his language app and climbing in the mountains. Plans are important, but be flexible.*\n\n**Sample opinion:** *I'll be studying at university / working in a new job.*"),
+    text("Talk about the listening.", "- What will Dana, Daniyar and Kenji be doing this time next year?\n- What's Kenji's advice about plans?\n- Do you agree with Kenji's advice? Do you make detailed plans or go with the flow?"),
+    suggested("**Answers:** *Dana will be working as a junior designer. Daniyar will be preparing for his final exams (and applying for a scholarship in Korea). Kenji will be testing his language app and climbing in the mountains. Plans are important, but be flexible.*\n\n**Sample opinion:** *I agree. I make a plan, but I'm ready to change it.*"),
   ]),
 
   section("Grammar: Future Continuous", [
@@ -169,7 +171,7 @@ export default lesson("b1-4.1", "This time next year", () => [
     suggested("**Your situation (example):** *Next Saturday at 10 a.m.* → *I'll be having brunch with my sister in a café.*\n\n**Sample student questions:** *Will you be sleeping? — No. Will you be eating something? — Yes! Will you be with other people? — Yes, one person. Will you be at home? — No…*\n\n**Check:** *Will you be + -ing?*"),
     text(
       "Talk to your teacher.",
-      "- What will you be doing this time next year? And in five years' time? Be specific — where, with whom? 📍\n- What's one goal you've set for this year? What will you do as soon as you achieve it? 🏆\n- Would you ever take a gap year or make a big career change? What would you do?\n- What's more important for you in a job: money, interest, or free time? Why?",
+      "- What will you be doing this time next year? And in five years' time? Be specific — where, with whom? 📍\n- What's one goal you've set for this year? What will you do as soon as you achieve it? 🏆\n- Are you ever going to take a gap year or make a big career change? What do you want to do?\n- What's more important for you in a job: money, interest, or free time? Why?",
     ),
     suggested("**Sample answers:**\n- *This time next year I'll be studying in Astana. In five years I'll be working as a lawyer.* 📍\n- *I want to pass my driving test. As soon as I pass it, I'll drive to the mountains.* 🏆\n- *Maybe a career change — I'd love to work with animals.*\n- *Interesting work is more important than money for me.*"),
     tip("*If you have time:* “Future timeline” 📈 — the student draws a line from now to 10 years from now and marks 4–5 points (*Next summer… In 2028… When I'm 30…*). You ask: *What will you be doing then? What will you do before that?*"),
@@ -186,6 +188,7 @@ export default lesson("b1-4.1", "This time next year", () => [
       "Phrase of the day: Where do you see yourself in five years?",
       "💼 A classic job interview question: **Where do you see yourself in five years?**\n\n*In five years, I see myself leading a team. I'll be working on international projects…*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about your plans for study and work 🎓💼\n- say what you'll be doing at a moment in the future: *This time next year I'll be living in…* 🔮\n- use *when, as soon as, before* + present: *I'll call you when I **get** home.* ⏰\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

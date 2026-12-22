@@ -204,6 +204,7 @@ export default lesson("c1-4.4", "Revision 3–4", () => [
       "✍️ Project: a proposal",
       "Write a **proposal** (220–260 words) to the director of your company, school or organization: **How to improve work (or study) in our organization**.\n\n**Include:**\n- a title and headings\n- the current situation and the problem\n- two or three clear recommendations\n- future forms: *is set to, is likely to, would be bound to…*\n- *be to* for plans and rules: *Employees are to… The scheme is to start…*\n- a persuasive conclusion\n\n🎧 Option: present it as a 3-minute pitch.",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you've learned in modules 3 and 4 ✅\n- try more **C1 Advanced** task types for points: word formation, key word transformations, cross-text matching, sentence completion 🎓\n- plan your project: a **proposal** ✍️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

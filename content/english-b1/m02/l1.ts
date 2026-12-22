@@ -80,6 +80,8 @@ export default lesson("b1-2.1", "It had already started", () => [
       "😩 bad luck": ["miss the last bus", "run out of petrol", "get lost in the rain", "the car breaks down", "lose your passport"],
       "🍀 good luck": ["get there just in time", "find your wallet again", "get a free upgrade", "meet a helpful stranger", "the flight leaves late — and you're late too"],
     }),
+    text("Use the new words. 🗣️", "- Have you ever missed a train, a bus or a flight? What happened next?\n- When did you arrive somewhere just in time? 😅\n- What was a real nightmare for you — a trip, an exam, a day at work?"),
+    suggested("**Sample answers:**\n- *I missed a bus to a concert — I had to take a taxi and it was expensive.*\n- *At my exam — I was running and arrived one minute before it started!*\n- *A flight with three delays — we were held up at the airport for eight hours.*"),
   ]),
 
   section("Reading: The worst day of my trip", [
@@ -112,9 +114,9 @@ export default lesson("b1-2.1", "It had already started", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- Whose day was the worst, in your opinion? Why?\n- What would you do in Saule's situation? Would you go back for the passport or try something else?\n- Which lesson from these stories is the most useful for you? ✍️",
+      "- Whose day was the worst, in your opinion? Why?\n- Imagine you're in Saule's situation. Do you go back for the passport or try something else?\n- Which lesson from these stories is the most useful for you? ✍️",
     ),
-    suggested("**Sample answers:**\n- *Saule's — losing a passport abroad is a nightmare.*\n- *I'd go back for the passport — you can't fly without it.*\n- *Always keep a copy of your documents.* ✍️"),
+    suggested("**Sample answers:**\n- *Saule's — losing a passport abroad is a nightmare.*\n- *I go back for the passport — you can't fly without it.*\n- *Always keep a copy of your documents.* ✍️"),
   ]),
 
   section("Grammar: Past Perfect", [
@@ -189,6 +191,7 @@ export default lesson("b1-2.1", "It had already started", () => [
       "Phrase of the day: It wasn't my day",
       "😩 **It wasn't my day!** = everything went wrong today.\n\n*I missed the bus, spilled coffee on my shirt and lost my keys. It just wasn't my day!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- tell stories about bad (and lucky) days 🍀😩\n- use the Past Perfect: *When I got there, the train **had** already **left**!* ⏪\n- learn phrasal verbs for trips: *set off, run out of, turn back* 🧳\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

@@ -194,6 +194,7 @@ export default lesson("a2-3.1", "Which is better?", () => [
       { q: "My phone is faster ___ yours.", options: ["*than", "that", "as"] },
     ]),
     box("Word of the day: upgrade", "**upgrade** ⬆️ = change to a newer, better model.\n\n*My phone is 5 years old. It's time to upgrade!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- compare gadgets and apps: *cheaper, faster, better than…*\n- say what you prefer and why\n- choose a phone for a friend 📱\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

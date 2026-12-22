@@ -97,8 +97,8 @@ export default lesson("b1-0.1", "Entry test: A2 check", () => [
       ["His contract is for one year.", false],
       ["Tom is going to pay for the festival tickets.", true],
     ]),
-    text("Talk about the listening.", "- How long has Tom been in his new job? What was difficult at first?\n- Why did he choose a flat near the river?\n- Would you move to another city for a good job? Why / why not?"),
-    suggested("**Answers:** *About three months (since March). He didn't know anyone and it was very cold — minus thirty. The flat is cheaper and he can walk to work in fifteen minutes.*\n\n**Sample opinion:** *Yes, for a few years — it's a great experience. / No, I'd miss my family too much.*"),
+    text("Talk about the listening.", "- How long has Tom been in his new job? What was difficult at first?\n- Why did he choose a flat near the river?\n- Are you ready to move to another city for a good job? Why / why not?"),
+    suggested("**Answers:** *About three months (since March). He didn't know anyone and it was very cold — minus thirty. The flat is cheaper and he can walk to work in fifteen minutes.*\n\n**Sample opinion:** *Yes, for a few years — it's a great experience. / No, I'm too close to my family.*"),
   ]),
 
   section("Vocabulary", [

@@ -126,6 +126,7 @@ export default lesson("a1-9.3", "Dream city", () => [
       { q: "a person who works online and travels =", options: ["*a digital nomad", "a tourist", "a pilot"] },
     ]),
     box("Word of the day: wanderlust", "**wanderlust** 🌍✈️ = a strong wish to travel and see the world.\n\n*I have wanderlust — I want to visit 50 countries!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- describe cities: *busy, quiet, cheap, expensive…*\n- read about digital nomads 💻🌴\n- describe your dream city\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

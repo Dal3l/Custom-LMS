@@ -208,6 +208,7 @@ export default lesson("b2-3.2", "Worth trying", () => [
       "Phrase of the day: use it or lose it",
       "🧠 If you don't use a skill — a language, an instrument, your memory — you slowly lose it.\n\n*What skill would you like not to lose?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out which brain “facts” are actually myths 🧠\n- say what's worth doing — and what's pointless: *It's worth sleeping on it. There's no point cramming.* 💡\n- give advice: *My teacher encouraged me to read every day.*\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

@@ -199,6 +199,7 @@ export default lesson("b2-5.3", "Rich and happy?", () => [
       "Phrase of the day: the best things in life are free",
       "🌅 Friends, love, a sunset, a good conversation… — but is it really true? Free time isn't always free!\n\n*What's the best free thing in your life?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what science says about money and happiness 🔬💰\n- hear how one person swapped a bank for a bakery 🥐\n- hold a real debate: can money buy happiness? ⚖️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

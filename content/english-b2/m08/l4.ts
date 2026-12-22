@@ -245,6 +245,7 @@ export default lesson("b2-8.4", "Revision 7–8", () => [
       ["I can take part in a debate with evidence and rebuttals.", true],
     ]),
     tip("This list is for reflection: if the student wants to say “false”, talk about it and plan review. Count the points from today's tasks together."),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you remember from modules 7–8 🧠\n- try Reading Parts 5, 6 and 7 and Listening Part 4 of B2 First 📝\n- plan your essay “Should the government decide what is healthy for us?” ✍️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

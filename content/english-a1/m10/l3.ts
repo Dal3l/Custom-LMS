@@ -81,6 +81,8 @@ export default lesson("a1-10.3", "How are you feeling?", () => [
       "😊 Good": ["happy", "excited", "relaxed", "calm"],
       "😟 Not good": ["sad", "stressed", "angry", "bored"],
     }),
+    text("Use the new words. 🗣️", "- When are you excited? When are you nervous? 😬\n- What makes you angry?\n- What do you do in a storm? ⛈️"),
+    suggested("**Sample answers:**\n- *I'm excited before my birthday. I'm nervous before exams.*\n- *Slow Wi-Fi!* 😤\n- *I stay at home and watch a film.*"),
   ]),
 
   section("Reading: Weather and mood", [
@@ -150,6 +152,7 @@ export default lesson("a1-10.3", "How are you feeling?", () => [
       { q: "−15° =", options: ["*minus fifteen degrees", "fifteen degrees", "fifty degrees"] },
     ]),
     box("Word of the day: vibe check", "**vibe check** ✨ = a quick question: *How are you feeling?*\n\n*Vibe check! How's everyone today? 😊*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- talk about the weather: *It's sunny. It's raining.*\n- say how you feel: *I'm tired. I'm excited.*\n- give tips for a bad day 💛\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

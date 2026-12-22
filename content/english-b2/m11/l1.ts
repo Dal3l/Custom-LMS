@@ -206,6 +206,7 @@ export default lesson("b2-11.1", "What I love about it is…", () => [
       "Phrase of the day: if you can't explain it simply, you don't understand it well enough",
       "🧠 This quote is often attributed to Albert Einstein — but there's no evidence he said it! (Remember the fake quotes in 4.3?) True or not, the idea fits today's lesson.\n\n*Who is the best explainer you know?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why clever people often explain things badly 🧠😵\n- add emphasis: What I need is… It was Madina who… 💥\n- say what you really think — clearly and strongly 🗣️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

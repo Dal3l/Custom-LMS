@@ -222,6 +222,7 @@ export default lesson("b2-9.2", "Innocent until proven guilty", () => [
       "Phrase of the day: innocent until proven guilty",
       "⚖️ A basic principle of justice in many countries: the court must prove that you are guilty — you don't have to prove that you're innocent.\n\n*Why do you think this principle is so important?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- learn how a criminal case works — from the crime to the sentence ⚖️\n- find out why witnesses sometimes remember things that never happened 🧠\n- discuss what punishments are fair 🤔\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

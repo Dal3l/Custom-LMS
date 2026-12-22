@@ -231,6 +231,7 @@ export default lesson("c1-11.4", "Practical: Oxford-style debate", () => [
       "Phrase of the day: a better argument",
       "🏛️ Laura's view: a good debate shouldn't end the argument — it should leave you with a better one.\n\n*Did today's debate change your mind, even a little? What would it take to change it completely?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out how the world's most famous debating society votes 🏛️\n- spot weak arguments: straw men, red herrings, cherry-picked facts 🕵️\n- take part in a full Oxford-style debate — with reply speeches and a vote before and after ⚖️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

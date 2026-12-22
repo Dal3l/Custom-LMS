@@ -222,6 +222,7 @@ export default lesson("c1-10.1", "It was felt that…", () => [
       "Phrase of the day: slowly, then suddenly",
       "🌊 Change can look like nothing for years — and then happen in a week. At Newport, a few minutes of noise became a legend.\n\n*What change are you waiting for — in your life or your city?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why one short concert in 1965 is still argued about 🎸\n- report opinions and rumors carefully: *It was felt that… He is said to have…* 🗞️\n- discuss how public opinion changes — slowly, then suddenly 🌊\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

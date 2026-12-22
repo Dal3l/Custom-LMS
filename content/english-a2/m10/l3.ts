@@ -197,6 +197,7 @@ export default lesson("a2-10.3", "Learning hacks", () => [
       { q: "I enjoy ___ podcasts.", options: ["*listening to", "to listen to", "listen"] },
     ]),
     box("Word of the day: a polyglot", "**a polyglot** 🗣️🌍 = a person who speaks many languages.\n\n*Kenji is a polyglot — he speaks five languages!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- listen to a person who speaks five languages 🗣️🌍\n- find learning hacks that really work\n- share your own best hack ✍️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

@@ -221,6 +221,7 @@ export default lesson("b2-8.2", "As long as you…", () => [
       "Phrase of the day: prevention is better than cure",
       "🛡️ It's easier to stop a problem from happening than to fix it later — in health and in life. (Leo: maybe don't rehearse in a cold garage!)\n\n*What do you do to stay healthy?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out how new medicines are tested 💊\n- meet a doctor who drank bacteria to prove he was right 🧫\n- set conditions: as long as, provided that, unless… 🤝\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

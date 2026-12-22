@@ -202,6 +202,7 @@ export default lesson("b2-1.4", "Practical: Making a good impression", () => [
       "Phrase of the day: put your best foot forward",
       "👞 **Put your best foot forward** — try to make the best possible impression.\n\n*Before an interview, what do you do to put your best foot forward?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- understand what interviewers really want to know 🕵️\n- talk about your strengths without sounding big-headed 💪\n- survive the hardest interview questions — and ask good ones yourself 🎯\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

@@ -168,6 +168,7 @@ export default lesson("a2-12.1", "If it rains…", () => [
       { q: "Take an umbrella just in ___.", options: ["*case", "time", "rain"] },
     ]),
     box("Word of the day: Murphy's law", "**Murphy's law** 😩 = “If something can go wrong, it will go wrong.”\n\n*I washed my car, and then it rained. Murphy's law!* 🚗🌧️"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about possible situations: *If it rains, we'll…* 🌧️\n- make plans with a Plan B\n- share superstitions from your country 🐈‍⬛🪞\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

@@ -206,6 +206,7 @@ export default lesson("b2-4.3", "Predictions that went wrong", () => [
       "Phrase of the day: prediction is very difficult, especially about the future",
       "😄 A joke attributed to many people — from the physicist Niels Bohr to the baseball player Yogi Berra. Nobody knows who said it first… which proves the point!\n\n*What's the most surprising thing that has happened in your life that nobody predicted?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- laugh at famous predictions that went wrong 😅\n- find out which famous quotes are fake 🕵️\n- learn why predicting is so hard — and make your own predictions for 2056 🔮\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

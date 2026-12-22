@@ -211,6 +211,7 @@ export default lesson("b2-6.1", "It is believed that…", () => [
       "Phrase of the day: a lie can travel halfway around the world while the truth is putting on its shoes",
       "👟 This saying is often attributed to Mark Twain — but there's no evidence he said it! A perfect example of today's lesson. 😄\n\n*What's the best way to stop a rumor?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- meet the very first music video on MTV 📺🎸\n- find out why false news travels faster than true news 🏃‍♂️💨\n- report news carefully: It is said that… He is believed to… 📰\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

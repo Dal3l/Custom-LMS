@@ -136,7 +136,7 @@ export default lesson("a1-7.2", "Can AI do it?", () => [
   section("Let's talk: AI and me", [
     text(
       "Debate: AI can or can't? ⚖️",
-      "Say *AI can… / AI can't…* and why:\n\n- AI can be a good teacher. 👩‍🏫\n- AI can be your friend. 🤝\n- AI can drive a car better than people. 🚗\n- AI can write a song better than a singer. 🎤\n\n*I think AI can… because… / I don't think AI can…*",
+      "Say *AI can… / AI can't…* and why:\n\n- AI can be a good teacher. 👩‍🏫\n- AI can be your friend. 🤝\n- AI can drive a car very well. 🚗\n- AI can write a good song. 🎤\n\n*I think AI can… because… / I don't think AI can…*",
     ),
     suggested("**Sample answers:**\n- *I think AI can be a good teacher because it's always there. / I don't think AI can be a good teacher — it can't understand people.* 👩‍🏫\n- *I don't think AI can be your friend. It's a program.* 🤝\n- *I think AI can drive better — it doesn't look at the phone!* 🚗\n- *I don't think AI can write a better song. Songs need feelings.* 🎤"),
     text("Role-play: you and an AI assistant 🤖", "Your teacher is an AI assistant. Ask for help: *Can you…, please?* The “AI” sometimes says *Sorry, I can't!* 😄"),
@@ -150,6 +150,7 @@ export default lesson("a1-7.2", "Can AI do it?", () => [
       { q: "AI = …", options: ["*artificial intelligence", "a smart internet", "an app"] },
     ]),
     box("Word of the day: prompt", "**a prompt** ✍️🤖 = the question or task you write for an AI.\n\n*Write a good prompt: “Can you explain can and can't with 3 examples?”*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- talk about what AI can and can't do\n- ask for help: *Can you…, please?*\n- ask for permission: *Can I…?*\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

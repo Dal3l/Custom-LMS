@@ -219,6 +219,7 @@ export default lesson("c1-11.2", "Little by little", () => [
       "Phrase of the day: both bad and better",
       "📈 Rosling's idea: things can be bad and getting better at the same time — just not for everyone, and not at the same speed.\n\n*What in your country is “bad but better”?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- test your picture of the world — and probably find it's too gloomy 🌍\n- compare precisely: *nowhere near as, every bit as, a fraction of, the vast majority* 📏\n- compare two countries like a C1 speaker 🇰🇿🇰🇷\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

@@ -136,6 +136,7 @@ export default lesson("a1-5.1", "A day in the life", () => [
       { q: "We ___ lunch at 1.", options: ["*have", "has", "are"] },
     ]),
     box("Word of the day: routine", "**routine** = the things you do every day, in the same order 🔁\n\n*My morning routine: coffee, shower, music.* 🎶"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name things you do every day\n- say *I get up at 7. We have lunch at 1.*\n- describe your day — like a “day in the life” video 🎥\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

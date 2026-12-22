@@ -205,6 +205,7 @@ export default lesson("b2-11.4", "Practical: A persuasive pitch", () => [
       "Phrase of the day: practice makes perfect",
       "🎯 You met it in 3.3 — and it's especially true of pitches. Every great three-minute pitch has been practiced many, many times.\n\n*How many times will you practice your next presentation?* 😄",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- learn how to build a short, persuasive pitch 🚀\n- answer difficult questions calmly — even when you don't know the answer 🙋\n- give your own three-minute pitch 🎤\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

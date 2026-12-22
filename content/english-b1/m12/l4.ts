@@ -149,6 +149,8 @@ export default lesson("b1-12.4", "Final revision", () => [
       "Find words in the blog.",
       "1. a bag for your clothes when you travel: a [suitcase]\n2. words at the bottom of the screen that translate a film: [subtitles]\n3. understood suddenly: [realized/realised]\n4. a short time but many times: little and [often]\n5. the ability to wait calmly: [patience]\n6. a trip, often a long one — also a process of change: a [journey]",
     ),
+    text("Talk about the text.", "- How did Daniyar feel about English as a child? What changed when he was thirteen?\n- What was the turning point for Daniyar? Do you have a turning point in your learning?\n- Imagine it's you, the night before a big change. What are you writing in your blog? ✈️"),
+    suggested("**Sample answers:**\n- *He hated it — they used to copy lists of words. Then his sister showed him a Korean series with English subtitles.*\n- *When he noticed he was reading subtitles without translating. Mine was my first trip abroad.*\n- *\"Tomorrow I'm starting a new job. I can't believe it. If someone had told me…\"*"),
   ]),
 
   section("Listening: Where are they now?", [
@@ -206,6 +208,7 @@ export default lesson("b1-12.4", "Final revision", () => [
       "🎉 You've finished English B1!",
       "Twelve modules, forty-eight lessons — and a lot of stories, mysteries, dilemmas and songs. 🎸\n\nYou can now tell stories, give opinions, report what people said, imagine a different past and talk about your future. That's B1!\n\n*Phrase for the road:* **The sky's the limit** — there's no limit to what you can do. ✨",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- review the whole B1 course 🗺️\n- find out what happened to the characters you've met all year 🎬\n- start your final project: *My English journey* 🎓\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

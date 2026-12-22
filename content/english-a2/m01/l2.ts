@@ -175,6 +175,7 @@ export default lesson("a2-1.2", "Famous firsts", () => [
       { q: "___ did Bell call? — Mr. Watson.", options: ["*Who", "What", "When"] },
     ]),
     box("Word of the day: OG", "**OG** 😎 = *original* — the first, the classic one (slang).\n\n*Gagarin is the OG astronaut!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- learn irregular past forms: *went, flew, made…*\n- ask *Who invented…? What happened in…?*\n- tell the story of a famous “first” 🏆\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

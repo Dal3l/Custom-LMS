@@ -61,6 +61,8 @@ export default lesson("a1-3.1", "Modern families", () => [
       "Complete the family words.",
       "1. My mom's mother is my [grandmother/grandma].\n2. My dad's brother is my [uncle].\n3. My aunt's son is my [cousin].\n4. My mom and dad are my [parents].\n5. Two children with the same birthday are [twins].",
     ),
+    text("Use the new words. 🗣️", "- How many cousins do you have? Where are they? 👨‍👩‍👧‍👦\n- Who's your favorite aunt or uncle? Why?\n- Do you have a pet? A hamster, a fish, a rabbit…? Which pet is good for a small flat?"),
+    suggested("**Sample answers:**\n- *I have eight cousins! They're in Almaty and Shymkent.*\n- *My aunt Gulnara — she's very funny.*\n- *I have a cat. A fish is good for a small flat.*"),
   ]),
 
   section("Vocabulary: Pets", [
@@ -112,8 +114,8 @@ export default lesson("a1-3.1", "Modern families", () => [
       ["Biscuit has a red ball.", true],
       ["Mei and Jin have a big sister.", false],
     ]),
-    text("Talk to your teacher.", "- Which family is like your family?\n- Is a pet a family member? Why? 🐾\n- Big family or small family — what's better? 🤔"),
-    suggested("**Sample answers:**\n- *The big family is like my family. I have two brothers and a sister.*\n- *Yes, it is. My dog is my best friend!* 🐾\n- *A big family — it's fun. / A small family — it's quiet.*"),
+    text("Talk to your teacher.", "- Which family is like your family?\n- Which family in the text is like your family? Why? 🏠\n- Big family or small family — what's better? 🤔"),
+    suggested("**Sample answers:**\n- *The big family is like my family. I have two brothers and a sister.*\n- *Aliya's family — we're a big family too!*\n- *A big family — it's fun. / A small family — it's quiet.*"),
   ]),
 
   section("Grammar: have / has", [
@@ -154,6 +156,7 @@ export default lesson("a1-3.1", "Modern families", () => [
       { q: "🇬🇧 I've got a cat. =", options: ["*I have a cat.", "I am a cat.", "I get a cat."] },
     ]),
     box("Word of the day: fur baby", "**fur baby** = a pet that is like a child in the family 🐶💕\n\n*This is Biscuit, my fur baby!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name family members and pets\n- say *I have… / She has…*\n- talk about your family (only what you want to share 🙂)\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

@@ -210,6 +210,7 @@ export default lesson("c1-1.1", "I'd always assumed…", () => [
       "Phrase of the day: a work in progress",
       "🚧 *“Human beings are works in progress that mistakenly think they're finished.”* — Daniel Gilbert\n\n*Which part of you is still “in progress”?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why we're so bad at predicting who we'll become 🔮\n- look back from any point in time: *I'd always assumed… By then I'll have been… Having been raised…* ⏪\n- tell the story of a turning point in your life 🧭\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

@@ -33,7 +33,7 @@ export default lesson("b1-5.2", "I managed to…", () => [
       "Rank it! 🧗 From easiest to hardest — for YOU",
       "Put these challenges in order from 1 (easiest) to 6 (hardest). Then compare with your teacher — and explain!\n\n🏃 run 10 km · 🎤 sing in front of 100 people · 🗣️ speak English for a whole day · 📵 live without your phone for a week · 🥦 eat only vegetables for a month · 🧊 swim in icy water\n\nWhich one have you already managed to do? 💪",
     ),
-    suggested("**Sample ranking:** *1 — speak English for a day, 2 — eat only vegetables, 3 — run 10 km, 4 — live without my phone, 5 — swim in icy water, 6 — sing in front of 100 people!* 🧗\n\n**Sample answer:** *I've already managed to run 10 km — last year in the city marathon.*\n\n**Ask more:** *Why is that the hardest for you? Which would you like to try?*"),
+    suggested("**Sample ranking:** *1 — speak English for a day, 2 — eat only vegetables, 3 — run 10 km, 4 — live without my phone, 5 — swim in icy water, 6 — sing in front of 100 people!* 🧗\n\n**Sample answer:** *I've already managed to run 10 km — last year in the city marathon.*\n\n**Ask more:** *Why is that the hardest for you? Which one do you want to try?*"),
     text(
       "Talk to your teacher.",
       "- What's something you're really proud of — something that was difficult at the time? 🏆\n- What could you do as a child that you can't do now? (do the splits, draw, speak another language…) 🤸\n- When things get really hard, do you usually carry on or give up? Give an example.",
@@ -79,6 +79,8 @@ export default lesson("b1-5.2", "I managed to…", () => [
       "😊 positive": ["a sense of achievement", "determined", "overcome a problem", "carry on", "come up with an idea"],
       "😟 negative": ["a setback", "exhausted", "give in", "an injury", "fail an exam"],
     }),
+    text("Use the new words. 🗣️", "- What's a setback you got over? How did you carry on?\n- When did you push yourself really hard? Were you exhausted at the end?\n- Who's the most determined person you know? What have they overcome? 💪"),
+    suggested("**Sample answers:**\n- *I failed my driving test, but I carried on and passed the second time.*\n- *At a 10 km race — I was exhausted but happy.*\n- *My grandma — she learned to use a smartphone at 75!*"),
   ]),
 
   section("Listening: My biggest challenge", [
@@ -162,7 +164,7 @@ export default lesson("b1-5.2", "I managed to…", () => [
       "Tell your story 🧗",
       "Tell your teacher about a challenge you managed to overcome — in sport, study, work, health, a trip, a language…\n\n1. What was the challenge? Why was it hard?\n2. What setbacks did you have? *I couldn't… I had to…*\n3. Did you want to give in? What helped you carry on?\n4. How did you manage it in the end? *Finally, I managed to…*\n5. How did you feel? What did you learn?",
     ),
-    suggested("**Sample story:** *Two years ago I decided to run a half marathon. It was hard because I'd never run more than 5 km. I had a knee injury in the second month and couldn't run for three weeks. I wanted to give in, but my friend kept training with me. Finally, I managed to finish in 2 hours 20 minutes — and I cried at the finish line!* 🧗\n\n**Your questions:** *What was the worst moment? Who helped you? Would you do it again?*\n\n**Check:** *could / couldn't, managed to, had to, was able to*."),
+    suggested("**Sample story:** *Two years ago I decided to run a half marathon. It was hard because I'd never run more than 5 km. I had a knee injury in the second month and couldn't run for three weeks. I wanted to give in, but my friend kept training with me. Finally, I managed to finish in 2 hours 20 minutes — and I cried at the finish line!* 🧗\n\n**Your questions:** *What was the worst moment? Who helped you? Do you want to do it again?*\n\n**Check:** *could / couldn't, managed to, had to, was able to*."),
     text(
       "Talk to your teacher.",
       "- What could you do five years ago that you can't do now? And the other way round? 🔄\n- Who has helped you most when you wanted to give in? How?\n- Is it better to push yourself hard or to be kind to yourself? When?\n- What's the next big challenge you want to try? 🎯",
@@ -182,6 +184,7 @@ export default lesson("b1-5.2", "I managed to…", () => [
       "Phrase of the day: hit the wall",
       "🧱 **hit the wall** = suddenly have no energy left (often in sport).\n\n*At 32 km I hit the wall — my legs just stopped working!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- tell stories about challenges and success 💪\n- use *could, was able to, managed to*: *It was hard, but I **managed to** finish!* 🏁\n- learn phrasal verbs for difficult moments: *carry on, give in, get over* 🧗\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

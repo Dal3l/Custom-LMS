@@ -125,8 +125,8 @@ export default lesson("a1-12.2", "Throwback", () => [
       "Show (or describe) an old photo of you. Tell your teacher 3–4 sentences:\n\n*In this photo I'm 5. I lived in… I played… I loved… I had…*\n\nYour teacher tells about their childhood too! 😊",
     ),
     suggested("**Sample answer:** *In this photo I'm five. I lived in a village with my grandma. I played with my dog. I loved cartoons. I had a red bike.*\n\n**Your turn (example):** *When I was small, I lived in Karaganda. I had a cat. I loved books.* 😊"),
-    text("Talk to your teacher.", "- What was your favorite toy or game? 🧸🎮\n- Who was your best friend when you were small?\n- Is childhood today different from your parents' childhood? How?"),
-    suggested("**Sample answers:**\n- *My bike. / Lego.* 🧸🎮\n- *My cousin Arman.*\n- *Yes. My parents played outside. Children now play on phones.*"),
+    text("Talk to your teacher.", "- Who was your best friend when you were small? Where was he or she from? 🧒\n- Who was your best friend when you were small?\n- Is childhood today different from your parents' childhood? How?"),
+    suggested("**Sample answers:**\n- *Aruzhan — she was my neighbor.*\n- *My cousin Arman.*\n- *Yes. My parents played outside. Children now play on phones.*"),
   ]),
 
   section("Wrap-up", [
@@ -136,6 +136,7 @@ export default lesson("a1-12.2", "Throwback", () => [
       { q: "“wanted” — the -ed sounds like…", options: ["*/ɪd/", "/t/", "/d/"] },
     ]),
     box("Word of the day: core memory", "**a core memory** 💛 = a very important memory from your life.\n\n*My first concert with my dad — that's a core memory!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- talk about your childhood 👶\n- say *I played… I watched… I went…*\n- say -ed correctly: /t/, /d/, /ɪd/ 🗣️\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

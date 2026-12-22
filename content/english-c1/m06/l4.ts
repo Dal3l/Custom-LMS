@@ -217,6 +217,7 @@ export default lesson("c1-6.4", "Revision 5–6", () => [
       "✍️ Project: Environmental problems in our city — and solutions",
       "Write a **report** (220–260 words) for your city council.\n\n**Include:**\n- a title and headings\n- two or three main problems, with evidence\n- what has already been done\n- recommendations with the subjunctive (*It is essential that…*)\n- nominalization and cohesion (*the reduction of…, owing to…, thereby…*)\n\n🎧 Option: present it as a 3-minute talk to the council.",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you've learned in modules 5 and 6 ✅\n- try all four **Use of English** parts, Reading Part 7 and Listening Part 3 for points 🎓\n- plan your project: a **report** on your city's environment ✍️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

@@ -54,6 +54,8 @@ export default lesson("a1-7.4", "Practical: Tech support", () => [
       ["I can't hear you on Zoom.", "Check your microphone."],
     ]),
     gaps("Complete.", "1. My laptop doesn't [work].\n2. I can't log [in].\n3. I [forgot] my password.\n4. Turn it off and [on] again."),
+    text("Use the new words. 🗣️", "- What do you do when your phone is slow? Restart it? 📱\n- What do you do when you forget a password?\n- Your laptop screen is frozen. Who can help you?"),
+    suggested("**Sample answers:**\n- *I restart it and delete some photos.*\n- *I click \"Forgot password\".*\n- *My brother — he can fix everything!*"),
   ]),
 
   section("Chat: Help!", [
@@ -100,8 +102,8 @@ export default lesson("a1-7.4", "Practical: Tech support", () => [
       { q: "At first, the router light is…", options: ["*red", "green", "blue"] },
       { q: "What does Leo do?", options: ["*restarts the router", "buys a new router", "charges his phone"] },
     ]),
-    text("Talk about the listening.", "- What's Leo's problem? What color is the light first, and then?\n- What does Sara say to do?\n- Do you know what to do when your Wi-Fi doesn't work?"),
-    suggested("**Answers:**\n- *His internet doesn't work. The light is red, then green.*\n- *Turn off the router, wait one minute and turn it on again.*\n- *Yes — I restart the router. / No, I call my dad!*"),
+    text("Talk about the listening.", "- What's Leo's problem? What color is the light first, and then?\n- What does Sara say to do?\n- Is the support person helpful? What does she say?"),
+    suggested("**Answers:**\n- *His internet doesn't work. The light is red, then green.*\n- *Turn off the router, wait one minute and turn it on again.*\n- *Yes, she is. She says: restart the router.*"),
   ]),
 
   section("Let's talk: Tech support role-play", [
@@ -121,6 +123,7 @@ export default lesson("a1-7.4", "Practical: Tech support", () => [
       { q: "turn off and turn on again =", options: ["*restart", "update", "delete"] },
     ]),
     box("Word of the day: Have you tried turning it off and on again?", "**Have you tried turning it off and on again?** 🔄😄 — the most famous tech support question! It's a joke, but it often works."),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- say what's wrong: *It doesn't work. I can't log in.*\n- ask for help: *Can you help me?*\n- chat with tech support 💬🛠️\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

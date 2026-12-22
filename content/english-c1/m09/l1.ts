@@ -192,6 +192,7 @@ export default lesson("c1-9.1", "I hope so — I'd rather not", () => [
       "Phrase of the day: less is more",
       "✂️ Saying less can communicate more. Saule's answers today were very short — and nobody misunderstood her.\n\n*When is it better to say more?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out how fast conversations really move — and why fluent speakers say less 🗣️\n- avoid repeating yourself: *I hope so. I'd rather not. I'd love to. The blue one.* ✂️\n- argue naturally, like a fluent speaker 💬\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

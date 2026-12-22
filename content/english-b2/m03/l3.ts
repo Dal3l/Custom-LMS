@@ -200,6 +200,7 @@ export default lesson("b2-3.3", "Genius or hard work?", () => [
       "Phrase of the day: practice makes perfect",
       "🎯 If you practice a lot, you'll become very good. Many coaches prefer: *perfect practice makes perfect* — the quality of practice matters!\n\n*Which version do you agree with?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- read what science says about talent and practice 🎻\n- watch a model debate — and learn the rules ⚖️\n- take part in your **first real debate**: *This house believes that hard work matters more than talent.* 🎤\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

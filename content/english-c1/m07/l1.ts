@@ -199,6 +199,7 @@ export default lesson("c1-7.1", "What struck me most was…", () => [
       "Phrase of the day: beauty is in the eye of the beholder",
       "👁️ What one person finds beautiful, another may not. Laura and Kenji are a perfect example.\n\n*What do you love that most people don't — or the other way round?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why most of us look at a painting for less than half a minute 🖼️\n- put the spotlight on one idea: *What struck me most was… All it takes is… It wasn't until… that…* 🔦\n- describe a work of art — and your reaction to it — like a critic 🎭\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

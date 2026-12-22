@@ -197,6 +197,7 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       "Phrase of the day: future-proof",
       "🛡️ Able to stay useful as things change: *How can we future-proof our skills?*\n\n*What's one skill you think is completely future-proof?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- meet some jobs that no longer exist — and think about which ones are next 🤖\n- talk about the future precisely: *We're on the verge of… Prices are set to… This is bound to…* 🔮\n- make a forecast for your own profession 📈\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

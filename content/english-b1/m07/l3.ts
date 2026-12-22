@@ -81,6 +81,8 @@ export default lesson("b1-7.3", "Friends online", () => [
       "😊 friendly": ["replying quickly", "sending a birthday message", "sharing a friend's good news", "asking “How are you really?”"],
       "😠 unfriendly": ["ghosting someone", "leaving someone on read for days", "posting embarrassing photos of a friend", "reading messages in a group but never answering"],
     }),
+    text("Use the new words. 🗣️", "- Why do people unfollow or block someone?\n- How do you feel when someone leaves you on read? 😶\n- Can social media make people feel lonely? Why?"),
+    suggested("**Sample answers:**\n- *Because of too many ads, or after an argument.*\n- *Annoyed! But maybe they're just busy.*\n- *Yes — you see other people's perfect lives and feel left out.*"),
   ]),
 
   section("Reading: Can online friends be real friends?", [
@@ -116,6 +118,8 @@ export default lesson("b1-7.3", "Friends online", () => [
       "Find words in the forum.",
       "1. completely, yes: [Absolutely]\n2. saw or became aware of: [noticed]\n3. talked about briefly: [mentioned]\n4. behave towards someone: [treat]\n5. keep away from, not do: [avoid]\n6. be worried: [worry]",
     ),
+    text("Talk about the text.", "- What are Tom's and Marina's main arguments?\n- Whose argument is the strongest, in your opinion? Why?\n- Have you got a friend you know only online? How did you meet? Do you trust them? 💬"),
+    suggested("**Sample answers:**\n- *Tom: friendship is about trust, not distance. Marina: online people only show their best side.*\n- *Marina's — a real friend can see your face and help you in real life.*\n- *Yes, from a gaming server — we've played together for two years.*"),
   ]),
 
   section("Video: Are your online friends real friends?", [
@@ -198,6 +202,7 @@ export default lesson("b1-7.3", "Friends online", () => [
       "Phrase of the day: IRL",
       "🧍 **IRL** = **I**n **R**eal **L**ife.\n\n*We've been chatting for a year, but we've never met IRL!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read and hear opinions about online friendship 💬\n- debate: can online friends be real friends? 🤔\n- write an opinion essay ✍️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

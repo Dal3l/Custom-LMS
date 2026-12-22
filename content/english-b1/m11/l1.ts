@@ -77,6 +77,8 @@ export default lesson("b1-11.1", "The city which never sleeps", () => [
       { q: "My ___ has a great bakery and a small park.", options: ["*neighborhood", "pollution", "pedestrian"] },
       { q: "In many big cities, ___ transport is faster than a car.", options: ["*public", "green", "quiet"] },
     ]),
+    text("Use the new words. 🗣️", "- Describe your neighborhood: what's it like? What's a landmark near you?\n- Is your city good for pedestrians? What can improve it?\n- Do you prefer to live in the center or in the suburbs? Why? 🏙️"),
+    suggested("**Sample answers:**\n- *It's a quiet neighborhood where there are a lot of trees. The landmark is the old mosque.*\n- *Not really — the pavements are narrow. More crossings can improve it.*\n- *The suburbs — it's quieter and greener.*"),
   ]),
 
   section("Reading: Five cities, five ideas", [
@@ -115,6 +117,8 @@ export default lesson("b1-11.1", "The city which never sleeps", () => [
       "Find words in the article.",
       "1. answers to problems: [solutions]\n2. took away: [removed]\n3. going up or down very sharply (a hill): [steep]\n4. something very important that you do first: a [priority]\n5. things that are built, like towers or bridges: [structures]\n6. people who ride bikes: [cyclists]",
     ),
+    text("Talk about the text.", "- Which idea solves the biggest problem? Which one is the easiest to copy?\n- Which city is the one where you want to live? Why?\n- Which idea is the one your city needs most? What's the problem it can solve? 🏙️"),
+    suggested("**Sample answers:**\n- *Seoul's river — it changed the whole center. Copenhagen's bike lanes are the easiest to copy.*\n- *Copenhagen — a city where you can cycle everywhere.*\n- *Bike lanes which are separated from cars — Almaty has terrible traffic jams.*"),
   ]),
 
   section("Grammar: who, which, where, whose", [
@@ -204,6 +208,7 @@ export default lesson("b1-11.1", "The city which never sleeps", () => [
       "Phrase of the day: the city that never sleeps",
       "🌃 **The city that never sleeps** — a famous nickname for New York, where shops, cafés and the subway work 24 hours a day.\n\n*Is your city a city that never sleeps — or does it go to bed early?* 😄",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- describe cities and places in more detail 🏙️\n- use *who, which, where, whose*: *It's a city **where** people travel by boat.* 🚤\n- discover five cities that changed their lives with one idea 💡\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

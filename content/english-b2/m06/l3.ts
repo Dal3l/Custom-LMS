@@ -207,6 +207,7 @@ export default lesson("b2-6.3", "Selling dreams", () => [
       "Phrase of the day: don't judge a book by its cover",
       "📚 Don't decide about something (or someone) only from how it looks. Advertisers spend millions hoping we will!\n\n*Have you ever bought something because of its packaging?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- guess famous slogans 🏷️\n- discover the tricks that sold diamonds, mouthwash and dreams 💎\n- create and pitch your own advert 📣\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

@@ -201,6 +201,7 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       "Phrase of the day: memory is a storyteller",
       "📖 *“Memory works a little bit more like a Wikipedia page: you can go in there and change it — but so can other people.”* — Elizabeth Loftus, TED\n\n*Which of your memories would you most like to check?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- test your memory — and catch it lying to you 🧠\n- read and hear how scientists showed that memories can be changed, and even invented 🔬\n- discuss: can we trust what we remember? 🤔\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

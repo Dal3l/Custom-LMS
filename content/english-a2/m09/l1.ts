@@ -199,6 +199,7 @@ export default lesson("a2-9.1", "How much sugar?", () => [
       { q: "chocolate has ___ syllables when we say it.", options: ["*2", "3", "4"] },
     ]),
     box("Word of the day: a sugar rush", "**a sugar rush** 🍭⚡ = a short time of high energy after eating a lot of sugar… and then you feel tired! 😴\n\n*The kids ate a lot of cake at the party — now they have a sugar rush!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about hidden sugar and real food diaries 📖\n- review *How much / How many* from A1 — and learn *a few, a little, not much, not many*\n- talk honestly about what you eat 🍎🍫\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

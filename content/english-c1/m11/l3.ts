@@ -202,6 +202,7 @@ export default lesson("c1-11.3", "Lost in translation", () => [
       "Phrase of the day: the map is not the territory",
       "🗺️ Cultural maps help — but every person is more than their culture. Dana's habit: assume good intentions, ask one more question.\n\n*What “rule nobody tells you” would you explain to a visitor to your country?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out which famous translation disasters never happened 🕵️\n- learn why “quite good” can be an insult and “a little difficult” can mean “no” 🤔\n- discuss what really gets lost in translation — and build words with *mis-, inter-, cross-* 🧱\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

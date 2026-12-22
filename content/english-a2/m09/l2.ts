@@ -167,6 +167,7 @@ export default lesson("a2-9.2", "Too much screen time", () => [
       { q: "It's ___ hot to go outside.", options: ["*too", "two", "enough"] },
     ]),
     box("Word of the day: revenge bedtime procrastination", "**revenge bedtime procrastination** 🌙📱 = staying up too late because it's the only free time you have for yourself.\n\n*I'm so tired — revenge bedtime procrastination again! I watched TikTok until 2.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about your sleep, sport and screen time 😴🏃📱\n- say *too much, too many, not enough*\n- complain — and find solutions 💡\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

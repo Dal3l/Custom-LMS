@@ -114,8 +114,8 @@ export default lesson("a1-11.1", "What's in your fridge?", () => [
       "Imagine you open your fridge now. Tell your teacher:\n\n*There's some… There are some… There isn't any… There aren't any…*\n\nYour teacher asks: *Is there any cheese? Are there any eggs?* Then together, think of a dinner you can cook! 🍳",
     ),
     suggested("**Sample answer:** *There's some milk and some cheese. There are some eggs and some tomatoes. There isn't any meat. There aren't any apples.*\n\n**Your questions:** *Is there any butter? Are there any potatoes?*\n\n**Dinner idea:** *We can cook an omelette with tomatoes and cheese!* 🍳"),
-    text("Talk to your teacher.", "- What's your favorite food? Your least favorite? 😋🤢\n- Who cooks in your family?\n- What food do you always buy? 🛒"),
-    suggested("**Sample answers:**\n- *My favorite food is pizza. My least favorite is fish.* 😋🤢\n- *My mom. / My grandma.*\n- *Bread, milk and fruit.* 🛒"),
+    text("Talk to your teacher.", "- What food do you want for dinner today? Is it in your fridge? 😋\n- What's always in your fridge? What's never in it? 🧊\n- What food do you always buy? 🛒"),
+    suggested("**Sample answers:**\n- *Pasta! Yes, there's pasta and cheese.*\n- *There's always milk and eggs. There's never fish!*\n- *Bread, milk and fruit.* 🛒"),
   ]),
 
   section("Wrap-up", [
@@ -125,6 +125,7 @@ export default lesson("a1-11.1", "What's in your fridge?", () => [
       { q: "a ___ of water", options: ["*bottle", "piece", "loaf"] },
     ]),
     box("Word of the day: snack", "**a snack** 🍿🥜 = a little food between meals.\n\n*I'm hungry! Is there a snack in the fridge?*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name food and drinks 🍎🧀🥛\n- say *There's some milk. There aren't any eggs.*\n- tell what's in your fridge\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

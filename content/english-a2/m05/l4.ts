@@ -173,6 +173,7 @@ export default lesson("a2-5.4", "Practical: Making arrangements", () => [
       { q: "a problem happened, I can't come =", options: ["*something came up", "I'm on my way", "sounds good"] },
     ]),
     box("Word of the day: a flake", "**a flake** ❄️🙄 = a person who often cancels plans at the last minute (informal).\n\n*Don't invite Sam — he's such a flake! He always says “something came up”.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- suggest plans: *Shall we…? How about…?* 💡\n- say no politely: *I'm afraid I can't…* 🙏\n- change plans when something comes up 🔁\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

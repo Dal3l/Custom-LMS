@@ -64,6 +64,8 @@ export default lesson("a1-9.1", "My city", () => [
       { q: "You want to buy food. 🛒", options: ["*a supermarket", "a hospital", "a school"] },
       { q: "You need money. 💳", options: ["*a bank", "a park", "a cinema"] },
     ]),
+    text("Use the new words. 🗣️", "- What's near your home: a park, a mall, a bus stop, a school? 🏙️\n- Where's the nearest metro station or bus stop?\n- What's on the corner of your street?"),
+    suggested("**Sample answers:**\n- *There's a park and a bus stop near my home. There isn't a mall.*\n- *The bus stop is next to my building.*\n- *There's a small shop and a café on the corner.*"),
   ]),
 
   section("Grammar: Directions", [
@@ -123,6 +125,7 @@ export default lesson("a1-9.1", "My city", () => [
       { q: "A polite question:", options: ["*Excuse me, where's the bank?", "Where bank?", "Bank where is?"] },
     ]),
     box("Word of the day: pin", "**drop a pin** 📍 = put a mark on a map in an app and send it.\n\n*I can't find the café! — No problem, I can drop a pin!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name places in a city\n- give directions: *Go straight. Turn left.*\n- explain the way to a place in your city 🗺️\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

@@ -163,6 +163,7 @@ export default lesson("b1-9.4", "Practical: Taking messages", () => [
       "Phrase of the day: I'll get back to you",
       "🔁 **I'll get back to you.** = I'll answer you later (when I have the information).\n\n*“Can you come on Friday?” — “I'm not sure yet. I'll get back to you tomorrow.”*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- take and leave messages on the phone 📞\n- spell names and say numbers clearly 🔤\n- pass messages on: *Leo called. He said he'd be late.* 💬\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

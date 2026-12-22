@@ -84,6 +84,8 @@ export default lesson("a1-1.2", "Where are you from?", () => [
     ]),
     gaps("Complete.", "1. I'm from Kazakhstan. I'm [Kazakh].\n2. Tokyo is in [Japan].\n3. Neymar is from Brazil. He's [Brazilian].\n4. London is in the [UK]."),
     tip("*Pronunciation tip:* stress — JaPAnese, ChiNESE, BraZILian, ItALian. Say them together."),
+    text("Use the new words. 🗣️", "- Your favorite food: is it Italian, Korean, Turkish, Uzbek…? 🍝\n- Your favorite singer or actor: where is he or she from?\n- Say 3 things from different countries: *My phone is Korean. My car is German…*"),
+    suggested("**Sample answers:**\n- *Italian — pizza!*\n- *Dimash — he's Kazakh. / Taylor Swift — she's American.*\n- *My phone is Korean. My sneakers are American. My tea is Turkish.*"),
   ]),
 
   section("Reading: Meet Team Nova", [
@@ -179,6 +181,7 @@ export default lesson("a1-1.2", "Where are you from?", () => [
       { q: "Are you Brazilian? — No, I ___.", options: ["*'m not", "isn't", "am"] },
     ]),
     box("Word of the day: GG", "**GG** = *good game* 🎮\n\nGamers say it at the end of a game — to the winners and to the losers. It's polite! *GG, everyone!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- say where you are from\n- ask *Where are you from?*\n- talk about other people: *He's… She's… They're…*\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

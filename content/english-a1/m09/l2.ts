@@ -65,6 +65,8 @@ export default lesson("a1-9.2", "Getting around", () => [
       "Choose.",
       "1. I go to work [*by/on/in] metro.\n2. She goes to school [*on/by/in] foot.\n3. [*Get off/Get on/Get in] at the third stop — that's your stop!\n4. [*Take/Go/Make] the bus number 5.",
     ),
+    text("Use the new words. 🗣️", "- How do you get to school or work: by bus, by taxi, on foot? 🚌\n- Is there a tram or a metro in your city?\n- Are there traffic jams in your city? When? 😩"),
+    suggested("**Sample answers:**\n- *I go on foot — it's 10 minutes.*\n- *There's a metro, but there isn't a tram.*\n- *Yes — at 8 in the morning and at 6 in the evening.*"),
   ]),
 
   section("Grammar: next to, opposite, between", [
@@ -109,8 +111,8 @@ export default lesson("a1-9.2", "Getting around", () => [
       ["She gets off the bus after 4 stops.", true],
       ["The zoo is next to a big mall.", false],
     ]),
-    text("Talk to your teacher.", "- Do you use map apps? Which one? 📱\n- What's the best way to get around your city — bus, metro, taxi or on foot? Why?\n- What's bad about transport in your city? (traffic jams? 😩)"),
-    suggested("**Sample answers:**\n- *Yes, I do. 2GIS and Google Maps.* 📱\n- *By metro — it's fast. / On foot — it's free and healthy.*\n- *Traffic jams! And old buses.* 😩"),
+    text("Talk to your teacher.", "- Do you use map apps? Which one? 📱\n- What's the best way to get around your city — bus, metro, taxi or on foot? Why?\n- How do you get to school or work? How long does it take? ⏱️"),
+    suggested("**Sample answers:**\n- *Yes, I do. 2GIS and Google Maps.* 📱\n- *By metro — it's fast. / On foot — it's free and healthy.*\n- *By bus — it takes 30 minutes.*"),
   ]),
 
   section("Video: The London Underground", [
@@ -136,6 +138,7 @@ export default lesson("a1-9.2", "Getting around", () => [
       { q: "🇬🇧 the Tube = …", options: ["*the London metro", "a bus", "a taxi"] },
     ]),
     box("Word of the day: commute", "**commute** 🚇💼 = your trip to work or school every day.\n\n*My commute is 40 minutes by metro. I listen to podcasts!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name transport: *bus, metro, tram, taxi…*\n- say where places are: *next to, opposite, between, near*\n- ask *How do I get to…?* and explain the route 🚇\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

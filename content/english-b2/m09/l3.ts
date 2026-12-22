@@ -199,6 +199,7 @@ export default lesson("b2-9.3", "The perfect heist", () => [
       "Phrase of the day: crime doesn't pay",
       "🚔 An old saying: in the end, criminals don't really profit from their crimes. The Gardner thieves stole half a billion dollars of art — and could never sell it.\n\n*Do you think the saying is true?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- investigate the biggest unsolved art theft in history 🖼️🕵️\n- make deductions from real clues: they must have… they can't have… 🔍\n- build your own theory — and defend it 💬\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

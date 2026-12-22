@@ -173,6 +173,7 @@ export default lesson("a2-11.4", "Practical: At the airport", () => [
       { q: "Window or ___?", options: ["*aisle", "corridor", "door"] },
     ]),
     box("Word of the day: jet set", "**the jet set** ✈️🥂 = rich people who travel a lot for fun.\n\n*Private planes, five-star hotels — she's part of the jet set!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- check in, go through security and find your gate ✈️\n- understand airport announcements 📢\n- solve problems: a delay, a missed flight, a lost bag 🧳\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

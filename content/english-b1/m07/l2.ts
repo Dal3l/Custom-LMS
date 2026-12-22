@@ -74,6 +74,8 @@ export default lesson("b1-7.2", "Let me decide", () => [
       { q: "In our family, the kids must ___ older people.", options: ["*respect", "spoil", "ground"] },
       { q: "Washing up and cleaning are ___.", options: ["*chores", "curfews", "pocket money"] },
     ]),
+    text("Use the new words. 🗣️", "- Did you get pocket money as a child? How much?\n- What rules did your parents set? Which ones do you think were fair?\n- Is there a generation gap in your family? About what? 👨‍👩‍👧"),
+    suggested("**Sample answers:**\n- *Yes — 500 tenge a week. I saved it for sweets.*\n- *No phones after 10 — it was fair.*\n- *Yes — about music, clothes and how much time I spend online.*"),
   ]),
 
   section("Listening: The family meeting", [
@@ -101,8 +103,8 @@ export default lesson("b1-7.2", "Let me decide", () => [
       ["Daniyar has to call his parents every evening on the trip.", true],
       ["Madina thinks the new chore is unfair.", false],
     ]),
-    text("Talk about the listening.", "- What three things does Daniyar ask for? What does his dad decide?\n- What does Daniyar have to do in return?\n- Is the deal fair? What would your parents say?"),
-    suggested("**Answers:** *A later curfew — 10:30 on Saturdays (not 11). His phone in his room at night — no (buy an alarm clock). A three-day hike — yes, with Ruslan's group and a guide, and he must call every evening. He has to cook dinner twice a week.*\n\n**Sample opinion:** *Fair — he got two out of three! My parents would say no to the hike.*"),
+    text("Talk about the listening.", "- What three things does Daniyar ask for? What does his dad decide?\n- What does Daniyar have to do in return?\n- Is the deal fair? What do your parents think?"),
+    suggested("**Answers:** *A later curfew — 10:30 on Saturdays (not 11). His phone in his room at night — no (buy an alarm clock). A three-day hike — yes, with Ruslan's group and a guide, and he must call every evening. He has to cook dinner twice a week.*\n\n**Sample opinion:** *Fair — he got two out of three! My parents always say no to hikes!*"),
   ]),
 
   section("Grammar: make, let, allow", [
@@ -159,12 +161,14 @@ export default lesson("b1-7.2", "Let me decide", () => [
       { q: "…agreed on rules together with the children?", options: ["*Sophie", "Yuki", "Carlos"] },
       { q: "…says children also clean at school?", options: ["*Yuki", "Sophie", "Carlos"] },
     ]),
+    text("Talk about the text.", "- What do the three parents let their children do? What do they make them do?\n- Which parent is the strictest, in your opinion? Which one is the most relaxed?\n- What did your parents let you do at 13? What didn't they let you do? 🏠"),
+    suggested("**Sample answers:**\n- *Yuki lets her son go to school alone and makes the kids do chores. Carlos lets his kids stay up late. Sophie doesn't make them ask before they use phones.*\n- *Carlos is strict on weekdays; Sophie is the most relaxed.*\n- *They let me go to the shop alone, but they didn't let me stay out after 9.*"),
   ]),
 
   section("Let's talk: Strict or free?", [
     text(
       "Discuss: Strict or easy-going? ⚖️",
-      "- Which parent from the reading is most similar to your parents? Which would you like to be like?\n- At what age should parents let children…\n  🚶 walk to school alone? · 📱 have their own phone? · 🌙 stay out until midnight? · ✈️ travel without adults?\n- Should parents make children do chores? Should they pay them for it? 💵\n- Was Arman fair in the family meeting? What would you decide?",
+      "- Which parent from the reading is most similar to your parents? Which one do you want to be like?\n- At what age should parents let children…\n  🚶 walk to school alone? · 📱 have their own phone? · 🌙 stay out until midnight? · ✈️ travel without adults?\n- Should parents make children do chores? Should they pay them for it? 💵\n- Was Arman fair in the family meeting? What do you decide?",
     ),
     suggested("**Sample answers:**\n- *My parents are like Carlos — family dinners are very late! I'd like to be like Sophie — rules agreed together.*\n- *Walk to school alone at about 9, have a phone at 12, stay out until midnight at 17, travel without adults at 18.*\n- *Yes, chores are important. No pay — they're part of family life.* 💵"),
     text(
@@ -186,6 +190,7 @@ export default lesson("b1-7.2", "Let me decide", () => [
       "Phrase of the day: house rules",
       "🏠 **My house, my rules!** — what parents say when they don't want to discuss a rule.\n\n*“Why can't I have my phone at dinner?” — “My house, my rules!”* 😄",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about family rules and freedom 🏠\n- use *make, let, allow*: *My parents **let me** stay out late. They **made me** tidy my room.* 🔑\n- discuss strict and free families ⚖️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

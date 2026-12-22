@@ -222,6 +222,7 @@ export default lesson("b2-8.1", "If I'd slept more, I'd feel better", () => [
       "Phrase of the day: early to bed, early to rise…",
       "🌅 “…makes a man healthy, wealthy and wise” — an old English proverb, made famous by Benjamin Franklin. Saule would agree!\n\n*Are you an early bird or a night owl? Would you like to change?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what happens to your brain without sleep 😴🧠\n- talk about past choices and present results: If I'd slept more, I'd feel better… 🔁\n- talk about regrets and annoying habits: I wish… If only… 🙄\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

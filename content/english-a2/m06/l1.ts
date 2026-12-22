@@ -200,6 +200,7 @@ export default lesson("a2-6.1", "Have you ever…?", () => [
       { q: "He's been to Rome. → 's = …", options: ["*has", "is", "was"] },
     ]),
     box("Word of the day: a once-in-a-lifetime experience", "**a once-in-a-lifetime experience** ✨ = something special that happens only one time in your life.\n\n*Seeing the northern lights was a once-in-a-lifetime experience!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about your experiences: *I've been… I've never…* 🌍\n- ask *Have you ever…?* and find out more\n- play “Never have I ever” 🙈\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

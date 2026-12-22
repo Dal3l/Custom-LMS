@@ -197,6 +197,7 @@ export default lesson("c1-6.2", "Not only… but…", () => [
       "Phrase of the day: cities are for people",
       "🏙️ A simple idea behind Seoul's stream, Pontevedra's squares and Paris's cycle lanes.\n\n*Who is your city designed for — people or cars?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out how some cities took space back from cars 🚲\n- link ideas across sentences: *the former / the latter, this decision, owing to, hence, thereby* 🔗\n- argue for a change in your city — with figures 📊\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

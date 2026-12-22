@@ -214,6 +214,7 @@ export default lesson("b2-7.1", "She accused me of lying", () => [
       "Phrase of the day: it takes two to tango",
       "💃🕺 Both people in a difficult situation are usually responsible — like Daniyar AND Lucas.\n\n*Do you agree that in an argument, both sides are always a little bit to blame?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why friends fall out — and how they make up 🤝\n- report what people said with the right verb: accuse, deny, admit, apologize… 🗣️\n- tell the story of an argument fairly, without taking sides ⚖️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

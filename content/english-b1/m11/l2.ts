@@ -76,6 +76,8 @@ export default lesson("b1-11.2", "Both, either, neither", () => [
       "➕ positive": ["useful", "harmless", "reusable", "careful", "recyclable"],
       "➖ negative": ["useless", "harmful", "careless", "wasteful", "unsustainable"],
     }),
+    text("Use the new words. 🗣️", "- What single-use things do you use every day? Can you replace them?\n- How can your family reduce its carbon footprint?\n- Your friend says: *One person can't change anything.* What's your answer? 🌍"),
+    suggested("**Sample answers:**\n- *Plastic cups and bags. I can use a reusable bottle.*\n- *Use the car less, buy less packaging, recycle.*\n- *If everyone thinks that, nothing changes. Small steps matter.*"),
   ]),
 
   section("Video: Which bag should you use?", [
@@ -117,6 +119,8 @@ export default lesson("b1-11.2", "Both, either, neither", () => [
       { q: "What should you do if your tap water isn't clean?", options: ["*use a water filter at home", "buy bottled water every day", "drink juice instead"] },
       { q: "When might paper books be greener than an e-reader?", options: ["*if you read only a few books a year", "if you read a lot", "never"] },
     ]),
+    text("Talk about the text.", "- Which answer from the text surprised you most?\n- Which green choice is easy for you? Which one is difficult?\n- Your family is planning a trip to Astana. Train or plane? Give two reasons. 🚆✈️"),
+    suggested("**Sample answers:**\n- *Paper bags aren't automatically greener than plastic!*\n- *Using my bag many times is easy. Eating less meat is difficult.*\n- *The train — it produces less CO₂, and we can watch the steppe.*"),
   ]),
 
   section("Grammar: both, either, neither", [
@@ -197,6 +201,7 @@ export default lesson("b1-11.2", "Both, either, neither", () => [
       "Phrase of the day: Reduce, reuse, recycle",
       "♻️ **Reduce, reuse, recycle** — the “three Rs” of the environment, in order of importance:\n\n1️⃣ **Reduce** — buy less\n2️⃣ **Reuse** — use things again\n3️⃣ **Recycle** — when you can't do 1 or 2",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- compare everyday choices: paper or plastic? train or plane? 🌍\n- use both, either, neither: **Neither** option is perfect. ⚖️\n- help Asel make her bakery greener 🥖♻️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

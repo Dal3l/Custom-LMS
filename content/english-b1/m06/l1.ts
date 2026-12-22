@@ -124,6 +124,8 @@ export default lesson("b1-6.1", "Made in…", () => [
       ].join("\n")],
       "lines",
     ),
+    text("Talk about the text.", "- How many countries can one T-shirt visit? What is done at each stage?\n- Which fact from the text surprised you most? Why?\n- Look at the label on your clothes now. Where were they made? 👕"),
+    suggested("**Sample answers:**\n- *Maybe four or five: cotton is grown, spun into thread, dyed, sewn, then it's sold.*\n- *2,700 liters of water for one T-shirt!*\n- *My hoodie was made in Bangladesh, and my jeans were made in Turkey.*"),
   ]),
 
   section("Grammar: The passive", [
@@ -181,7 +183,7 @@ export default lesson("b1-6.1", "Made in…", () => [
     suggested("**Sample answer (bread):** *First, flour, water, salt and yeast are mixed together. Then the dough is left for an hour. After that, it's shaped and put into the oven. Finally, it's baked for about 40 minutes and sold in shops.* 🍞\n\n**Sample (a cup of tea):** *Tea leaves are grown in India or China. They're picked by hand, dried and packed. Then the tea is shipped all over the world.*\n\n**Check:** *is / are + past participle*."),
     text(
       "Talk to your teacher.",
-      "- What's something that is made or grown in your country that you're proud of? 🇰🇿\n- Would you pay more for clothes that were made in good conditions? How much more?\n- Do you buy second-hand clothes? Why / why not? ♻️\n- What's the most interesting factory or workshop you've ever visited (or would like to visit)?",
+      "- What's something that is made or grown in your country that you're proud of? 🇰🇿\n- Do you pay more for clothes that are made in good conditions? How much more is OK?\n- Do you buy second-hand clothes? Why / why not? ♻️\n- What's the most interesting factory or workshop you've ever visited (or would like to visit)?",
     ),
     suggested("**Sample answers:**\n- *Apples are grown in Almaty — they're famous. Felt carpets are made by hand.* 🇰🇿\n- *Yes — maybe 20% more.*\n- *Yes, sometimes — it's cheaper and better for the planet.* ♻️\n- *A chocolate factory — I'd love to see how chocolate is made!*"),
     tip("In the game, help with process linkers (*first, then, after that, finally*) and keep the passive: if the student says “They put milk…”, ask *What happens to the milk? — It's heated…*"),
@@ -198,6 +200,7 @@ export default lesson("b1-6.1", "Made in…", () => [
       "Phrase of the day: made to last",
       "💪 **made to last** = made very well, so it stays good for a long time.\n\n*My grandfather's watch is 60 years old and still works — it was made to last!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- find out where things come from and how they're made 🏭\n- use the passive: *It **is made** in… It **was invented** by…* ⚙️\n- explain how your favorite food or thing is made 🍫\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

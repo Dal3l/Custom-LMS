@@ -73,6 +73,8 @@ export default lesson("a1-2.1", "What's in my bag?", () => [
       a: ["phone", "wallet", "notebook", "pen", "laptop"],
       an: ["umbrella", "ID card", "apple", "orange", "earbud"],
     }),
+    text("Use the new words. 🗣️", "- Is there an umbrella in your bag now? Sunglasses? ☂️🕶️\n- What color is your notebook? Your pen?\n- What's in your bag every day? What's never in your bag?"),
+    suggested("**Sample answers:**\n- *No, there isn't an umbrella. Yes, there are sunglasses!*\n- *My notebook is blue. My pen is black.*\n- *My phone and keys are always in my bag. An umbrella is never in it!* 😄"),
   ]),
 
   section("Reading: What's in my bag?", [
@@ -102,8 +104,8 @@ export default lesson("a1-2.1", "What's in my bag?", () => [
       { q: "The keychain is a…", options: ["cat", "*panda", "dog"] },
       { q: "The old thing in the bag is…", options: ["a pen", "*a chocolate bar", "a notebook"] },
     ]),
-    text("Talk to your teacher.", "- Is your bag like Aigerim's bag?\n- What's on your keychain? 🔑\n- What color is your phone case?\n- What strange thing is in your bag? 😄"),
-    suggested("**Sample answers:**\n- *Yes, it is. My bag is like her bag. / No, it isn't. My bag is small.*\n- *A small toy and a key card are on my keychain.* 🔑\n- *My phone case is black. / It's pink.*\n- *A tennis ball! / Old candy!* 😄"),
+    text("Talk to your teacher.", "- Is your bag like Aigerim's bag?\n- What's on your keychain? 🔑\n- What color is your phone case?\n- What's in your teacher's bag, do you think? Guess 3 things! 😄"),
+    suggested("**Sample answers:**\n- *Yes, it is. My bag is like her bag. / No, it isn't. My bag is small.*\n- *A small toy and a key card are on my keychain.* 🔑\n- *My phone case is black. / It's pink.*\n- *A pen, a phone and keys!* 😄"),
   ]),
 
   section("Grammar: this / that", [
@@ -145,6 +147,7 @@ export default lesson("a1-2.1", "What's in my bag?", () => [
       { q: "🕶️ = ?", options: ["*sunglasses", "headphones", "glasses of water"] },
     ]),
     box("Word of the day: lowkey", "**lowkey** = a little, secretly 🤫\n\n*I lowkey love this old phone.* (I love it a little, but I don't say it.)"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name things in your bag\n- ask *What's this? What's that?*\n- say *It's a… / It's an…*\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

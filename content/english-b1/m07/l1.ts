@@ -79,6 +79,8 @@ export default lesson("b1-7.1", "I'll never forget meeting…", () => [
       { q: "We like the same music, films and food — we have a lot in ___.", options: ["*common", "together", "similar"] },
       { q: "She ___ up with her boyfriend after three years.", options: ["*broke", "fell", "made"] },
     ]),
+    text("Use the new words. 🗣️", "- Who do you look up to? Why?\n- Who can you always count on?\n- Has a friend ever let you down? What happened? 🤝"),
+    suggested("**Sample answers:**\n- *My older sister — she's brave and kind.*\n- *My best friend Aida — she's very loyal.*\n- *Yes — he forgot my birthday party. We talked and it's OK now.*"),
   ]),
 
   section("Reading: How we met", [
@@ -114,6 +116,8 @@ export default lesson("b1-7.1", "I'll never forget meeting…", () => [
       "Find words in the stories.",
       "1. lost my balance on something wet or icy: [slipped]\n2. found out something new: [discovered]\n3. not on purpose: by [accident]\n4. couldn't accept or like at all: couldn't [stand]\n5. by luck, without planning: by [chance]\n6. take something for a short time and give it back: [borrow]",
     ),
+    text("Talk about the text.", "- Which story is the funniest? Which one is the most romantic or surprising?\n- Arman couldn't stand Bolat at first. Can enemies really become best friends? Do you know an example?\n- How did you meet your best friend? Do you remember meeting them? 👫"),
+    suggested("**Sample answers:**\n- *Arman and Bolat's — a ball in the face! 😄*\n- *Yes — my sister and her best friend argued at first, and now they're inseparable.*\n- *I remember meeting her at a summer camp — she offered me a sandwich!*"),
   ]),
 
   section("Grammar: -ing or to?", [
@@ -176,10 +180,10 @@ export default lesson("b1-7.1", "I'll never forget meeting…", () => [
       "Tell the story of an important person 💞",
       "Think of someone important in your life — a friend, a partner, a mentor, a relative. Tell your teacher:\n\n- How did you meet? Do you remember meeting them? What did you think at first?\n- What do you enjoy doing together?\n- Have you ever fallen out? How did you make up?\n- Why do you look up to them / can count on them?\n- What do you hope to do together in the future?",
     ),
-    suggested("**Sample answer:** *I'd like to talk about my friend Dana. We met at university — at first I thought she was really arrogant! But we got on well when we did a project together. We love going hiking. We fell out once when she forgot my birthday, but we made up the next day. I look up to her because she's so brave, and I can always count on her.* 💞\n\n**Your questions:** *How did you make up? What would you do without her?*\n\n**Check:** phrasal verbs: *get on, fall out, make up, look up to, count on*."),
+    suggested("**Sample answer:** *I'd like to talk about my friend Dana. We met at university — at first I thought she was really arrogant! But we got on well when we did a project together. We love going hiking. We fell out once when she forgot my birthday, but we made up the next day. I look up to her because she's so brave, and I can always count on her.* 💞\n\n**Your questions:** *How did you make up? What do you do when you miss her?*\n\n**Check:** phrasal verbs: *get on, fall out, make up, look up to, count on*."),
     text(
       "Talk to your teacher.",
-      "- Is it possible to stay friends with an ex? Why / why not? 💔\n- Have you ever drifted apart from a close friend? Would you like to get back in touch?\n- What do you refuse to do, even for a friend? 🙅\n- What's something you'll never forget doing with your friends?",
+      "- Is it possible to stay friends with an ex? Why / why not? 💔\n- Have you ever drifted apart from a close friend? Do you want to get back in touch?\n- What do you refuse to do, even for a friend? 🙅\n- What's something you'll never forget doing with your friends?",
     ),
     suggested("**Sample answers:**\n- *I think it's possible, but only after some time.* 💔\n- *Yes — my school best friend. I'd love to get back in touch.*\n- *I refuse to lie for a friend.* 🙅\n- *Our road trip to Lake Issyk-Kul after graduation.*"),
     tip("*If you have time:* “Friendship timeline” — the student draws a line of one friendship and marks 5 moments (*met, fell out, made up, moved away, met again*). You ask questions with *remember / forget / try / stop*."),
@@ -196,6 +200,7 @@ export default lesson("b1-7.1", "I'll never forget meeting…", () => [
       "Phrase of the day: a fair-weather friend",
       "🌤️ **a fair-weather friend** = someone who is your friend only when life is easy, and disappears when you have problems.\n\n*When I lost my job, I found out who my real friends were — and who were just fair-weather friends.*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- tell stories about friends and important people 👫\n- use -ing or to: I enjoy **talking** to her. We decided **to meet**. 🔀\n- learn the difference: remember **meeting** vs remember **to meet** 🧠\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

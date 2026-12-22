@@ -217,6 +217,7 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       "Phrase of the day: “You never ask.”",
       "🏔️ Three words changed how Ruslan leads. People tell leaders the truth only when it feels safe.\n\n*Who would you like to ask: “What am I getting wrong?”*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- test what you know about bosses, teams and research 🧑‍💼\n- talk about getting things done through other people: *We had them redo it. I got him to delegate.* 🛠️\n- describe your own leadership style — honestly 🪞\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

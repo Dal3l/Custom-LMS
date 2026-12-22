@@ -169,6 +169,7 @@ export default lesson("a2-7.4", "Practical: At the doctor's", () => [
       { q: "a paper from a doctor to get medicine =", options: ["*a prescription", "a painkiller", "a receipt"] },
     ]),
     box("Word of the day: under the weather", "**under the weather** 🌧️🤒 = a little sick, not feeling well.\n\n*I'm a bit under the weather today — I'll stay at home.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- say what's wrong: *I've got a sore throat. I've had it since Monday.* 🤒\n- understand a doctor's advice: *You should…* 🩺\n- buy medicine at a pharmacy 💊\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

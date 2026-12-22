@@ -109,9 +109,9 @@ export default lesson("a1-4.3", "Tiny houses", () => [
     suggested("**Sample answer:** *My dream house is by the sea. It's big. There are five rooms. In my room there's a big bed and a gaming computer. There's a pool and a garden!* 🏊🌷\n\n**Ask more:** *Is there a cinema? Where's the kitchen?*"),
     text(
       "Talk to your teacher.",
-      "- Where do people live in your country — in flats or in houses? 🏢🏠\n- Is a house in the city expensive?\n- Forest, sea, mountains or city — what's the best place for a home? Why?",
+      "- Where do people live in your country — in flats or in houses? 🏢🏠\n- Is a house in the city expensive?\n- Who lives in your dream house with you: family, friends, pets? 🐶",
     ),
-    suggested("**Sample answers:**\n- *In cities people live in flats. In villages — in houses.* 🏢🏠\n- *Yes, it's very expensive.*\n- *The mountains. The air is clean. / The city — there are shops and cafés.*"),
+    suggested("**Sample answers:**\n- *In cities people live in flats. In villages — in houses.* 🏢🏠\n- *Yes, it's very expensive.*\n- *My family and two dogs!*"),
     tip("*If you have time:* the teacher describes a dream house, the student draws it. Compare!"),
   ]),
 
@@ -122,6 +122,7 @@ export default lesson("a1-4.3", "Tiny houses", () => [
       { q: "🇺🇸 yard = 🇬🇧 …", options: ["*garden", "balcony", "hall"] },
     ]),
     box("Word of the day: minimalism", "**minimalism** = living with only a few things ✨\n\n*Tiny houses are popular with people who like minimalism.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- read about life in a tiny house\n- review *there is / there are* and *in, on, under, next to…*\n- describe your dream house\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

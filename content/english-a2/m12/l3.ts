@@ -196,6 +196,7 @@ export default lesson("a2-12.3", "A2 Key practice", () => [
       { q: "In Speaking, it's good to…", options: ["*ask your partner questions too", "answer only “yes” or “no”", "speak your own language"] },
     ]),
     box("Word of the day: fingers crossed!", "You're ready! 🎓 Remember: read the questions first, answer every point, and ask your partner questions.\n\n**Good luck — fingers crossed!** 🤞"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- try every part of the **Cambridge A2 Key** exam 🎓\n- learn tips for each part\n- see a real speaking test — and practice it! 🗣️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

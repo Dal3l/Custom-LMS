@@ -57,6 +57,8 @@ export default lesson("a1-8.2", "Fans", () => [
       ["wear", "merch"],
     ]),
     gaps("Complete.", "1. All the fans of a band = a [fandom]\n2. You need it for a concert: a [ticket] 🎫\n3. T-shirts and posters of a band = [merch]\n4. Concerts in many cities = a [tour]"),
+    text("Use the new words. 🗣️", "- What fandom are you in? Or your friends? 💜\n- Do you have any merch? What is it?\n- Do you want to go to a fan convention? Why / why not?"),
+    suggested("**Sample answers:**\n- *I'm in the BTS fandom!* 💜\n- *Yes — a T-shirt and a lightstick.*\n- *Yes! I want to meet other fans.*"),
   ]),
 
   section("Reading: My fandom", [
@@ -115,8 +117,8 @@ export default lesson("a1-8.2", "Fans", () => [
       "Choose a singer, a band, a team or a series. Tell your teacher:\n\n- *Who are they? Where are they from?*\n- *Why do you love them?*\n- *How often do you listen to / watch them?*\n- *Do you follow them? Do you have merch?*\n- *Do your friends like them too?*",
     ),
     suggested("**Sample answer:** *My favorite band is Imagine Dragons. They're from the USA. I love them because their songs are energetic. I listen to them every day. Yes, I follow them on Instagram. I have a T-shirt. My friends like them too.*\n\n**Ask more:** *What's your favorite song? Do you want to go to a concert?*"),
-    text("Talk to your teacher.", "- Concert or online video — what's better? 🎫📱\n- What can you do for your favorite artist? (buy an album, go to a concert…)\n- Who do you want to meet? 🤝"),
-    suggested("**Sample answers:**\n- *A concert — it's live! / An online video — it's free.* 🎫📱\n- *I can buy an album, go to a concert and share their videos.*\n- *I want to meet Ronaldo!* 🤝"),
+    text("Talk to your teacher.", "- Who's your favorite singer or band? How do you listen to them? 🎧\n- What can you do for your favorite artist? (buy an album, go to a concert…)\n- Who do you want to meet? 🤝"),
+    suggested("**Sample answers:**\n- *Imagine Dragons — on Spotify, every day.*\n- *I can buy an album, go to a concert and share their videos.*\n- *I want to meet Ronaldo!* 🤝"),
     order("Make sentences.", ["I follow her on Instagram.", "My sister loves them.", "Can you come with us?"]),
   ]),
 
@@ -127,6 +129,7 @@ export default lesson("a1-8.2", "Fans", () => [
       { q: "T-shirts and posters of a band =", options: ["*merch", "a tour", "a fandom"] },
     ]),
     box("Word of the day: stan", "**to stan** 💜 = to be a very big fan.\n\n*I stan this band!* (It's slang — use it with friends, not in an exam! 😄)"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- talk about fans and fandoms\n- say *I love them! I follow her.*\n- tell about your favorite singer, band or series 🎤\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

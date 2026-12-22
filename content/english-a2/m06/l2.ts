@@ -196,6 +196,7 @@ export default lesson("a2-6.2", "Bucket list", () => [
       { q: "tired after a long flight =", options: ["*jet lag", "a souvenir", "a visa"] },
     ]),
     box("Word of the day: workation", "**a workation** 💻🏖️ = work + vacation: you work remotely from a nice place.\n\n*She's on a workation in Bali — she works in the morning and surfs in the afternoon!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about places you've been to — and when you went 🌍\n- use *Have you ever…? — When did you…?*\n- make your own bucket list 📝\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

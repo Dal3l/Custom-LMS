@@ -210,6 +210,7 @@ export default lesson("c1-12.2", "Writing at C1", () => [
       "Phrase of the day: write for a real reader",
       "✍️ Ms. Lee's secret: imagine who will read it — a busy manager, a teacher, a magazine reader — and write for them.\n\n*Who is the real reader of the next text you'll write in English?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- recognize the five C1 Advanced text types in seconds ✉️📊💡⭐📝\n- compare two essays and see exactly what makes one a top score 🔍\n- upgrade your own writing: plan, paragraphs, register, strong phrases ✍️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

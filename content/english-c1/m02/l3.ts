@@ -206,6 +206,7 @@ export default lesson("c1-2.3", "Calculated risks", () => [
       "Phrase of the day: a calculated risk",
       "🧮 A risk you take after doing the sums. Honnold's climb and Asel's bakery have this in common: years of preparation, and the courage to turn back.\n\n*Has today's debate changed your mind about anything?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- read about a man who climbed 900 meters without a rope — and why he says he isn't reckless 🧗\n- learn the **Oxford-style** debate format, with Points of Information ✋\n- debate: *This house would ban dangerous extreme sports.* ⚖️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

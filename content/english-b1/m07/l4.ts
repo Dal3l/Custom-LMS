@@ -153,7 +153,7 @@ export default lesson("b1-7.4", "Practical: Agreeing and disagreeing", () => [
       "Role-play 1: Plan a weekend 🗓️",
       "You and your teacher are flatmates. You have one free weekend and 50,000 tenge. You want different things!\n\n🧑 **You**: a trip to the mountains\n👤 **Your teacher**: a city break with museums and restaurants\n\nDisagree politely, give reasons, and find a compromise in 3 minutes. ⏱️",
     ),
-    suggested("**Your lines (flatmate):** *I'd really prefer a city break. The museums are amazing, and we could try some new restaurants. — I see your point, but the mountains are cold in this season. — What if we did one day in the mountains and one day in the city? — OK, let's meet halfway!*\n\n**Sample student lines:** *How about the mountains? It's cheaper and we need fresh air. — I'm afraid I don't agree — restaurants are expensive. — That's a good compromise!*"),
+    suggested("**Your lines (flatmate):** *I really prefer a city break. The museums are amazing, and we could try some new restaurants. — I see your point, but the mountains are cold in this season. — What if we did one day in the mountains and one day in the city? — OK, let's meet halfway!*\n\n**Sample student lines:** *How about the mountains? It's cheaper and we need fresh air. — I'm afraid I don't agree — restaurants are expensive. — That's a good compromise!*"),
     text(
       "Role-play 2: The family council 👨‍👩‍👧‍👦",
       "Choose a topic. Your teacher plays different family members. Reach an agreement!\n\n- 🐶 Should the family get a pet?\n- 🚗 Should we buy a new car or go on holiday?\n- 📵 Should there be a phone-free dinner every day?\n- 🏠 Should Grandma move in with the family?\n\n*Use the phrases from the table — and try to meet halfway!* 🤝",
@@ -173,6 +173,7 @@ export default lesson("b1-7.4", "Practical: Agreeing and disagreeing", () => [
       "Phrase of the day: agree to disagree",
       "🤝 **Let's agree to disagree.** = We have different opinions, and that's OK — let's stop arguing.\n\n*We'll never agree about pineapple on pizza. Let's agree to disagree!* 🍍🍕",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- agree and disagree politely — without a fight 🤝\n- find a compromise 🌉\n- plan a family holiday where everyone wants something different 🏖️🏔️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

@@ -195,6 +195,7 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
       "Phrase of the day: think globally, act locally",
       "🌍 Consider the whole planet, but do something in your own community. The Kokaral dam and Ruslan's teenagers are both examples.\n\n*What could you do locally this month?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what happened to the Aral Sea — and how part of it came back 🌊\n- write and speak in academic style: *the reduction of emissions, a widely held belief, a long-term solution* 📚\n- turn everyday sentences into “scientific” ones — and back again 🔄\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

@@ -193,6 +193,7 @@ export default lesson("b2-1.2", "I do care!", () => [
       "Phrase of the day: still waters run deep",
       "🌊 **Still waters run deep** — quiet people often have deep thoughts and strong feelings.\n\n*Do you know someone who is a “still water”?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- react in a lively, natural way: *Did you? So do I! I DO like it!* 🗣️\n- talk about personality with idioms: *She's a real people person.* 🧩\n- find out if you're an introvert, an extrovert — or something in between\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

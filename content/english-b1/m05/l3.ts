@@ -32,12 +32,12 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
       "Game: Would you take it? 💼",
       "Your teacher reads job offers. Say YES or NO — and why!\n\n1. 💰💰💰 A huge salary, but you work every weekend.\n2. 🏝️ A job on a tropical island, but the pay is very low.\n3. 🎮 Testing games all day, but in a tiny dark office.\n4. 🧑‍💻 Work from home, but you never meet your colleagues.\n5. 🐼 Looking after pandas, but you have to move to another country.\n\nWhich one is closest to your dream job?",
     ),
-    suggested("**Sample answers:**\n1. *No — I need my weekends.*\n2. *Yes, for a year — it would be an adventure!*\n3. *No, I need daylight.*\n4. *Maybe — but I'd feel lonely.*\n5. *Yes! Pandas are worth it.* 🐼\n\n**Ask more:** *What's your limit? Which offer is the worst?*"),
+    suggested("**Sample answers:**\n1. *No — I need my weekends.*\n2. *Yes, for a year — it's going to be an adventure!*\n3. *No, I need daylight.*\n4. *Maybe — but I might feel lonely.*\n5. *Yes! Pandas are worth it.* 🐼\n\n**Ask more:** *What's your limit? Which offer is the worst?*"),
     text(
       "Talk to your teacher.",
-      "- What did you want to be when you were seven? What happened to that dream? 🚀\n- If money wasn't a problem, what would you do every day?\n- Do you know anyone who changed careers completely? Were they happier afterwards?",
+      "- What did you want to be when you were seven? What happened to that dream? 🚀\n- Imagine money isn't a problem. What do you do every day?\n- Do you know anyone who changed careers completely? Were they happier afterwards?",
     ),
-    suggested("**Sample answers:**\n- *An astronaut. Then I found out I'm afraid of heights!* 🚀\n- *I'd travel and take photos every day.*\n- *Yes — my uncle was a lawyer and now he's a chef. He's much happier.*"),
+    suggested("**Sample answers:**\n- *An astronaut. Then I found out I'm afraid of heights!* 🚀\n- *I travel and take photos every day.*\n- *Yes — my uncle was a lawyer and now he's a chef. He's much happier.*"),
     tip("Share your own childhood dream job — it always makes students smile. Keep note of the student's answer to “If money wasn't a problem…” — you'll come back to it in the debate."),
   ]),
 
@@ -105,7 +105,7 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
       "Complete what they said. Listen again if you need.",
       "1. Asel: I had a good salary, job [security], a nine-to-five routine.\n2. Asel: I took a big pay [cut].\n3. Ruslan: When I got [over] my injury, I joined the rescue team.\n4. Ruslan: I had to start from [scratch].\n5. Ruslan: That was my safety [net].\n6. Ruslan: I've found my [calling].",
     ),
-    text("Talk about the listening.", "- Why did Asel and Ruslan quit their jobs?\n- What has been hard for them? Do they regret it?\n- Would you take a pay cut to do something you love?"),
+    text("Talk about the listening.", "- Why did Asel and Ruslan quit their jobs?\n- What has been hard for them? Do they regret it?\n- Is it OK to earn less to do something you love?"),
     suggested("**Answers:** *Asel was bored with numbers at the bank; Ruslan was an accountant and wanted to help people after his own rescue. Asel gets up at four and earns half; the oven broke. Ruslan had to start from scratch and live on his savings. Neither regrets it.*\n\n**Sample opinion:** *Yes, if I had a safety net, like Ruslan.*"),
   ]),
 
@@ -149,6 +149,8 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
       { q: "How much money do experts often suggest saving?", options: ["*enough for at least six months", "a year's salary", "nothing"] },
       { q: "What does “test the water” mean here?", options: ["*try something carefully before you decide", "go swimming", "check if the water is clean"] },
     ]),
+    text("Talk about the text.", "- Which of the five questions is the most important, in your opinion? Why?\n- What did Asel do before she quit the bank? Was it a good idea?\n- Your friend hates her job and wants to quit tomorrow. Which questions from the text do you ask her first? 🚪"),
+    suggested("**Sample answers:**\n- *\"Is it the job — or something else?\" Sometimes the problem is just one manager.*\n- *She worked at a bakery every weekend for a year. Yes — she knew what she was choosing.*\n- *\"Have you tried it? Do you have savings? Is it the job or your manager?\"*"),
   ]),
 
   section("Review: work and ability", [
@@ -166,7 +168,7 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
   section("Let's talk: Money or meaning?", [
     text(
       "Discuss: Money or meaning? 💸❤️",
-      "- Would you take a 50% pay cut to do a job you love? Why / why not?\n- Asel says a happy customer is worth more than money. Do you agree?\n- Is job security more important than passion? Does it depend on your age? On your family?\n- Is it a good idea to turn your hobby into your job — or does it kill the fun? 🎨\n- Remember your answer to “If money wasn't a problem…”? What would you need to do to make it real?",
+      "- Is a job you love worth a 50% pay cut? Why / why not?\n- Asel says a happy customer is worth more than money. Do you agree?\n- Is job security more important than passion? Does it depend on your age? On your family?\n- Is it a good idea to turn your hobby into your job — or does it kill the fun? 🎨\n- Remember your answer to “If money wasn't a problem…”? What do you need to do to make it real?",
     ),
     suggested("**Sample answers:**\n- *No — I have a family to support. / Yes, if I had some savings.*\n- *Partly — a happy customer is great, but you still have to pay the bills.*\n- *Security matters more when you have kids. When you're young, passion can come first.*\n- *It can kill the fun — my friend turned her baking into a business and now she hates baking!* 🎨"),
     tip("Challenge the student's answers from both sides: *But what about your family? What if it fails?* / *But aren't you wasting your life?* Push for *I'd have to… I'd need to… I'd be able to…*"),
@@ -198,6 +200,7 @@ export default lesson("b1-5.3", "Dream job vs real job", () => [
       "Phrase of the day: Do what you love…",
       "❤️ **Choose a job you love, and you will never have to work a day in your life.** — a popular saying.\n\nDo you believe it? Asel and Ruslan say: you'll still work hard — but it feels different. 😉",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- hear two people who left safe jobs for their dream jobs 🎢\n- discuss: money or meaning — what matters more? 💸❤️\n- write an article about your dream job ✍️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

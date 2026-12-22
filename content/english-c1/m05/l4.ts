@@ -205,6 +205,7 @@ export default lesson("c1-5.4", "Practical: Presenting data", () => [
       "Phrase of the day: the numbers speak for themselves",
       "📊 The figures are so clear that no explanation is needed. Aliya would disagree: *numbers never speak for themselves — you have to tell their story.*\n\n*What number tells the story of your year?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- describe trends precisely: *rose sharply, peaked at, leveled off, a marginal decline* 📈\n- learn how the best presenters make numbers memorable 📊\n- present a short report — and answer tricky questions about your figures 💼\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

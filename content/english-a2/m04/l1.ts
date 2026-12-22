@@ -194,6 +194,7 @@ export default lesson("a2-4.1", "What are you going to do?", () => [
       { q: "“gonna” in an email → …", options: ["*going to", "gonna", "goin to"] },
     ]),
     box("Word of the day: procrastinate", "**procrastinate** 🛋️⏳ = do something later… and later… and later.\n\n*I'm going to start my diet — tomorrow! I'm a professional procrastinator.* 😅"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about your plans and goals: *I'm going to…* 🎯\n- talk about good and bad habits\n- be a “goal coach” for your teacher 💪\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

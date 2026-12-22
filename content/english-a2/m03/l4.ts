@@ -168,6 +168,7 @@ export default lesson("a2-3.4", "Practical: Shopping for clothes", () => [
       { q: "🇺🇸 dressing room = 🇬🇧 …", options: ["*fitting room", "living room", "changing table"] },
     ]),
     box("Word of the day: haul", "**a haul** 🛍️🛍️ = a lot of things you bought — and a popular video type: people show what they bought.\n\n*She posted a huge clothing haul on TikTok.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- shop for clothes: *Can I try it on? Have you got it in a bigger size?*\n- say *It looks great! It feels comfortable.* 👗👟\n- return something to a shop\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

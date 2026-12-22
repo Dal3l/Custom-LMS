@@ -76,6 +76,8 @@ export default lesson("b1-11.3", "Young changemakers", () => [
       { q: "The light bulb was an important ___.", options: ["*invention", "community", "campaign"] },
       { q: "The students started a ___ to stop food waste at school.", options: ["*campaign", "scrap", "difference"] },
     ]),
+    text("Use the new words. 🗣️", "- Who's an activist that inspires you? What did they do?\n- What can your community do to support older people or animals?\n- Which problem needs more awareness in your country? 🌱"),
+    suggested("**Sample answers:**\n- *Greta Thunberg — she raised awareness of climate change.*\n- *Volunteer at a shelter, help neighbors with shopping.*\n- *Air pollution in big cities.*"),
   ]),
 
   section("Reading: Too young to change the world?", [
@@ -112,6 +114,8 @@ export default lesson("b1-11.3", "Young changemakers", () => [
       "Find words in the article.",
       "1. started an organization: [founded]\n2. names written by people to support something: [signatures]\n3. the science of building machines: [engineering]\n4. a long time without rain: a [drought]\n5. the crops that are collected: the [harvest]\n6. wanting to know and learn things: [curiosity]",
     ),
+    text("Talk about the text.", "- What problem did each young person see? What did they do about it?\n- Many experts said Boyan's idea wouldn't work. Why didn't he stop?\n- Think of a problem in your school or town. What can young people who live there do about it? 🌍"),
+    suggested("**Sample answers:**\n- *Boyan saw plastic in the sea and founded The Ocean Cleanup. Melati and Isabel saw plastic bags in Bali and started a campaign to ban them.*\n- *Because he believed in the idea and kept improving his designs.*\n- *There's a lot of rubbish in the park near my school. We can organize a clean-up day.*"),
   ]),
 
   section("Video: Bye bye, plastic bags", [
@@ -201,6 +205,7 @@ export default lesson("b1-11.3", "Young changemakers", () => [
       "Phrase of the day: Be the change",
       "🌱 **Be the change you want to see** — a popular idea: don't wait for others, start with yourself.\n\n*You want a cleaner street? Be the change — pick up one piece of rubbish today!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- meet young people who changed the world 🌍\n- watch two sisters who stopped plastic bags on an island 🛍️🚫\n- plan your own small project to make a difference ✨\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

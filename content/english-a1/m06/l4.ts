@@ -140,6 +140,7 @@ export default lesson("a1-6.4", "Revision 5–6", () => [
     ),
     text("Plan your project. Talk to your teacher.", "- Story or video? 📝🎥\n- About you or about another person?\n- What's the most interesting part of your day?"),
     suggested("**Sample answers:**\n- *A video — it's fun. / A story.* 📝🎥\n- *About me. / About my grandma.*\n- *Football in the evening!*\n\n**Help:** times + 5–6 activities + *always / usually / never*."),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- review modules 5 and 6: *Present Simple, don't / doesn't, Do / Does…?, always / never, in / on / at*\n- check your vocabulary, grammar, reading and listening — get points! ⭐\n- start your project: **My usual day**\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

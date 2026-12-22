@@ -216,6 +216,7 @@ export default lesson("c1-11.1", "All things considered…", () => [
       "Phrase of the day: the best of both worlds",
       "🍎 Asel's Aport tart: a local apple, a recipe shaped by many cultures, a little spice from far away.\n\n*What in your life is the best of both worlds — local and global?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover how far your breakfast has traveled 🌍\n- pack more meaning into one sentence: *Having lived abroad… The meeting over, … All things considered, …* 🧳\n- weigh the pros and cons of a global world ⚖️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

@@ -202,6 +202,7 @@ export default lesson("c1-5.2", "Whatever happens…", () => [
       "Phrase of the day: this too shall pass",
       "⏳ An old saying: bad times, like good ones, don't last forever. Daniyar's grandmother has her own version: *However dark the night, the morning comes anyway.*\n\n*What helps you get through a hard time?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out which life events stress us most — and how some people bounce back 🌱\n- say that something doesn't change the result: *Whatever happens… However hard I try… Tired as she was…* 💪\n- support someone who's going through a hard time 🤝\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

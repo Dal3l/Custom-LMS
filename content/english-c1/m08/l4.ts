@@ -209,6 +209,7 @@ export default lesson("c1-8.4", "Revision 7–8", () => [
       "✍️ Project: a review",
       "Write a **review** (220–260 words) for an English-language culture website of an exhibition, a play, a concert or a popular science book.\n\n**Include:**\n- a catchy title and opening\n- what it is, briefly\n- strong and weak points with examples\n- vocabulary from module 7 and at least two cleft sentences or fronted structures\n- a clear recommendation\n\n🎧 Option: record it as a 2–3 minute video or audio review.",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you've learned in modules 7 and 8 ✅\n- try Reading Part 8 and Listening Part 4 — two tasks that test fast, careful matching 🎓\n- plan your project: a **review** ✍️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

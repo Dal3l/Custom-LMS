@@ -204,6 +204,7 @@ export default lesson("c1-2.1", "Had I known…", () => [
       "Phrase of the day: nothing ventured, nothing gained",
       "🎯 If you never take a risk, you'll never achieve anything new. Ruslan would add: *…but decide your limits first.*\n\n*What would you try tomorrow if you knew you couldn't fail?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- think about why some risks scare us and others don't ⚖️\n- talk about the past and its results in a more formal, flexible way: *Had I known… Should you need… Were it not for…* 🔁\n- discuss real decisions “on the edge” 🧗\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

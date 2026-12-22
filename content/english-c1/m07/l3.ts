@@ -196,6 +196,7 @@ export default lesson("c1-7.3", "Twenty minutes at Wembley", () => [
       "Phrase of the day: the show must go on",
       "🎭 Whatever happens, the performance continues — also the title of a famous Queen song (1991).\n\n*When did you have to carry on even though something went wrong?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- travel back to one summer day in 1985, when a band played for twenty minutes and made history 🎸\n- read, watch and listen to the story of Queen at Live Aid 🎤\n- discuss what makes a performance unforgettable — any performance 🏆\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

@@ -193,6 +193,7 @@ export default lesson("a2-11.1", "The person who…", () => [
       { q: "never stops trying =", options: ["*determined", "generous", "honest"] },
     ]),
     box("Word of the day: a role model", "**a role model** 🌟 = a person you want to be like.\n\n*Marie Curie is a role model for many young scientists.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about three people who changed the world — or the music 🌍🎸\n- describe people and things: *the woman who… the song which…*\n- talk about a person who inspires you ✨\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

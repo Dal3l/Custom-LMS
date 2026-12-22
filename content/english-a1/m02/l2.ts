@@ -79,6 +79,8 @@ export default lesson("a1-2.2", "These are my favorites", () => [
       { q: "🔴 + ⚪ =", options: ["*pink", "brown", "green"] },
     ]),
     gaps("Complete with big, small, new or old.", "1. 🐘 An elephant is [big].\n2. 🐭 A mouse is [small].\n3. ✨ I buy a phone today. It's [new].\n4. 🕰️ My grandpa's watch is very [old]."),
+    text("Use the new words. 🗣️", "- What's your favorite color? What's your least favorite? 🎨\n- What color is your phone? Your room? Your shoes?\n- Pink, yellow, gray, brown: which color is good for a car? Why?"),
+    suggested("**Sample answers:**\n- *My favorite color is green. My least favorite is brown.*\n- *My phone is black. My room is white. My shoes are gray.*\n- *Gray — it's practical. Yellow — it's fun!*"),
   ]),
 
   section("Listening: Unboxing", [
@@ -155,6 +157,7 @@ export default lesson("a1-2.2", "These are my favorites", () => [
       { q: "I have a cat. ___ cat is white.", options: ["*The", "A", "An"] },
     ]),
     box("Word of the day: haul", "**haul** = a video or a post about things you buy 🛍️\n\n*Watch my back-to-school haul!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- say colors and *big / small, new / old*\n- talk about two or more things: *these, those*\n- show and describe your favorite things\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

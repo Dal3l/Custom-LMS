@@ -154,6 +154,7 @@ export default lesson("b2-12.wf", "Word formation", () => [
       { q: "ARGUE → noun:", options: ["*argument", "arguement", "arguation"] },
     ]),
     box("Word of the day: unputdownable 📚", "**unputdownable** = (a book) so exciting that you can't stop reading it — a great example of word formation: **un** + **put down** + **able**!\n\n*Her new thriller is absolutely unputdownable.*"),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- build word families: *create → creative → creativity → creator* 🌳\n- use endings and prefixes like a native speaker\n- learn a step-by-step plan for B2 First Part 3 🎯\n- invent your own English word 💡\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

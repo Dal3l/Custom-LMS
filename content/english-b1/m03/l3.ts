@@ -36,9 +36,9 @@ export default lesson("b1-3.3", "Life before smartphones", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- Be honest: how many hours a day do you spend on your phone? Do you think it's too much? 📱\n- What's the first thing you do with your phone in the morning — and the last thing at night?\n- If your phone disappeared for a week, what would be the hardest part? And what might be the best part?",
+      "- Be honest: how many hours a day do you spend on your phone? Do you think it's too much? 📱\n- What's the first thing you do with your phone in the morning — and the last thing at night?\n- Imagine your phone disappears for a week. What's going to be the hardest part? And what might be the best part?",
     ),
-    suggested("**Sample answers:**\n- *About five hours. Yes, I think it's too much.* 📱\n- *I check messages in the morning and scroll Instagram before I sleep.*\n- *Maps would be the hardest part. The best part — more time to read and sleep.*"),
+    suggested("**Sample answers:**\n- *About five hours. Yes, I think it's too much.* 📱\n- *I check messages in the morning and scroll Instagram before I sleep.*\n- *Maps are going to be the hardest part. The best part — more time to read and sleep.*"),
     tip("Ask the student to check their screen time in the phone settings (if they're comfortable sharing). Share yours too — it's usually a surprise for both!"),
   ]),
 
@@ -79,6 +79,8 @@ export default lesson("b1-3.3", "Life before smartphones", () => [
       "Complete with a word or phrase from the list above.",
       "1. I lost two hours last night scrolling [through] videos. 😩\n2. I can't focus — I'm always [distracted] by my phone.\n3. My screen [time] was seven hours yesterday!\n4. I've turned off all my [notifications], and I feel calmer. 🔕\n5. It's nice to talk face to [face], not only on messengers.\n6. On holiday I try to switch [off] completely.\n7. My grandparents still have a [landline] at home. ☎️\n8. Some teenagers are [addicted] to social media.",
     ),
+    text("Use the new words. 🗣️", "- When do you switch off your phone completely? Do you ever unplug for a whole day?\n- What distracts you most when you study or work?\n- How do you keep up to date with the news — apps, TV, friends? 📱"),
+    suggested("**Sample answers:**\n- *Never! Only when I sleep — and even then it's on silent.*\n- *Notifications from group chats.*\n- *Telegram channels and my dad at dinner.*"),
   ]),
 
   section("Listening: Two worlds", [
@@ -106,8 +108,8 @@ export default lesson("b1-3.3", "Life before smartphones", () => [
       ["Saule got used to video calls immediately.", false],
       ["At first her sister could only see Saule's nose.", true],
     ]),
-    text("Talk about the listening.", "- How did Saule use to talk to her friends? How did she find information?\n- What's the biggest difference between the generations, in her opinion?\n- Do you agree with Saule's advice? What would you ask your grandparents?"),
-    suggested("**Answers:** *Face to face in the yard, or she knocked on her friend's door; at the library. She thinks her generation was more patient — young people are used to getting everything immediately. Her advice: look up from your screens.*\n\n**Sample opinion:** *Yes. I'd ask what they did for fun as teenagers.*"),
+    text("Talk about the listening.", "- How did Saule use to talk to her friends? How did she find information?\n- What's the biggest difference between the generations, in her opinion?\n- Do you agree with Saule's advice? What do you want to ask your grandparents?"),
+    suggested("**Answers:** *Face to face in the yard, or she knocked on her friend's door; at the library. She thinks her generation was more patient — young people are used to getting everything immediately. Her advice: look up from your screens.*\n\n**Sample opinion:** *Yes. I want to ask what they did for fun as teenagers.*"),
   ]),
 
   section("Reading: My week without a phone", [
@@ -147,6 +149,8 @@ export default lesson("b1-3.3", "Life before smartphones", () => [
       "Review: choose the right form.",
       "1. Madina [*used to/is used to/use to] know her city well.\n2. On Wednesday she was [*getting/get/got] used to life without a phone.\n3. She [*isn't used to/didn't use to/not use to] talking to strangers.\n4. Saule [*would/used/use] go to her friend's flat without calling.\n5. Daniyar is used to [*getting/get/got] everything immediately.\n6. It took Saule a while to get used to [*video calls/use video calls/used video calls].\n7. People [*used to/are used to/use to] write letters to friends abroad.\n8. Are you used to [*reading/read/read to] on paper?",
     ),
+    text("Talk about the text.", "- What was the hardest day for Madina? What changed by the middle of the week?\n- Madina used to know her city well. Why did she stop paying attention? Is it the same for you?\n- Your friend checks the phone every two minutes at dinner. What do you say? 📵"),
+    suggested("**Answers:** *Monday — she felt anxious and reached for her pocket 50 times. By Wednesday she was getting used to it and looked around instead of scrolling.*\n\n**Sample answers:**\n- *Because the map app always told her where to go. Yes — I can't find anything without Google Maps!*\n- *\"Hey, let's put our phones away for 30 minutes — I want to talk to you!\"*"),
   ]),
 
   section("Let's talk: Lost and gained", [
@@ -169,9 +173,9 @@ export default lesson("b1-3.3", "Life before smartphones", () => [
     }),
     text(
       "Discuss: Smartphones — friend or enemy? 🤔",
-      "- Do you agree with your sort? What would you add to each list?\n- Saule says boredom gives you the best ideas. Do you agree? When did you last feel bored?\n- Madina changed three habits. Which one could you try this week? Which is impossible for you?\n- Should schools ban phones in class? Why / why not? 🏫",
+      "- Do you agree with your sort? What can you add to each list?\n- Saule says boredom gives you the best ideas. Do you agree? When did you last feel bored?\n- Madina changed three habits. Which one could you try this week? Which is impossible for you?\n- Should schools ban phones in class? Why / why not? 🏫",
     ),
-    suggested("**Sample answers:**\n- *I agree. I'd add \"less face-to-face communication\" to the \"lost\" list.*\n- *Yes — I get my best ideas in the shower, without my phone.*\n- *I could try keeping my phone out of the bedroom. Deleting social media is impossible for me!*\n- *Yes, in class — students can't concentrate.* 🏫"),
+    suggested("**Sample answers:**\n- *I agree. I can add \"less face-to-face communication\" to the \"lost\" list.*\n- *Yes — I get my best ideas in the shower, without my phone.*\n- *I could try keeping my phone out of the bedroom. Deleting social media is impossible for me!*\n- *Yes, in class — students can't concentrate.* 🏫"),
     tip("Push the student to give reasons and examples (*For example… because…*). Challenge them gently: if they say phones are bad, ask about video calls with family; if they say phones are great, ask about sleep and focus."),
   ]),
 
@@ -205,6 +209,7 @@ export default lesson("b1-3.3", "Life before smartphones", () => [
       "Phrase of the day: FOMO",
       "😰 **FOMO** = **F**ear **O**f **M**issing **O**ut — the worry that others are having fun without you.\n\n*I keep checking Instagram because of FOMO.* And the opposite? **JOMO** — the **J**oy of missing out! 😌",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- listen to a grandmother and her grandson compare their worlds 👵📱\n- read about a week without a phone 📵\n- discuss what technology has given us — and taken away 🤔\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(
@@ -212,7 +217,7 @@ export default lesson("b1-3.3", "Life before smartphones", () => [
       video("Watch: Life before the internet.", "o_nb7LlLGzc"),
       text(
         "After the video: answer in your notebook or tell your teacher next time.",
-        "- Which thing from the video surprised you most?\n- Which “old” habit would you like to bring back?\n- Which one are you happy we don't need anymore?",
+        "- Which thing from the video surprised you most?\n- Which “old” habit do you want to bring back?\n- Which one are you happy we don't need anymore?",
       ),
       suggested("**Help (answers depend on the video):**\n- *The thing that surprised me most was…*\n- *I'd like to bring back writing letters / calling instead of texting.*\n- *I'm happy we don't need paper maps anymore!*"),
       gaps(

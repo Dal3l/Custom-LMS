@@ -195,6 +195,7 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
       "Phrase of the day: work to live, or live to work?",
       "⚖️ Do you work so that you can enjoy your life — or is work the center of your life? Asel's answer: *the ideal week is the one where the hours mean something.*\n\n*Which are you — and which would you like to be?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what work gives us — besides money 💼\n- hear three very different people describe their ideal working week 🗓️\n- design the ideal working week of 20 years from now 🔮\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

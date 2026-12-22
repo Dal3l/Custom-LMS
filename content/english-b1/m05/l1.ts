@@ -35,9 +35,9 @@ export default lesson("b1-5.1", "What does it take?", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- Which job do you think is the hardest in the world? Why — the stress, the hours, the responsibility? 🏋️\n- What's a rule at your work or school that you think is silly? What rule would you add? 📏\n- Would you do a job you love for half the money? Where's your limit? 💸",
+      "- Which job do you think is the hardest in the world? Why — the stress, the hours, the responsibility? 🏋️\n- What's a rule at your work or school that you think is silly? What rule do you want to add? 📏\n- Is a job you love worth half the money? Where's your limit? 💸",
     ),
-    suggested("**Sample answers:**\n- *A surgeon — the responsibility is huge and the hours are long.* 🏋️\n- *We're not allowed to wear sneakers at work — it's silly. I'd add a rule: no emails after 7 p.m.* 📏\n- *Yes, I would — but only if I could still pay my rent.* 💸"),
+    suggested("**Sample answers:**\n- *A surgeon — the responsibility is huge and the hours are long.* 🏋️\n- *We're not allowed to wear sneakers at work — it's silly. My rule: no emails after 7 p.m.* 📏\n- *Yes — but only if I can still pay my rent.* 💸"),
     tip("Push for reasons and examples. If the student works, ask about real rules at their workplace (dress code, phones, breaks) — it prepares the grammar naturally."),
   ]),
 
@@ -78,6 +78,8 @@ export default lesson("b1-5.1", "What does it take?", () => [
       "👍 good side": ["flexible hours", "a good salary", "free lunch", "working from home", "friendly colleagues"],
       "👎 bad side": ["night shifts", "tight deadlines", "a strict dress code", "unpaid overtime", "a long commute"],
     }),
+    text("Use the new words. 🗣️", "- Do you have a dress code at work or school? Do you have to follow it?\n- What's more important for you: a high salary or less responsibility?\n- Your boss asks you to work overtime every evening this week. What do you say? ⏰"),
+    suggested("**Sample answers:**\n- *Yes, we have to wear a uniform. We aren't allowed to wear sneakers.*\n- *A high salary — I don't mind responsibility.*\n- *\"I can stay on Tuesday and Thursday, but I'm afraid I can't stay every day.\"*"),
   ]),
 
   section("Reading: Not your usual job", [
@@ -116,6 +118,8 @@ export default lesson("b1-5.1", "What does it take?", () => [
       ["Marat and Saida", "special training and tests"],
       ["Aliya and Tom", "no formal clothes"],
     ]),
+    text("Talk about the text.", "- Which job has the strictest rules? What are they allowed and not allowed to do?\n- Which job is the most stressful, in your opinion? Which one do you want to try for a day?\n- Imagine you're an air traffic controller and you feel ill before a night shift. What do you have to do? ✈️"),
+    suggested("**Sample answers:**\n- *Marat's — no phones in the control room, no alcohol before a shift, a break every two hours, a medical test every year.*\n- *The air traffic controller is the most stressful. I want to try the wildlife vet's job!*\n- *You have to tell your manager — you mustn't work if you can't concentrate.*"),
   ]),
 
   section("Grammar: Rules and freedom", [
@@ -174,9 +178,9 @@ export default lesson("b1-5.1", "What does it take?", () => [
     suggested("**Your job (example):** *a pilot.*\n\n**Sample student questions:** *Do you need to wear a uniform? — Yes. Are you allowed to work from home? — No. Do you have to work shifts? — Yes. Do you need a degree? — I need special training. Do you work under pressure? — Yes! Do you travel? — Yes!* → *Are you a pilot?*\n\n**Then swap:** the student chooses a job and you ask."),
     text(
       "Talk to your teacher.",
-      "- What do you need to do in your job or studies that you'd happily stop? What do you love?\n- Which perk would make you accept a lower salary: flexible hours, working from home, a 4-day week…? 🎁\n- Should employees be allowed to use their phones at work? Why / why not?\n- What are you supposed to do this week that you haven't done yet? Be honest! 😅",
+      "- What do you need to do in your job or studies that you want to stop? What do you love?\n- Which perk is worth a lower salary for you: flexible hours, working from home, a 4-day week…? 🎁\n- Should employees be allowed to use their phones at work? Why / why not?\n- What are you supposed to do this week that you haven't done yet? Be honest! 😅",
     ),
-    suggested("**Sample answers:**\n- *I'd happily stop writing reports. I love working with people.*\n- *A 4-day week — I'd accept a lower salary for that.* 🎁\n- *Yes, but only for important calls.*\n- *I'm supposed to finish my presentation, but I haven't even started!* 😅"),
+    suggested("**Sample answers:**\n- *I want to stop writing reports. I love working with people.*\n- *A 4-day week — it's worth a lower salary.* 🎁\n- *Yes, but only for important calls.*\n- *I'm supposed to finish my presentation, but I haven't even started!* 😅"),
     tip("*If you have time:* “Rules for a perfect workplace” — together, write five rules for an ideal company using the target phrases (*Employees are allowed to… Nobody needs to… Managers are supposed to…*)."),
   ]),
 
@@ -191,6 +195,7 @@ export default lesson("b1-5.1", "What does it take?", () => [
       "Phrase of the day: snowed under",
       "⚖️ **I'm snowed under** = I have too much work.\n\n*Sorry, I can't come tonight — I'm snowed under with work this week.* ❄️📚",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about what different jobs need: skills, rules, sacrifices 💼\n- use *need to, needn't, be allowed to, be supposed to* 📋\n- play “What's my job?” 🕵️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

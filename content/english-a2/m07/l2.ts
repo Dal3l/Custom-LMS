@@ -199,6 +199,7 @@ export default lesson("a2-7.2", "How long…?", () => [
       { q: "become friends again after an argument =", options: ["*make up", "fall out", "lose touch"] },
     ]),
     box("Word of the day: BFF", "**BFF** 💕 = **B**est **F**riends **F**orever.\n\n*Aliya and Kate have been BFFs since they were six!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- say how long: *I've known her for ten years. I've lived here since 2019.* ⏳\n- ask *How long have you…?*\n- talk about your friends and your life 👫\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

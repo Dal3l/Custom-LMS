@@ -216,6 +216,7 @@ export default lesson("b2-6.2", "I'm having it fixed", () => [
       "Phrase of the day: if it ain't broke, don't fix it",
       "🛠️ Informal American saying (*ain't broke* = isn't broken): if something works well, don't try to change it.\n\n*Can you think of something that worked well until someone tried to “improve” it?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- talk about things you do yourself — and things you pay others to do 🔧\n- find out why we love furniture we built ourselves (even when it's wobbly) 🪑\n- hear how Leo's story with his dad's guitar ends 🎸\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

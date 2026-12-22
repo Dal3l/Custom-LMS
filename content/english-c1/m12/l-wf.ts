@@ -164,6 +164,7 @@ export default lesson("c1-12.wf", "Word formation at C1", () => [
       "Word of the day: sesquipedalian 📏",
       "**sesquipedalian** /ˌseskwɪpɪˈdeɪliən/ = (of a word) very long; (of a person or style) using a lot of long words\n\n*His sesquipedalian style made the report almost unreadable.* — and yes, it's a wonderfully self-describing word. 😄",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- master the C1 tricks: roots that change, two or three affixes in one word 🔬\n- learn affixes examiners love: *-ify, en-, counter-, -proof…*\n- discover the “lost positives” of English (*ruthless — but no “ruthful”?*) 🕵️\n- practise C1 Advanced Use of English Part 3 under time pressure ⏱️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

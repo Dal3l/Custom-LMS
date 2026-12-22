@@ -65,6 +65,8 @@ export default lesson("a1-8.1", "Love it or hate it", () => [
       ["watch", "a series"],
       ["play", "video games"],
     ]),
+    text("Use the new words. 🗣️", "- What's on your playlist: pop, jazz, classical, electronic? 🎧\n- Do you love or hate going shopping? Why?\n- When do you listen to music: on the bus, at home, at the gym?"),
+    suggested("**Sample answers:**\n- *Pop and some electronic music.*\n- *I love going shopping — but it's expensive!*\n- *On the bus and when I do homework.*"),
   ]),
 
   section("Grammar: love / like / hate + -ing", [
@@ -94,8 +96,8 @@ export default lesson("a1-8.1", "Love it or hate it", () => [
       ["Dana watches reality shows on Friday evening.", true],
       ["Leo takes photos of his dog.", false],
     ]),
-    text("Talk about the listening.", "- What does Dana love? What does Leo hate?\n- K-pop dance challenges, reality shows, old cameras — what do you think about them?\n- What trend do you love right now?"),
-    suggested("**Answers:**\n- *Dana loves dance challenges and her old camera. Leo hates dancing and reality shows.*\n- *I love K-pop challenges! / Reality shows are cringe. / Old cameras are cool.*\n- *I love… (anime, a new game, a song).*"),
+    text("Talk about the listening.", "- What does Dana love? What does Leo hate?\n- K-pop dance challenges, reality shows, old cameras — what do you think about them?\n- Are you like Dana or like Leo? Why?"),
+    suggested("**Answers:**\n- *Dana loves dance challenges and her old camera. Leo hates dancing and reality shows.*\n- *I love K-pop challenges! / Reality shows are cringe. / Old cameras are cool.*\n- *Like Dana — I love K-pop too!*"),
   ]),
 
   section("Video: Music genres", [
@@ -112,9 +114,9 @@ export default lesson("a1-8.1", "Love it or hate it", () => [
     suggested("**Things to say (fast!):** *pineapple on pizza, Mondays, K-pop, horror films, getting up early, selfies, cleaning your room, video calls, rainy days, anime.*\n\n**Sample answers:** *I love it! It's sweet. / I don't mind it. / I hate it! It's cringe!* 😬 *I hate Mondays — school!*\n\n**Then the student says things to you.**"),
     text(
       "Talk to your teacher.",
-      "- What are you obsessed with right now? 🤩\n- What's a vibe for you? ✨\n- What trend is cringe for you?\n- What do you love doing on the weekend? What do you hate doing?",
+      "- What are you obsessed with right now? 🤩\n- What's a vibe for you? ✨\n- What trend is cringe for you?\n- What does your family love? What does it hate? *My dad loves… My sister hates…*",
     ),
-    suggested("**Sample answers:**\n- *I'm obsessed with this new series.* 🤩\n- *Rain, a cup of tea and music — that's a vibe!* ✨\n- *Dancing on TikTok is cringe.*\n- *I love sleeping and meeting friends. I hate cleaning my room.*"),
+    suggested("**Sample answers:**\n- *I'm obsessed with this new series.* 🤩\n- *Rain, a cup of tea and music — that's a vibe!* ✨\n- *Dancing on TikTok is cringe.*\n- *My dad loves football. My sister hates rock music.*"),
   ]),
 
   section("Wrap-up", [
@@ -124,6 +126,7 @@ export default lesson("a1-8.1", "Love it or hate it", () => [
       { q: "swim → …", options: ["*swimming", "swiming", "swimmming"] },
     ]),
     box("Word of the day: obsessed", "**I'm obsessed with…** 🤩 = I love it a lot, I think about it all the time.\n\n*I'm obsessed with this new series — I watch it every day!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name music genres and hobbies\n- say *I love… / I don't mind… / I hate…* + -ing\n- talk about trends: *I'm obsessed with… It's a vibe!* ✨\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

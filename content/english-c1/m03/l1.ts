@@ -208,6 +208,7 @@ export default lesson("c1-3.1", "It would appear that…", () => [
       "Phrase of the day: take it with a pinch of salt",
       "🧂 Don't believe something completely: *I'd take that headline with a pinch of salt.*\n\n*What kind of news do you take with a pinch of salt?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why false news travels faster than the truth 📰\n- report things carefully when you're not sure: *It would appear that… He is said to have… This may well be…* 🌫️\n- retell a disputed news story like a careful journalist 🎙️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

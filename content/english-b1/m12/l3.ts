@@ -213,6 +213,7 @@ export default lesson("b1-12.3", "B1 Preliminary practice", () => [
       "Phrase of the day: break a leg!",
       "🍀 **Break a leg!** — a funny way to say *Good luck!* before a performance or an exam. Actors say it because saying “Good luck” in the theater is thought to bring bad luck!\n\n*Break a leg in your exam!* 🎓",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- try every part of the B1 Preliminary exam 🎓\n- learn one smart tip for each part 💡\n- find out how ready you are — and what to practice next 📈\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

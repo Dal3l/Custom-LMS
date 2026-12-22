@@ -75,6 +75,8 @@ export default lesson("b1-9.1", "She said she was…", () => [
       { q: "Bad news ___ very fast in a small town.", options: ["*spreads", "keeps", "admits"] },
       { q: "They love to ___ about celebrities' private lives.", options: ["*gossip", "explain", "pass on"] },
     ]),
+    text("Use the new words. 🗣️", "- Do you pass on gossip or keep it to yourself? Be honest! 🤫\n- When did someone get the wrong end of the stick about you? What happened?\n- How do you usually announce big news: in person, in a chat, on social media?"),
+    suggested("**Sample answers:**\n- *I keep it to myself — mostly!*\n- *My friend thought I was angry with her, but I was just tired.*\n- *In person to my family, then in a group chat.*"),
   ]),
 
   section("Reading: The secret group chat", [
@@ -112,6 +114,8 @@ export default lesson("b1-9.1", "She said she was…", () => [
       { q: "“I haven't invited anyone from his work yet.”", options: ["*Laura", "Asel", "Dana"] },
       { q: "“I told him I had to work.”", options: ["*Asel", "Leo", "Laura"] },
     ]),
+    text("Talk about the text.", "- What did Kenji ask Dana and Asel? What did they tell him?\n- Why is Kenji sad, do you think? What might he be thinking?\n- Report three things from the chat: *Laura said that… Asel promised that…*"),
+    suggested("**Sample answers:**\n- *He asked Dana what she was doing on Saturday. She said she was busy. Asel told him she had to work.*\n- *He thinks everyone has forgotten his birthday!*\n- *Laura said she wanted a surprise party. Asel said she would bring a chocolate cake. Leo said he had learned a new song.*"),
   ]),
 
   section("Grammar: Reported statements", [
@@ -207,6 +211,7 @@ export default lesson("b1-9.1", "She said she was…", () => [
       "Phrase of the day: a little bird told me",
       "🐦 **A little bird told me…** = I'm not going to say who told me this secret!\n\n*“How do you know it's my birthday?” — “A little bird told me!”* 😉",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- pass on what other people said: *She said she **was** tired.* 🗣️➡️\n- learn the difference between *say* and *tell* 🤔\n- talk about gossip and rumors 🤫\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

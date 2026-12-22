@@ -190,6 +190,7 @@ export default lesson("b2-2.1", "I'd been walking for hours", () => [
       "Phrase of the day: it's not about the destination, it's about the journey",
       "🛣️ The *journey* — what happens on the way — can matter more than where you're going. Leo would agree!\n\n*Do you agree? Tell me about a journey that was better than the place you went to.*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- tell travel stories where everything goes wrong 🧳💥\n- say what had been happening before something happened: *We'd been driving for six hours when the car broke down.* ⏳\n- laugh about disasters — afterwards! 😅\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

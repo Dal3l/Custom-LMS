@@ -194,6 +194,7 @@ export default lesson("a2-12.zero", "If you heat ice, it melts", () => [
       { q: "Wood doesn't sink, it…", options: ["*floats", "freezes", "melts"] },
     ]),
     box("Word of the day: a life hack 💡", "**a life hack** = a clever, simple way to do something better or faster\n\n*Life hack: if you can't find the end of the tape, put a paper clip on it!* 📎"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about things that are always true: *If you heat ice, it melts.* 🧊\n- give advice: *If you're tired, take a break!*\n- choose zero or first conditional 🤔\n- share your best life hacks 💡\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

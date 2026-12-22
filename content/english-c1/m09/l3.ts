@@ -196,6 +196,7 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
       "Phrase of the day: to have another language is to possess a second soul",
       "🦋 A saying often attributed to Charlemagne — though, like many famous quotes, nobody can prove he said it. Dana would agree with the idea anyway.\n\n*What has English given you that your other languages don't?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- explore words that other languages don't have 🌍\n- find out what science says about language and thought 🧠\n- discuss: *Do I change when I speak another language?* 🎭\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

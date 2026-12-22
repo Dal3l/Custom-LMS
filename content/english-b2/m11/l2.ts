@@ -229,6 +229,7 @@ export default lesson("b2-11.2", "Never have I seen…", () => [
       "Phrase of the day: you catch more flies with honey than with vinegar",
       "🍯 You get better results by being kind and polite than by being rude and aggressive — a lesson Ruslan knows well.\n\n*Do you agree? Can you think of an exception?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover the science of getting a “yes” 🧠✅\n- sound powerful and formal: Never have I… Not only… but also… 🎤\n- persuade your teacher to do something 😄\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

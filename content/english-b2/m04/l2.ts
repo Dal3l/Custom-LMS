@@ -185,6 +185,7 @@ export default lesson("b2-4.2", "I was going to…", () => [
       "Phrase of the day: If you want to make God laugh, tell him your plans",
       "😄 An old saying (Madina's grandmother loves it): life doesn't always follow our plans.\n\n*Has life ever laughed at one of your plans?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- tell stories about plans that changed: *I was going to move abroad, but…* 🔀\n- use the future in the past: *was about to, would, was supposed to* ⏪🔮\n- learn phrasal verbs for plans: *put off, call off, fall through* 📅\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

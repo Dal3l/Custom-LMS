@@ -198,6 +198,7 @@ export default lesson("c1-6.3", "Rewilding", () => [
       "Phrase of the day: nature finds a way",
       "🌱 Given time and space, life often recovers in surprising ways — like the saigas after 2015.\n\n*Where have you seen nature “find a way”?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover how wild animals are returning — including to the Kazakh steppe 🦌\n- read and hear stories of rewilding, and the arguments around it 🌾\n- design a rewilding project for your own region 🗺️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

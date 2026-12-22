@@ -212,6 +212,7 @@ export default lesson("a2-5.2", "Maybe, maybe not", () => [
       { q: "about 80% sure =", options: ["*probably", "definitely", "I doubt it"] },
     ]),
     box("Word of the day: a lifesaver", "**a lifesaver** 🛟 = a person or thing that helps you a lot when you have a problem.\n\n*You lent me your charger — you're a lifesaver!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- say how sure you are: *definitely, probably, I might…* 🤔\n- offer help and make promises: *I'll help you! I won't forget!* 🤞\n- decide things fast: *OK, I'll take the blue one!*\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

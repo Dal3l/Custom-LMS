@@ -152,6 +152,7 @@ export default lesson("a1-2.4", "Revision 1–2", () => [
       "- What's your nickname or username? 😎\n- What 3–5 things are in your project?\n- Photos or drawings? 📸🎨",
     ),
     suggested("**Sample answers:**\n- *My username is leo_gamer.* 😎\n- *My phone, my headphones, my sneakers and my keychain.*\n- *Photos. / Drawings — I like art.* 📸🎨\n\n**Help:** a good project has 3–5 things, a photo of each and 1–2 sentences: *This is my… It's…*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- review modules 1 and 2: *be, my / your / his / her, a / an, this / that / these / those, plurals*\n- check your vocabulary, grammar, reading and listening — get points! ⭐\n- start your project: **My profile + my things**\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

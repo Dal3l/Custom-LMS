@@ -166,6 +166,7 @@ export default lesson("a2-9.4", "Practical: Job interview", () => [
       { q: "I've ___ as a babysitter.", options: ["*worked", "work", "working"] },
     ]),
     box("Word of the day: a dream job", "**a dream job** 💭💼 = the perfect job for you.\n\n*Chocolate tester? That's my dream job!* 🍫"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read job ads and choose a job 💼\n- answer interview questions: *Tell me about yourself. Why do you want this job?* 🎤\n- have a real interview with your teacher!\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

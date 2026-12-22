@@ -196,6 +196,7 @@ export default lesson("c1-8.1", "They might have been working on…", () => [
       "Phrase of the day: chance favors the prepared mind",
       "🍀 Louis Pasteur's famous idea: lucky discoveries happen to people who are ready to notice them. Fleming noticed the mold; Daniyar noticed his ruined samples could be useful.\n\n*When did luck help you — because you were prepared?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover how some great inventions began as accidents 🧪\n- guess and judge what happened in the past: *They might have been working on… It can't have been checked… We needn't have…* 🔍\n- solve a mystery in a university lab 🕵️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

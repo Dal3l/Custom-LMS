@@ -188,6 +188,7 @@ export default lesson("a2-5.3", "Jobs of the future", () => [
       { q: "I'm not sure, but I ___ study law.", options: ["*might", "will definitely", "won't"] },
     ]),
     box("Word of the day: future-proof", "**future-proof** 🛡️ = something that will still be useful in the future.\n\n*Learning English is a future-proof skill!* 😉"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read and listen about how jobs are changing 🤖💼\n- talk about your dream job — and your real one\n- write a short article: *My job in 2040*\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

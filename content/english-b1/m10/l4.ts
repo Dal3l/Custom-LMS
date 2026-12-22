@@ -204,6 +204,7 @@ export default lesson("b1-10.4", "Revision 9–10", () => [
       "🕵️ Project: A detective story",
       "Write (or record) a short detective story.\n\n**Include:**\n- a mystery: something disappears or something strange happens\n- 2–3 witnesses: report what they said (*She told the detective that…*)\n- clues and deductions (*He must have… She can't have…*)\n- a surprising solution! 🎉\n\n📝 Written: 150+ words · 🎧 or a 2–3 minute audio story",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- check what you've learned in modules 9 and 10 ✅\n- try B1 Preliminary tasks for points 🎓\n- start your project: *A detective story* 🕵️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

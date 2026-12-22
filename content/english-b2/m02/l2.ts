@@ -196,6 +196,7 @@ export default lesson("b2-2.2", "Such a strange day", () => [
       "Phrase of the day: truth is stranger than fiction",
       "📚 Real life is sometimes more surprising than any story someone could invent — like the *Titan* and the *Titanic*.\n\n*Do you know a true story that sounds like fiction?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- tell stories so vividly that people can't stop listening 🎬\n- use *so / such… that*: *It was such a strange day that I wrote it down.* ✍️\n- find out why amazing coincidences aren't that amazing — mathematically! 🎲\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

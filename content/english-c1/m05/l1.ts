@@ -194,6 +194,7 @@ export default lesson("c1-5.1", "It's essential that he be…", () => [
       "Phrase of the day: an apple a day keeps the doctor away",
       "🍎 An old English saying: eating healthily keeps you well. Dr. Omarov would add: *…but only if you actually eat the apple.*\n\n*What health advice do you follow — and which do you ignore?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you know about health — myths and facts 🩺\n- give formal advice and recommendations: *I suggest that he see… It's vital that she not…* 📋\n- play doctor, safety instructor or manager — and sound professional 🧑‍⚕️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

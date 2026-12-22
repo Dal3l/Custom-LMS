@@ -140,6 +140,7 @@ export default lesson("a1-8.4", "Revision 7–8", () => [
     ),
     text("Plan your project. Talk to your teacher.", "- Page or video? 📝🎥\n- What's your best skill to show?\n- What photos can you add?"),
     suggested("**Sample answers:**\n- *A video! / A page.* 📝🎥\n- *Drawing. / Playing the guitar.*\n- *Photos of my drawings and my guitar.*\n\n**Help:** can / can't + love / hate + -ing + a favorite artist."),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- review modules 7 and 8: *can / can't, Can I…?, love / hate + -ing, me / him / them*\n- check your vocabulary, grammar, reading and listening — get points! ⭐\n- start your project: **My skills and hobbies**\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

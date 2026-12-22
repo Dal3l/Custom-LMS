@@ -214,6 +214,7 @@ export default lesson("b2-9.1", "They must have been planning it", () => [
       "Phrase of the day: the plot thickens",
       "🧩 Said when a situation becomes more complicated and mysterious — like the Cooper case after the money was found in 1980.\n\n*What's the most mysterious thing that has ever happened to you?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- solve (or try to solve!) famous mysteries 🕵️\n- make deductions about the past: He must have… She can't have… They might have… 🔍\n- play detective with your teacher 🧩\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

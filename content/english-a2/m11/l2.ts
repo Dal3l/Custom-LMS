@@ -192,6 +192,7 @@ export default lesson("a2-11.2", "Whose is it?", () => [
       { q: "a wallet made of… 👜", options: ["*leather", "glass", "wool"] },
     ]),
     box("Word of the day: finders keepers", "**Finders keepers!** 😏 = a (not very nice) saying: if you find something, you can keep it.\n\n*— That's my pen! — Finders keepers! — No, give it back!* 😄"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- say *It's mine! Is it yours? Whose is it?* 🔍\n- describe things: *It's made of leather / metal / wool…*\n- solve a mystery: whose things are these? 🕵️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

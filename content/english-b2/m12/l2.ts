@@ -204,6 +204,7 @@ export default lesson("b2-12.2", "Writing that works", () => [
       "Phrase of the day: easy reading is hard writing",
       "✍️ A saying with many versions, attributed to several writers (including Nathaniel Hawthorne). A text that's easy to read usually took a lot of work to write.\n\n*Which text of yours took the most work?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- review the five kinds of text in B2 First Writing ✍️\n- compare a weak essay with a strong one — and find out why 🔍\n- improve your own writing with an examiner's checklist ✅\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

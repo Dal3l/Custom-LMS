@@ -196,6 +196,7 @@ export default lesson("b2-3.4", "Practical: Brainstorming", () => [
       "Phrase of the day: two heads are better than one",
       "🧠🧠 Two people thinking together can solve a problem better than one. (As long as they think alone first! 😉)\n\n*When did working with someone help you solve a problem?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- learn why most brainstorms don't work — and how to fix them 💡\n- suggest ideas, build on other people's ideas and disagree politely 🤝\n- run your own brainstorm 🧠⚡\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

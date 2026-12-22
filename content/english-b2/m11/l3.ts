@@ -203,6 +203,7 @@ export default lesson("b2-11.3", "Speeches that changed history", () => [
       "Phrase of the day: less is more",
       "✂️ Using fewer words (or things) often has a stronger effect. Lincoln knew it: 270 words beat two hours.\n\n*Where else in life is less more?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover the secrets of the greatest speeches in history 🎤\n- learn the tricks that make words memorable: repetition, the rule of three, pauses ✨\n- give your own one-minute speech 🗣️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

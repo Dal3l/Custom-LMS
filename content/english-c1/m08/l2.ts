@@ -191,6 +191,7 @@ export default lesson("c1-8.2", "Dare we ask…?", () => [
       "Phrase of the day: with great power comes great responsibility",
       "🕸️ An old idea (made famous by a comic book superhero): the more you can do, the more carefully you must decide what to do.\n\n*Which new technology do you think needs the most responsibility?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- learn how scientists can now edit DNA — and why many of them are nervous 🧬\n- ask bold, formal questions: *Dare we…? Need we…? Ought we to…?* ⚖️\n- discuss real ethical dilemmas in science and technology 🤔\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

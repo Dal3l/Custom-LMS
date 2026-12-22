@@ -185,6 +185,7 @@ export default lesson("a2-8.4", "Revision 7–8", () => [
     ),
     text("Plan your project. Talk to your teacher.", "- Who is your newcomer? A tourist, a new student, a new colleague? 🧳\n- What's the most important rule they need to know? 📋\n- What mistake do newcomers usually make here? 😅"),
     suggested("**Sample answers:**\n- *A new student at my school.* 🧳\n- *You mustn't be late — the doors close at 8.* 📋\n- *They come in the wrong door! / They don't take off their shoes.* 😅"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- review modules 7 and 8: *just / already / yet, for / since, have to, must, should*\n- do tasks like in the **A2 Key** exam — and get points! ⭐\n- start your project: **A guide for newcomers** 🗺️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

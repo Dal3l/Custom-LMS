@@ -215,6 +215,7 @@ export default lesson("b2-7.2", "He's said to be…", () => [
       "Phrase of the day: a good name is worth more than gold",
       "🏅 Asel's grandmother's proverb (it exists in many languages!): your reputation is your most valuable possession.\n\n*Is there a similar proverb in your language?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what science says about gossip 🗣️🔬\n- report what people say — and decide when to change the tense ⏪\n- discuss whether we should believe rumors and online reviews ⭐\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

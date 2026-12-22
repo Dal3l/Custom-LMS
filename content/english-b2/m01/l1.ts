@@ -212,6 +212,7 @@ export default lesson("b2-1.1", "So, tell me about yourself", () => [
       "Phrase of the day: You never get a second chance to make a first impression",
       "🎯 A popular saying in business and job interviews. Is it true? The reading says first impressions *can* change — but it's hard work!\n\n*What's your best tip for a good first impression?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out how fast we judge strangers — and how often we're wrong 🧠\n- ask every kind of question: *Who called you? Who did you call? I was wondering if…* ❓\n- interview a “stranger” in five minutes 🎤\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

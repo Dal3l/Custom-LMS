@@ -210,6 +210,7 @@ export default lesson("a2-3.2", "The best in the world", () => [
       { q: "a very tall building =", options: ["*a skyscraper", "a waterfall", "an island"] },
     ]),
     box("Word of the day: GOAT", "**the GOAT** 🐐 = the **G**reatest **O**f **A**ll **T**ime (slang).\n\n*Messi or Ronaldo — who's the GOAT?* ⚽"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- learn amazing world records 🌍\n- say *the highest, the biggest, the most beautiful…*\n- compare with *as … as*\n- make your own quiz show 🎤\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

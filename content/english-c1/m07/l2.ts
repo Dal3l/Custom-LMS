@@ -192,6 +192,7 @@ export default lesson("c1-7.2", "Strange though it may seem…", () => [
       "Phrase of the day: one man's meat is another man's poison",
       "🍲 What one person loves, another can't stand. A perfect summary of Laura's and Leo's unpopular opinions.\n\n*What's your “meat” that others find “poison”?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why some flops become classics — and some hits are forgotten 🎬\n- tell stories with drama: *So popular was the show that… Little did we know… Gone are the days when…* 🎭\n- defend an unpopular opinion — and win the argument 🔥\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

@@ -194,6 +194,7 @@ export default lesson("c1-3.4", "Practical: Negotiating", () => [
       "Phrase of the day: you don't get what you deserve, you get what you negotiate",
       "💼 A popular saying among negotiators. Asel would add: *…and what you understand about the other side.*\n\n*What would you like to negotiate this year — at work, at home, or with yourself?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why the best negotiators ask “why?” before they say “no” 🍊\n- propose, concede and say no — politely: *What if we…? We could consider… provided that…* 🤝\n- negotiate a real deal in a role play 💼\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

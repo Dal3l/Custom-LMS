@@ -69,8 +69,8 @@ export default lesson("a1-6.2", "How often?", () => [
       "Answer with *always / usually / often / sometimes / never*:\n\n1. Do you sleep 8 hours? 😴\n2. Do you drink 6–8 glasses of water a day? 💧\n3. Do you eat fruit and vegetables? 🍎\n4. Do you do sport? 🏃\n5. Do you walk 30 minutes a day? 🚶\n6. Do you turn off your phone before bed? 📵\n\n**18–24 points:** Wow, a health star! ⭐\n**10–17 points:** Not bad! 👍\n**0–9 points:** Time for new habits! 😅",
     ),
     suggested("**Sample answers:**\n- *I sometimes sleep 8 hours.* 😴\n- *I never drink 8 glasses of water.* 💧\n- *I usually eat fruit.* 🍎\n- *I often do sport.* 🏃\n- *I always walk 30 minutes a day.* 🚶\n- *I never turn off my phone before bed.* 📵\n\n**Points:** always = 4, usually = 3, often = 2, sometimes = 1, never = 0."),
-    text("Talk to your teacher.", "- What's your score? Are you surprised?\n- What habit do you want to change? 💪\n- Ask your teacher the quiz questions! Who has more points?"),
-    suggested("**Sample answers:**\n- *My score is 14. Yes, I'm surprised!*\n- *I want to drink more water.* 💪\n- *Your answers (example): I always sleep 8 hours. I often drink water. I sometimes do sport…*"),
+    text("Talk to your teacher.", "- What's your score? Are you surprised?\n- What healthy thing does your mom or dad do every day? 🏃\n- Ask your teacher the quiz questions! Who has more points?"),
+    suggested("**Sample answers:**\n- *My score is 14. Yes, I'm surprised!*\n- *My dad walks every morning. My mom drinks a lot of water.*\n- *Your answers (example): I always sleep 8 hours. I often drink water. I sometimes do sport…*"),
   ]),
 
   section("Listening: A habits survey", [
@@ -126,6 +126,7 @@ export default lesson("a1-6.2", "How often?", () => [
       { q: "2 times a week =", options: ["*twice a week", "two week", "second week"] },
     ]),
     box("Word of the day: couch potato", "**a couch potato** 🛋️🥔 = a person who sits on the sofa and watches TV all day.\n\n*On Sunday I'm a couch potato!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- say how often: *always, usually, often, sometimes, never*\n- ask *How often do you…? Does she…?*\n- do a habits survey 📊\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

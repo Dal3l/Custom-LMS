@@ -204,6 +204,7 @@ export default lesson("b2-10.1", "The city in which I live", () => [
       "Phrase of the day: home is where the heart is",
       "💗 Home isn't a building — it's the place where the people and things you love are.\n\n*Where is home for you?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what makes a neighborhood a good place to live 🏘️\n- describe places and people precisely: the street on which…, the neighbor whose… 🧩\n- design your ideal neighborhood 🗺️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

@@ -201,6 +201,7 @@ export default lesson("a2-8.1", "School and work rules", () => [
       { q: "Yesterday I ___ work late.", options: ["*had to", "must", "have to"] },
     ]),
     box("Word of the day: work-life balance", "**work-life balance** ⚖️ = a good mix of work and free time.\n\n*Max's company has a great work-life balance: flexible hours, and you can bring your dog!* 🐶"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about rules: *You have to… You mustn't… You don't have to…* 📋\n- talk about rules at your work, school and home\n- design the perfect workplace 🏢\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

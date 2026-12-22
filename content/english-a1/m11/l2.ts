@@ -64,6 +64,8 @@ export default lesson("a1-11.2", "How much is it?", () => [
       ["$12.50", "twelve fifty"],
     ]),
     gaps("Write the number.", "1. three hundred and five → [305]\n2. six hundred and sixty → [660]\n3. a thousand → [1000/1,000]\n4. two hundred and eighteen → [218]"),
+    text("Use the new words. 🗣️", "- Do you pay by card or in cash? 💳\n- Do you get pocket money? What do you buy with it?\n- Where do you find good discounts?"),
+    suggested("**Sample answers:**\n- *By card — always.*\n- *Yes — 5,000 tenge a week. I buy snacks.*\n- *Online — on Kaspi and Wildberries.*"),
   ]),
 
   section("Reading: Online shop", [
@@ -127,9 +129,9 @@ export default lesson("a1-11.2", "How much is it?", () => [
     suggested("**Your lines (the shop assistant):** *Hello! Can I help you? — This pen is 2 dollars. These headphones are 40 dollars. — They're on sale today! — Yes, you can pay by card. — Here you are. Thank you!*\n\n**Sample student lines (the customer):** *How much is this lamp? How much are these sneakers? That's expensive! Can I pay by card? I'll take it, please.*\n\n**Then change roles.**"),
     text(
       "Talk to your teacher.",
-      "- Do you get pocket money? What do you spend it on? 👛\n- Do you save money? For what? 🐷\n- What's the best present for a friend? Is an expensive present always the best? 🎁\n- Online shopping or shops — what's better?",
+      "- Do you get pocket money? What do you spend it on? 👛\n- What do teenagers spend a lot of money on? 🛍️\n- What's the best present for a friend? Is an expensive present always the best? 🎁\n- Online shopping or shops — what's better?",
     ),
-    suggested("**Sample answers:**\n- *Yes, I do. I spend it on food and games.* 👛\n- *Yes, I save money for a new phone.* 🐷\n- *A good book or a nice photo. No, an expensive present isn't always the best.* 🎁\n- *Online — it's easy. / Shops — I like walking.*"),
+    suggested("**Sample answers:**\n- *Yes, I do. I spend it on food and games.* 👛\n- *Clothes, games and food delivery.*\n- *A good book or a nice photo. No, an expensive present isn't always the best.* 🎁\n- *Online — it's easy. / Shops — I like walking.*"),
   ]),
 
   section("Wrap-up", [
@@ -139,6 +141,7 @@ export default lesson("a1-11.2", "How much is it?", () => [
       { q: "lower prices =", options: ["*a sale", "a budget", "delivery"] },
     ]),
     box("Word of the day: haul", "Remember **haul** from module 2? 🛍️ = a video about things you buy.\n\n*My back-to-school haul: $50, five things!* Today you can say the prices too!"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- say big numbers and prices: *$350, 1,000 tenge*\n- ask *How much is it? How many…?*\n- talk about shopping, pocket money and presents 🎁\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

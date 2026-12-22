@@ -76,6 +76,8 @@ export default lesson("b1-6.2", "Fake or fact?", () => [
       { q: "Bad news ___ faster than good news online.", options: ["*spreads", "edits", "misleads"] },
       { q: "A news website with real journalists is usually more ___.", options: ["*reliable", "viral", "edited"] },
     ]),
+    text("Use the new words. 🗣️", "- What clickbait headline have you seen recently? Did you click? 😅\n- How do rumors spread at school or at work?\n- What evidence do you need before you believe a news story?"),
+    suggested("**Sample answers:**\n- *\"You won't believe what this cat did!\" — yes, I clicked.*\n- *In group chats — very fast!*\n- *Photos, several sources and the name of the journalist.*"),
   ]),
 
   section("Video: How to spot fake news", [
@@ -123,6 +125,8 @@ export default lesson("b1-6.2", "Fake or fact?", () => [
       "Find words in the article.",
       "1. exciting and full of emotion: [dramatic]\n2. got (a call, a letter): [received]\n3. a search that shows where a picture has been used: a reverse image [search]\n4. looking real, like in life: [realistic]\n5. a very strong storm: a [hurricane]\n6. a company that reports news: a news [organization/organisation]",
     ),
+    text("Talk about the text.", "- How was the fake photo made? How was it discovered?\n- Why do people share fakes so quickly, say the experts?\n- A friend sends you a shocking post in a group chat. What do you check before you share it? 🔍"),
+    suggested("**Answers:** *The leopard photo was taken years earlier in another country, and the street was added with an editing app. A journalist found it with a reverse image search.*\n\n**Sample answers:**\n- *Because fakes make us feel strong emotions — fear, anger, surprise.*\n- *Who posted it, the date, and if a real news site reports it.*"),
   ]),
 
   section("Grammar: More passives", [
@@ -166,7 +170,7 @@ export default lesson("b1-6.2", "Fake or fact?", () => [
     suggested("**Your headlines (examples):**\n- *Real: \"Man finds lost wedding ring inside a carrot.\"*\n- *Fake: \"Scientists prove cats can read.\"*\n- *Real: \"Iceland has no mosquitoes.\"*\n\n**Sample student reasoning:** *It sounds too perfect. There's no source. It could be checked on a reliable website.* 🔍"),
     text(
       "Talk to your teacher.",
-      "- Should social media companies be made to remove fake news? Who should decide what's fake? ⚖️\n- Should AI images always be marked as AI? Why / why not?\n- Has a fake story ever been shared in your family chat? What happened?\n- What would you teach a 12-year-old about fake news?",
+      "- Should social media companies be made to remove fake news? Who should decide what's fake? ⚖️\n- Should AI images always be marked as AI? Why / why not?\n- Has a fake story ever been shared in your family chat? What happened?\n- What do 12-year-olds need to know about fake news?",
     ),
     suggested("**Sample answers:**\n- *Yes, they should be made to remove it — but independent experts should decide.* ⚖️\n- *Yes — people should know if an image was created by AI.*\n- *Yes — a fake message about free money from the bank. My aunt believed it!*\n- *Always check the source before you share.*"),
     tip("For the headline game, prepare 6 headlines: 3 real recent (surprising but true) ones from reliable sites and 3 invented. Make the student justify each answer with language from the lesson."),
@@ -183,6 +187,7 @@ export default lesson("b1-6.2", "Fake or fact?", () => [
       "Phrase of the day: Don't believe everything you read",
       "🧐 **Take it with a pinch of salt** = don't believe it completely.\n\n*He says he met a celebrity on the bus — I'd take that with a pinch of salt!* 🧂",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- learn how fake news spreads — and how to stop it 🕵️\n- use passives like *It **has been shared** a million times. It **can be changed** with AI.* 📱\n- play “fact-checker” 🔍\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

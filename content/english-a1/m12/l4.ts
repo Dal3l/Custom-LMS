@@ -147,6 +147,7 @@ export default lesson("a1-12.4", "Final revision", () => [
     ),
     text("Plan your video. Talk to your teacher.", "- Where do you want to film? 🎥\n- What photos or things can you show?\n- What's the most interesting thing about you?"),
     suggested("**Sample answers:**\n- *In my room. / In the park.* 🎥\n- *My guitar, my drawings and photos of my family.*\n- *I can speak three languages!*\n\n**Help:** use all A1 topics — me, family, home, day, skills, right now, the past."),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- review the whole A1 course — 12 modules! 🎉\n- check your vocabulary, grammar, reading and listening — get points! ⭐\n- start your final project: **Me in English** 🎥\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

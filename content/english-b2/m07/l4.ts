@@ -204,6 +204,7 @@ export default lesson("b2-7.4", "Practical: Tactful conversations", () => [
       "Phrase of the day: it's not what you say, it's how you say it",
       "🪶 The same message can hurt or help — depending on the words, the moment and the tone.\n\n*Can you remember a time when how something was said mattered more than what was said?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- turn blunt words into tactful ones 🪶\n- give feedback without hurting people — and take criticism well 🤝\n- apologize properly 🙏\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

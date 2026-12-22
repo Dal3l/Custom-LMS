@@ -204,6 +204,7 @@ export default lesson("b2-4.1", "By 2050, we'll have…", () => [
       "Phrase of the day: the best way to predict the future is to create it",
       "🔮 A famous idea, often credited to management thinker Peter Drucker (and others). Instead of guessing the future, build it.\n\n*What are you creating now for your future?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- look at what experts are fairly sure about for 2050 🔮\n- say what will have happened by then: *By 2050, cities will have grown.* ⏳\n- talk about how likely things are: *bound to, unlikely to, there's a good chance…* 🎲\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

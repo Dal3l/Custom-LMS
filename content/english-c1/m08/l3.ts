@@ -208,6 +208,7 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
       "Phrase of the day: there's no such thing as a free lunch",
       "🍱 Everything has a cost, even if someone else pays it. Leo and Ji-woo would agree: the real question is *who pays, and how?*\n\n*Has today's debate changed your mind?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- hear how a heavy metal band went to war with a teenage programmer — and what happened next 🤘\n- discuss who should own songs, books and scientific knowledge 📚\n- debate: *This house believes that knowledge and music should be free.* ⚖️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

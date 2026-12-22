@@ -205,6 +205,7 @@ export default lesson("b2-9.4", "Practical: A formal debate", () => [
       "Phrase of the day: agree to disagree",
       "🤝 To accept that two people have different opinions and stop arguing — politely. Not every debate ends with everyone agreeing, and that's fine.\n\n*Is there a topic where you and a friend have agreed to disagree?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- learn to spot weak arguments (and avoid them!) 🚩\n- master the language of a formal debate 🎤\n- hold a full debate with judges and a scoring sheet ⚖️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

@@ -191,6 +191,7 @@ export default lesson("b2-7.3", "Back in Black", () => [
       "Phrase of the day: fall seven times, stand up eight",
       "💪 A Japanese proverb (七転び八起き, nana korobi ya oki): what matters is not how often you fall, but that you always get up again.\n\n*Who is the most resilient person you know?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- hear the story of one of the greatest comebacks in rock history 🤘\n- learn words for setbacks and comebacks 📉📈\n- talk about what helps people pick themselves up after a fall 💪\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

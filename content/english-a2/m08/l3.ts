@@ -178,6 +178,7 @@ export default lesson("a2-8.3", "Rules around the world", () => [
       { q: "In Japan, people often ___ to say hello.", options: ["*bow", "kiss", "hug"] },
     ]),
     box("Word of the day: When in Rome…", "**When in Rome, do as the Romans do** 🏛️ = when you're in another country, follow its customs.\n\n*I don't usually slurp my noodles, but in Tokyo — when in Rome!* 🍜"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- learn about manners in different countries 🌍\n- compare them with your country\n- write tips for visitors to your country ✍️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

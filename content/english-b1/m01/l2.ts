@@ -34,9 +34,9 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
     suggested("**Sample answers:** *Tea! Night owl. Text. Improvise. Pizza with two friends. Mountains. Book. Cats.*\n\n**Your guess (example):** *I think you're an introvert — you like quiet evenings and small groups. And you're spontaneous!* 🧩\n\n**Then swap:** the student asks you and guesses your personality."),
     text(
       "Talk to your teacher.",
-      "- Describe yourself in three words. Would your best friend choose the same three? What about your mom? 🤔\n- In what ways are you like your parents — and in what ways are you completely different?\n- Has your personality changed in the last five years? What changed it — a person, a job, a difficult moment?",
+      "- Describe yourself in three words. Does your best friend agree? What about your mom? 🤔\n- In what ways are you like your parents — and in what ways are you completely different?\n- Has your personality changed in the last five years? What changed it — a person, a job, a difficult moment?",
     ),
-    suggested("**Sample answers:**\n- *Reliable, curious and stubborn. My best friend would say \"funny\" instead of \"reliable\"!* 🤔\n- *I'm hard-working like my dad, but I'm much more outgoing than my parents.*\n- *Yes — I've become more confident since I started working. My first job changed me.*"),
+    suggested("**Sample answers:**\n- *Reliable, curious and stubborn. My best friend says \"funny\", not \"reliable\"!* 🤔\n- *I'm hard-working like my dad, but I'm much more outgoing than my parents.*\n- *Yes — I've become more confident since I started working. My first job changed me.*"),
     tip("Help with words when the student is stuck, but write them down — they come back in the vocabulary below. Share your own three words and ask the student to guess what your friends would say about you."),
   ]),
 
@@ -75,6 +75,8 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
       "Complete with an adjective from this lesson.",
       "1. He's never on time and forgets everything. He's so [unreliable]. ⏰\n2. She tells lies all the time — she's [dishonest].\n3. My brother hates waiting — he's very [impatient]. 😤\n4. Leo's desk is a mess and he can never find anything. He's [disorganized].\n5. Kenji wants to be a manager by thirty — he's very [ambitious].\n6. Don't criticize her work too much — she's quite [sensitive].\n7. He left his little sister alone at home. That was really [irresponsible]!\n8. Dana loves parties and new people — she's very [outgoing].",
     ),
+    text("Use the new words. 🗣️", "- Which two words from the list describe you best? Which one doesn't describe you at all?\n- Which quality is the most important in a flatmate: reliable, easy-going or down-to-earth? Why?\n- Your friend is moody today and doesn't want to talk. What do you do? 😶"),
+    suggested("**Sample answers:**\n- *I'm easy-going and a bit sensitive. I'm definitely not ambitious!*\n- *Reliable — I need someone who pays the rent on time.*\n- *I give her some space and send a funny meme later.*"),
   ]),
 
   section("Reading: Introverts and extroverts", [
@@ -181,7 +183,7 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
       "Describe a person 👥",
       "Think of a person you know very well (a friend, a relative, a colleague). Tell your teacher:\n\n- What are they like? Give **examples** — not just adjectives: *She's generous — she always…*\n- How long have you known them?\n- What have they been doing lately?\n- Do you think they've changed since you first met? How?\n\nYour teacher guesses: introvert or extrovert? 🔋",
     ),
-    suggested("**Sample answer:** *I'd like to talk about my best friend Aida. She's really generous — she always shares everything and never forgets birthdays. I've known her for twelve years. Lately she's been learning to drive. She's changed a lot since we met — she used to be shy, but now she's much more confident.*\n\n**Ask more:** *Can you give me an example? What's her worst quality? Would she agree with you?*"),
+    suggested("**Sample answer:** *I'd like to talk about my best friend Aida. She's really generous — she always shares everything and never forgets birthdays. I've known her for twelve years. Lately she's been learning to drive. She's changed a lot since we met — she used to be shy, but now she's much more confident.*\n\n**Ask more:** *Can you give me an example? What's her worst quality? Does she agree with you?*"),
     text(
       "Talk to your teacher.",
       "- Which is more important in a friend: being reliable or being fun? Why?\n- Is it good to be stubborn sometimes? When?\n- Can you be ambitious and easy-going at the same time? 🚀😌\n- What personality do you need for your job or your dream job?",
@@ -200,6 +202,7 @@ export default lesson("b1-1.2", "I think vs I'm thinking", () => [
       "Word of the day: down-to-earth",
       "🌍 **down-to-earth** = practical, simple, not proud — even if you're rich or famous.\n\n*She's a famous singer, but she's really down-to-earth — she still takes the bus!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- describe personality: *reliable, stubborn, easy-going…* 🧩\n- use state verbs: *I know, I believe, it seems* — and *I think* vs *I'm thinking* 🧠\n- choose between *I've read* and *I've been reading* 📚\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

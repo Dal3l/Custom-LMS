@@ -112,9 +112,9 @@ export default lesson("a1-12.3", "Life before smartphones", () => [
   section("Let's talk: Then and now", [
     text(
       "Debate: Then or now? ⚖️",
-      "Choose and say why:\n\n- Letters ✉️ or messages 💬?\n- A paper map 🗺️ or a map app 📱?\n- Photos on film 📸 or 1,000 photos on your phone?\n- TV at a fixed time 📺 or streaming?\n\n*I think … was better, because… / Now it's better, because…*",
+      "Choose and say why:\n\n- Letters ✉️ or messages 💬?\n- A letter ✉️ or a text message 📱? What's nicer?\n- Photos on film 📸 or 1,000 photos on your phone?\n- TV at a fixed time 📺 or streaming?\n\n*I think … was better, because… / Now it's better, because…*",
     ),
-    suggested("**Sample answers:**\n- *Letters were better — they're special. / Messages — they're fast.* ✉️💬\n- *A map app is better. It's easy.* 🗺️📱\n- *Photos on film were better — every photo was special.* 📸\n- *Now it's better — streaming! I watch at any time.* 📺"),
+    suggested("**Sample answers:**\n- *Letters were better — they're special. / Messages — they're fast.* ✉️💬\n- *A letter is nicer, but a text is faster.*\n- *Photos on film were better — every photo was special.* 📸\n- *Now it's better — streaming! I watch at any time.* 📺"),
     text("Challenge: one day without a smartphone 📵", "Plan a day without your phone: *How do you wake up? How do you find the way? How do you call friends?* Can you do it? 😅"),
     suggested("**Sample answer:** *I wake up with an old alarm clock. I find the way with a paper map. I call friends from the home phone. I can do it! / No, I can't do it!* 😅"),
   ]),
@@ -126,6 +126,7 @@ export default lesson("a1-12.3", "Life before smartphones", () => [
       { q: "📼 music in your pocket in the 80s =", options: ["*a Walkman", "Spotify", "a CD player"] },
     ]),
     box("Word of the day: retro", "**retro** 📼✨ = old style, but cool again.\n\n*Instant cameras and vinyl records are retro — they're popular again!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name old technology 📼☎️💿\n- compare *then* and *now*: *There was… Now there is…*\n- imagine one day without a smartphone 📵\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

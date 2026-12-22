@@ -38,9 +38,9 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- What's one new thing in your life this year — a hobby, a habit, a series, a person? How did it start?\n- Is there something you keep putting off? Why do you think you avoid it? 😅\n- Who haven't you seen for a long time that you'd really love to catch up with? What would you ask them first?",
+      "- What's one new thing in your life this year — a hobby, a habit, a series, a person? How did it start?\n- Is there something you keep putting off? Why do you think you avoid it? 😅\n- Who haven't you seen for a long time? What do you want to ask them first?",
     ),
-    suggested("**Sample answers:**\n- *I've taken up running. A friend invited me to a park run and I've been going every Saturday since then.*\n- *Going to the dentist! I hate it, so I keep putting it off.* 😅\n- *My cousin who lives in Canada. I'd ask: \"How's life there? Do you miss home?\"*"),
+    suggested("**Sample answers:**\n- *I've taken up running. A friend invited me to a park run and I've been going every Saturday since then.*\n- *Going to the dentist! I hate it, so I keep putting it off.* 😅\n- *My cousin who lives in Canada. I want to ask: \"How's life there? Do you miss home?\"*"),
     tip("Answer the questions yourself first, with real details — it makes the student open up. Use the new grammar naturally (*I've been reading a great book lately…*), but don't explain it yet."),
   ]),
 
@@ -83,6 +83,8 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
       "🌱 Good change": ["take up a sport", "a fresh start", "settle in well", "sign up for a course", "get into reading"],
       "🔥 Bad change": ["burn out", "put off important things", "give up too early", "fall behind at work", "lose touch with friends"],
     }),
+    text("Use the new words. 🗣️", "- What have you done lately that's new? Have you taken up a hobby or signed up for a course?\n- Who do you find hard to keep up with — a friend, a sibling, the news? Why?\n- A new student has just joined your class. What can help them settle in quickly? 🌱"),
+    suggested("**Sample answers:**\n- *Lately I've taken up running, and I've signed up for a photography course.*\n- *My cousin — she travels so much, I can't keep up with her stories!*\n- *Invite them to lunch, show them the school, add them to the class chat.*"),
   ]),
 
   section("Listening: Long time no see!", [
@@ -107,7 +109,7 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
       ["Dana has completely given up sugar.", false],
       ["Dana has been thinking about a change for a long time.", true],
     ]),
-    text("Talk about the listening.", "- What has Leo been doing since he came back from Berlin?\n- What has Dana been doing this year? What does she want to change?\n- Which of them would you like to have a coffee with? Why?"),
+    text("Talk about the listening.", "- What has Leo been doing since he came back from Berlin?\n- What has Dana been doing this year? What does she want to change?\n- Which of them do you want to have a coffee with? Why?"),
     suggested("**Answers:** *Leo has been working remotely for a German company, staying with his parents and learning the guitar. Dana has been training for a marathon, has given up sugar (mostly) and has been doing an online design course — she wants to leave the bank and work in design.*\n\n**Sample opinion:** *Dana — she's brave to change her career at thirty.*"),
   ]),
 
@@ -166,7 +168,7 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
     suggested("**Your lines (the old friend):** *Hi! Wow, long time no see! I've been living in Istanbul for the last two years — I've been working for a travel company. I've taken up diving, and I've given up coffee, believe it or not! I've been putting off learning Turkish properly…*\n\n**Sample student questions:** *Where have you been living? What have you been doing lately? How long have you been diving? What made you give up coffee?*\n\n**Check:** the Present Perfect Continuous for recent activities: *I've been doing…*"),
     text(
       "Talk to your teacher.",
-      "- What have you been doing lately to look after yourself? 🧘\n- Have you ever felt close to burning out? What helped?\n- What's something you've been meaning to try for years? What's stopping you?\n- If you could have a fresh start somewhere, where would it be and why? 🌱",
+      "- What have you been doing lately to look after yourself? 🧘\n- Have you ever felt close to burning out? What helped?\n- What's something you've been meaning to try for years? What's stopping you?\n- Imagine a fresh start somewhere new. Where is it, and why? 🌱",
     ),
     suggested("**Sample answers:**\n- *I've been going to bed earlier and walking more.* 🧘\n- *Yes, last year before my exams. A week in the mountains helped me.*\n- *Pottery — I've been meaning to try it for years, but I never have time.*\n- *By the sea in Portugal — life seems slower there.* 🌱"),
     tip("*If you have time:* “Then and now” — the student says 3 true things and 1 lie about the last year (*I've been learning to cook. I've given up coffee…*). You ask *How long have you been…?* and guess the lie."),
@@ -183,6 +185,7 @@ export default lesson("b1-1.1", "What have you been up to?", () => [
       "Phrase of the day: Long time no see!",
       "👋 **Long time no see!** = I haven't seen you for a long time! (informal, very common)\n\n*Leo! Long time no see! What have you been up to?*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about what you've been doing lately: *I've been learning… I've been working on…* 🔄\n- learn phrasal verbs for life changes: *take up, give up, catch up* 📈\n- catch up with an old friend — in English! ☕\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

@@ -173,6 +173,7 @@ export default lesson("a2-4.3", "Gap year", () => [
       { q: "We ___ to Seoul on 1 March. (tickets booked)", options: ["*'re flying", "fly", "flew"] },
     ]),
     box("Word of the day: wanderlust", "**wanderlust** 🌍✨ = a strong wish to travel and see the world.\n\n*After her year in Japan, Aruzhan has serious wanderlust!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about people who took a year off ✈️🌱\n- talk about the good and the bad sides\n- plan your ideal “gap year” and write an email\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

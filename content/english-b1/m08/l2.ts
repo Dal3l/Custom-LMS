@@ -78,6 +78,8 @@ export default lesson("b1-8.2", "Real or imaginary?", () => [
       { q: "Students get a 10% ___ at this café.", options: ["*discount", "condition", "receipt"] },
       { q: "Keep the ___ in case you want to return it.", options: ["*receipt", "budget", "deal"] },
     ]),
+    text("Use the new words. 🗣️", "- Do people haggle in your country? Where?\n- What's overpriced but you still buy it? Is it worth it?\n- If a new jacket broke after a week, what would you do? 🧾"),
+    suggested("**Sample answers:**\n- *Yes — at the bazaar, never in malls.*\n- *Coffee at cafés! It's worth it for the atmosphere.*\n- *I'd take it back with the receipt and ask for a refund.*"),
   ]),
 
   section("Listening: The bike deal", [
@@ -173,6 +175,7 @@ export default lesson("b1-8.2", "Real or imaginary?", () => [
       "Phrase of the day: a steal",
       "🦹💰 **It's a steal!** = it's so cheap, it's almost like stealing it.\n\n*A leather jacket for 10 dollars? That's a steal!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- tell real possibilities from dreams: *If it **rains**, we**'ll**… / If I **lived** by the sea, I**'d**…* 🌧️🏖️\n- use *unless, as long as, in case* 🔑\n- haggle and agree on a deal 🤝\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

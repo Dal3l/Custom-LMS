@@ -194,6 +194,7 @@ export default lesson("b2-10.4", "Revision 9–10", () => [
       ["I can write a report with headings.", true],
     ]),
     tip("This list is for reflection: if the student wants to say “false”, talk about it and plan review. Count the points from today's tasks together."),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you remember from modules 9–10 🧠\n- try all four parts of B2 First Listening 🎧\n- plan a report: “How to improve our neighborhood” 📋\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

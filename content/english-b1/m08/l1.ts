@@ -77,6 +77,8 @@ export default lesson("b1-8.1", "If I won a million", () => [
       "👍 good with money": ["saving up for something important", "comparing prices", "investing carefully", "paying back what you owe", "buying a bargain you need"],
       "👎 bad with money": ["wasting money on things you don't need", "being always broke before payday", "borrowing and forgetting to pay back", "buying lottery tickets every day", "spending a fortune on taxis"],
     }),
+    text("Use the new words. 🗣️", "- What do people waste money on, in your opinion?\n- If you won the lottery, what's the first thing you'd buy?\n- Is it OK to borrow money from friends? What do you do if a friend owes you money? 💸"),
+    suggested("**Sample answers:**\n- *Coffee every day and things they never use.*\n- *I'd buy my parents a house.*\n- *Small amounts are OK. If they owe me money, I remind them politely.*"),
   ]),
 
   section("Listening: What would you do with a million?", [
@@ -174,6 +176,7 @@ export default lesson("b1-8.1", "If I won a million", () => [
       "Phrase of the day: money doesn't grow on trees",
       "🌳💵 **Money doesn't grow on trees!** = money isn't easy to get, so don't waste it. (Parents love this one!)\n\n*“Can I have a new phone?” — “Money doesn't grow on trees!”*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- imagine impossible situations: *If I had a time machine, I'd…* 🕰️\n- use the Second Conditional: *If I **won** a million, I**'d** buy…* 💰\n- play a game of difficult dilemmas 🤔\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

@@ -209,6 +209,7 @@ export default lesson("b2-10.2", "Having lived abroad…", () => [
       "Phrase of the day: when in Rome, do as the Romans do",
       "🏛️ When you're in another country, follow the local customs. (Lucas learned this on his first day in Seoul! 😄)\n\n*What should a visitor to your country know?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why “Where are you from?” can be a difficult question 🌍\n- tell stories more elegantly: Having arrived…, Feeling homesick…, Built in 1890… ✍️\n- compare life in two countries 🇰🇿🇯🇵🇧🇷🇬🇧\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

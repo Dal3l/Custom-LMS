@@ -183,6 +183,7 @@ export default lesson("a2-1.1", "What did you do?", () => [
       { q: "What ___ you do yesterday?", options: ["*did", "do", "were"] },
     ]),
     box("Word of the day: weekend vibes", "**no regrets** 😎 = I'm happy about it, I don't think it was wrong.\n\n*I ate three pieces of pie. No regrets!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about last weekend and holidays\n- ask *Did you…? What did you…?*\n- say *I didn't…*\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

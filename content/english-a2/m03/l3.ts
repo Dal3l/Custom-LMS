@@ -186,6 +186,7 @@ export default lesson("a2-3.3", "City vs country", () => [
       { q: "In my ___, the country is better.", options: ["*opinion", "think", "idea of"] },
     ]),
     box("Word of the day: concrete jungle", "**a concrete jungle** 🏙️🌴 = a big city with a lot of buildings and not much nature.\n\n*New York is a concrete jungle — but Central Park is beautiful!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read and listen to opinions: city or country? 🏙️🌳\n- give your opinion with reasons: *I think… because…*\n- have a debate and write an email\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

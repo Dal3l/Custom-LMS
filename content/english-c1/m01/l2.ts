@@ -196,6 +196,7 @@ export default lesson("c1-1.2", "She will keep doing that", () => [
       "Phrase of the day: a creature of habit",
       "🐢 Someone who likes to do the same things in the same way every day: *Kenji is a creature of habit — he'll have the same lunch every day for a year.*\n\n*Are you a creature of habit? What would you never change?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- talk about the habits we love — and the ones that drive us mad 😤\n- describe typical behavior: *He'll sit for hours… She WILL leave her cups everywhere! He keeps interrupting…* 🔁\n- describe a person so well that your partner guesses who it is 🕵️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

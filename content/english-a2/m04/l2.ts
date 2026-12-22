@@ -203,6 +203,7 @@ export default lesson("a2-4.2", "My week ahead", () => [
       { q: "Sorry, I'm ___ on Friday.", options: ["*busy", "free", "booked"] },
     ]),
     box("Word of the day: FOMO", "**FOMO** 😰📱 = **F**ear **O**f **M**issing **O**ut — when you think other people are having fun without you.\n\n*I'm staying at home tonight, but I'm getting FOMO from everyone's stories!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about your arrangements: *I'm meeting… on Friday* 📅\n- ask *What are you doing this weekend?*\n- find a time to meet — when everyone is busy! 😅\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

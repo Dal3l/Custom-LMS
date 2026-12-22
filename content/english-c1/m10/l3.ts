@@ -201,6 +201,7 @@ export default lesson("c1-10.3", "The quiet leaders", () => [
       "Phrase of the day: one good question",
       "❓ Bolat changed a student's life by asking one question: *Why do you look so sad?* Quiet leaders often lead with questions, not answers.\n\n*What question would you like someone to ask you?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover why some of the most influential people in history were quiet 🤫\n- read and listen about leaders who never shouted 📖🎧\n- decide who can really be called a leader — and build words from *lead, decide, humble* 🧱\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

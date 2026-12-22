@@ -212,6 +212,7 @@ export default lesson("a2-5.1", "In 2050", () => [
       { q: "a car with no driver =", options: ["*a self-driving car", "an electric car", "a smart car"] },
     ]),
     box("Word of the day: sci-fi", "**sci-fi** 🚀👽 = science fiction — films and books about the future, space and technology.\n\n*Video calls were sci-fi in 1900. Now they're normal!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read predictions from 1900 — did they come true? 🔮\n- make predictions: *Robots will… People won't…*\n- imagine your life in 2050 🚀\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

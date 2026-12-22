@@ -193,6 +193,7 @@ export default lesson("c1-12.3", "C1 Advanced practice", () => [
       ["I know my weakest part and how to practice it.", true],
     ]),
     tip("Count the points from today. Compare results across parts and agree on a practice plan for the weakest one. If the student is planning to take the real exam, recommend official Cambridge practice tests and timed practice under exam conditions."),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you know about the C1 Advanced exam 🎓\n- try every paper: Reading and Use of English, Listening, Speaking — and plan your Writing 📝🎧🗣️\n- find your strongest and weakest part — and make a plan 🎯\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

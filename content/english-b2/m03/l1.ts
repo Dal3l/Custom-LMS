@@ -200,6 +200,7 @@ export default lesson("b2-3.1", "It came to me in a dream", () => [
       "Phrase of the day: inspiration exists, but it has to find you working",
       "🎨 A line often attributed to Pablo Picasso: ideas come to people who are already working hard.\n\n*Do you agree? Or have you had a great idea out of nowhere?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover famous ideas that came in dreams 🌙\n- use advanced forms: *He's said to have dreamed it. I hate being interrupted.* 🧠\n- talk about where YOUR best ideas come from 💡\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

@@ -59,6 +59,8 @@ export default lesson("a1-11.3", "Food trends", () => [
       ["fresh", "old"],
       ["homemade", "from a shop"],
     ]),
+    text("Use the new words. 🗣️", "- Do you know a vegetarian or a vegan? What do they eat? 🥗\n- What's your favorite recipe? Who cooks it?\n- Where can you buy fresh fruit in your city?"),
+    suggested("**Sample answers:**\n- *Yes, my friend is vegetarian. She eats vegetables, eggs and cheese.*\n- *My grandma's plov!*\n- *At the bazaar — it's fresh and cheap.*"),
   ]),
 
   section("Reading: Viral food", [
@@ -91,8 +93,8 @@ export default lesson("a1-11.3", "Food trends", () => [
 
   section("Video: Food trends", [
     video("Watch the first 3–4 minutes. A YouTuber makes TikTok food trends. Which food does he make?", "u5Glr8CCoMU"),
-    text("Talk to your teacher.", "- Which food from the video do you want to try? 😋\n- Which looks strange? 🤢\n- Is it easy or difficult to cook?"),
-    suggested("**Answers (check with the video):**\n- *I want to try the pancake cereal.* 😋\n- *The pickle ice cream looks strange.* 🤢\n- *It's easy to cook. / It's difficult.*"),
+    text("Talk to your teacher.", "- Which food from the video is the strangest? Why?\n- Which looks strange? 🤢\n- Is it easy or difficult to cook?"),
+    suggested("**Answers (check with the video):**\n- *The rainbow food — it's very colorful!*\n- *The pickle ice cream looks strange.* 🤢\n- *It's easy to cook. / It's difficult.*"),
   ]),
 
   section("Review: Module 11", [
@@ -125,6 +127,7 @@ export default lesson("a1-11.3", "Food trends", () => [
       { q: "“This pizza slaps!” =", options: ["*This pizza is really good!", "This pizza is bad.", "This pizza is hot."] },
     ]),
     box("Word of the day: foodie", "**a foodie** 🍜📸 = a person who loves food and tries new dishes.\n\n*I'm a foodie — I try every new café in my city!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- read about food trends from social media 📱🍜\n- describe food: *sweet, spicy, delicious…*\n- talk about your favorite food — *it slaps!* 😋\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

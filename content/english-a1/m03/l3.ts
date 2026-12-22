@@ -91,6 +91,8 @@ export default lesson("a1-3.3", "Generations", () => [
       { q: "My grandpa was born in 1958.", options: ["*Baby Boomers", "Gen X", "Gen Z"] },
       { q: "My little cousin was born in 2017.", options: ["*Gen Alpha", "Gen Z", "Millennials"] },
     ]),
+    text("Talk about the text.", "- What generation are your parents? What do they have from their childhood? 📼\n- Which generation's thing is the coolest for you: records, cassettes, flip phones…? Why?\n- What's the favorite thing of Gen Alpha, do you think? Is it good for small children?"),
+    suggested("**Sample answers:**\n- *My mom is a Millennial. She has an old flip phone in a box!*\n- *Records — they're beautiful and the music is warm.*\n- *Tablets. It isn't good — they need to play outside too.*"),
   ]),
 
   section("Video: Generations in one minute", [
@@ -115,9 +117,9 @@ export default lesson("a1-3.3", "Generations", () => [
   section("Let's talk: My generation", [
     text(
       "Talk to your teacher.",
-      "- What generation are you? And your parents? And your grandparents?\n- What does your generation have? What's its favorite app? 📱\n- What's good about your generation? 👍\n- What does Gen Alpha have that you don't have? 🤖",
+      "- What do your grandparents like? What do you like? Is it the same? 👵🧒\n- What does your generation have? What's its favorite app? 📱\n- What's difficult for your generation? 🤔\n- What does Gen Alpha have that you don't have? 🤖",
     ),
-    suggested("**Sample answers:**\n- *I'm Gen Z. My parents are Gen X. My grandparents are Baby Boomers.*\n- *My generation has smartphones. Its favorite app is TikTok.* 📱\n- *We're creative and we know technology.* 👍\n- *Gen Alpha has AI and tablets from age two!* 🤖"),
+    suggested("**Sample answers:**\n- *My grandma likes TV and her garden. I like games and TikTok. It isn't the same!* 😄\n- *My generation has smartphones. Its favorite app is TikTok.* 📱\n- *We have a lot of homework and a lot of screen time.*\n- *Gen Alpha has AI and tablets from age two!* 🤖"),
     text(
       "Mini-debate: Old or new? ⚖️",
       "Choose one and say why:\n\n- Records 💿 or Spotify 🎧?\n- A flip phone or a smartphone?\n- A letter ✉️ or a DM 💬?\n\n*I like records. They're cool and old!*",
@@ -132,6 +134,7 @@ export default lesson("a1-3.3", "Generations", () => [
       { q: "Millennials ___ the first mobile phones.", options: ["*have", "has", "are"] },
     ]),
     box("Word of the day: OK boomer", "**OK boomer** 😏 = a joke from Gen Z when an older person doesn't understand new things.\n\n*Be careful — it's not polite with grandparents!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- say years: *1990, 2010*\n- read about Boomers, Millennials, Gen Z and Gen Alpha\n- say your generation and what it has\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

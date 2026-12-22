@@ -209,6 +209,7 @@ export default lesson("b2-5.4", "Practical: Formal emails and complaints", () =>
       "Phrase of the day: the customer is always right",
       "🛎️ An old business motto: always try to keep the customer happy. Asel uses it in her bakeries — but she also knows that customers are not ALWAYS right! 😄\n\n*Do you agree with the motto?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- turn informal phrases into polite, formal ones ✉️\n- read a real complaint email — and the company's reply 📨\n- complain on the phone: polite but firm 📞\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

@@ -153,6 +153,7 @@ export default lesson("a2-1.3", "Travel fails", () => [
       { q: "I ___ my charger at home. 🔌", options: ["*forgot", "lost", "missed"] },
     ]),
     box("Word of the day: the travel bug", "**the travel bug** 🐞✈️ = a strong wish to travel again and again.\n\n*After my trip to Japan, I caught the travel bug!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read and watch funny travel stories ✈️😅\n- tell a story with *first, then, after that, in the end*\n- write a short story (like in the A2 Key exam)\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

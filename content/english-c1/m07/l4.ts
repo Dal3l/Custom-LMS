@@ -207,6 +207,7 @@ export default lesson("c1-7.4", "Practical: Leading a discussion", () => [
       "Phrase of the day: too many cooks spoil the broth",
       "🍲 When too many people try to control something, the result is worse. Laura's version: *one chair, many voices.*\n\n*Have you seen a meeting with “too many cooks”?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what makes a good chair — of a meeting, a seminar or a round table 🪑\n- give the floor, bring people back on track and calm a conflict: *Let's hear from… If I could just bring us back to…* 🎙️\n- chair a round table with some difficult participants 😅\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

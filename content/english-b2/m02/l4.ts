@@ -210,6 +210,7 @@ export default lesson("b2-2.4", "Revision 1–2", () => [
       "✍️ Project: A story I'll never forget",
       "Write an **article** (140–190 words) for an English-language website, *“Stories that changed me”*.\n\n**Include:**\n- a hook in the first sentence\n- background with *had been + -ing*\n- what happened — with linkers (*the moment, eventually, in the end*)\n- *so… that* or *such… that*\n- what you learned or how it changed you\n\n🎧 Or record it as a 2–3 minute audio story.",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you've learned in modules 1 and 2 ✅\n- try real B2 First task types for points 🎓\n- start your project: *A story I'll never forget* ✍️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

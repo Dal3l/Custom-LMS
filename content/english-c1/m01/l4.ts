@@ -194,6 +194,7 @@ export default lesson("c1-1.4", "Practical: Networking with confidence", () => [
       "Phrase of the day: It's not what you know, it's who you know",
       "🤝 A popular saying about careers. Kenji and Aliya would add: *…and how curious you are about them.*\n\n*Do you agree with the saying? Is it fair?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- start a conversation with a stranger — and keep it going 👋\n- move from small talk to business politely: *I was wondering whether… It might be worth…* 🎯\n- leave a conversation gracefully — and network at a “conference” 🍷\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

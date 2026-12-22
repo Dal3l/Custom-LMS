@@ -193,6 +193,7 @@ export default lesson("a2-7.1", "What's new?", () => [
       { q: "React to good news:", options: ["*Congratulations!", "Oh no!", "Fingers crossed!"] },
     ]),
     box("Word of the day: fingers crossed", "**fingers crossed** 🤞 = I hope it will happen.\n\n*I've sent my CV to three companies. Fingers crossed!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- share your news: *I've just… I've already… I haven't… yet* 📣\n- react to news: *Congratulations! Oh no! No way!*\n- give a “life update” 🔄\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

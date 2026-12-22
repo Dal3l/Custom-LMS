@@ -70,6 +70,8 @@ export default lesson("b1-10.2", "What must have happened?", () => [
       "Complete with a word from the list above.",
       "1. The police are [investigating] the robbery. 🔍\n2. There were muddy [footprints] all over the kitchen floor. 👣\n3. A [witness] saw a man in a red jacket at 10 p.m.\n4. He can't be the thief — he has an [alibi]: he was at the cinema.\n5. The detective finally [solved] the mystery. ✅\n6. There were cake [crumbs] on the dog's nose! 🐶🍰\n7. Someone broke [in] through the back window.\n8. The thief thought he could get [away] with it, but the police caught him.",
     ),
+    text("Use the new words. 🗣️", "- Which detective series or film do you like? What was the best clue?\n- Your phone disappears at a party. What questions do you ask the witnesses?\n- Is it possible to get away with a crime today, with cameras everywhere? 🕵️"),
+    suggested("**Sample answers:**\n- *Sherlock — the fingerprints on the glass.*\n- *\"Where were you at 10? Did you see anyone near my bag?\"*\n- *It must be very difficult — but some people still do.*"),
   ]),
 
   section("Video: A 5,300-year-old mystery", [
@@ -172,6 +174,7 @@ export default lesson("b1-10.2", "What must have happened?", () => [
       "Phrase of the day: caught red-handed",
       "🔴✋ **caught red-handed** = caught while doing something wrong.\n\n*Mochi was caught red-handed — with chocolate on her face!* 🐱🍫",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- solve mysteries about the past 🕵️\n- use *must have, might have, can't have*: *He **must have** fallen.* ⏪\n- investigate the case of the missing cake 🎂\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

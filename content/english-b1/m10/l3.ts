@@ -76,6 +76,8 @@ export default lesson("b1-10.3", "Unsolved mysteries", () => [
       "🔍 real places / objects": ["Stonehenge", "the Nazca Lines", "the Voynich manuscript", "the ship Mary Celeste"],
       "🐉 legends (not proved)": ["the Loch Ness monster", "the lost city of Atlantis", "Bigfoot", "the Yeti"],
     }),
+    text("Use the new words. 🗣️", "- Which ancient place do you want to visit? Why?\n- Is there an abandoned place in your town? What might have happened there?\n- What legend from your country do people still tell? 🗿"),
+    suggested("**Sample answers:**\n- *Machu Picchu — it's mysterious and beautiful.*\n- *An old factory — workers must have left it in the 90s.*\n- *The legend of Kozy Korpesh and Bayan Sulu.*"),
   ]),
 
   section("Reading: Four mysteries", [
@@ -111,6 +113,8 @@ export default lesson("b1-10.3", "Unsolved mysteries", () => [
       "Find words in the article.",
       "1. a simple vehicle that slides on the ground: a [sledge]\n2. special events, often religious: [ceremonies]\n3. old material for writing, made from animal skin: [parchment]\n4. people who try to break secret codes: [codebreakers]\n5. very quickly, because there's little time: in a [hurry]\n6. extremely interesting: [fascinating]",
     ),
+    text("Talk about the text.", "- Which mystery is the strangest? Which explanation do you believe?\n- Why do you think people built Stonehenge? Use *must / might / can't have*.\n- Is there a mystery in your country — a place or a story nobody can explain? 🗿"),
+    suggested("**Sample answers:**\n- *The Nazca Lines — they can't have been made for people on the ground.*\n- *It might have been a calendar. People must have watched the sun very carefully.*\n- *The Kazakh steppe geoglyphs — giant shapes you can only see from the air!*"),
   ]),
 
   section("Video: The world's most mysterious book", [
@@ -161,7 +165,7 @@ export default lesson("b1-10.3", "Unsolved mysteries", () => [
   section("Let's talk: Your theory", [
     text(
       "Talk to your teacher 🕵️",
-      "Choose one mystery from today. Present your own theory in 1–2 minutes:\n\n- What do we know for sure? (facts)\n- What must / might / can't have happened? (deductions)\n- What's your favorite theory and why?\n- What evidence would prove it?\n\nYour teacher plays a skeptic: *But how can you be sure? What about…?* 🤨\n\n**Then:** Should we try to solve every mystery — or are some mysteries better left unsolved?",
+      "Choose one mystery from today. Present your own theory in 1–2 minutes:\n\n- What do we know for sure? (facts)\n- What must / might / can't have happened? (deductions)\n- Which theory do you believe, and which one can't be true?\n- What evidence would prove it?\n\nYour teacher plays a skeptic: *But how can you be sure? What about…?* 🤨\n\n**Then:** Should we try to solve every mystery — or are some mysteries better left unsolved?",
     ),
     suggested("**Sample theory (the Mary Celeste):** *We know for sure that the ship was found empty in 1872 and one lifeboat was missing. The crew must have left in a hurry. They might have thought the ship was sinking. They can't have been attacked by pirates — nothing was taken. My favorite theory is that they were scared of an explosion. If the lifeboat were found, it would prove it.*\n\n**Your skeptic lines:** *But how can you be sure? What about the storm? Why didn't they come back?* 🤨"),
     tip("Push the student to separate facts from theories and to use all three levels of certainty. Being a skeptic makes the student defend their ideas — great speaking practice."),
@@ -193,6 +197,7 @@ export default lesson("b1-10.3", "Unsolved mysteries", () => [
       "Phrase of the day: it's a mystery to me",
       "🤷 **It's a mystery to me** = I really don't understand it.\n\n*How my little brother always finds my chocolate is a mystery to me!* 🍫",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- explore four of the world's greatest mysteries 🗿📜\n- listen to theories about a ghost ship 🚢\n- suggest your own explanation 🕵️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

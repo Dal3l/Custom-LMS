@@ -203,6 +203,7 @@ export default lesson("a2-11.3", "Amazing places", () => [
       { q: "hot water from the ground =", options: ["*a hot spring", "a canyon", "a salt flat"] },
     ]),
     box("Word of the day: off the beaten track", "**off the beaten track** 🥾🗺️ = in a place where not many tourists go.\n\n*Charyn Canyon is a little off the beaten track — but it's worth it!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about four places that look like another planet 🪐\n- learn when to say *the* with place names: *the Andes, but Lake Baikal*\n- describe an amazing place you know ✍️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

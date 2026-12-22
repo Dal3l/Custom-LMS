@@ -184,6 +184,7 @@ export default lesson("b1-8.4", "Revision 7–8", () => [
       "🎤 Project: The Dilemma Show",
       "Prepare your own TV-style show about difficult choices!\n\n**Include:**\n- 3 dilemmas (*What would you do if…?*)\n- your own answers with reasons (*If I were in that situation, I'd… because…*)\n- one interview: ask a friend or family member and report their answers\n\n🎥 Video: 2–3 minutes · 📝 or a written script of 150+ words",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- check what you've learned in modules 7 and 8 ✅\n- try B1 Preliminary tasks for points 🎓\n- start your project: *The Dilemma Show* 🎤\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

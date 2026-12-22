@@ -64,6 +64,8 @@ export default lesson("a1-5.2", "Study and work online", () => [
       "📚 Study": ["a teacher", "homework", "a course", "an exam"],
       "💼 Work": ["a colleague", "a client", "a meeting", "an office"],
     }),
+    text("Use the new words. 🗣️", "- Do your parents work in an office or at home?\n- How many emails or messages do you check every day? 📧\n- When do you take a break at school or work? What do you do?"),
+    suggested("**Sample answers:**\n- *My dad works in an office. My mom works at home.*\n- *I check messages 50 times a day!* 😅\n- *At 11. I eat a snack and talk to my friends.*"),
   ]),
 
   section("Listening: Online life", [
@@ -106,9 +108,9 @@ export default lesson("a1-5.2", "Study and work online", () => [
   section("Let's talk: Interview", [
     text(
       "Interview your teacher 🎤",
-      "Ask your teacher about their work. Use these questions:\n\n- *What do you do?*\n- *Where do you work?*\n- *When do you start and finish?*\n- *Do you work from home?*\n- *Do you have meetings?*\n- *Do you like your job?*\n\nThen your teacher asks you about your study or work!",
+      "Ask your teacher about their work. Use these questions:\n\n- *What do you do?*\n- *Where do you work?*\n- *When do you start and finish?*\n- *How do you get to work?*\n- *Do you have meetings?*\n- *Do you like your job?*\n\nThen your teacher asks you about your study or work!",
     ),
-    suggested("**Your answers (example):** *I'm a teacher. I work online and in a language school. I start at 9 and finish at 6. Yes, I work from home on Monday and Friday. Yes, I have meetings on Tuesday. Yes, I love my job!*\n\n**Then ask the student:** *What do you do? Where do you study? When do you start? Do you study online? Do you like it?*\n\n**Sample student answers:** *I'm a student. I study at school number 15. I start at 8 and finish at 2. I don't study online.*"),
+    suggested("**Your answers (example):** *I'm a teacher. I work online and in a language school. I start at 9 and finish at 6. I go to work by bus. Yes, I have meetings on Tuesday. Yes, I love my job!*\n\n**Then ask the student:** *What do you do? Where do you study? When do you start? Do you study online? Do you like it?*\n\n**Sample student answers:** *I'm a student. I study at school number 15. I start at 8 and finish at 2. I don't study online.*"),
     text(
       "Talk to your teacher.",
       "- Work from home: good or bad? Why? 👍👎\n- Do you study better at home or at school?\n- What's your dream job? Is it online? 🌍",
@@ -123,6 +125,7 @@ export default lesson("a1-5.2", "Study and work online", () => [
       { q: "I ___ work on Sunday.", options: ["*don't", "not", "am not"] },
     ]),
     box("Word of the day: remote", "**remote** work = you work from home or from anywhere 🌍💻\n\n*I have a remote job. I work from Almaty, and my company is in London.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- talk about work and study online\n- say *I don't…*\n- ask *Do you…? What / Where / When do you…?*\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

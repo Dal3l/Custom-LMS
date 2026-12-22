@@ -179,6 +179,7 @@ export default lesson("a2-2.3", "Urban legends", () => [
       { q: "a wrong idea that many people believe =", options: ["*a myth", "a fact", "a scientist"] },
     ]),
     box("Word of the day: take it with a pinch of salt", "**take something with a pinch of salt** 🧂 = don't believe it 100%.\n\n*He says he saw Nessie. I take it with a pinch of salt!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about famous stories: are they true or myths? 🤔\n- listen to a classic urban legend 👻\n- write a story from pictures (like in the A2 Key exam)\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

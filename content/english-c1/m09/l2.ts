@@ -199,6 +199,7 @@ export default lesson("c1-9.2", "As it were…", () => [
       "Phrase of the day: it's not what you say, it's how you say it",
       "🎚️ The same words can sound kind, cold or rude — depending on tone and register. Kenji's developer learned this with one word: *Noted.*\n\n*Have you ever been misunderstood because of how you said something?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why emails are so often misunderstood 📧\n- move between formal, neutral and informal English — and soften what you say: *as it were, mind you, then again* 🎚️\n- tell the same news to three very different people 🗣️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

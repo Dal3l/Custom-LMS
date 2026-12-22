@@ -213,6 +213,7 @@ export default lesson("b2-5.2", "You're supposed to…", () => [
       "Phrase of the day: rules are made to be broken",
       "😏 People say this when they think a rule is silly — or when they want an excuse! Remember Laura's “monthly” reports?\n\n*Is there a rule you think is made to be broken?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- talk about rules at work — the official ones and the real ones 📋\n- learn about the world's biggest four-day week experiment 📅\n- design the rules for your dream company 🏢\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

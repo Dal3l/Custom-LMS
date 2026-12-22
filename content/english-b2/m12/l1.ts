@@ -223,6 +223,7 @@ export default lesson("b2-12.1", "Despite everything", () => [
       "Phrase of the day: you can't have your cake and eat it",
       "🍰 You can't have two things that are impossible together — every choice has a trade-off. Daniyar can't have the Seoul salary AND the summer at home.\n\n*What trade-off have you made recently?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why more choice can make us less happy 🤯\n- connect ideas like a B2 writer: although, despite, whereas, so that… 🔗\n- weigh up the pros and cons of a real decision ⚖️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

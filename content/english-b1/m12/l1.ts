@@ -73,6 +73,8 @@ export default lesson("b1-12.1", "I wish I could…", () => [
       "Complete with a word from the list.",
       "1. After school, Mira took a [gap] year and worked in Spain. 🎒\n2. We lost [touch] after university — I don't even have her number.\n3. At forty, my uncle changed [careers] and became a chef. 👨‍🍳\n4. Don't [give] up — you're almost there!\n5. I don't [regret] moving abroad. It was the best decision of my life.\n6. Life is short — sometimes you have to take a [risk]. 🎲\n7. He wants to settle [down] and buy a house near his parents.\n8. I'm sixty and I've just started piano lessons. It's never too [late]! 🎹",
     ),
+    text("Use the new words. 🗣️", "- Have you ever missed a chance? Do you wish you had taken it?\n- Is it better to take a risk or to play safe? When?\n- Who have you lost touch with? Do you wish you hadn't? ✨"),
+    suggested("**Sample answers:**\n- *Yes — an exchange program. I wish I had applied!*\n- *Take a risk when you're young.*\n- *My school friend Ali. I wish we had stayed in touch.*"),
   ]),
 
   section("Reading: If only…", [
@@ -111,6 +113,8 @@ export default lesson("b1-12.1", "I wish I could…", () => [
       "Find words in the article.",
       "1. money that helps you study, given for good results: a [scholarship]\n2. stopped trying: gave [up]\n3. not afraid: [brave/braver]\n4. a pause in your working life: a career [break]\n5. the joints in the middle of your legs: [knees]\n6. a person who studies something scientifically: a [researcher/researchers]",
     ),
+    text("Talk about the text.", "- What do the three people wish? What do they regret?\n- Whose answer is the closest to your life? Why?\n- What's one small thing you wish you could change this year? What should you have started earlier? ✨"),
+    suggested("**Sample answers:**\n- *Daniyar wishes he had more time; he should have started Korean earlier.*\n- *Daniyar's — I'm also always studying!*\n- *I wish I slept more. I should have started running earlier.*"),
   ]),
 
   section("Grammar: I wish… / If only…", [
@@ -230,6 +234,7 @@ export default lesson("b1-12.1", "I wish I could…", () => [
       "Phrase of the day: Regrets, I've had a few…",
       "🎤 *Regrets, I've had a few, but then again, too few to mention* — a famous line from the song **My Way**, sung by Frank Sinatra (1969).\n\n*Do you have regrets — or too few to mention?* 😉",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about wishes: *I wish I could fly!* 🧞\n- talk about regrets: *I should have started earlier.* ⏪\n- find out what people regret most — at 17, 31 and 69\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

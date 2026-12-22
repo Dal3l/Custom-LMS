@@ -199,6 +199,7 @@ export default lesson("c1-3.3", "The science of deception", () => [
       "Phrase of the day: the truth will out",
       "🌅 In the end, the truth always becomes known (an old phrase — Shakespeare uses it in The Merchant of Venice). The detective would add: *…if you're patient enough to listen.*\n\n*Do you believe the truth always comes out in the end?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- play “two truths and a lie” — C1 style 🕵️\n- find out what science says about catching liars (spoiler: we're terrible at it) 🔬\n- hear how a police interviewer learned to find the truth without pressure 🎙️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

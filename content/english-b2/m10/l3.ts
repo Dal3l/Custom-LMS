@@ -204,6 +204,7 @@ export default lesson("b2-10.3", "Happy cities", () => [
       "Phrase of the day: the city is not a concrete jungle, it is a human zoo",
       "🏙️ A famous line by the zoologist Desmond Morris (1969): cities are full of people living in an unnatural, crowded environment — so we must design them for humans.\n\n*Is your city designed for people or for cars?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what makes people happy (and unhappy) in cities 🏙️😊\n- read about cities that gave their streets back to people 🚶🚲\n- debate: should city centers be closed to cars? ⚖️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

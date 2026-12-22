@@ -151,8 +151,8 @@ export default lesson("b1-4.4", "Revision 3–4", () => [
       ["He takes language lessons every day.", false],
       ["He thinks moving abroad is easy.", false],
     ]),
-    text("Talk about the listening.", "- Why did Ben leave London? Why Norway?\n- What was hard to get used to? How did he deal with it?\n- Would you move to a small village abroad? What would you miss?"),
-    suggested("**Answers:** *He was always tired and stressed and spent two hours a day on the train; he fell in love with the mountains on a hiking trip. The winter darkness — the locals taught him to enjoy candles, warm drinks and skiing under the northern lights.*\n\n**Sample opinion:** *Maybe for a year. I'd miss cafés and my friends.*"),
+    text("Talk about the listening.", "- Why did Ben leave London? Why Norway?\n- What was hard to get used to? How did he deal with it?\n- Are you ready to move to a small village abroad? What are you going to miss?"),
+    suggested("**Answers:** *He was always tired and stressed and spent two hours a day on the train; he fell in love with the mountains on a hiking trip. The winter darkness — the locals taught him to enjoy candles, warm drinks and skiing under the northern lights.*\n\n**Sample opinion:** *Maybe for a year. I'm going to miss cafés and my friends.*"),
   ]),
 
   section("Writing Part 2: An article", [
@@ -190,6 +190,7 @@ export default lesson("b1-4.4", "Revision 3–4", () => [
       "✉️ Project: A letter to future me",
       "Write a letter to yourself to open in **five years**.\n\n**Include:**\n- your life now and how it has changed (*I used to… Now I'm used to…*)\n- what you think you'll be doing (*In five years I'll be living… I'll probably… I might…*)\n- your plans and promises (*As soon as I…, I'll… I'm going to…*)\n- a question for your future self 🤔\n\n📝 Written: 150+ words · 🎥 or record it as a video message (2–3 minutes). Save it somewhere safe!",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- check what you've learned in modules 3 and 4 ✅\n- try new parts of the **B1 Preliminary** exam 🎓\n- start your project: *A letter to future me* ✉️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

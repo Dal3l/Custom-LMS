@@ -196,6 +196,7 @@ export default lesson("a2-9.3", "Blue zones", () => [
       { q: "How many blue zones are there?", options: ["*five", "three", "ten"] },
     ]),
     box("Word of the day: ikigai", "**ikigai** 🎯🌅 (Japanese) = your reason for living — what makes you want to get up in the morning.\n\n*My grandma's ikigai is her garden and her grandchildren!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about the places where people live the longest 🌍👵👴\n- talk about healthy habits — and your grandparents' secrets\n- write advice for a long and happy life ✍️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

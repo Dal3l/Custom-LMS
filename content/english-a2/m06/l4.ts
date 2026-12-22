@@ -177,6 +177,7 @@ export default lesson("a2-6.4", "Revision 5–6", () => [
     ),
     text("Plan your project. Talk to your teacher.", "- What's number one on your list? Why? ⭐\n- Is there anything on your list that scares you? 😬\n- Poster, slide, video or notebook? 🎨📱"),
     suggested("**Sample answers:**\n- *Seeing the northern lights — they're magical.* ⭐\n- *Skydiving — I'm scared of heights.* 😬\n- *A poster with photos.* 🎨📱"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- review modules 5 and 6: *will / won't, might, I'll help, Present Perfect, been / gone, Present Perfect or Past Simple*\n- do tasks like in the **A2 Key** exam — and get points! ⭐\n- start your project: **My bucket list** 📝\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

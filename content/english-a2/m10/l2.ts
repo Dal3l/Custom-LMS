@@ -161,6 +161,7 @@ export default lesson("a2-10.2", "Bored or boring?", () => [
       { q: "I enjoy ___ to music.", options: ["*listening", "to listen", "listen"] },
     ]),
     box("Word of the day: an earworm", "**an earworm** 🐛👂 = a song that you can't stop hearing in your head.\n\n*“I Want to Hold Your Hand” is a real earworm — I've sung it all day!* 🎵"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about the most exciting moment in pop music history 🎸🤩\n- say *excited* or *exciting*, *bored* or *boring*\n- tell your teacher about a great (or terrible!) film or concert 🎬\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

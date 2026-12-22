@@ -204,6 +204,7 @@ export default lesson("c1-4.2", "You are to report…", () => [
       "Phrase of the day: work-life balance",
       "⚖️ The right amount of time for work and for the rest of your life. Kenji's version: *no meetings after two.*\n\n*What's one rule that would improve your work-life balance?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- read about countries that gave workers the right to switch off 📵\n- use formal *be to*: *Employees are to… You are not to… The launch was to have taken place…* 📜\n- explain rules “officially” — and then like a human 🙂\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

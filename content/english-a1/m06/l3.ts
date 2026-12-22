@@ -50,6 +50,8 @@ export default lesson("a1-6.3", "Celebrity routines", () => [
       ["a healthy", "snack"],
     ]),
     gaps("Complete.", "1. A little food between meals: a [snack]\n2. Running and cycling are [cardio].\n3. She reads [emails] at 6 a.m. 📧\n4. Fruit and vegetables are [healthy].\n5. A lot of work: I'm very [busy]."),
+    text("Use the new words. 🗣️", "- Do you take a nap in the afternoon? 😴\n- What's your favorite snack after school or work?\n- What's your busy day? What do you do on that day?"),
+    suggested("**Sample answers:**\n- *No, I don't. / Yes, on Sunday!*\n- *An apple or a chocolate bar.*\n- *Wednesday — I have school, English and football.*"),
   ]),
 
   section("Reading: How do they start the day?", [
@@ -84,8 +86,8 @@ export default lesson("a1-6.3", "Celebrity routines", () => [
 
   section("Video: I tried celebrity routines", [
     video("Watch the first 3–4 minutes. A YouTuber tries the morning routines of famous people. What does she do?", "dfGWPhHnd94"),
-    text("Talk to your teacher.", "- What time does she get up?\n- What's easy and what's difficult for her? 😵\n- Do you want to try a celebrity routine? Which one?"),
-    suggested("**Answers (check with the video):**\n- *She gets up at 4 or 5 a.m.*\n- *Getting up is difficult. Drinking water is easy.* 😵\n- *Yes — Messi's routine. / No, thanks!*"),
+    text("Talk to your teacher.", "- What does she do in the morning? Is it easy for her?\n- What's easy and what's difficult for her? 😵\n- Do you want to try a celebrity routine? Which one?"),
+    suggested("**Answers (check with the video):**\n- *She gets up early, drinks water and does sport. No — it's very difficult!*\n- *Getting up is difficult. Drinking water is easy.* 😵\n- *Yes — Messi's routine. / No, thanks!*"),
   ]),
 
   section("Review: Module 6", [
@@ -121,6 +123,7 @@ export default lesson("a1-6.3", "Celebrity routines", () => [
       { q: "He ___ get up late.", options: ["*doesn't", "don't", "isn't"] },
     ]),
     box("Word of the day: early bird", "**an early bird** 🐦🌅 = a person who gets up early.\n\n*The early bird catches the worm.* — a famous English saying: people who start early are successful!"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- read about the routines of famous people\n- compare their day and your day\n- review *he / she + s, doesn't, always / never*\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

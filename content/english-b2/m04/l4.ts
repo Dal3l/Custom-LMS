@@ -207,6 +207,7 @@ export default lesson("b2-4.4", "Revision 3–4", () => [
       ["I can say how likely something is: bound to, unlikely to, I doubt.", true],
     ]),
     tip("This list is for reflection: if the student wants to say “false”, talk about it and plan review. Count the points from today's tasks together."),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you remember from modules 3–4 🧠\n- try four more parts of the B2 First exam 📝\n- plan your essay “Will technology make us happier?” ✍️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

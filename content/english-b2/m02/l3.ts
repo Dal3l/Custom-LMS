@@ -204,6 +204,7 @@ export default lesson("b2-2.3", "Survivors", () => [
       "Phrase of the day: where there's a will, there's a way",
       "💪 If you really want to do something, you'll find a way to do it.\n\n*Do you agree — or are some things simply impossible?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- read one of the most incredible survival stories ever told 🌳\n- hear a mountain rescuer explain what really helps people survive 🏔️\n- discuss: is survival about luck, skill — or attitude?\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

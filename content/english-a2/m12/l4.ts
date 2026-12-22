@@ -180,6 +180,7 @@ export default lesson("a2-12.4", "Final revision", () => [
     box("🎓 You've finished English A2!", "You can now:\n\n- tell stories about the past 📖\n- talk about plans, predictions and possibilities 🔮\n- compare things and describe people and places 🌍\n- talk about your experiences: *Have you ever…?* ✈️\n- give advice and talk about rules 💡\n- deal with real situations: hotels, shops, doctors, airports, job interviews 🛄\n\n**See you in B1!** 🚀"),
     text("Talk to your teacher. 🎉", "- Which topic from the course did you love most? Which one was just OK? 😄\n- What do you want to talk about in B1? 🚀\n- Give your teacher one piece of advice for the next students! 💡"),
     suggested("**Sample answers:**\n- *I loved the lesson about travel. Rules were just OK.* 😄\n- *Movies, technology and work.* 🚀\n- *Speak every day — even to yourself!* 💡"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- remember the people, places and stories of the course 📸\n- review all the grammar of A2 — and get points! ⭐\n- start your final project: **Me in 5 years** 🎬\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

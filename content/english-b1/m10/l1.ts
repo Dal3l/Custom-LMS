@@ -78,6 +78,8 @@ export default lesson("b1-10.1", "It must be…", () => [
       { q: "A pineapple skin is very ___ to touch.", options: ["*rough", "smooth", "shiny"] },
       { q: "A ___ helped the police find the thief.", options: ["*clue", "pattern", "texture"] },
     ]),
+    text("Use the new words. 🗣️", "- Describe an object in your room: its shape, texture and what it's made of. Your teacher guesses it.\n- What does your phone case look like? Is it shiny or dull, smooth or rough?\n- What's the strangest thing you've ever found? 🔍"),
+    suggested("**Sample answers:**\n- *It's round, smooth and made of glass. It looks like a ball. — A lamp!*\n- *It's dark blue, smooth and a bit shiny, with a pattern of stars.*\n- *A very old key in the park — it must have been from an old house.*"),
   ]),
 
   section("Reading: Whose bag is it?", [
@@ -105,6 +107,8 @@ export default lesson("b1-10.1", "It must be…", () => [
       ["The owner must be a man with very big feet.", false],
       ["The owner must have a job — someone wrote about her work.", true],
     ]),
+    text("Talk about the text.", "- What do we know for sure about the owner? What must, might or can't be true?\n- Who could the owner be — one of the course characters? Why?\n- Look in your own bag. What can someone deduce about you? 👜"),
+    suggested("**Sample answers:**\n- *She must be a designer — Mr. Park wrote about her cover. She must run — the shoes and the medal. She can't be a man with big feet — size 38.*\n- *It must be Dana! She's a book designer.*\n- *There are keys, headphones and a vocabulary notebook — I must be a student!*"),
   ]),
 
   section("Grammar: must, might, can't", [
@@ -202,6 +206,7 @@ export default lesson("b1-10.1", "It must be…", () => [
       "Phrase of the day: You must be joking!",
       "😲 **You must be joking!** = I can't believe it!\n\n*“The concert tickets cost $500.” — “You must be joking!”*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- guess what things are and who they belong to 🕵️\n- use *must, might, can't*: *It **must be** a strawberry. It **can't be** a tomato!* 🔍\n- describe objects: shape, color, texture ✋\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

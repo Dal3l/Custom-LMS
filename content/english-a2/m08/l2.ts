@@ -197,6 +197,7 @@ export default lesson("a2-8.2", "Good advice", () => [
       { q: "In should, the ___ is silent.", options: ["*l", "d", "sh"] },
     ]),
     box("Word of the day: an agony aunt", "**an agony aunt** 💌 = a person who answers readers' problems in a magazine or online.\n\n*If Anna is an agony aunt, what's a man called? An agony uncle!* 😄"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- give advice: *You should… You shouldn't…* 💡\n- ask for advice: *What should I do?*\n- be an “agony aunt” — a person who answers problems 💌\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

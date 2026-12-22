@@ -140,6 +140,7 @@ export default lesson("a1-1.4", "Practical: Sign me up", () => [
       { q: "🇬🇧 Z = ?", options: ["*zed", "zee", "zet"] },
     ]),
     box("Word of the day: DM", "**DM** = *direct message* 💬 — a private message in an app.\n\n*DM me your email!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- say the English alphabet\n- spell your name\n- say your phone number and email\n- sign up at a gym or in an app\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

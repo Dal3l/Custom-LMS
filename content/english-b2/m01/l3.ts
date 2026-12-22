@@ -193,6 +193,7 @@ export default lesson("b2-1.3", "What's in a name?", () => [
       "Phrase of the day: make a name for yourself",
       "⭐ **Make a name for yourself** — become well known because of your work or talent.\n\n*Madina is making a name for herself as a designer.* Who in your town has made a name for themselves?",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover how names shape who we are 🏷️\n- read and hear stories about names from Iceland to Japan 🌍\n- tell the story of your own name\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

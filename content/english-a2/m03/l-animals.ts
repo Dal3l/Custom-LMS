@@ -196,6 +196,7 @@ export default lesson("a2-3.animals", "Amazing animals", () => [
       { q: "There are very few of them = they're…", options: ["*rare", "wild", "dangerous"] },
     ]),
     box("Word of the day: a night owl 🦉", "**a night owl** = a person who likes to stay up late at night\n\n**an early bird** 🐦 = a person who likes to get up early\n\n*I'm a night owl — I can't study before 10 a.m.!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- learn surprising facts about animals 🐙🦦🦥\n- describe animals: *fur, wings, a tail…*\n- compare animals: *faster than, the biggest, as clever as*\n- tell your teacher about your favorite animal\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

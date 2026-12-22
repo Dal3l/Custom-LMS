@@ -197,6 +197,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       { q: "She ___ working at 5. She was at home.", options: ["*wasn't", "weren't", "didn't"] },
     ]),
     box("Word of the day: caught red-handed", "**caught red-handed** 🔴✋ = someone saw you while you were doing something wrong.\n\n*Ms. Park was caught red-handed — there was chocolate on her keyboard!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- say what people **were doing** at a moment in the past\n- ask *What were you doing at…?*\n- play detective: find the liar 🕵️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

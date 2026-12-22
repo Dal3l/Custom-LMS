@@ -67,9 +67,9 @@ export default lesson("b1-3.4", "Practical: Complaining politely", () => [
     video("Watch: English at Work — complaining.", "X7nDkvYSbfs"),
     text(
       "After the video: talk to your teacher.",
-      "- Was the complaint polite or rude? Which phrases did you notice?\n- How did the other person react? Did the complaint work?\n- What would you do differently?",
+      "- Was the complaint polite or rude? Which phrases did you notice?\n- How did the other person react? Did the complaint work?\n- What can you do differently next time?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *It was polite but firm. I noticed \"I'm afraid…\" and \"Would you mind…?\"*\n- *The assistant apologized and offered a replacement.*\n- *I'd stay calmer / I'd ask for the manager earlier.*"),
+    suggested("**Help (answers depend on the video):**\n- *It was polite but firm. I noticed \"I'm afraid…\" and \"Would you mind…?\"*\n- *The assistant apologized and offered a replacement.*\n- *Stay calm / ask for the manager earlier.*"),
   ]),
 
   section("Phrases: Complaining politely", [
@@ -137,8 +137,8 @@ export default lesson("b1-3.4", "Practical: Complaining politely", () => [
       ["Leo still has the receipt.", false],
       ["In the end, Leo gets all his money back.", true],
     ]),
-    text("Talk about the listening.", "- What are the three problems? How is each one solved?\n- How does Leo get a refund without a receipt?\n- Which customer is the most polite? Which phrases did you notice?"),
-    suggested("**Answers:** *1 — a 40-minute wait and a cold steak: a new steak and free drinks. 2 — a laptop with a cracked screen: a courier brings a replacement. 3 — a broken zip: no receipt, but the card payment is found, so Leo gets a full refund.*\n\n**Sample opinion:** *Kate — \"I'm sorry to bother you, but…\", \"I'm afraid…\"*"),
+    text("Talk about the listening.", "- What are the three problems? How is each one solved?\n- How does Leo get a refund without a receipt?\n- Which customer gets the best result? Why — what does he or she do right?"),
+    suggested("**Answers:** *1 — a 40-minute wait and a cold steak: a new steak and free drinks. 2 — a laptop with a cracked screen: a courier brings a replacement. 3 — a broken zip: no receipt, but the card payment is found, so Leo gets a full refund.*\n\n**Sample opinion:** *Leo — he stays calm, explains the problem clearly and offers a solution: \"Could you check the card payment?\"*"),
   ]),
 
   section("Role-play: Make a complaint", [
@@ -168,6 +168,7 @@ export default lesson("b1-3.4", "Practical: Complaining politely", () => [
       "Phrase of the day: The customer is always right",
       "🛍️ **The customer is always right** — an old business saying: shops should try to make customers happy.\n\nDo you agree? Is the customer *always* right? 🤔",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- complain politely — and get what you want 😤➡️😊\n- use phrases like *I'm afraid…, I'd like a refund, Would you mind…?* 🗣️\n- practice complaints in a shop, a restaurant and on the phone ☎️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

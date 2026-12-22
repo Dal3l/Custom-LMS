@@ -212,6 +212,7 @@ export default lesson("c1-9.4", "Practical: The tough interview", () => [
       "Phrase of the day: honesty is disarming",
       "🕊️ An honest answer can make a tough questioner relax. Daniyar's best moment was admitting he hadn't read the email.\n\n*When did honesty help you in a difficult conversation?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what interviewers really listen for 👂\n- buy time, admit weaknesses honestly and turn tricky questions around: *That's a good question — let me think…* 🎯\n- survive a tough interview — with your teacher as the toughest interviewer 😈\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

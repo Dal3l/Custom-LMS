@@ -160,6 +160,7 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
       { q: "🇬🇧 lift = 🇺🇸 …", options: ["*elevator", "stairs", "escalator"] },
     ]),
     box("Word of the day: staycation", "**a staycation** 🏨🏙️ = a holiday in your own city — for example, a weekend in a hotel near your home.\n\n*No money for a big trip? Let's have a staycation!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- check in at a hotel 🏨\n- ask politely: *Could you…? Could I…?*\n- complain about a problem in the room 😤➡️🙂\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

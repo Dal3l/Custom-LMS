@@ -194,6 +194,7 @@ export default lesson("c1-3.2", "To be perfectly honest…", () => [
       "Phrase of the day: honesty is the best policy",
       "🤝 An old saying: being honest is always the wisest choice. Laura would add: *…on the things that matter.*\n\n*Is honesty always the best policy? When isn't it?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- decode polite English — what people say and what they really mean 🕵️\n- show your attitude: *Frankly… Admittedly… to say the least… a tad…* 💬\n- discuss when (if ever) it's OK not to tell the truth 🤥\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

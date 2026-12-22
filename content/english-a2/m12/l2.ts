@@ -200,6 +200,7 @@ export default lesson("a2-12.2", "Choices", () => [
       { q: "It's ___ to you. (you decide)", options: ["*up", "down", "on"] },
     ]),
     box("Word of the day: no regrets", "**no regrets** 😌 = I'm happy with my choices, even the difficult ones.\n\n*Leaving the bank was scary, but no regrets!* (Remember “no regrets” from Module 1? 😉)"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read a story where YOU choose what happens 🛤️\n- talk about decisions that change lives\n- review all the ways to talk about the future 🔮\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

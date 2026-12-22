@@ -213,6 +213,7 @@ export default lesson("b2-5.1", "I needn't have bought it", () => [
       "Phrase of the day: buy cheap, buy twice",
       "🔁 If you buy something very cheap, it may break soon and you'll have to buy it again. Remember the winter coat in the reading?\n\n*Do you agree — or is cheap sometimes the smart choice?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why we regret what we buy 🛍️\n- talk about past mistakes: needn't have, should have, could have 🤦\n- share your best bargains and worst buys 💸\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

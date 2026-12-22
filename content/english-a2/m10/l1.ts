@@ -167,6 +167,7 @@ export default lesson("a2-10.1", "Fast or slow?", () => [
       { q: "She's a ___ singer.", options: ["*beautiful", "beautifully", "beauty"] },
     ]),
     box("Word of the day: slow and steady", "**Slow and steady wins the race** 🐢🏆 = doing something slowly but without stopping is better than doing it fast and badly.\n\n*Learning English? Slow and steady wins the race!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- say HOW people do things: *quickly, slowly, well, badly…* 🏃🐢\n- talk about your skills — and your family's\n- judge a talent show 🎤⭐\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

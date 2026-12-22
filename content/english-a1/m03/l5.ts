@@ -119,9 +119,9 @@ export default lesson("a1-3.5", "When's your birthday?", () => [
   section("Let's talk: Birthday calendar", [
     text(
       "Ask and answer. 🎂",
-      "- When's your birthday?\n- When's your mom's / dad's / best friend's birthday?\n- What's the date today? And tomorrow?\n- What's your favorite month? Why?\n- Is summer a good time for a party? 🎉",
+      "- When's your birthday?\n- When's your mom's / dad's / best friend's birthday?\n- What's the date today? And tomorrow?\n- Whose birthday is in winter in your family? In summer? ❄️☀️\n- Is summer a good time for a party? 🎉",
     ),
-    suggested("**Sample answers:**\n- *My birthday is on the 5th of May.*\n- *My mom's birthday is on March 12th. My best friend's birthday is in August.*\n- *Today is the 21st of December. Tomorrow is the 22nd.*\n- *June. It's summer and warm.*\n- *Yes, it is! We can have a party outside.* 🎉"),
+    suggested("**Sample answers:**\n- *My birthday is on the 5th of May.*\n- *My mom's birthday is on March 12th. My best friend's birthday is in August.*\n- *Today is the 21st of December. Tomorrow is the 22nd.*\n- *My mom's birthday is in January. My brother's is in July.*\n- *Yes, it is! We can have a party outside.* 🎉"),
     text(
       "Make a birthday calendar! 📅",
       "Write 5 people and their birthdays: your family, your friends, a famous person.\n\n*My sister — the 3rd of June. Messi — June 24th.*\n\nTell your teacher. Who has the next birthday? 🎁",
@@ -138,6 +138,7 @@ export default lesson("a1-3.5", "When's your birthday?", () => [
       { q: "🇬🇧 We say:", options: ["*the first of May", "the one of May", "May the one"] },
     ]),
     box("Word of the day: bday", "**bday** / **b-day** = birthday (in chats) 🎂\n\n*HBD!* = Happy Birthday! 🥳 *Have a great bday!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- say the months 📅\n- count: *first, second, third…* 🥇\n- say dates: *the fifth of May, May 5th*\n- ask *When's your birthday?* 🎂\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

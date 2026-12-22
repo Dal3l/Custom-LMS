@@ -79,6 +79,8 @@ export default lesson("a1-4.1", "Room tour", () => [
       "🛁 bathroom": ["shower", "bath"],
     }),
     gaps("What is it?", "1. You sleep in it: a [bed]\n2. Your clothes are in it: a [wardrobe]\n3. You see your face in it: a [mirror]\n4. A table for homework: a [desk]\n5. It's green and it lives in a pot: a [plant]"),
+    text("Use the new words. 🗣️", "- Do you live in a flat or a house? How many rooms are there?\n- What's in your bedroom? *There's a bed, a wardrobe…*\n- Is there a balcony in your home? What's on it? 🌿"),
+    suggested("**Sample answers:**\n- *I live in a flat. There are three rooms.*\n- *There's a bed, a wardrobe, a desk and a mirror.*\n- *Yes, there is. There are plants and an old chair.*"),
   ]),
 
   section("Grammar: there is / there are", [
@@ -130,8 +132,8 @@ export default lesson("a1-4.1", "Room tour", () => [
       ["There are two posters on the wall.", true],
       ["The plant is on the desk.", false],
     ]),
-    text("Talk about the listening.", "- What's on Leo's desk? Where's his book?\n- Is Leo's room like your room? What's different?\n- What's on the walls in your room?"),
-    suggested("**Answers:**\n- *A laptop, a lamp and gaming headphones. The book is under the bed!*\n- *Yes, it's small too. / No — there's a TV in my room.*\n- *There are photos and a clock. / There aren't any posters.*"),
+    text("Talk about the listening.", "- What's on Leo's desk? Where's his book?\n- Is Leo's room like your room? What's different?\n- What's under your bed? Be honest! 😄"),
+    suggested("**Answers:**\n- *A laptop, a lamp and gaming headphones. The book is under the bed!*\n- *Yes, it's small too. / No — there's a TV in my room.*\n- *Old shoes, a box and… my cat!* 😄"),
   ]),
 
   section("Let's talk: My room", [
@@ -142,9 +144,9 @@ export default lesson("a1-4.1", "Room tour", () => [
     suggested("**Sample answer:** *This is my room. There's a bed, a desk and a chair. There are two posters on the wall. The lamp is on the desk. My laptop is next to the lamp. My cat is under the bed!*\n\n**Your questions:** *Where's your bed? Are there any posters? Is there a TV? What's on your desk?*"),
     text(
       "Talk to your teacher.",
-      "- What's your favorite place in your home? Why? 🏠\n- What's on your desk right now?\n- What's under your bed? 😄\n- Is your room tidy or messy? 🧹",
+      "- Where do you do your homework: in your room, in the kitchen, on the sofa? Why? 📚\n- What's on your desk right now?\n- What's under your bed? 😄\n- Is your room tidy or messy? 🧹",
     ),
-    suggested("**Sample answers:**\n- *My room. It's quiet. / The balcony — it's sunny.* 🏠\n- *My laptop, my phone and a cup of tea.*\n- *My old sneakers and a box!* 😄\n- *It's tidy. / It's messy!* 🧹"),
+    suggested("**Sample answers:**\n- *In the kitchen — it's big and there's food!* 😄\n- *My laptop, my phone and a cup of tea.*\n- *My old sneakers and a box!* 😄\n- *It's tidy. / It's messy!* 🧹"),
     order("Put the words in order.", ["There's a plant on the desk.", "There are two posters on the wall.", "My cat is under the bed."]),
   ]),
 
@@ -155,6 +157,7 @@ export default lesson("a1-4.1", "Room tour", () => [
       { q: "The cat is ___ the bed. ⬇️", options: ["*under", "on", "next to"] },
     ]),
     box("Word of the day: aesthetic", "**aesthetic** = beautiful, in a nice style ✨ — very popular for rooms!\n\n*Her room is so aesthetic: white walls, plants and fairy lights.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name rooms and furniture\n- say *There's a… / There are…*\n- say where things are: *in, on, under, next to*\n- give a room tour 🏠\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

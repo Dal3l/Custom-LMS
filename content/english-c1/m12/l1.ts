@@ -218,6 +218,7 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
       "Phrase of the day: would you make it again?",
       "🧭 Leo's test of a hard decision: not *did it work out?* but *would I make it again for the same reasons?*\n\n*Which of your decisions passes this test?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- meet people who changed direction late — and a band that said no to a big contract 🎸\n- admit a point and still win the argument: *Be that as it may… albeit… notwithstanding…* ⚖️\n- explain and justify an important decision in your own life 🧭\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

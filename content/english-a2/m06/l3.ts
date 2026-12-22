@@ -191,6 +191,7 @@ export default lesson("a2-6.3", "Extreme sports", () => [
       { q: "I've never ___ skydiving.", options: ["*been", "went", "go"] },
     ]),
     box("Word of the day: out of your comfort zone", "**out of your comfort zone** 🛋️➡️🧗 = doing something new and a little scary.\n\n*Speaking English with strangers takes me out of my comfort zone — but it's how I learn!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about a jump from the edge of space 🚀🪂\n- listen to people who love — and hate — risk\n- talk and write about the most exciting thing you've done\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

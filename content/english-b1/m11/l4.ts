@@ -169,6 +169,7 @@ export default lesson("b1-11.4", "Practical: Giving a presentation", () => [
       "Phrase of the day: break a leg!",
       "🦵🎭 **Break a leg!** = Good luck! (People say it before a performance or a presentation.)\n\n*“I have my big presentation tomorrow.” — “Break a leg!”* 🍀",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- learn the phrases that make a presentation clear 🗺️\n- listen to a model presentation 🎤\n- give your own 2–3 minute presentation 🌟\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

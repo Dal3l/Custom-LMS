@@ -184,6 +184,7 @@ export default lesson("a2-7.3", "Digital detox", () => [
       { q: "I've been offline ___ Saturday.", options: ["*since", "for", "yet"] },
     ]),
     box("Word of the day: doomscrolling", "**doomscrolling** 📱😟 = scrolling through bad news or boring posts for a long time, even when it makes you feel bad.\n\n*I stopped doomscrolling at night — now I sleep much better!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read the diary of a week without social media 📵\n- talk honestly about your phone habits 😅\n- write a diary entry\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

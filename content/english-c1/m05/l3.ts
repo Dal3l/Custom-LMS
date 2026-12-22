@@ -206,6 +206,7 @@ export default lesson("c1-5.3", "Mind over matter?", () => [
       "Phrase of the day: mind over matter",
       "🧠 The idea that the mind can control physical problems. Today's lesson suggests a better version: *mind and matter — together.*\n\n*Has today's debate changed your mind?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out how our thoughts can change what happens in our bodies 🧠\n- hear an employer and a manager argue about mental health at work 🎙️\n- debate: *This house believes that companies should be responsible for their employees' mental health.* ⚖️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

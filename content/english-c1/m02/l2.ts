@@ -193,6 +193,7 @@ export default lesson("c1-2.2", "It's high time we…", () => [
       "Phrase of the day: better safe than sorry",
       "🛡️ It's better to be careful now than to regret it later. Aliya would add: *…but sometimes it's high time you threw caution to the wind — with a good instructor.*\n\n*When is “better safe than sorry” bad advice?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why some people love danger — and others can't understand them 🪂\n- talk about things that aren't real (yet): *It's high time we… I'd rather you didn't… He acts as if…* 🎭\n- give advice as if you were in someone else's shoes 👟\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

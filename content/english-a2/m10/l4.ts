@@ -183,6 +183,7 @@ export default lesson("a2-10.4", "Revision 9–10", () => [
     ),
     text("Plan your project. Talk to your teacher.", "- What's your hack? Show it in 30 seconds now! ⏱️\n- What will you need for the video? 🎬\n- How will you start — with a question? A joke? 😄"),
     suggested("**Sample answers:**\n- *How to fold a T-shirt in 2 seconds!* ⏱️\n- *My phone and a T-shirt.* 🎬\n- *With a question: \"Do you hate folding clothes?\"* 😄"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- review modules 9 and 10: *a few / a little, too / enough, adverbs, -ed / -ing, want to / enjoy -ing*\n- do tasks like in the **A2 Key** exam — and get points! ⭐\n- start your project: **My lifehack** 🎥\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(
