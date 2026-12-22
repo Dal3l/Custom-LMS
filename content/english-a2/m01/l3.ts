@@ -106,7 +106,7 @@ export default lesson("a2-1.3", "Travel fails", () => [
     quiz("After the video: choose.", [
       { q: "What kinds of problems are in the video?", options: ["*lost luggage and language problems", "only problems with food", "only problems with money"] },
     ]),
-    text("Talk about the video.", "- What was the funniest fail in the video? 😂\n- Which fail was the worst, do you think? Why?\n- Imagine this happened to you. What would you do?\n- What tip from the video is useful for you?"),
+    text("Talk about the video.", "- What was the funniest fail in the video? 😂\n- Which fail was the worst, do you think? Why?\n- Did something like this happen to you or to someone in your family? What happened?\n- What tip from the video is useful for you?"),
     suggested("**Help (answers depend on the video):**\n- *The funniest fail was when… / I laughed when he…* 😂\n- *A useful tip: take a photo of your passport. / Always check the date of your flight.*"),
     tip("Natural fast English — it's OK to understand the main idea. Pause after each story and ask *What happened?*"),
   ]),
@@ -141,8 +141,8 @@ export default lesson("a2-1.3", "Travel fails", () => [
       "Tell a travel story together — one sentence each!\n\n*Teacher:* Last year I went to Paris.\n*You:* First, I…\n*Teacher:* Then…\n\nUse *first, then, after that, unfortunately, luckily, in the end*. Make it funny! 😄",
     ),
     suggested("**Your sentences (example):** *Last year I went to Paris. — Then I wanted to see the Eiffel Tower. — Unfortunately, it was raining. — Luckily, I met a nice French girl with an umbrella…*\n\n**Sample student sentences:** *First, I lost my phone at the airport. After that, I couldn't find my hotel. In the end, a taxi driver helped me.* 😄"),
-    text("What would you do? 🤔", "- You're in Istanbul. You **lost your passport**, and your flight home is tomorrow. What do you do first?\n- Your flight **was delayed** for 8 hours. You're at the airport with a friend. How do you spend the time?\n- You **got lost** in a city and your phone **died**. Who do you ask for help? What do you say?\n- What do you always take on a trip — so that nothing goes wrong? 🎒"),
-    suggested("**Sample answers:**\n- *First, I call the embassy. Then I go to the police.*\n- *We eat, play cards and sleep on the chairs!* 😄\n- *I ask a shop assistant: “Excuse me, I'm lost. Where is…?”*\n- *A charger, a copy of my passport and some cash.*\n\n**Check:** the student uses today's phrases (*lose, get lost, miss, delayed, luckily…*)."),
+    text("What do you do? 🤔", "- You're in Istanbul. You **lost your passport**, and your flight home is tomorrow. What do you do first?\n- Your flight **is delayed** for 8 hours. You're at the airport with a friend. How can you spend the time?\n- You **got lost** in a big city and your phone **died**. Who can you ask for help? What do you say?\n- What do people always need on a trip — even a short school trip? 🎒"),
+    suggested("**Sample answers:**\n- *First, I call the embassy. Then I go to the police.*\n- *We eat, play cards and sleep on the chairs!* 😄\n- *I ask a shop assistant: “Excuse me, I'm lost. Where is…?”*\n- *A charger, some water, snacks and some cash.*\n\n**Check:** the student uses today's phrases (*lose, get lost, miss, delayed, luckily…*)."),
   ]),
 
   section("Wrap-up", [

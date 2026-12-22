@@ -172,11 +172,6 @@ export default lesson("a2-1.1", "What did you do?", () => [
     suggested("**Your answers (example):** *Yes, I had a lie-in on Sunday. No, I didn't binge-watch a series. Yes, I went out with friends — we went to a café.*\n\n**Sample student answers:** *Yes, I did! I watched five episodes. — What did you watch? — Stranger Things.* / *No, I didn't do sport.*\n\n**Follow-ups:** *What did you cook? Who did you visit? Where did you go?*"),
     text("Talk to your teacher.", "- What was the best weekend of your life? Why?\n- What did you do on your last holiday? 🏖️\n- What didn't you do last weekend — but wanted to?"),
     suggested("**Sample answers:**\n- *My best weekend was in the mountains with my friends. We swam in a lake.*\n- *I went to Turkey with my family. We swam and ate a lot.* 🏖️\n- *I wanted to go to the gym, but I didn't. I was tired.*"),
-    text(
-      "What would you do? 🤔",
-      "- Your friend wants an **active** weekend (go hiking, go camping). You want a **lazy** one (have a lie-in, stay in). Plan one weekend together — what will you do on Saturday and on Sunday?\n- It's Sunday evening. Your mum calls: *“What did you do this weekend?”* You didn't do anything useful! 😅 What do you say?\n- Your best friend is visiting your city for one weekend. What's the perfect plan?",
-    ),
-    suggested("**Sample answers:**\n- *Let's go hiking on Saturday morning, and on Sunday we can have a lie-in and binge-watch a series.*\n- *I caught up with friends and… I did the shopping!* 😄 / *Honestly? I stayed in and chilled.*\n- *On Saturday we'll go to Medeu and Kok-Tobe; on Sunday we'll visit my relatives — my grandma cooks the best plov!*\n\n**Check:** the student uses at least 3 phrases from today's vocabulary."),
     tip("*If you have time:* “Two truths and a lie” — the student says 3 sentences about last weekend, one is false. You ask *Did you really…?* and guess the lie."),
   ]),
 

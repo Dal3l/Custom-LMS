@@ -100,8 +100,8 @@ export default lesson("a2-1.2", "Famous firsts", () => [
       ["Neil Papworth sent the first text message from a phone.", false],
       ["Bell's first words on the phone were to Mr. Watson.", true],
     ]),
-    text("Talk about the reading.", "- Which “first” on the timeline is the most important, do you think? Why?\n- Which one surprised you? (12 seconds! “Merry Christmas”!) 😮\n- Gagarin's rocket took off from Kazakhstan. Have you ever been to Baikonur — or would you like to go? 🚀"),
-    suggested("**Sample answers:**\n- *The telephone — without it, there would be no smartphones today.* / *Gagarin's flight — it opened space for everyone.*\n- *That the first flight was only 12 seconds! / That the first text message was “Merry Christmas”.*\n- *No, but I'd love to watch a rocket launch there one day.*\n\n**Ask more:** *Which “first” would you put on the timeline next — what will happen first in 2030?*"),
+    text("Talk about the reading.", "- Which “first” on the timeline is the most important, do you think? Why?\n- Which one surprised you? (12 seconds! “Merry Christmas”!) 😮\n- Gagarin's rocket took off from Kazakhstan. Do you want to see a rocket launch at Baikonur? Why / why not? 🚀"),
+    suggested("**Sample answers:**\n- *The telephone — without it, we don't have smartphones today.* / *Gagarin's flight — it opened space for everyone.*\n- *That the first flight was only 12 seconds! / That the first text message was “Merry Christmas”.*\n- *Yes! I want to see a rocket take off one day.*\n\n**Ask more:** *What famous “first” do you want to see in your life? (the first person on Mars?)*"),
   ]),
 
   section("Grammar: Irregular verbs", [
@@ -153,8 +153,8 @@ export default lesson("a2-1.2", "Famous firsts", () => [
 
   section("Video: The first person in space", [
     video("Watch a 4-minute story of Yuri Gagarin's life. Find 3 new facts that aren't on the timeline.", "TYXeSo_F-xk"),
-    text("Talk about the video.", "- What was Gagarin's job before he flew into space?\n- How did he come back to the Earth?\n- What happened to his life after the flight?\n- Gagarin was 27. Would you fly into space at 27 — with no one who did it before you? 🚀"),
-    suggested("**Answers (the facts of his life — check with the video):**\n- *He was a pilot in the air force (as a teenager he worked in a factory and learned to fly at a flying club).*\n- *His spaceship came down, and he jumped out and landed with a parachute in a field.*\n- *He became famous all over the world — he traveled to many countries and met a lot of people.*\n\n**Sample opinion:** *No way — it was too dangerous! / Yes — to be the first is worth the risk.*"),
+    text("Talk about the video.", "- What was Gagarin's job before he flew into space?\n- How did he come back to the Earth?\n- What happened to his life after the flight?\n- Gagarin was 27, and nobody flew before him. Do you want to fly into space? Why / why not? 🚀"),
+    suggested("**Answers (the facts of his life — check with the video):**\n- *He was a pilot in the air force (as a teenager he worked in a factory and learned to fly at a flying club).*\n- *His spaceship came down, and he jumped out and landed with a parachute in a field.*\n- *He became famous all over the world — he traveled to many countries and met a lot of people.*\n\n**Sample opinion:** *No, I don't — it's too dangerous! / Yes! I want to see the Earth from space.*"),
   ]),
 
   section("Let's talk: Quiz show", [
