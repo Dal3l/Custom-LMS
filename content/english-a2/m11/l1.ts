@@ -62,6 +62,8 @@ export default lesson("a2-11.1", "The person who…", () => [
       "Complete.",
       "1. She wasn't afraid to speak. She was very [brave]. 🦁\n2. He asks questions all the time — he's very [curious]. 🔍\n3. My grandma gives everything to her grandchildren. She's so [generous]. 🎁\n4. She practiced every day for 10 years. She's very [determined]. 🎯\n5. He plays five instruments — he's really [talented]. 🌟\n6. Her story is so [inspiring] — I want to try harder now! ✨\n7. She fights for clean rivers — she's an [activist]. 📢\n8. After years of hard work, he [achieved] his dream. 🏆",
     ),
+    text("Use the new words. 🗣️", "- Who is the most **talented** person you know? What can they do?\n- Is it always good to be **honest**? When is it difficult?\n- Who is an **inspiring** person for you — a singer, an athlete, a teacher? Why?\n- Are you **creative**? What do you like to make?"),
+    suggested("**Sample answers:**\n- *My cousin — she can play the piano and sing.*\n- *Mostly — but it's difficult when the truth hurts.*\n- *Gennady Golovkin — he worked very hard.*\n- *Yes — I make videos and draw comics.*"),
   ]),
 
   section("Reading: People who changed the world", [
@@ -138,6 +140,7 @@ export default lesson("a2-11.1", "The person who…", () => [
       "🗣️ Say it right",
       "**that** has two sounds:\n\n**/ðæt/** — strong, when we point: *Look at **that**! 👉*\n\n**/ðət/** — weak, in the middle of a sentence: *the song **that** made them famous* → “the song **thət** made…”\n\nThe weak **that** is fast and quiet — the important words are the noun and the verb.",
     ),
+    ...listening("Listen and repeat. 🎧", "Look at that!\n\nthe song that made them famous.\n\nthe man that lives next door.\n\nI like the film that you showed me."),
     quiz("Strong /ðæt/ or weak /ðət/? Choose.", [
       { q: "Is THAT your bag? 👉", options: ["*strong /ðæt/", "weak /ðət/"] },
       { q: "It's the phone THAT I bought.", options: ["*weak /ðət/", "strong /ðæt/"] },
@@ -174,7 +177,7 @@ export default lesson("a2-11.1", "The person who…", () => [
       "Talk to your teacher ✨",
       "Tell your teacher about a person who inspires you — famous or from your life (a parent, a teacher, a friend, a musician…):\n\n- Who is it? *It's my grandmother, who…*\n- What did they do? What are they like? (brave, determined, generous…)\n- What's something which they taught you?\n- Is there a place where you always think of them?\n\nYour teacher asks follow-up questions — then tells you about their hero!",
     ),
-    suggested("**Sample answer:** *It's my grandmother, who raised five children alone. She's very strong and generous. She taught me to never give up. There's a photo which I keep on my phone — she's laughing in her garden.* ✨\n\n**Ask more:** *Why is she your hero? What would you like to ask her?*\n\n**Check:** *who* for people, *which* for things."),
+    suggested("**Sample answer:** *It's my grandmother, who raised five children alone. She's very strong and generous. She taught me to never give up. There's a photo which I keep on my phone — she's laughing in her garden.* ✨\n\n**Ask more:** *Why is she your hero? What do you want to ask her?*\n\n**Check:** *who* for people, *which* for things."),
     text(
       "Game: Definitions ⏱️",
       "Explain a word without saying it — use *who, which, where*. Your teacher guesses!\n\n*It's a person who… · It's a thing which… · It's a place where…*\n\nIdeas: a chef · a passport · a stadium · a neighbor · a hotel · a guitar · a teacher · a beach",
@@ -191,6 +194,7 @@ export default lesson("a2-11.1", "The person who…", () => [
       { q: "never stops trying =", options: ["*determined", "generous", "honest"] },
     ]),
     box("Word of the day: a role model", "**a role model** 🌟 = a person you want to be like.\n\n*Marie Curie is a role model for many young scientists.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about three people who changed the world — or the music 🌍🎸\n- describe people and things: *the woman who… the song which…*\n- talk about a person who inspires you ✨\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

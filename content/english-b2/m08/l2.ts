@@ -115,6 +115,8 @@ export default lesson("b2-8.2", "As long as you…", () => [
       "Find words in the article.",
       "1. a doctor who studies samples of body tissue: a [pathologist]\n2. shaped like a spring or a screw: [spiral]\n3. a warm machine where bacteria are grown: an [incubator]\n4. persuaded, sure: [convinced]\n5. red and swollen, painful (part of the body): [inflamed]\n6. bravery: [courage]",
     ),
+    text("Talk about the text.", "- Why did Barry Marshall drink bacteria? What did it prove?\n- Why did other doctors refuse to believe Warren and Marshall at first?\n- Would you test something dangerous on yourself to prove you were right? Why / why not?"),
+    suggested("**Sample answers:**\n- *To prove that bacteria cause ulcers — he got sick, and antibiotics cured him.*\n- *Everyone \"knew\" nothing could live in the stomach.*\n- *No — I'd find another way, but I admire his courage.*"),
   ]),
 
   section("Grammar: As long as… Unless… In case…", [
@@ -221,6 +223,7 @@ export default lesson("b2-8.2", "As long as you…", () => [
       "Phrase of the day: prevention is better than cure",
       "🛡️ It's easier to stop a problem from happening than to fix it later — in health and in life. (Leo: maybe don't rehearse in a cold garage!)\n\n*What do you do to stay healthy?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out how new medicines are tested 💊\n- meet a doctor who drank bacteria to prove he was right 🧫\n- set conditions: as long as, provided that, unless… 🤝\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

@@ -61,6 +61,8 @@ export default lesson("a1-8.3", "From hobby to business", () => [
       { q: "You get money for your work. You…", options: ["*earn money", "spend money", "save a hobby"] },
       { q: "A shop on the internet:", options: ["*an online shop", "a channel", "a market"] },
     ]),
+    text("Use the new words. 🗣️", "- Do you have a hobby? Can it be a business? 💡\n- Do you like handmade things? What handmade things do you have?\n- Think of an idea for a small business for teenagers."),
+    suggested("**Sample answers:**\n- *I draw. Yes — I can sell my pictures online!*\n- *Yes — a handmade bag from my grandma.*\n- *Handmade phone cases! / Cookies for school parties.*"),
   ]),
 
   section("Reading: Hobby to business", [
@@ -129,6 +131,7 @@ export default lesson("a1-8.3", "From hobby to business", () => [
       { q: "She loves ___ .", options: ["*knitting", "knit", "knits"] },
     ]),
     box("Word of the day: side hustle", "**a side hustle** 💼✨ = a small business or job next to your main job or school.\n\n*My side hustle is making cupcakes!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- read stories: how a hobby becomes a business 💡\n- review *love / like / hate + -ing* and *me, him, them*\n- invent your own project 🚀\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

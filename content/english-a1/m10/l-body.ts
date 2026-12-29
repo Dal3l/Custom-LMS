@@ -71,6 +71,8 @@ export default lesson("a1-10.body", "My body", () => [
       "Complete.",
       "1. I see with my [eyes]. 👁️\n2. I hear with my [ears]. 👂\n3. I walk with my [feet/legs]. 🚶\n4. I eat with my [mouth]. 🍔\n5. I have ten [fingers] and ten [toes]. 🖐️🦶\n6. I brush my [teeth] every day. 🪥",
     ),
+    text("Use the new words. 🗣️", "- Play \"Simon says\": your teacher says *Touch your nose!* — you do it. Then you're Simon! 👆\n- Describe an animal: *It has big ears and a long nose…* Your teacher guesses.\n- How many teeth does a person have, do you think? 🦷"),
+    suggested("**Sample answers:**\n- *Simon says: touch your ear! Simon says: show me your thumb!*\n- *It has big ears, a long nose and four big feet. — An elephant!* 🐘\n- *32!*"),
   ]),
 
   section("Grammar: foot → feet", [
@@ -152,6 +154,7 @@ export default lesson("a1-10.body", "My body", () => [
       { q: "We hear with our…", options: ["*ears", "eyes", "nose"] },
     ]),
     box("Word of the day: Break a leg!", "**Break a leg!** 🦵 = Good luck! (before a show, a concert or a test)\n\n*Your exam is tomorrow? Break a leg!* 🍀"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name the parts of the body 💪\n- say what hurts: *My head hurts. I have a headache.* 🤕\n- follow a workout: *Touch your toes!* 🧘\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

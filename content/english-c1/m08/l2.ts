@@ -136,6 +136,8 @@ export default lesson("c1-8.2", "Dare we ask…?", () => [
       "Find words and phrases in the article.",
       "1. needing to be dealt with immediately: [urgent]\n2. exact and accurate: [precise]\n3. presented as a model: held [up] as an example\n4. unfriendly, showing strong opposition: [hostile]\n5. extremely important (adverb): [crucially]\n6. a good quality: a [virtue]",
     ),
+    text("Talk about the text.", "- What is CRISPR, and why has it made the old ethical question so urgent?\n- Where would you draw the line: curing disease, preventing disease, enhancement?\n- If you could edit one gene in your future child to prevent a serious illness, would you? What about to make them taller?"),
+    suggested("**Sample answers:**\n- *A cheap, precise tool for editing DNA — so the \"can we\" has suddenly become \"should we\".*\n- *Curing serious disease, yes; enhancement, no.*\n- *To prevent an illness, probably yes. Height — definitely not.*"),
   ]),
 
   section("Listening: The emotion app", [
@@ -191,6 +193,7 @@ export default lesson("c1-8.2", "Dare we ask…?", () => [
       "Phrase of the day: with great power comes great responsibility",
       "🕸️ An old idea (made famous by a comic book superhero): the more you can do, the more carefully you must decide what to do.\n\n*Which new technology do you think needs the most responsibility?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- learn how scientists can now edit DNA — and why many of them are nervous 🧬\n- ask bold, formal questions: *Dare we…? Need we…? Ought we to…?* ⚖️\n- discuss real ethical dilemmas in science and technology 🤔\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

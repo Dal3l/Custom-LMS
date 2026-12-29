@@ -32,7 +32,7 @@ export default lesson("b1-2.3", "The concert of the century", () => [
     ),
     text(
       "Talk to your teacher.",
-      "- What's the best live event you've ever been to — a concert, a match, a festival? What made it special? 🎶\n- Would you rather watch your favorite band live in a huge stadium or in a tiny club? Why?\n- If you could travel back in time to one concert in history, which one would you choose? 🕰️",
+      "- What's the best live event you've ever been to — a concert, a match, a festival? What made it special? 🎶\n- What's better: your favorite band live in a huge stadium or in a tiny club? Why?\n- Imagine you can travel back in time to one concert in history. Which one do you choose? 🕰️",
     ),
     suggested("**Sample answers:**\n- *An Imagine Dragons concert — the energy of the crowd was amazing.* 🎶\n- *A tiny club — you can see the band up close.*\n- *A Beatles concert in the 1960s!* 🕰️"),
     tip("This is the owner's favorite topic 🎸 — be enthusiastic! If the student doesn't know Queen, that's fine: the lesson tells the story from the beginning. Ask what music their parents listened to in the 1980s."),
@@ -66,6 +66,8 @@ export default lesson("b1-2.3", "The concert of the century", () => [
       "Complete with a word from the list above.",
       "1. Thousands of people gave money to the [charity]. ❤️\n2. The concert [raised] two million dollars for children's hospitals.\n3. Millions of people had no food because of the [famine].\n4. The [crowd] sang every word of every song. 👥\n5. The match was shown [live] on TV, so we watched it at home.\n6. It was the best [performance] I've ever seen — the singer was amazing. 🎤\n7. The [stadium] was full: there were 70,000 people there.\n8. My first concert was [unforgettable]. I still remember every minute! ✨",
     ),
+    text("Use the new words. 🗣️", "- Who do you want to see headline a festival? Which songs need to be on the setlist?\n- Have you ever raised money for a good cause — at school, online, in your family?\n- What makes a concert unforgettable: the audience, the music, the place? 🎤"),
+    suggested("**Sample answers:**\n- *Imagine Dragons — \"Believer\" has to be on the setlist!*\n- *Yes, we raised money for an animal shelter at school.*\n- *The audience — when everyone sings together.*"),
   ]),
 
   section("Reading: The day the music changed the world", [
@@ -103,6 +105,8 @@ export default lesson("b1-2.3", "The concert of the century", () => [
       "Find words in the article.",
       "1. a guess about a number: an [estimate]\n2. very surprised and upset: [shocked]\n3. a song sold on its own, not on an album: a [single]\n4. faster than the speed of sound: [supersonic]\n5. a very famous story or person, remembered for a long time: a [legend]\n6. made something happen again, as a copy: [recreated]",
     ),
+    text("Talk about the text.", "- What had Bob Geldof seen before he decided to act? How did the idea grow from a song to a concert?\n- Why do you think so many people were watching? What was special about that day?\n- Imagine you're organizing a charity concert in your city. Which cause do you choose? Which artists do you invite? 🎤"),
+    suggested("**Answers:** *He had seen a TV report about a famine in Ethiopia. First he wrote a song with Midge Ure (Band Aid), then he organized two concerts on the same day — Live Aid.*\n\n**Sample answers:**\n- *Because the whole world was watching together — and for a good cause.*\n- *Clean air in Almaty — I'm inviting Dimash and Kairat Nurtas!*"),
   ]),
 
   section("Video: Queen at Live Aid", [
@@ -112,7 +116,7 @@ export default lesson("b1-2.3", "The concert of the century", () => [
       "After the video: talk to your teacher.",
       "- What did you notice about the crowd? How do you think it felt to be there? 👏\n- Why do you think this performance became so famous? Was it the music, Freddie, or the moment?\n- Is there a performer today who could do the same with a stadium? Who? 🎤",
     ),
-    suggested("**Help (answers depend on the video):**\n- *The crowd was clapping and singing together. It must have felt incredible.* 👏\n- *I think it was Freddie — he had amazing energy.*\n- *Maybe Taylor Swift or Coldplay.* 🎤"),
+    suggested("**Help (answers depend on the video):**\n- *The crowd was clapping and singing together. It probably felt incredible.* 👏\n- *I think it was Freddie — he had amazing energy.*\n- *Maybe Taylor Swift or Coldplay.* 🎤"),
   ]),
 
   section("Listening: I was there", [
@@ -169,9 +173,9 @@ export default lesson("b1-2.3", "The concert of the century", () => [
     suggested("**Sample story:** *It was my sister's wedding last summer. It was a warm evening and everyone was dancing. I had prepared a speech for weeks, but I'd never spoken in front of so many people. When I started, my hands were shaking — but people laughed at my jokes! In the end, my sister cried and hugged me. I'll never forget it.* ✨\n\n**Your questions:** *How did you feel before? What happened next? What was the best moment?*"),
     text(
       "Talk to your teacher.",
-      "- Can a concert or a song really change the world? Give an example. 🌍\n- Would you give money to a charity because a famous person asks you to? Why / why not?\n- Which song would you choose for 72,000 people to sing together? 🎶",
+      "- Can a concert or a song really change the world? Give an example. 🌍\n- Do you give money to a charity when a famous person asks you to? Why / why not?\n- Choose a song for 72,000 people to sing together. Which one is it? 🎶",
     ),
-    suggested("**Sample answers:**\n- *Yes — Live Aid raised millions for people in Africa.* 🌍\n- *Maybe, if I trust the charity. But I'd check it first.*\n- *\"We Are the Champions\"! / A Kazakh song everyone knows.* 🎶"),
+    suggested("**Sample answers:**\n- *Yes — Live Aid raised millions for people in Africa.* 🌍\n- *Maybe, if I trust the charity. But I always check it first.*\n- *\"We Are the Champions\"! / A Kazakh song everyone knows.* 🎶"),
     tip("Give the student 2 minutes to plan with the five steps, then 2–3 minutes to tell the story. Ask follow-up questions with the Past Perfect: *Had you ever been there before? Had you met them before?* Note good phrases and 2–3 mistakes."),
   ]),
 
@@ -186,6 +190,7 @@ export default lesson("b1-2.3", "The concert of the century", () => [
       "Phrase of the day: goosebumps",
       "😮 **goosebumps** = small bumps on your skin when you're cold, scared or very moved by something.\n\n*When the whole stadium started singing, I had goosebumps!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read and hear the story of **Live Aid** — the biggest concert of the 1980s 🎸\n- watch one of the most famous live performances ever 🎤\n- tell the story of an event you'll never forget ✨\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

@@ -62,6 +62,8 @@ export default lesson("a1-9.4", "Practical: Taxi or metro?", () => [
       "Choose.",
       "1. Can you [*take/bring/go] me to the airport, please?\n2. Can you [*stop/finish/end] here, please?\n3. A [*single/one/only] ticket: one way only.\n4. You wait for the train on the [*platform/street/road].",
     ),
+    text("Use the new words. 🗣️", "- Do you know your home address in English? Say it!\n- In a taxi, do you ask for a receipt? 🧾\n- A tourist asks: *Which line goes to the center?* What do you say?"),
+    suggested("**Sample answers:**\n- *I live at 25 Abay Street, flat 12.*\n- *No, I don't. My dad does.*\n- *The red line. Change at… station.*"),
   ]),
 
   section("Dialogue: In a taxi", [
@@ -125,8 +127,8 @@ export default lesson("a1-9.4", "Practical: Taxi or metro?", () => [
       "**Situation 1 — a taxi 🚕:** You're at the airport. Take a taxi to your hotel. Ask *How long does it take? How much is it?* Stop next to a shop.\n\n**Situation 2 — the metro 🚇:** You're a tourist. Buy a ticket and ask *Which line goes to…? Which platform?*\n\nYour teacher is the driver or the local. Then change roles!",
     ),
     suggested("**Your lines — Situation 1 (the taxi driver):** *Hello! Where to? — It takes 30 minutes. — It's 5,000 tenge. — Here we are!*\n\n**Your lines — Situation 2 (the local):** *Take the green line. Platform 2. Get off at Central Station.*\n\n**Sample student lines:** *Can you take me to the Hilton Hotel, please? How long does it take? How much is it? Can you stop next to the shop, please? — A single ticket, please. Which line goes to the center? Which platform?*"),
-    text("Talk to your teacher.", "- Taxi or metro — which do you choose? When? 🚕🚇\n- Is a taxi expensive in your city?\n- What do you do on a long trip — music, books, sleep? 🎧📚😴"),
-    suggested("**Sample answers:**\n- *The metro — no traffic! A taxi — at night or with bags.* 🚕🚇\n- *No, it isn't. / Yes, in the evening it's expensive.*\n- *I listen to music and sleep.* 🎧😴"),
+    text("Talk to your teacher.", "- Taxi or metro — which do you choose? When? 🚕🚇\n- You're late for the airport. Taxi or metro? Why? ✈️\n- What do you do on a long trip — music, books, sleep? 🎧📚😴"),
+    suggested("**Sample answers:**\n- *The metro — no traffic! A taxi — at night or with bags.* 🚕🚇\n- *Taxi — it's fast. But there are traffic jams… maybe the metro!*\n- *I listen to music and sleep.* 🎧😴"),
   ]),
 
   section("Wrap-up", [
@@ -136,6 +138,7 @@ export default lesson("a1-9.4", "Practical: Taxi or metro?", () => [
       { q: "🇬🇧 a return ticket = 🇺🇸 …", options: ["*a round-trip ticket", "a one-way ticket", "a travel card"] },
     ]),
     box("Word of the day: rideshare", "**a rideshare** 📱🚗 = a taxi you order in an app (Uber, Yandex Go, Bolt…).\n\n*Let's get a rideshare — it's cheaper!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- take a taxi in English 🚕\n- buy a metro ticket 🎫\n- say *Can you stop here, please?*\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

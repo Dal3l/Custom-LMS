@@ -74,9 +74,9 @@ export default lesson("a2-1.3", "Travel fails", () => [
       {
         read: [
           "## ✈️ Forum: Tell us about your worst trip!",
-          "**ali_travels:** Last year I flew to Istanbul. I arrived at the airport early, so I sat down near my gate… and I fell asleep! 😴 When I woke up, my plane wasn't there. I missed my flight! Luckily, there was another flight three hours later. I didn't sleep on that one! ☕☕☕",
-          "**sofia_ok:** In Rome, I used a map app to find my hotel. Then my phone died — 0%! 🔋 I didn't know the address, and I couldn't speak Italian. I walked for two hours. In the end, a kind old man helped me — he called the hotel and walked with me! 🙏",
-          "**ben.backpack:** My flight to Barcelona was fine. My suitcase had a different plan — it went to Moscow! 🧳 I waited three days for it. I bought new clothes, and when the suitcase came back, I had two of everything! 😂",
+          "**ali_travels:** Last year I flew to Istanbul. I arrived at the airport early, so I sat down near my gate… and I fell asleep! 😴 I forgot to set an alarm. When I woke up, my plane wasn't there. I missed my flight! Luckily, there was another flight three hours later. I didn't sleep on that one! ☕☕☕",
+          "**sofia_ok:** In Rome, I used a map app to find my hotel. Then my phone died — 0%! 🔋 I didn't know the address, and I couldn't speak Italian. I got lost and walked for two hours — and the heel of my shoe broke! 👠 In the end, a kind old man helped me — he called the hotel and walked with me! 🙏",
+          "**ben.backpack:** My flight to Barcelona was fine. But the airline lost my luggage — my suitcase went to Moscow! 🧳 I waited three days for it. I bought new clothes, and when the suitcase came back, I had two of everything! 😂",
         ].join("\n\n"),
       },
     ),
@@ -106,7 +106,7 @@ export default lesson("a2-1.3", "Travel fails", () => [
     quiz("After the video: choose.", [
       { q: "What kinds of problems are in the video?", options: ["*lost luggage and language problems", "only problems with food", "only problems with money"] },
     ]),
-    text("Talk to your teacher.", "- What was the funniest fail in the video? 😂\n- What tip from the video is useful for you?"),
+    text("Talk about the video.", "- What was the funniest fail in the video? 😂\n- Which fail was the worst, do you think? Why?\n- Did something like this happen to you or to someone in your family? What happened?\n- What tip from the video is useful for you?"),
     suggested("**Help (answers depend on the video):**\n- *The funniest fail was when… / I laughed when he…* 😂\n- *A useful tip: take a photo of your passport. / Always check the date of your flight.*"),
     tip("Natural fast English — it's OK to understand the main idea. Pause after each story and ask *What happened?*"),
   ]),
@@ -141,8 +141,8 @@ export default lesson("a2-1.3", "Travel fails", () => [
       "Tell a travel story together — one sentence each!\n\n*Teacher:* Last year I went to Paris.\n*You:* First, I…\n*Teacher:* Then…\n\nUse *first, then, after that, unfortunately, luckily, in the end*. Make it funny! 😄",
     ),
     suggested("**Your sentences (example):** *Last year I went to Paris. — Then I wanted to see the Eiffel Tower. — Unfortunately, it was raining. — Luckily, I met a nice French girl with an umbrella…*\n\n**Sample student sentences:** *First, I lost my phone at the airport. After that, I couldn't find my hotel. In the end, a taxi driver helped me.* 😄"),
-    text("Talk to your teacher.", "- What do you always take on a trip? 🎒\n- Plane, train or car — what's your favorite? Why?\n- What's your dream trip? 🌍"),
-    suggested("**Sample answers:**\n- *My phone, a charger, my passport and snacks.* 🎒\n- *The plane — it's fast. / The train — I can sleep.*\n- *Japan! / A road trip around Europe.* 🌍"),
+    text("What do you do? 🤔", "- You're in Istanbul. You **lost your passport**, and your flight home is tomorrow. What do you do first?\n- Your flight **is delayed** for 8 hours. You're at the airport with a friend. How can you spend the time?\n- You **got lost** in a big city and your phone **died**. Who can you ask for help? What do you say?\n- What do people always need on a trip — even a short school trip? 🎒"),
+    suggested("**Sample answers:**\n- *First, I call the embassy. Then I go to the police.*\n- *We eat, play cards and sleep on the chairs!* 😄\n- *I ask a shop assistant: “Excuse me, I'm lost. Where is…?”*\n- *A charger, some water, snacks and some cash.*\n\n**Check:** the student uses today's phrases (*lose, get lost, miss, delayed, luckily…*)."),
   ]),
 
   section("Wrap-up", [
@@ -153,6 +153,7 @@ export default lesson("a2-1.3", "Travel fails", () => [
       { q: "I ___ my charger at home. 🔌", options: ["*forgot", "lost", "missed"] },
     ]),
     box("Word of the day: the travel bug", "**the travel bug** 🐞✈️ = a strong wish to travel again and again.\n\n*After my trip to Japan, I caught the travel bug!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read and watch funny travel stories ✈️😅\n- tell a story with *first, then, after that, in the end*\n- write a short story (like in the A2 Key exam)\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

@@ -71,6 +71,8 @@ export default lesson("b2-8.1", "If I'd slept more, I'd feel better", () => [
       "Complete with a word from the list.",
       "1. Office workers often have a [sedentary] lifestyle.\n2. I suffer from [insomnia] — I lie awake for hours.\n3. Don't stay [up] late before an exam.\n4. A balanced [diet] includes fruit, vegetables and protein.\n5. She had a 20-minute [nap] and felt much better.\n6. After ten years of working 60-hour weeks, he [burned] out.",
     ),
+    text("Use the new words. 🗣️", "- Is your lifestyle sedentary? How many hours do you sit each day?\n- What do you need to cut down on?\n- Do you take naps? Are they good or bad for you?"),
+    suggested("**Sample answers:**\n- *Yes — about ten hours!*\n- *Sugar and screen time.*\n- *A 20-minute nap helps; a longer one makes me feel worse.*"),
   ]),
 
   section("Reading: You can't cheat sleep", [
@@ -109,6 +111,8 @@ export default lesson("b2-8.1", "If I'd slept more, I'd feel better", () => [
       "Find words in the article.",
       "1. often changing mood, sometimes bad-tempered: [moody]\n2. not doing anything: [inactive]\n3. the feeling of wanting to eat: [appetite]\n4. the period when a child becomes an adult: [adolescence]\n5. really, truly: [genuinely]\n6. going to school or work regularly: [attendance]",
     ),
+    text("Talk about the text.", "- What happened to Randy Gardner after a few days without sleep?\n- Which fact about sleep in the article worries you most?\n- Your friend says he'll stay up all night before an exam. Use the article to change his mind."),
+    suggested("**Sample answers:**\n- *He became moody and had problems with concentration and memory.*\n- *That one bad night affects us more than we think.*\n- *Your brain saves information while you sleep — an all-nighter will make you forget it.*"),
   ]),
 
   section("Grammar: If I'd slept more, I'd feel better", [
@@ -222,6 +226,7 @@ export default lesson("b2-8.1", "If I'd slept more, I'd feel better", () => [
       "Phrase of the day: early to bed, early to rise…",
       "🌅 “…makes a man healthy, wealthy and wise” — an old English proverb, made famous by Benjamin Franklin. Saule would agree!\n\n*Are you an early bird or a night owl? Would you like to change?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what happens to your brain without sleep 😴🧠\n- talk about past choices and present results: If I'd slept more, I'd feel better… 🔁\n- talk about regrets and annoying habits: I wish… If only… 🙄\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

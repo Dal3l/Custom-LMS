@@ -197,6 +197,7 @@ export default lesson("b2-12.4", "Final revision", () => [
       "🎓 Congratulations — you've finished English B2!",
       "You've read about first impressions and fake news, comebacks and heists, happy cities and speeches that changed history. You've debated, pitched, persuaded and written. 🎉\n\n**What's next?** Keep reading, listening and speaking in English every day. And when you're ready — C1 is waiting, with advanced inversion and emphasis, the subjunctive, academic writing and longer, richer texts.\n\n*What I hope you'll remember is not every rule — but that you can say what you really think, in English.* 💬",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- say goodbye to the characters of the course 👋\n- review the grammar and vocabulary of the whole of B2 🧠\n- present your final project: “My next step” 🚀\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

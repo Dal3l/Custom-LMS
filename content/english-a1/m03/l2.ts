@@ -69,6 +69,8 @@ export default lesson("a1-3.2", "Describe them", () => [
       "Choose.",
       "1. She [*has/is/have] long hair.\n2. He [has/*is/have] tall.\n3. My cousin [*has/is/have] glasses.\n4. They [have/*are/is] funny.",
     ),
+    text("Use the new words. 🗣️", "- Describe your best friend: *She has long curly hair…*\n- Are you shy or talkative? Lazy or active? 😄\n- Describe a famous person — your teacher guesses who it is!"),
+    suggested("**Sample answers:**\n- *She has long straight hair and brown eyes. She's tall and very friendly.*\n- *I'm a bit shy. And on Sunday I'm lazy!* 😄\n- *He's tall. He has short black hair. He's a singer from Kazakhstan…*"),
   ]),
 
   section("Listening: My favorite blogger", [
@@ -137,6 +139,7 @@ export default lesson("a1-3.2", "Describe them", () => [
       { q: "“What's she like?” is about…", options: ["*her character", "her hair", "her phone"] },
     ]),
     box("Word of the day: vibe", "**vibe** = the feeling a person or a place gives you ✨\n\n*She has a cool vibe. This café has a good vibe.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- describe a person: hair, eyes, character\n- ask *Do you have…? Does she have…?*\n- say whose it is: *Leo's phone, my sister's room*\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

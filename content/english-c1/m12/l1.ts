@@ -124,6 +124,8 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
       "Find words and phrases in the article.",
       "1. not willingly (adverb): [reluctantly]\n2. honestly (four words): to be [honest]\n3. poor, with little money (about a period of time): [lean]\n4. the exact thing (two words, “the ___ thing”): the [very] thing\n5. according to your own rules (three words): on our own [terms]\n6. had a good result (three words): worked [out]",
     ),
+    text("Talk about the text.", "- What did the label want the band to change? Why did they say no?\n- Was it the right decision, in your view? What did they risk losing?\n- Have you ever turned down something attractive because it would have changed who you are?"),
+    suggested("**Sample answers:**\n- *A cleaner sound and a more \"international\" name — they'd have become a different band.*\n- *Yes, if they can make a living — they risked the money and the big audience.*\n- *A well-paid job that would have meant giving up my evenings for music.*"),
   ]),
 
   section("Grammar: Advanced linkers and concession", [
@@ -154,19 +156,13 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
   ]),
 
   section("Video: How to make hard choices", [
-    video("Watch: Ruth Chang — How to make hard choices (TED, ~15 minutes).", "8GQZuzIdeQQ"),
-    quiz("Watch and choose.", [
-      { q: "What was Ruth Chang's own hard choice?", options: ["*whether to be a lawyer or a philosopher", "where to live", "whether to marry"] },
-      { q: "According to Chang, why are hard choices hard?", options: ["*Neither option is simply better — they're “on a par”.", "We are bad at math.", "We don't have enough information."] },
-      { q: "What does she suggest we do when choices are on a par?", options: ["*create our own reasons — decide who we want to be", "always choose the safer option", "let others decide"] },
-      { q: "How does she see hard choices?", options: ["*as an opportunity, not a curse", "as a sign of failure", "as something to avoid"] },
-    ]),
+    video("Watch: Ruth Chang — How to make hard choices (TED). Watch the first 5 minutes.", "8GQZuzIdeQQ"),
     text(
       "After the video: talk about it.",
-      "- Do you agree that some choices are “on a par”, neither better nor worse?\n- How would Ruth Chang explain Leo's decision?\n- Think of a hard choice you made. Did you choose the safer option, or did you decide who you wanted to be?",
+      "- What was Ruth Chang's own hard choice? How did she decide?\n- Why, according to her, do we find some choices so hard?\n- How would she explain Leo's decision?\n- Think of a hard choice you made. Did you choose the safer option, or did you decide who you wanted to be?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Yes — sometimes options are different but equally good.*\n- *Leo didn't choose the \"better\" option; he chose who he wanted to be — an independent musician.*\n- *I chose a creative job over a well-paid one — I decided who I wanted to be.*"),
-    tip("The talk is about 15 minutes. If time is short, watch the first 8 minutes (her story and the idea of “on a par”). Ask the student to summarize her argument with concession linkers: *Granted, … Even so, … Be that as it may, …*"),
+    suggested("**Help (answers depend on the video):**\n- *Whether to be a lawyer or a philosopher — she chose the safer option, law, at first.*\n- *Because neither option is simply better.*\n- *Leo chose who he wanted to be — an independent musician.*\n- *I chose a creative job over a well-paid one.*"),
+    tip("Ask the student to summarize her argument with concession linkers: *Granted, … Even so, … Be that as it may, …*"),
   ]),
 
   section("Listening: Daniyar's decision", [
@@ -218,6 +214,7 @@ export default lesson("c1-12.1", "Be that as it may…", () => [
       "Phrase of the day: would you make it again?",
       "🧭 Leo's test of a hard decision: not *did it work out?* but *would I make it again for the same reasons?*\n\n*Which of your decisions passes this test?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- meet people who changed direction late — and a band that said no to a big contract 🎸\n- admit a point and still win the argument: *Be that as it may… albeit… notwithstanding…* ⚖️\n- explain and justify an important decision in your own life 🧭\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

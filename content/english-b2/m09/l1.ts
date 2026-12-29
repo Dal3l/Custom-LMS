@@ -69,6 +69,8 @@ export default lesson("b2-9.1", "They must have been planning it", () => [
       "Complete with a word from the list.",
       "1. The detective found an important [clue] under the sofa.\n2. There isn't enough [evidence] to arrest him.\n3. The police have three [suspects], but no proof.\n4. After twenty years, the case is still not [solved].\n5. Nobody saw anything — there were no [witnesses].\n6. Without a [motive], it's hard to understand why he did it.",
     ),
+    text("Use the new words. 🗣️", "- Is CCTV footage everywhere a good or bad thing?\n- In detective stories, what's more important: the motive or the evidence?\n- You witness a crime. Would you be willing to testify? Why / why not?"),
+    suggested("**Sample answers:**\n- *Good for safety, bad for privacy.*\n- *Evidence — motives can be guessed.*\n- *Yes, if I'm sure about what I saw.*"),
   ]),
 
   section("Reading: The man who jumped", [
@@ -108,6 +110,8 @@ export default lesson("b2-9.1", "They must have been planning it", () => [
       "Find words in the article.",
       "1. a woman who looks after passengers on a plane: a flight [attendant]\n2. money demanded for returning someone or something: a [ransom]\n3. took control of a plane by force: [hijacked]\n4. a second parachute in case the first doesn't work: a [reserve]\n5. the unique numbers on banknotes: [serial] numbers\n6. put in the ground and covered: [buried]",
     ),
+    text("Talk about the text.", "- What did Dan Cooper do, and what happened to him?\n- Which theory about Cooper do you believe? Why?\n- Why do unsolved cases like this fascinate people so much?"),
+    suggested("**Sample answers:**\n- *He hijacked a plane, got $200,000 and four parachutes, and jumped. He was never found.*\n- *He probably didn't survive the jump — the weather was terrible.*\n- *Because we love mysteries and want to know the ending.*"),
   ]),
 
   section("Grammar: He must have known", [
@@ -214,6 +218,7 @@ export default lesson("b2-9.1", "They must have been planning it", () => [
       "Phrase of the day: the plot thickens",
       "🧩 Said when a situation becomes more complicated and mysterious — like the Cooper case after the money was found in 1980.\n\n*What's the most mysterious thing that has ever happened to you?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- solve (or try to solve!) famous mysteries 🕵️\n- make deductions about the past: He must have… She can't have… They might have… 🔍\n- play detective with your teacher 🧩\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

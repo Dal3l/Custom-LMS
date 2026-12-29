@@ -102,6 +102,8 @@ export default lesson("b1-5.4", "Practical: Emails that work", () => [
       ["Dana asks Leo to meet on Saturday.", true],
       ["Both emails have a clear reason for writing at the start.", true],
     ]),
+    text("Talk about the text.", "- Find 3 differences between the two emails: greetings, endings, short forms, emoji.\n- Who do you write formal emails to in your life? When do you write informal messages?\n- You need to ask your teacher or boss for a day off. Is it formal or informal? Say the first two sentences. 📧"),
+    suggested("**Sample answers:**\n- *Email 1: \"Dear Mr. Park\", \"Kind regards\", no short forms. Email 2: \"Hi Leo!\", \"Talk soon\", \"I can't\", emoji.*\n- *Formal — to my university and to banks. Informal — to friends and family.*\n- *Formal: \"Dear Ms. Akhmetova, I am writing to ask if I could take a day off on Friday.\"*"),
   ]),
 
   section("Practice: Write it right", [
@@ -163,7 +165,7 @@ export default lesson("b1-5.4", "Practical: Emails that work", () => [
       { q: "What else does Laura ask for?", options: ["*ideas for topics", "money for pizza", "a CV"] },
       { q: "What will there be at the event?", options: ["*free pizza", "a concert", "an exam"] },
     ]),
-    text("Talk about the listening.", "- When and where is the speaking evening? What should you do by Monday?\n- Would you volunteer for something like this? Why / why not?"),
+    text("Talk about the listening.", "- When and where is the speaking evening? What should you do by Monday?\n- Do you want to volunteer for something like this? Why / why not?"),
     suggested("**Answers:** *Thursday the 15th, 7–9 p.m., City Library, the big room on the second floor. Send Laura an email to say if you can come (and suggest topics). Free pizza!*\n\n**Sample opinion:** *Yes — it's great speaking practice.*"),
   ]),
 
@@ -197,6 +199,7 @@ export default lesson("b1-5.4", "Practical: Emails that work", () => [
       "Phrase of the day: Reply all? 😱",
       "📧 **Reply all** — sends your answer to EVERYONE in the email. Be careful!\n\n*She clicked “reply all” by mistake, and 300 people read her joke about the boss.* 😬",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- write emails that sound right: formal 👔 or informal 😊\n- ask, apologize and finish politely ✉️\n- write an email like in the **B1 Preliminary** exam (Part 1) 🎓\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

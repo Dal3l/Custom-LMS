@@ -92,8 +92,8 @@ export default lesson("b1-1.4", "Practical: Small talk", () => [
       ["Kate works in software development.", false],
       ["Tom is going to Japan for a month.", false],
     ]),
-    text("Talk about the listening.", "- Where are the people in each conversation? How do they start talking?\n- How does Tom finish the conversation politely?\n- Which conversation would be the easiest for you? Which the hardest?"),
-    suggested("**Answers:** *1 — at Dana's party: \"Great party, isn't it?\" 2 — at a tech conference: \"Is anyone sitting here?\" 3 — at the end of an evening: Tom says it's been nice talking and he has to find his sister.*\n\n**Sample opinion:** *The party — it's relaxed. The conference is harder — I'd be nervous.*"),
+    text("Talk about the listening.", "- Where are the people in each conversation? How do they start talking?\n- How does Tom finish the conversation politely?\n- Which conversation is the easiest for you? Which is the hardest?"),
+    suggested("**Answers:** *1 — at Dana's party: \"Great party, isn't it?\" 2 — at a tech conference: \"Is anyone sitting here?\" 3 — at the end of an evening: Tom says it's been nice talking and he has to find his sister.*\n\n**Sample opinion:** *The party — it's relaxed. The conference is harder — I always get nervous.*"),
   ]),
 
   section("Keep it going", [
@@ -167,6 +167,7 @@ export default lesson("b1-1.4", "Practical: Small talk", () => [
       "Phrase of the day: break the ice",
       "🧊🔨 **break the ice** = say or do something to make people feel relaxed when they meet for the first time.\n\n*He told a funny story to break the ice.*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- start, keep going and end a conversation with someone new 💬\n- use question tags: *It's busy today, isn't it?* 🏷️\n- practice small talk at a party and at a conference 🥂\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

@@ -80,6 +80,8 @@ export default lesson("c1-2.3", "Calculated risks", () => [
       "Complete with a word from the list above.",
       "1. Instead of banning it, why not [regulate] it with licenses and inspections?\n2. Expensive rescues are a [burden] on taxpayers.\n3. In my view, the benefits clearly [outweigh] the risks.\n4. Climbers take risks with full [consent] — nobody forces them.\n5. The [bottom] line is that adults must be free to choose.\n6. Proper training can [mitigate] most of the dangers.",
     ),
+    text("Use the new words. 🗣️", "- Is a helmet law paternalistic or reasonable?\n- When do the benefits of a risky sport outweigh the costs to society?\n- Do high fines act as a real deterrent? Give an example."),
+    suggested("**Sample answers:**\n- *Reasonable — injured riders become a burden on hospitals.*\n- *When it's well-regulated and participants are insured.*\n- *Speed cameras with big fines have really changed driving here.*"),
   ]),
 
   section("Reading: The man without a rope", [
@@ -121,10 +123,12 @@ export default lesson("c1-2.3", "Calculated risks", () => [
       "Find words in the article.",
       "1. a strong feeling of respect and approval: [admiration]\n2. done without planning: [spontaneous]\n3. practicing for a performance: [rehearsing]\n4. showing something you didn't know before: [revealing]\n5. making you feel worried or upset: [disturbing]\n6. people who are against something: [opponents]",
     ),
+    text("Talk about the text.", "- What made Honnold's free solo of El Capitan so extraordinary?\n- Is free soloing courage, or an unacceptable gamble with a life? Can it be both?\n- Is there anything you have prepared for so thoroughly that fear stopped mattering?"),
+    suggested("**Sample answers:**\n- *900 meters of granite, no rope or partner, under four hours — one slip and he'd have died.*\n- *Both — the preparation was heroic, but the margin for error was zero.*\n- *My final exam — I'd practiced so much that I was almost calm.*"),
   ]),
 
   section("Video: How I climbed a 3,000-foot vertical cliff", [
-    video("Watch: Alex Honnold — How I climbed a 3,000-foot vertical cliff — without ropes (TED, ~12 minutes).", "6iM6M_7wBMc"),
+    video("Watch: Alex Honnold — How I climbed a 3,000-foot vertical cliff — without ropes (TED). Watch the first 5–6 minutes.", "6iM6M_7wBMc"),
     text(
       "After the video: talk about it.",
       "- How does Honnold describe his preparation? What surprised you?\n- How does he talk about the first attempt that he abandoned?\n- After watching, do you see him as reckless, brave, or something else?\n- Which side of today's debate does the talk help more? How could **both** sides use it?",
@@ -206,6 +210,7 @@ export default lesson("c1-2.3", "Calculated risks", () => [
       "Phrase of the day: a calculated risk",
       "🧮 A risk you take after doing the sums. Honnold's climb and Asel's bakery have this in common: years of preparation, and the courage to turn back.\n\n*Has today's debate changed your mind about anything?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- read about a man who climbed 900 meters without a rope — and why he says he isn't reckless 🧗\n- learn the **Oxford-style** debate format, with Points of Information ✋\n- debate: *This house would ban dangerous extreme sports.* ⚖️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

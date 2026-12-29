@@ -70,6 +70,8 @@ export default lesson("b2-11.2", "Never have I seen…", () => [
       "Complete with a word from the list.",
       "1. I'm a [skeptic] — I need evidence before I believe anything.\n2. Nothing you say will change my [mind]!\n3. The witness wasn't very [credible] — her story kept changing.\n4. A few undecided voters can [sway] the result of an election.\n5. She [convinced] me that the plan would work.\n6. Can you [persuade] your parents to let you go?",
     ),
+    text("Use the new words. 🗣️", "- What's the most compelling argument for learning English, in your opinion?\n- How would you win over a skeptic who thinks your idea won't work?\n- What makes a source credible to you?"),
+    suggested("**Sample answers:**\n- *It opens doors to jobs, travel and information.*\n- *Show a small successful example first.*\n- *Experience, evidence and no hidden interest.*"),
   ]),
 
   section("Reading: Six ways to get a “yes”", [
@@ -112,6 +114,8 @@ export default lesson("b2-11.2", "Never have I seen…", () => [
       "Find words in the article.",
       "1. secretly, pretending to be someone else: [undercover]\n2. people who collect money for a charity: [fundraisers]\n3. a document many people sign to ask for change: a [petition]\n4. kind things you say about someone: [compliments]\n5. go before people who were waiting first: cut in [line]\n6. without meaning: [meaningless]",
     ),
+    text("Talk about the text.", "- How did Cialdini do his research? Name three of his principles.\n- Which principle works best on you? Be honest!\n- Notice one shop or app that uses these tricks. Which principle is it using?"),
+    suggested("**Sample answers:**\n- *He did experiments and worked undercover in sales. Reciprocity, scarcity, social proof…*\n- *Scarcity — \"only 2 left\" always works on me!*\n- *Booking sites: \"5 people are looking at this hotel\" — social proof and scarcity.*"),
   ]),
 
   section("Grammar: Never have I seen…", [
@@ -229,6 +233,7 @@ export default lesson("b2-11.2", "Never have I seen…", () => [
       "Phrase of the day: you catch more flies with honey than with vinegar",
       "🍯 You get better results by being kind and polite than by being rude and aggressive — a lesson Ruslan knows well.\n\n*Do you agree? Can you think of an exception?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover the science of getting a “yes” 🧠✅\n- sound powerful and formal: Never have I… Not only… but also… 🎤\n- persuade your teacher to do something 😄\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

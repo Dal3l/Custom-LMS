@@ -62,6 +62,8 @@ export default lesson("a2-2.3", "Urban legends", () => [
       "Complete.",
       "1. The video went [viral] — 10 million views in one day! 📈\n2. It wasn't a real photo. It was [fake]. ❌\n3. Scientists can [prove] it with tests. 🔬\n4. I don't [believe] you! 🤨\n5. Is it true or just a [rumor/rumour]? 🗣️\n6. The photo of the monster was a [hoax] — a trick! 🎭\n7. A [scientist] tested the goldfish. 👩‍🔬\n8. Everyone believes it, but it's wrong. It's a [myth]. ❌",
     ),
+    text("Use the new words. 🗣️", "- Did you ever **believe** a **rumor** about a famous person? What was it?\n- What was the last video that **went viral** in your country? Was it **real** or **fake**?\n- How can you **prove** that a photo is fake? 🔍"),
+    suggested("**Sample answers:**\n- *Yes — that a famous singer was in Almaty. It was fake!*\n- *A video of a cat on a horse — it was real!* 🐈\n- *Look for the same photo on other websites. / Check the date.*"),
   ]),
 
   section("Reading: Myth busters", [
@@ -177,6 +179,7 @@ export default lesson("a2-2.3", "Urban legends", () => [
       { q: "a wrong idea that many people believe =", options: ["*a myth", "a fact", "a scientist"] },
     ]),
     box("Word of the day: take it with a pinch of salt", "**take something with a pinch of salt** 🧂 = don't believe it 100%.\n\n*He says he saw Nessie. I take it with a pinch of salt!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about famous stories: are they true or myths? 🤔\n- listen to a classic urban legend 👻\n- write a story from pictures (like in the A2 Key exam)\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

@@ -138,6 +138,7 @@ export default lesson("a1-11.4", "Practical: Ordering food", () => [
       { q: "🍰 at the end of a meal =", options: ["*a dessert", "a starter", "a main course"] },
     ]),
     box("Word of the day: food coma", "**a food coma** 😴🍝 = you feel sleepy after a big meal.\n\n*Three pizzas? I'm in a food coma now!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- read a menu 📋\n- order food: *I'd like… Can I have…?*\n- ask for the check 🧾\n- order food in a delivery app 📱🛵\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

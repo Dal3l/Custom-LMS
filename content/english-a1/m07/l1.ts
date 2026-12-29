@@ -63,6 +63,8 @@ export default lesson("a1-7.1", "I can do it!", () => [
       "play the…": ["guitar", "piano", "drums", "violin"],
       "play…": ["chess", "football", "tennis", "video games"],
     }),
+    text("Use the new words. 🗣️", "- Can you ride a bike? Skateboard? Juggle? 🛹\n- Who in your family can drive a car? Can they drive well?\n- Can you play chess? Who can play chess in your family? ♟️"),
+    suggested("**Sample answers:**\n- *I can ride a bike, but I can't skateboard or juggle.*\n- *My dad can drive. He drives very well!*\n- *Yes, I can. My grandpa can play very well.*"),
   ]),
 
   section("Grammar: can / can't", [
@@ -116,8 +118,8 @@ export default lesson("a1-7.1", "I can do it!", () => [
       "Ask your teacher, then answer yourself: *Can you…?*\n\n- … speak three languages? 🗣️\n- … cook a pizza? 🍕\n- … play a musical instrument? 🎸\n- … swim 1 km? 🏊\n- … edit videos? 🎬\n- … juggle? 🤹\n- … touch your nose with your tongue? 👅😄\n\nAnswer: *Yes, I can! / No, I can't. / I can … a little.*",
     ),
     suggested("**Your answers (example):** *Yes, I can speak three languages. No, I can't cook a pizza. I can play the piano a little. Yes, I can swim 1 km. I can't juggle!*\n\n**Sample student answers:** *Yes, I can! / No, I can't. / I can edit videos a little.*\n\n**Ask more:** *What languages? What instrument?*"),
-    text("Talk to your teacher.", "- What's your best skill? 🏆\n- What can your grandparents do that you can't?\n- What skill do you want to learn this year?"),
-    suggested("**Sample answers:**\n- *I can draw very well.* 🏆\n- *My grandma can knit. My grandpa can fix cars.*\n- *Driving. / Cooking.*"),
+    text("Talk to your teacher.", "- What can your best friend do? What can't they do? 🤔\n- What can your grandparents do that you can't?\n- What can your grandma or grandpa do very well? 👵"),
+    suggested("**Sample answers:**\n- *She can dance and draw. She can't swim.*\n- *My grandma can knit. My grandpa can fix cars.*\n- *My grandma can cook very well. My grandpa can fix everything!*"),
   ]),
 
   section("Wrap-up", [
@@ -127,6 +129,7 @@ export default lesson("a1-7.1", "I can do it!", () => [
       { q: "I can play ___ guitar.", options: ["*the", "a", "—"] },
     ]),
     box("Word of the day: life hack", "**a life hack** 💡 = a clever, easy way to do something.\n\n*Life hack: put your phone in a glass — it's a speaker!* 🔊"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name skills: *cook, code, drive, edit videos…*\n- say *I can… / I can't…*\n- ask *Can you…?* and talk about your skills 💪\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

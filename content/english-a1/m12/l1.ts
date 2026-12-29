@@ -57,6 +57,8 @@ export default lesson("a1-12.1", "Where were you?", () => [
       ["yesterday evening", "last night"],
       ["Saturday and Sunday before", "last weekend"],
     ]),
+    text("Use the new words. 🗣️", "- Where were you last night at 8? 🌙\n- Where were you on holiday last summer?\n- Where were you two years ago in May? Was it a good time?"),
+    suggested("**Sample answers:**\n- *I was at home.*\n- *I was at my grandma's in the village.*\n- *I was at school. Yes, it was!*"),
   ]),
 
   section("Grammar: was / were", [
@@ -99,6 +101,8 @@ export default lesson("a1-12.1", "Where were you?", () => [
       { q: "How many people were at the concert?", options: ["*20,000", "30", "80"] },
       { q: "How was the cake?", options: ["*delicious", "terrible", "small"] },
     ]),
+    text("Talk about the chat.", "- Whose weekend was the best — Dana's, Arman's or Leo's? Why?\n- Where were you last weekend? Who was there with you?\n- Was the weather good or bad last weekend? 🌦️"),
+    suggested("**Sample answers:**\n- *Arman's — a concert with 20,000 people is amazing!*\n- *I was at home on Saturday. On Sunday I was at the park with my friends.*\n- *It was cold and rainy.*"),
   ]),
 
   section("Listening: Where were you?", [
@@ -133,6 +137,7 @@ export default lesson("a1-12.1", "Where were you?", () => [
       { q: "the day before today =", options: ["*yesterday", "tomorrow", "last week"] },
     ]),
     box("Word of the day: throwback", "**a throwback** 📸⏪ = an old photo or memory you share. Next lesson is all about it!\n\n*#ThrowbackThursday — me ten years ago!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- talk about the past: *I was… We were…*\n- use *yesterday, last weekend, two days ago*\n- say where you were 📍\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

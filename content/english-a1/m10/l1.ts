@@ -55,6 +55,8 @@ export default lesson("a1-10.1", "What are you doing?", () => [
       { q: "🎸🎤", options: ["*singing and playing the guitar", "cooking", "walking"] },
       { q: "🪑📖", options: ["*sitting and reading", "standing and drinking", "running"] },
     ]),
+    text("Use the new words. 🗣️", "- What are you wearing right now? 👕\n- What is your family doing at the moment, do you think?\n- Look out of the window. What are people doing?"),
+    suggested("**Sample answers:**\n- *I'm wearing a blue hoodie and jeans.*\n- *My mom is working. My brother is playing games.*\n- *A man is walking his dog. Two kids are running.*"),
   ]),
 
   section("Grammar: Present Continuous", [
@@ -94,8 +96,8 @@ export default lesson("a1-10.1", "What are you doing?", () => [
       ["Some kids are waiting in line.", true],
       ["Mia is reading a book.", false],
     ]),
-    text("Talk about the listening.", "- What are people doing at the festival? What's Dana doing?\n- Is it raining?\n- Do you like music festivals? Do you watch live streams from events?"),
-    suggested("**Answers:**\n- *A band is playing, people are dancing and singing. Dana is taking photos with her old camera.*\n- *No, it isn't. It's sunny.*\n- *Yes, I love festivals! / No — it's very loud. / Yes, I sometimes watch concerts live.*"),
+    text("Talk about the listening.", "- What are people doing at the festival? What's Dana doing?\n- Is it raining?\n- Do you like music festivals? What's good about them? What's bad?"),
+    suggested("**Answers:**\n- *A band is playing, people are dancing and singing. Dana is taking photos with her old camera.*\n- *No, it isn't. It's sunny.*\n- *Yes! The music is great. But it's very loud and expensive.*"),
   ]),
 
   section("Let's talk: Describe it!", [
@@ -119,6 +121,7 @@ export default lesson("a1-10.1", "What are you doing?", () => [
       { q: "Look! They ___ football.", options: ["*'re playing", "play", "plays"] },
     ]),
     box("Word of the day: live", "**live** 🔴 (say: *LIVE* like *five*) = happening now, on the internet or TV.\n\n*I'm going live at 7! Join my stream!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- say what's happening now: *She's dancing. They're playing.*\n- describe photos and stories 📸\n- talk like a live streamer 🔴\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

@@ -105,6 +105,8 @@ export default lesson("b2-1.2", "I do care!", () => [
       "Complete with a word from the idioms.",
       "1. Don't take his jokes personally — he's not mean, he's just a bit of a [know]-it-all.\n2. She cried when her boss criticized her report. She's very [thin]-skinned.\n3. He works well with everyone. He's a real team [player].\n4. Grandma gives all her money to charity. She has a heart of [gold].\n5. At parties, Leo is always the life and [soul] of the party.\n6. My brother never leaves the sofa. He's such a couch [potato]! 🛋️",
     ),
+    text("Use the new words. 🗣️", "- Who do you know who has a heart of gold? What do they do?\n- Are you thick-skinned or thin-skinned when people criticize you?\n- Is it a good or bad thing to be set in your ways at 30? At 70?"),
+    suggested("**Sample answers:**\n- *My grandma — she cooks for every neighbor who's ill.*\n- *Thin-skinned, honestly — I take things personally.*\n- *At 30 it's a problem; at 70 it's understandable.*"),
   ]),
 
   section("Reading: Quiet, loud — or both?", [
@@ -142,6 +144,8 @@ export default lesson("b2-1.2", "I do care!", () => [
       "Find words in the article.",
       "1. very tired, with no energy left: [drained]\n2. get your energy back: [recharge]\n3. a wrong idea about something: a [misunderstanding]\n4. an office with no walls between desks: an [open-plan] office\n5. friendly and confident with people: [outgoing]\n6. a word that describes and classifies someone: a [label]",
     ),
+    text("Talk about the text.", "- Where did the words \"introvert\" and \"extrovert\" come from? What's the key difference, according to the article?\n- Which idea in the text do you find most convincing — and which least?\n- Imagine you're planning a team-building day for a mixed group. How do you make it work for both introverts and extroverts?"),
+    suggested("**Sample answers:**\n- *Carl Jung made them popular in 1921: extroverts get energy from people, introverts from time alone.*\n- *Convincing: it's about energy, not shyness. Less convincing: that everyone fits neatly into one box.*\n- *Short group activities with quiet breaks, and a choice of tasks — not just loud games.*"),
   ]),
 
   section("Listening: Grandma takes a personality quiz", [
@@ -169,8 +173,8 @@ export default lesson("b2-1.2", "I do care!", () => [
       "Complete what they said. Listen again if you need.",
       "1. Madina: [Do] you? Then it'll be easy!\n2. Saule: I [do] love our family celebrations.\n3. Saule: [Did] I? Oh, yes.\n4. Saule: He was a real people [person].\n5. Madina: It's quite accurate, [isn't] it?\n6. Saule: So [am] I, apparently.",
     ),
-    text("Talk about the listening.", "- How does Saule answer the questions? What does the quiz show about her?\n- How was her husband different?\n- Are you an introvert, an extrovert or an ambivert? Give examples."),
-    suggested("**Answers:** *She loves family celebrations but needs rest after them; she sat in the corner first at the wedding, then talked to the musicians; she's a good listener; she thinks about problems alone first — so she's probably an ambivert. Her husband had to talk about everything straight away.*\n\n**Sample opinion:** *An ambivert — I love parties, but I need quiet evenings too.*"),
+    text("Talk about the listening.", "- How does Saule answer the questions? What does the quiz show about her?\n- How was her husband different?\n- Saule and her husband were very different. Can opposites live happily together? What makes it work?"),
+    suggested("**Answers:** *She loves family celebrations but needs rest after them; she sat in the corner first at the wedding, then talked to the musicians; she's a good listener; she thinks about problems alone first — so she's probably an ambivert. Her husband had to talk about everything straight away.*\n\n**Sample opinion:** *Yes, if they respect each other — he gets his party, she gets her quiet evening afterwards.*"),
   ]),
 
   section("Let's talk: React!", [
@@ -193,16 +197,17 @@ export default lesson("b2-1.2", "I do care!", () => [
       "Phrase of the day: still waters run deep",
       "🌊 **Still waters run deep** — quiet people often have deep thoughts and strong feelings.\n\n*Do you know someone who is a “still water”?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- react in a lively, natural way: *Did you? So do I! I DO like it!* 🗣️\n- talk about personality with idioms: *She's a real people person.* 🧩\n- find out if you're an introvert, an extrovert — or something in between\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(
     [
-      video("Watch: Susan Cain — The power of introverts (TED). Watch at least the first 7 minutes.", "c0KYU2j0TM4"),
+      video("Watch: Susan Cain — The power of introverts (TED). Watch the first 5 minutes (her summer camp story).", "c0KYU2j0TM4"),
       text(
         "After the video: think and answer in the next lesson.",
-        "- What does Susan Cain say about schools and group work?\n- Do you agree that the world is designed for extroverts? Give an example from your life.",
+        "- What happened to Susan at summer camp? Why did she put her books away?\n- What was she told about being \"rowdy\"? How did she feel about it?\n- Do you agree that schools and workplaces often reward loud people? Give an example from your life.",
       ),
-      suggested("**Help (answers depend on the video):**\n- *She says schools are designed for group work and talking, which is hard for introverts.*\n- *Yes — open-plan offices and constant meetings are designed for extroverts. / Not really — online work gives introverts more space.*"),
+      suggested("**Help (answers depend on the video):**\n- *She brought a suitcase of books, but the camp was all about being loud and social, so she felt she had to hide them.*\n- *She felt she had to be more outgoing — against her nature.*\n- *Yes — in class, students who speak a lot get better marks for participation.*"),
       choose(
         "Choose.",
         "1. A: I don't like horror films. B: Neither [*do/am/have] I.\n2. A: Kenji was late again. B: [*Was he?/Did he?/Has he?] That's not like him.\n3. A: You can't cook! B: I [*can/do/am] cook — I just don't want to!\n4. A: I'll be there at six. B: So [*will/am/do] I.\n5. It's a lovely day, [*isn't it/is it/doesn't it]?\n6. You haven't seen my keys, [*have you/haven't you/do you]?\n7. A: I've been to Japan twice. B: [*Have you?/Did you?/Are you?] Lucky you!\n8. A: She doesn't eat meat. B: [*Doesn't she?/Isn't she?/Hasn't she?] I didn't know.",

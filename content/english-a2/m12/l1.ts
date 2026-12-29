@@ -63,6 +63,8 @@ export default lesson("a2-12.1", "If it rains…", () => [
       "Complete.",
       "1. The weather [forecast] says it'll rain tomorrow. 📺\n2. It's −15°C — that's 15 degrees below [zero]! 🥶\n3. It's 40°C for a week — it's a [heatwave]. 🥵\n4. I can't see anything — it's very [foggy]. 🌫️\n5. Take a jacket just in [case]. 🧥\n6. It's raining, so they [postponed] the match to next Sunday. 📅\n7. If the picnic is canceled, what's our Plan [B]? 🅱️\n8. My grandma has a lot of [superstitions] — she never puts keys on the table! 🔑",
     ),
+    text("Use the new words. 🗣️", "- What do you do if there's **thunder and lightning**? ⚡\n- If there's **a heatwave**, will you stay **indoor**s or go to the beach?\n- Do you believe in any **superstition**? What brings **good luck** in your family?\n- If it rains on your birthday, will you **postpone** the party?"),
+    suggested("**Sample answers:**\n- *I stay at home and close the windows.*\n- *If there's a heatwave, I'll go to the lake!*\n- *Not really — but my grandma says whistling at home brings bad luck.*\n- *No — if it rains, we'll have the party indoors.*"),
   ]),
 
   section("Grammar: If it rains, we'll…", [
@@ -107,6 +109,7 @@ export default lesson("a2-12.1", "If it rains…", () => [
       "🗣️ Say it right",
       "An if-sentence has two parts — and two tunes:\n\n*If it **RAINS** ↗️ | we'll **STAY** home ↘️.*\n\nThe voice goes **up** at the end of the if-part (the comma), makes a small **pause**, then goes **down** at the end.\n\nIt sounds like: “there's more coming…” ↗️ | “…finished!” ↘️",
     ),
+    ...listening("Listen and repeat. 🎧", "If it rains, we'll stay home.\n\nIf you're tired, go to bed.\n\nIf I see her, I'll tell her.\n\nIf it's sunny, we'll go to the lake."),
     quiz("Where's the pause? Choose.", [
       { q: "If it's sunny we'll go to the beach.", options: ["*after “sunny”", "after “we'll”", "after “go”"] },
       { q: "If you call me I'll come.", options: ["*after “me”", "after “you”", "after “I'll”"] },
@@ -166,6 +169,7 @@ export default lesson("a2-12.1", "If it rains…", () => [
       { q: "Take an umbrella just in ___.", options: ["*case", "time", "rain"] },
     ]),
     box("Word of the day: Murphy's law", "**Murphy's law** 😩 = “If something can go wrong, it will go wrong.”\n\n*I washed my car, and then it rained. Murphy's law!* 🚗🌧️"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about possible situations: *If it rains, we'll…* 🌧️\n- make plans with a Plan B\n- share superstitions from your country 🐈‍⬛🪞\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

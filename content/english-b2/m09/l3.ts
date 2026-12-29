@@ -75,6 +75,8 @@ export default lesson("b2-9.3", "The perfect heist", () => [
       { q: "Somebody ___ my wallet on the bus!", options: ["*stole", "robbed", "broke"] },
       { q: "The ___ planned everything, but never entered the building.", options: ["*mastermind", "security guard", "witness"] },
     ]),
+    text("Use the new words. 🗣️", "- Which heist film or story do you find most impressive?\n- Why are cold cases sometimes solved decades later?\n- If you were disguised as someone, who would be the easiest person to imitate?"),
+    suggested("**Sample answers:**\n- *Ocean's Eleven — the planning is brilliant.*\n- *New technology like DNA tests.*\n- *A delivery driver — nobody looks twice!*"),
   ]),
 
   section("Reading: Thirteen empty frames", [
@@ -120,6 +122,8 @@ export default lesson("b2-9.3", "The perfect heist", () => [
       "The thieves spent 81 minutes taking thirteen works of art.",
       "They loaded everything into a car and drove away.",
     ].join("\n")], "lines"),
+    text("Talk about the text.", "- How did the thieves get into the museum? What did they take?\n- Why does the museum still hang the empty frames?\n- If you were in charge of the museum's security, what would you change?"),
+    suggested("**Sample answers:**\n- *Dressed as police officers, they tricked the guard, tied him up and took thirteen works of art.*\n- *As a reminder — and in the hope that the paintings will come back.*\n- *A rule that nobody is let in at night without a phone check.*"),
   ]),
 
   section("Video: When half a billion dollars' worth of art vanished", [
@@ -199,6 +203,7 @@ export default lesson("b2-9.3", "The perfect heist", () => [
       "Phrase of the day: crime doesn't pay",
       "🚔 An old saying: in the end, criminals don't really profit from their crimes. The Gardner thieves stole half a billion dollars of art — and could never sell it.\n\n*Do you think the saying is true?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- investigate the biggest unsolved art theft in history 🖼️🕵️\n- make deductions from real clues: they must have… they can't have… 🔍\n- build your own theory — and defend it 💬\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

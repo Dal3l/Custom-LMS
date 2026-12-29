@@ -139,6 +139,7 @@ export default lesson("a1-4.4", "Revision 3–4", () => [
     ),
     text("Plan your project. Talk to your teacher.", "- Real family or a made-up family? 🙂\n- What photos or drawings can you add? 📸\n- What's the most interesting thing about your home?"),
     suggested("**Sample answers:**\n- *A real family. / A made-up family — it's fun!* 🙂\n- *Family photos and a photo of my room.* 📸\n- *My cat sleeps on the TV!*\n\n**Help:** family (3–4 people) + one person in detail + home (*There's… There are…*)."),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- review modules 3 and 4: *have / has, 's, days and time, there is / there are, in / on / under…*\n- check your vocabulary, grammar, reading and listening — get points! ⭐\n- start your project: **My family and my home**\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

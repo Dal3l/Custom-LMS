@@ -1,4 +1,5 @@
 import {
+  listening,
   box,
   choose,
   drag,
@@ -78,6 +79,8 @@ export default lesson("b1-3.1", "I used to…", () => [
       "Complete with a word from the list above.",
       "1. I grew [up] in Shymkent, but now I live in Astana.\n2. My parents worked a lot, so my grandparents brought me [up].\n3. In those [days], people wrote letters by hand. ✉️\n4. [Nowadays], almost everyone has a smartphone. 📱\n5. When I hear songs from the 90s, I feel really [nostalgic]. 🥹\n6. Checking my phone in bed is a terrible [habit].\n7. After school we used to hang [out] in the yard until dark.\n8. This computer is so old-[fashioned] — it's from 2005!",
     ),
+    text("Use the new words. 🗣️", "- Where did you grow up? What did you use to do with friends in those days?\n- Which habit from your childhood do you still have?\n- What's old-fashioned now that was normal when your parents were young? 📼"),
+    suggested("**Sample answers:**\n- *I grew up in Karaganda. We used to hang out in the yard until dark.*\n- *I still read before bed — my mom brought me up that way.*\n- *Dialing a number on a home phone, paper maps, video cassettes.*"),
   ]),
 
   section("Reading: Things my kids will never understand", [
@@ -114,9 +117,9 @@ export default lesson("b1-3.1", "I used to…", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- Which part of Arman's childhood sounds better than today? Which sounds worse?\n- Do you agree that boredom makes people creative? Have you ever experienced it?\n- Would a \"no-screen afternoon\" work in your family? Why / why not? 📵",
+      "- Which part of Arman's childhood sounds better than today? Which sounds worse?\n- Do you agree that boredom makes people creative? Have you ever experienced it?\n- Can a \"no-screen afternoon\" work in your family? Why / why not? 📵",
     ),
-    suggested("**Sample answers:**\n- *Playing outside all day sounds better. Not having the internet for homework sounds worse.*\n- *Yes — when I was bored as a kid, I used to draw comics.*\n- *It would work on Sundays. My little brother would complain at first!* 📵"),
+    suggested("**Sample answers:**\n- *Playing outside all day sounds better. Not having the internet for homework sounds worse.*\n- *Yes — when I was bored as a kid, I used to draw comics.*\n- *It can work on Sundays. My little brother is going to complain at first!* 📵"),
   ]),
 
   section("Grammar: used to and would", [
@@ -157,6 +160,7 @@ export default lesson("b1-3.1", "I used to…", () => [
       "🗣️ Say it right",
       "**used to** sounds like one word: **/ˈjuːstə/** — “*yoostuh*”.\n\nThe **d** is silent, and **to** is weak!\n\n*I used to live there.* → “I **yoostuh** live there.”\n\nCompare: *I **used** /juːzd/ my phone.* (the verb *use* in the past — different sound!)",
     ),
+    ...listening("Listen and repeat. 🎧", "I used to live there.\n\nWe used to play outside.\n\nDid you use to have long hair?\n\nI used my phone."),
     quiz("Listen to your teacher. Which sound do you hear?", [
       { q: "I used to play tennis.", options: ["*/juːstə/", "/juːzd/"] },
       { q: "I used my phone to pay.", options: ["*/juːzd/", "/juːstə/"] },
@@ -191,6 +195,7 @@ export default lesson("b1-3.1", "I used to…", () => [
       "Word of the day: throwback",
       "📸 **a throwback** = something that reminds you of the past.\n\n*#ThrowbackThursday — people post old photos of themselves on Thursdays!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about your childhood and how life has changed 🧸\n- use *used to* and *would*: *I used to play outside every day.* ⏪\n- discover objects your parents couldn't live without 📼\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

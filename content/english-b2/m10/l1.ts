@@ -106,6 +106,8 @@ export default lesson("b2-10.1", "The city in which I live", () => [
       "Find words in the article.",
       "1. a person who campaigns for change: an [activist]\n2. destroy (a building): knock [down]\n3. people walking past: [passers-by]\n4. quicker routes: [shortcuts]\n5. with many people or buildings close together: [dense]\n6. worries: [concerns]",
     ),
+    text("Talk about the text.", "- What did Jane Jacobs believe about cities? What was she against?\n- Does your neighborhood have \"eyes on the street\"? Give examples.\n- You can add one thing to your street. What do you choose and why?"),
+    suggested("**Sample answers:**\n- *She believed in busy, mixed streets where people walk — she was against big highways through neighborhoods.*\n- *Yes — the old men on the bench and the shop owners see everything!*\n- *A small café with tables outside — people would stop and talk.*"),
   ]),
 
   section("Grammar: The street on which I live", [
@@ -204,6 +206,7 @@ export default lesson("b2-10.1", "The city in which I live", () => [
       "Phrase of the day: home is where the heart is",
       "💗 Home isn't a building — it's the place where the people and things you love are.\n\n*Where is home for you?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what makes a neighborhood a good place to live 🏘️\n- describe places and people precisely: the street on which…, the neighbor whose… 🧩\n- design your ideal neighborhood 🗺️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

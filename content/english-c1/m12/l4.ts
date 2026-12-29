@@ -194,6 +194,7 @@ export default lesson("c1-12.4", "Final revision", () => [
       "🎓 Congratulations — you've finished English C1!",
       "You've read about Dylan at Newport and Queen at Live Aid, quiet leaders and tough interviews, vanilla crises and untranslatable words. You've chaired discussions, debated with Points of Information, written like an examiner and spoken like yourself. 🎉\n\n**What's next?** Keep English in your daily life: read long articles, listen to podcasts, write, argue, joke. If you want a new challenge — C2 Proficiency is the next step. Or learn another language and feel, once again, what it's like to begin.\n\n*What we hope you'll keep is not every rule, but the confidence to say exactly what you mean — in a language that isn't your first.* 💬",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- say goodbye to the characters of English C1 👋\n- review the grammar and vocabulary of the whole course 🧠\n- present your final project: “My English story” 🎤\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

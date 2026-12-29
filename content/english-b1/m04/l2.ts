@@ -36,9 +36,9 @@ export default lesson("b1-4.2", "Robots at work", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- Do you use AI in your study or work? What for — and what do you never use it for? 🤖\n- Which part of your job (or your future job) would you happily give to a robot? Which part never?\n- If your job disappeared tomorrow, what would you like to do instead?",
+      "- Do you use AI in your study or work? What for — and what do you never use it for? 🤖\n- Which part of your job (or your future job) can a robot do? Which part never?\n- Imagine your job disappears tomorrow. What do you want to do instead?",
     ),
-    suggested("**Sample answers:**\n- *Yes, to check my emails and get ideas. I never use it for personal messages.* 🤖\n- *I'd give reports to a robot, but never talking to clients.*\n- *I'd like to be a photographer.*"),
+    suggested("**Sample answers:**\n- *Yes, to check my emails and get ideas. I never use it for personal messages.* 🤖\n- *A robot can write reports, but it can't talk to clients.*\n- *I'd like to be a photographer.*"),
     tip("Keep it personal and balanced — some students are excited about AI, others are worried. Don't give your own opinion yet: save it for the debate."),
   ]),
 
@@ -75,6 +75,8 @@ export default lesson("b1-4.2", "Robots at work", () => [
       { q: "Teamwork and empathy are human ___.", options: ["*skills", "tasks", "machines"] },
       { q: "For some people, AI is a great ___ to start a business.", options: ["*opportunity", "unemployment", "threat"] },
     ]),
+    text("Use the new words. 🗣️", "- Which tasks in your life are going to be automated soon?\n- Which human skills — creativity, empathy — can AI never take over? Why?\n- Is AI going to make unemployment worse or create new jobs? 🤖"),
+    suggested("**Sample answers:**\n- *Driving, translating, checking homework.*\n- *Empathy — a robot can't really understand how you feel.*\n- *Both — some jobs will disappear, but new ones will appear.*"),
   ]),
 
   section("Video: What is the future of work?", [
@@ -116,6 +118,8 @@ export default lesson("b1-4.2", "Robots at work", () => [
       { q: "What is Laura planning?", options: ["*a course with AI at home and speaking in class", "to leave teaching", "to replace lessons with AI"] },
       { q: "What do all three people agree on?", options: ["*People who learn to use AI will probably do better.", "AI is a threat to everyone.", "Robots will replace all jobs."] },
     ]),
+    text("Talk about the text.", "- Who is the most worried about AI, and why? Who is the least worried?\n- Which prediction from the text is most likely to come true, in your opinion?\n- Think of a job in your family. How is AI going to change it in ten years? 🤖"),
+    suggested("**Sample answers:**\n- *Kenji is worried about young developers — it might be harder to start. Rosa is the least worried — robots are going to help her.*\n- *Robots are going to help nurses lift patients — it's already happening.*\n- *My mom is an accountant. AI is going to do the calculations, but she'll still talk to clients.*"),
   ]),
 
   section("Grammar: Which future?", [
@@ -181,6 +185,7 @@ export default lesson("b1-4.2", "Robots at work", () => [
       "Phrase of the day: future-proof",
       "🛡️ **future-proof** = something that will still be useful or successful in the future.\n\n*Learning English is a great way to future-proof your career!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about AI, robots and the future of work 🤖💼\n- choose the right future form: *will, going to, I'm meeting…* 🔮\n- say how sure you are: *It's likely to… It might… It's bound to…* 📊\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

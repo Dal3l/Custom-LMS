@@ -2,6 +2,7 @@ import { setRequestLocale } from "next-intl/server";
 import { Suspense } from "react";
 import { AppSidebar } from "@/components/app-shell/app-sidebar";
 import { NavigationProgress } from "@/components/app-shell/navigation-progress";
+import { PresencePing } from "@/components/app-shell/presence-ping";
 import { UserMenu } from "@/components/app-shell/user-menu";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -42,6 +43,7 @@ export default async function AppLayout({ children, params }: LayoutProps<"/[loc
       <Suspense>
         <NavigationProgress />
       </Suspense>
+      <PresencePing />
       <AppSidebar role={profile.role} />
       <SidebarInset className="min-w-0 bg-[var(--lesson-page)]">
         <header className="sticky top-0 z-10 flex h-14 items-center gap-2 border-b bg-background/90 px-3 backdrop-blur sm:px-4">

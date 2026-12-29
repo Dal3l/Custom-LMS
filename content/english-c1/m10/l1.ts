@@ -119,6 +119,8 @@ export default lesson("c1-10.1", "It was felt that…", () => [
       "Find words and phrases in the column.",
       "1. betrayed their ideals for money or fame (two words): sold [out]\n2. not agreed on; argued about: [disputed]\n3. looking back on the past (two words): in [retrospect]\n4. certain to happen: [inevitable]\n5. destroyed, about a building (three words): knocked [down]\n6. not willing to change their opinion: [stubborn]",
     ),
+    text("Talk about the text.", "- What happened at Newport in 1965, and why is it still disputed?\n- Why do audiences so often resist change before embracing it?\n- Think of something you resisted at first and now can't live without."),
+    suggested("**Sample answers:**\n- *Dylan went electric and part of the crowd booed — but witnesses disagree about why.*\n- *Change feels like betrayal of what we loved.*\n- *Online banking — now I can't imagine queuing.*"),
   ]),
 
   section("Grammar: The passive at C1", [
@@ -222,6 +224,7 @@ export default lesson("c1-10.1", "It was felt that…", () => [
       "Phrase of the day: slowly, then suddenly",
       "🌊 Change can look like nothing for years — and then happen in a week. At Newport, a few minutes of noise became a legend.\n\n*What change are you waiting for — in your life or your city?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why one short concert in 1965 is still argued about 🎸\n- report opinions and rumors carefully: *It was felt that… He is said to have…* 🗞️\n- discuss how public opinion changes — slowly, then suddenly 🌊\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

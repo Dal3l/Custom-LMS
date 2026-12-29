@@ -63,6 +63,8 @@ export default lesson("a1-5.4", "Practical: At a coffee shop", () => [
         { q: "How much is a croissant?", options: ["*$3.00", "$2.50", "$3.50"] },
       ]
     ),
+    text("Use the new words. 🗣️", "- What do you usually order in a café: tea, hot chocolate, a smoothie? ☕\n- Who pays the bill when you go out with your family?\n- What's on the menu of your favorite café?"),
+    suggested("**Sample answers:**\n- *A hot chocolate — always!*\n- *My dad pays the bill.*\n- *Coffee, cakes, sandwiches and smoothies.*"),
   ]),
 
   section("Useful phrases: Ordering", [
@@ -128,9 +130,9 @@ export default lesson("a1-5.4", "Practical: At a coffee shop", () => [
     suggested("**Your lines (the barista):** *Hi! What can I get for you? — What size: small, medium or large? — Anything else? — For here or to go? — That's 1,800 tenge, please. — Here you are. Have a nice day!*\n\n**Sample student lines (the guest):** *Hi! Can I have a medium latte, please? And a chocolate muffin. To go, please. Here you are. Thank you!*\n\n**Then change roles:** you are a difficult guest — *Can I have a large hot chocolate with no sugar and oat milk, please?* 😄"),
     text(
       "Talk to your teacher.",
-      "- Coffee or tea? ☕🍵\n- What's your usual order in a café?\n- How much is a latte in your city? Is it expensive? 💸\n- Do you write your name on the cup? Is your name easy for baristas? 😅",
+      "- What's your favorite café drink? How much is it? 💸\n- What's your usual order in a café?\n- How much is a latte in your city? Is it expensive? 💸\n- Do you write your name on the cup? Is your name easy for baristas? 😅",
     ),
-    suggested("**Sample answers:**\n- *Tea. / Coffee — every morning!* ☕\n- *A cappuccino and a croissant.*\n- *About 1,500 tenge. Yes, it's expensive.* 💸\n- *Yes, I do. My name is difficult — they write \"Aizhan\" as \"Ijan\"!* 😅"),
+    suggested("**Sample answers:**\n- *A cappuccino — it's 1,200 tenge.*\n- *A cappuccino and a croissant.*\n- *About 1,500 tenge. Yes, it's expensive.* 💸\n- *Yes, I do. My name is difficult — they write \"Aizhan\" as \"Ijan\"!* 😅"),
   ]),
 
   section("Wrap-up", [
@@ -140,6 +142,7 @@ export default lesson("a1-5.4", "Practical: At a coffee shop", () => [
       { q: "$3.50 =", options: ["*three fifty", "three five", "thirty-five"] },
     ]),
     box("Word of the day: oat milk", "**oat milk** = milk from oats, not from a cow 🌾🥛 — very popular in coffee shops now.\n\n*A large oat latte, please!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- read a coffee shop menu\n- order a drink and food: *Can I have…? I'd like…*\n- answer the barista's questions\n- play “barista and guest” 🎭\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

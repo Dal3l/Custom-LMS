@@ -75,6 +75,8 @@ export default lesson("b1-9.3", "Famous words", () => [
       "🚀 space": ["astronaut", "launch", "rocket", "the Moon"],
       "⚖️ society": ["equal rights", "education", "freedom", "a protest"],
     }),
+    text("Use the new words. 🗣️", "- Which quote inspires you? Who said it?\n- What makes a speech memorable?\n- If you could give a speech to your whole school or company, what would it be about? 🎙️"),
+    suggested("**Sample answers:**\n- *\"Poyekhali!\" — Gagarin. It's simple and brave.*\n- *A personal story and short, clear words.*\n- *About why education is the best investment.*"),
   ]),
 
   section("Reading: The stories behind famous words", [
@@ -112,6 +114,8 @@ export default lesson("b1-9.3", "Famous words", () => [
       "Find words in the article.",
       "1. a very small closed space for an astronaut: a [capsule]\n2. happy and positive: [cheerful]\n3. a very big jump: a giant [leap]\n4. walk in a big group to protest: [march]\n5. stayed alive after something terrible: [survived]\n6. the youngest person ever to [win] the Nobel Peace Prize",
     ),
+    text("Talk about the text.", "- Which story from the text surprised you most? Why?\n- What did Armstrong say he had meant to say? Why did he make a mistake?\n- Which famous words from your country's history or culture do people repeat? Who said them? 🗣️"),
+    suggested("**Sample answers:**\n- *Gagarin's — just one simple word, and people still say it at launches.*\n- *He said he had meant to say \"one small step for a man\". He was very excited.*\n- *Abai's words — teachers often quote his Book of Words.*"),
   ]),
 
   section("Video: One small step", [
@@ -121,7 +125,7 @@ export default lesson("b1-9.3", "Famous words", () => [
       "After the video: talk to your teacher.",
       "- Could you hear “for a man” or “for man”? 🎧\n- How do you think people felt watching it live in 1969?\n- If you could travel into space, would you go? What would YOU say first? 🚀",
     ),
-    suggested("**Help (answers depend on the video):**\n- *I heard \"for man\" — the \"a\" is very hard to hear.* 🎧\n- *They must have been amazed and nervous.*\n- *Yes! I'd say: \"The Earth is so beautiful from here.\"* 🚀"),
+    suggested("**Help (answers depend on the video):**\n- *I heard \"for man\" — the \"a\" is very hard to hear.* 🎧\n- *They were probably amazed and nervous.*\n- *Yes! I'd say: \"The Earth is so beautiful from here.\"* 🚀"),
   ]),
 
   section("Listening: They never said it!", [
@@ -198,6 +202,7 @@ export default lesson("b1-9.3", "Famous words", () => [
       "Phrase of the day: in a nutshell",
       "🥜 **In a nutshell** = in a few words, very briefly.\n\n*In a nutshell, Malala said that education can change the world.*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- discover the true stories behind famous words 🚀🌍\n- find out which famous quotes nobody ever said 🤯\n- talk about words that inspire you ✨\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

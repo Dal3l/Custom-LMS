@@ -29,9 +29,9 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
     picture("A hotel reception", ["photos/hotel-reception.jpg"], "The reception desk of a hotel in Stockholm, Sweden 🇸🇪"),
     text(
       "Talk to your teacher.",
-      "- What was the best or the worst place you stayed in? What happened? 🏨\n- Hotel, hostel or apartment — where do you like to stay? Why?\n- What's important for you in a hotel: breakfast, Wi-Fi, a pool, the view? 🍳📶🏊🌇",
+      "- Look at the photo. Where are the people? What do they say, do you think? 🛎️\n- A family with small kids, three students and a businessman come to Almaty. Where can they stay — in a hotel, a hostel or an apartment? Why?\n- Imagine your perfect hotel. What is there? (a pool, Wi-Fi, a big breakfast, a view of the sea…) 🍳📶🏊🌇",
     ),
-    suggested("**Sample answers:**\n- *The best place was a small hotel by the sea — the view was amazing. The worst was a hostel — it was noisy and dirty.* 🏨\n- *An apartment — there's a kitchen. / A hotel — I like breakfast.*\n- *Wi-Fi and breakfast!* 🍳📶"),
+    suggested("**Sample answers:**\n- *They're at the reception. The man says: \"Hi, I have a reservation.\"* 🛎️\n- *The family can stay in an apartment — there's a kitchen. The students can stay in a hostel — it's cheap. The businessman can stay in a hotel near the center.*\n- *My perfect hotel has a pool on the roof, fast Wi-Fi and pancakes for breakfast!* 🥞\n\n**Tip:** if the student traveled, ask *Where did you stay? Was it good?*"),
   ]),
 
   section("Vocabulary: At the hotel", [
@@ -97,7 +97,7 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
           "**Aigerim:** Sure, here you are.",
           "**Receptionist:** Thank you. Breakfast is included — it's from 7 to 10 on the first floor.",
           "**Aigerim:** Great! Could I have a room with a sea view?",
-          "**Receptionist:** Let me see… Yes, room 512 has a sea view. Here's your key card. The lift is on the left.",
+          "**Receptionist:** Let me see… Yes, room 512 has a sea view. Here's your key card. The lift is on the left. And room service is open until midnight.",
           "**Aigerim:** Thank you! And what's the Wi-Fi password?",
           "**Receptionist:** It's on the card. Enjoy your stay!",
         ].join("\n\n"),
@@ -132,7 +132,7 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
       "Listen again. Complete the phrases.",
       "1. I'm sorry, but there's a [problem].\n2. The air conditioning doesn't [work].\n3. [Could] I have a late checkout?\n4. Oh, I'm [sorry] about that.\n5. Could you [wait] ten minutes?\n6. We'll bring some towels right [away].",
     ),
-    text("Talk about the listening.", "- What problems does Aigerim have in her room?\n- Why does she want a late checkout? What time can she leave?\n- Have you ever had a problem in a hotel? What happened?"),
+    text("Talk about the listening.", "- What problems does Aigerim have in her room?\n- Why does she want a late checkout? What time can she leave?\n- Did you or your family have a problem in a hotel? What happened?"),
     suggested("**Answers:** *The air conditioning doesn't work and there aren't any towels. Her flight is at 6 p.m., so she asks for a late checkout — she can check out at 2.*\n\n**Sample opinion:** *Yes — the Wi-Fi didn't work. They gave me a new room.*"),
   ]),
 
@@ -145,11 +145,11 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
   section("Let's talk: Hotel role-play", [
     text(
       "Role-play: the hotel 🎭",
-      "**1. Check in.** Student A — the receptionist: greet, ask for the name and passport, give the key card, tell about breakfast.\nStudent B — the guest: say you have a reservation, ask for a room with a view and the Wi-Fi password.\n\n**2. A problem.** The guest calls the reception: *I'm sorry, but… doesn't work / there isn't any…* The receptionist apologizes and helps.\n\nThen change roles! Use *Could you…? Could I…?* 🙂",
+      "**1. Check in.** Student A — the receptionist: greet, ask for the name and passport, give the key card, tell about breakfast.\nStudent B — the guest: say you have a reservation, ask for a room with a view and the Wi-Fi password.\n\n**2. A problem.** The guest calls the reception: *I'm sorry, but… doesn't work / there isn't any…* The receptionist apologizes and helps.\n\n**3. Room service.** It's 11 p.m. and you're hungry. Call room service and order dinner — the receptionist says some dishes aren't available.\n\nThen change roles! Use *Could you…? Could I…?* 🙂",
     ),
     suggested("**Your lines (the receptionist):** *Good evening! Welcome to the Grand Hotel. Do you have a reservation? Can I see your passport, please? Here's your key card — room 412. Breakfast is from 7 to 10 on the first floor. The Wi-Fi password is on the card. Enjoy your stay!*\n\n**A problem (you as the receptionist):** *I'm so sorry about that. I'll send someone right away. / Would you like a different room?*\n\n**Sample student lines (the guest):** *Hi, I have a reservation. My name is Dana Bekova. Could I have a room with a view, please? What's the Wi-Fi password? — I'm sorry, but the air conditioning doesn't work. Could you send someone, please?*"),
-    text("Talk to your teacher.", "- What was your best hotel? Your worst? 🏨\n- Do you read hotel reviews before you book? ⭐\n- What do you ask for at a hotel? (late checkout, extra pillow, a quiet room…)"),
-    suggested("**Sample answers:**\n- *My best hotel was in Antalya — there was a big pool. My worst was in a small town — no hot water!* 🏨\n- *Yes, always! / No, never.* ⭐\n- *A late checkout and an extra pillow.*"),
+    text("What do you say? 🛎️", "Use *Could you…? / Could I…?*\n\n- It's 2 a.m. Your room is **noisy**. You call the reception. What do you say?\n- You booked a **double room**, but your **key card** opens a **twin room**. What do you say to the receptionist?\n- You arrive at the hotel at 6 a.m., but **check-in** is at 2 p.m. You're very tired. What can you ask for?\n- Your friend comes to your city for a weekend. Where can he stay — a hotel, a hostel or an apartment? Why?"),
+    suggested("**Sample answers:**\n- *Hello, this is room 405. I'm sorry, but my room is very noisy. Could I have a different room, please?*\n- *Excuse me, I have a reservation for a double room, but this is a twin room. Could you check, please?*\n- *Could I check in early, please? / Could I leave my bags here and have breakfast?*\n- *He can stay in a hostel near the center — it's cheap and friendly.*\n\n**Check:** the student uses *Could you…? / Could I…?* and today's words (*reservation, key card, check in…*)."),
   ]),
 
   section("Wrap-up", [
@@ -160,6 +160,7 @@ export default lesson("a2-1.4", "Practical: At the hotel", () => [
       { q: "🇬🇧 lift = 🇺🇸 …", options: ["*elevator", "stairs", "escalator"] },
     ]),
     box("Word of the day: staycation", "**a staycation** 🏨🏙️ = a holiday in your own city — for example, a weekend in a hotel near your home.\n\n*No money for a big trip? Let's have a staycation!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- check in at a hotel 🏨\n- ask politely: *Could you…? Could I…?*\n- complain about a problem in the room 😤➡️🙂\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

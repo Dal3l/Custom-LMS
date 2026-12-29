@@ -37,7 +37,7 @@ export default lesson("b1-3.2", "Getting used to it", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- Have you ever moved — to a new city, school, job or country? What was the hardest thing at first?\n- What would surprise a foreigner most about life in your country? 🤔\n- Imagine you move abroad tomorrow. What would you miss most — food, people, a place, a habit?",
+      "- Have you ever moved — to a new city, school, job or country? What was the hardest thing at first?\n- What surprises foreigners most about life in your country? 🤔\n- Imagine you move abroad tomorrow. What are you going to miss most — food, people, a place, a habit?",
     ),
     suggested("**Sample answers:**\n- *Yes, I moved to Almaty for university. The hardest thing was the traffic and not knowing anyone.*\n- *How much people drink tea — and how many guests come to dinner!* 🤔\n- *My mom's food and my friends.*"),
     tip("If the student hasn't moved, talk about starting a new school or job — the feelings are the same. Share your own example of something that felt strange at first and became normal."),
@@ -76,6 +76,8 @@ export default lesson("b1-3.2", "Getting used to it", () => [
       "Complete with a word from the list above.",
       "1. In my first weeks in Seoul I felt very [homesick] — I missed my mom's cooking. 🥟\n2. Everything was new and confusing — it was real culture [shock].\n3. Children usually [adapt] to a new country faster than adults.\n4. With my blond hair, I really stood [out] in Tokyo! 👱\n5. The best way to learn about a city is to talk to the [locals].\n6. It took me months to [deal] with all the visa paperwork. 📄\n7. The cost of [living] in London is very high.\n8. I'd always taken hot water for [granted] — until it stopped working!",
     ),
+    text("Use the new words. 🗣️", "- What can give a foreigner culture shock in your country? 🤯\n- What do we often take for granted at home?\n- A friend from Brazil moves to your city. What's the hardest thing to adapt to? What paperwork does he have to deal with?"),
+    suggested("**Sample answers:**\n- *The cold winter and people coming to your home without calling first!*\n- *Our family, cheap public transport, good food.*\n- *The weather and the language. He has to deal with visas, registration and a bank account.*"),
   ]),
 
   section("Listening: Far from home", [
@@ -103,7 +105,7 @@ export default lesson("b1-3.2", "Getting used to it", () => [
       ["Laura goes hiking with local friends now.", true],
       ["Kenji's advice is to stay at home when you're tired.", false],
     ]),
-    text("Talk about the listening.", "- What surprised Kenji most? What was hard for Laura?\n- What helped them feel at home?\n- What would be the hardest thing for you if you moved abroad?"),
+    text("Talk about the listening.", "- What surprised Kenji most? What was hard for Laura?\n- What helped them feel at home?\n- What's going to be the hardest thing for you abroad?"),
     suggested("**Answers:** *Kenji — the hospitality (so much food!) and the cold winter. Laura — the language and driving on the right; she was homesick. Kenji bought a good coat and got used to it; Laura made local friends and goes hiking every weekend. Advice: say yes to every invitation.*\n\n**Sample opinion:** *The language — and missing my family.*"),
   ]),
 
@@ -167,6 +169,7 @@ export default lesson("b1-3.2", "Getting used to it", () => [
       "Phrase of the day: When in Rome…",
       "🏛️ **When in Rome, do as the Romans do.** = When you're in a new place, follow the local customs.\n\n*In Japan, people take off their shoes at home — so I do it too. When in Rome!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about moving to a new country, city or job 🧳\n- use *be used to* and *get used to*: *I'm getting used to the cold!* 🥶\n- give advice to someone new in your city 🗺️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

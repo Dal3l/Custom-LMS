@@ -74,6 +74,8 @@ export default lesson("a2-2.2", "And then…", () => [
       "Complete.",
       "1. I [dropped] my phone, and the screen broke. 📱💔\n2. Somebody [knocked] on the door at midnight. 🚪\n3. Then I [realized] — it was my birthday! 🎂\n4. I fell on the stairs in front of everyone. I was so [embarrassed]! 😳\n5. I [noticed] a strange man in a red hat. 👀\n6. [Suddenly], the lights went off. ⚡\n7. We waited for an hour. [Finally], the bus came. 🏁\n8. The film was very scary. I was [scared]! 😨",
     ),
+    text("Use the new words. 🗣️", "- When were you really **scared**? What happened?\n- When did you feel **confused** at school or in a new place?\n- Someone **knocks on the door** at midnight. What do you do **immediately**? 🚪\n- Tell a mini-story in 3 sentences with *at first… a few minutes later… finally…*"),
+    suggested("**Sample answers:**\n- *I was scared when the lights went off in a storm.*\n- *On my first day at a new school — I couldn't find the classroom!*\n- *I immediately call my mum — I don't open it!* 😅\n- *At first I couldn't find my keys. A few minutes later I looked in my bag. Finally, they were in my pocket!*"),
   ]),
 
   section("Reading: The wrong door", [
@@ -108,6 +110,8 @@ export default lesson("a2-2.2", "And then…", () => [
       { q: "What was the weather like?", options: ["*cold and snowy", "rainy", "warm"] },
       { q: "What did the woman give Dan?", options: ["*a cup of tea", "his key", "a map"] },
     ]),
+    text("Talk about the story.", "- How did Dan feel when the door opened? And at the end?\n- Olga invited a stranger in for tea. Was it a good idea? Why / why not?\n- You knock on the wrong door at night — and a big dog is looking at you! 🐕 What do you say?"),
+    suggested("**Answers:** *At first he was surprised and a bit scared; then he was embarrassed; at the end he was happy — now Olga is his friend.*\n\n**Sample opinions:**\n- *Yes — it was cold, and he was a nice man. / No — it was dangerous, she didn't know him!*\n- *I'm so sorry! This is the wrong flat. Good night!* 😳"),
   ]),
 
   section("Grammar: when / while", [
@@ -144,6 +148,7 @@ export default lesson("a2-2.2", "And then…", () => [
       "🗣️ Say it right: linking",
       "When a word ends with a consonant and the next word starts with a vowel, we join them:\n\n**was_eating** → /wəˈziːtɪŋ/ · **were_on** → /wərɒn/ · **woke_up** → /wəʊˈkʌp/\n\n*I was_eating an_apple when_I heard_it.*",
     ),
+    ...listening("Listen and repeat. 🎧", "was eating. were on. woke up.\n\nI was eating an apple when I heard it.\n\nWe were on the bus.\n\nShe woke up at seven."),
     quiz("Which word links with the word before it? Choose.", [
       { q: "I was + …", options: ["*eating", "running"] },
       { q: "She woke + …", options: ["*up", "late"] },
@@ -200,6 +205,7 @@ export default lesson("a2-2.2", "And then…", () => [
       { q: "When the phone ___, I answered it.", options: ["*rang", "was ringing", "ringed"] },
     ]),
     box("Word of the day: plot twist", "**a plot twist** 🌀 = something surprising in a story that changes everything.\n\n*Plot twist: the woman in the wrong flat became Dan's best friend!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- tell a story: *I was walking home when suddenly…* ⚡\n- use *when* and *while*\n- use story words: *at first, suddenly, a few minutes later…*\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

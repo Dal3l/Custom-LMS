@@ -73,6 +73,8 @@ export default lesson("c1-11.2", "Little by little", () => [
       "1. Millions of people still live below the poverty [line].\n2. The new tax will [redistribute] wealth from the richest to the poorest.\n3. Expensive private tutors only [widen] the gap between rich and poor students.\n4. The city is divided into the haves and the [have-nots].\n5. She grew up in an [affluent] suburb with excellent schools.\n6. Going to university abroad is still a [privilege] for most young people.",
     ),
     tip("Pronunciation: *disPARity, AFfluent, underPRIVileged, MARginalized, meriTOCracy, PRIVilege*. Collocations: *a growing disparity, an affluent area, social mobility is falling, live below the poverty line, a gap widens / narrows*."),
+    text("Use the new words. 🗣️", "- Is social mobility easier or harder in your country than a generation ago?\n- What disparity worries you most: income, education or health?\n- What's one practical way to help underprivileged students?"),
+    suggested("**Sample answers:**\n- *Easier through education, harder because of housing costs.*\n- *Education — it decides everything else.*\n- *Free tutoring and laptops.*"),
   ]),
 
   section("Reading: Better and worse at the same time", [
@@ -113,6 +115,8 @@ export default lesson("c1-11.2", "Little by little", () => [
       "Find words and phrases in the column.",
       "1. no longer correct or modern (three words): out of [date]\n2. a short phrase that expresses a belief: a [motto]\n3. makes someone confused: [puzzles]\n4. given a funny name (past participle): [nicknamed]\n5. a connection between two things that change together: a [correlation]\n6. not clear or exact: [vague]",
     ),
+    text("Talk about the text.", "- What does Laura's quiz reveal about her students' views of the world?\n- Why do we assume things are getting worse, even when data shows progress?\n- Name one way the world is better and one way it's worse than twenty years ago."),
+    suggested("**Sample answers:**\n- *Most pick the most pessimistic answers, though extreme poverty has nearly halved and literacy is above 80%.*\n- *News focuses on disasters; slow progress isn't news.*\n- *Better: child mortality. Worse: climate change.*"),
   ]),
 
   section("Grammar: Comparing and quantifying at C1", [
@@ -155,19 +159,13 @@ export default lesson("c1-11.2", "Little by little", () => [
   ]),
 
   section("Video: How economic inequality harms societies", [
-    video("Watch: Richard Wilkinson — How economic inequality harms societies (TED, ~17 minutes).", "cZ7LzE3u7Bw"),
-    quiz("Watch and choose.", [
-      { q: "What does Wilkinson compare?", options: ["*rich countries with different levels of inequality", "rich and poor countries", "cities and villages"] },
-      { q: "What does he find in more unequal rich countries?", options: ["*more health and social problems", "fewer problems", "no difference"] },
-      { q: "According to him, what matters most for these problems among rich countries?", options: ["*how income is distributed, not average income", "average income", "the size of the country"] },
-      { q: "How does this connect to Laura's column?", options: ["*People judge their lives by comparison with those around them.", "The world is getting worse everywhere.", "Statistics can't be trusted."] },
-    ]),
+    video("Watch: Richard Wilkinson — How economic inequality harms societies (TED). Watch the first 5 minutes (the first graphs).", "cZ7LzE3u7Bw"),
     text(
       "After the video: talk about it.",
-      "- Are you convinced by Wilkinson's argument? What would a critic say?\n- Is inequality in your country growing or shrinking? How do you know?\n- Which is more important: making everyone richer, or making the gap smaller?",
+      "- What does Wilkinson compare in his first graphs? What does he find?\n- Are you convinced so far? What would a critic say?\n- Is inequality in your country growing or shrinking? How do you know?\n- Which is more important: making everyone richer, or making the gap smaller?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Partly — more equal societies seem healthier; a critic would say correlation isn't causation.*\n- *I'd say it's growing — prices in big cities have risen much faster than salaries.*\n- *Both — but reducing the gap builds trust.*"),
-    tip("The talk is about 17 minutes. If time is short, watch the first 8–9 minutes (the main graphs). Ask the student to describe one graph using today's language: *Countries like X have nowhere near as many problems as… The more unequal…, the more…*"),
+    suggested("**Help (answers depend on the video):**\n- *Rich countries: above a certain level, average income doesn't make life expectancy or happiness much better — but inequality matters.*\n- *Partly — a critic would say correlation isn't causation.*\n- *I'd say it's growing — prices in big cities have risen faster than salaries.*\n- *Both — but reducing the gap builds trust.*"),
+    tip("Ask the student to describe one graph using today's language: *Countries like X have nowhere near as many problems as… The more unequal…, the more…*"),
   ]),
 
   section("Listening: Two countries, one table", [
@@ -219,6 +217,7 @@ export default lesson("c1-11.2", "Little by little", () => [
       "Phrase of the day: both bad and better",
       "📈 Rosling's idea: things can be bad and getting better at the same time — just not for everyone, and not at the same speed.\n\n*What in your country is “bad but better”?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- test your picture of the world — and probably find it's too gloomy 🌍\n- compare precisely: *nowhere near as, every bit as, a fraction of, the vast majority* 📏\n- compare two countries like a C1 speaker 🇰🇿🇰🇷\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

@@ -196,6 +196,7 @@ export default lesson("a1-1.1", "Nice to meet you", () => [
       "Word of the day: What's up?",
       "**What's up?** = Hi! How are you? 🙂\n\nYou say it to friends — *Hey, Leo! What's up?* — but not to your teacher or your boss. 😉",
     ),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- say hello and goodbye\n- say your name and ask for a name\n- count from 0 to 20\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

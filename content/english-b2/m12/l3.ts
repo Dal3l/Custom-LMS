@@ -127,7 +127,7 @@ export default lesson("b2-12.3", "B2 First practice", () => [
   ]),
 
   section("Speaking: Watch and practice", [
-    video("Watch: Cambridge English — B2 First Speaking test (Victoria and Edward). Watch at least one part.", "EdeZp0n0JHw"),
+    video("Watch: Cambridge English — B2 First Speaking test (Victoria and Edward). Watch one part (about 3–4 minutes).", "EdeZp0n0JHw"),
     sort("What do good candidates do in the Speaking test? Sort. 🧩", {
       "👍 do": [
         "extend answers with reasons and examples",
@@ -189,6 +189,7 @@ export default lesson("b2-12.3", "B2 First practice", () => [
       ["I know my weakest part and how to practice it.", true],
     ]),
     tip("Count the points from today. Compare the student's results across parts and agree on a practice plan for the weakest one. If the student is planning to take the real exam, recommend official Cambridge practice tests."),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- review the format of Cambridge B2 First 📝\n- try a short version of every paper 🎯\n- collect the best exam tips from the whole course ✅\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

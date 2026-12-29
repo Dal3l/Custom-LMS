@@ -77,6 +77,8 @@ export default lesson("b1-12.2", "If I hadn't…", () => [
       "Complete with a word from the list.",
       "1. I didn't break the vase on [purpose]! It was an accident. 🏺\n2. Guess who I bumped [into] at the supermarket — my old teacher!\n3. We were born on the same day in the same hospital — what a [coincidence]!\n4. Moving to Almaty was a turning [point] in my life.\n5. I sent the message to my boss by [mistake/accident]. 😱\n6. He was [lucky] — the bus was late, so he caught it.\n7. Did you [notice] that she has a new haircut?\n8. I [happened] to be in Paris when the concert was on. 🎶",
     ),
+    text("Use the new words. 🗣️", "- When did you bump into someone you knew in a strange place?\n- What's the biggest coincidence that's happened to you? 🍀\n- Did you ever break something on purpose — or by accident? What happened?"),
+    suggested("**Sample answers:**\n- *I bumped into my teacher in Istanbul airport!*\n- *My best friend and I have the same birthday — and the same name!*\n- *By accident — my mom's favorite cup. I felt terrible.*"),
   ]),
 
   section("Reading: Happy accidents", [
@@ -115,6 +117,8 @@ export default lesson("b1-12.2", "If I hadn't…", () => [
       "Find words in the article.",
       "1. a soft green or blue thing that grows on old food: [mould/mold]\n2. very small living things that can make you ill: [bacteria]\n3. wanting to know about things: [curious]\n4. a very large amount of money: a [fortune]\n5. an official paper that says an invention is yours: a [patent]\n6. a group of people who sing together: a [choir]",
     ),
+    text("Talk about the text.", "- What happened in each discovery? Which one was the luckiest?\n- If Fleming had been a tidier person, what would have happened?\n- Tell about a happy accident in your life: a mistake that turned out well. 🍀"),
+    suggested("**Sample answers:**\n- *Fleming didn't clean his dishes and found penicillin.*\n- *If he had cleaned the dishes, he wouldn't have discovered penicillin.*\n- *I missed my bus, so I walked — and I met my best friend on the way!*"),
   ]),
 
   section("Grammar: Third Conditional", [
@@ -210,6 +214,7 @@ export default lesson("b1-12.2", "If I hadn't…", () => [
       "Phrase of the day: a sliding doors moment",
       "🚪 **A sliding doors moment** — a small moment that changes your life. It comes from the film *Sliding Doors* (1998): a woman catches a train in one story and misses it in another — and her two lives become completely different.\n\n*What was your sliding doors moment?* 😉",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about moments that changed everything 🔀\n- imagine a different past: *If I hadn't missed the bus, I wouldn't have met her.* ⏪\n- discover famous discoveries that happened by accident 🧪\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

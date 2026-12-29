@@ -72,6 +72,8 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
       "Complete with a word or phrase from the list above.",
       "1. Some researchers argue that we [perceive] colors differently depending on our language.\n2. Learning a language has many [cognitive] benefits, including better memory.\n3. Kazakh is my mother [tongue], but I studied in Russian.\n4. Travel changed her [worldview] completely.\n5. Some feelings are almost [untranslatable].\n6. The idea of linguistic [relativity] is often linked to the names Sapir and Whorf.",
     ),
+    text("Use the new words. 🗣️", "- Give an untranslatable word from your language and explain it.\n- Which loanwords from English does your language use most?\n- Does your dialect or accent change how people perceive you?"),
+    suggested("**Sample answers:**\n- *\"Kudalyk\" — the relationship between the families of a married couple.*\n- *Deadline, meeting, feedback.*\n- *Yes — people guess where I'm from straight away.*"),
   ]),
 
   section("Reading: Do we think in words?", [
@@ -112,13 +114,15 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
       "Find words and phrases in the article.",
       "1. very confident, perhaps too confident (about claims): [bold]\n2. not large or extreme: [modest]\n3. knowing where you are and which direction you face: [oriented]\n4. strong and solid: [sturdy]\n5. presented in a particular way: [framed]\n6. giving hope or confidence: [encouraging]",
     ),
+    text("Talk about the text.", "- What is the strong version of the Sapir–Whorf idea? What does recent research suggest instead?\n- Do you feel you think differently in different languages? Give an example.\n- Is there a word in your language that you wish English had? What does it capture?"),
+    suggested("**Sample answers:**\n- *That language determines thought; recent research suggests it influences some kinds of thinking rather than determining it.*\n- *In English I'm more direct; in Russian I soften more.*\n- *\"Uyat\" — a social kind of shame that \"shame\" doesn't quite capture.*"),
   ]),
 
   section("Video: How language shapes the way we think", [
-    video("Watch: Lera Boroditsky — How language shapes the way we think (TED, ~14 minutes).", "RKK7wGAYP6k"),
+    video("Watch: Lera Boroditsky — How language shapes the way we think (TED). Watch the first 5 minutes.", "RKK7wGAYP6k"),
     text(
       "After the video: talk about it.",
-      "- Which examples from the talk are also in the article? Which are new?\n- Which example impressed you most? Do you find it convincing?\n- The article says some findings failed to replicate. Should Boroditsky have mentioned that? Why / why not?\n- Has learning English changed the way you notice anything?",
+      "- Which example from the first minutes is also in the article? Was anything new?\n- Which example impressed you most? Do you find it convincing?\n- The article says some findings failed to replicate. Should Boroditsky have mentioned that? Why / why not?\n- Has learning English changed the way you notice anything?",
     ),
     suggested("**Help (answers depend on the video):**\n- *The Aboriginal community that uses north / south / east / west instead of left / right; grammatical gender changing descriptions of objects.*\n- *The direction example — it's very convincing.*\n- *Yes — it would be more honest to mention failed replications.*\n- *Yes — I notice articles and the difference between \"house\" and \"home\" now.*"),
     tip("Encourage critical reception with hedging: *The talk seems to suggest… However, the article points out that…* This is a good moment to connect with module 8 (replication)."),
@@ -149,8 +153,8 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
       "Complete the sentences from the podcast.",
       "1. Portuguese is my mother [tongue].\n2. I learned it in situations where I had [to] be.\n3. If I'd learned it at a tax office, she'd be very [different].\n4. [Mind] you, after a year in Seoul, my English has become much more casual.\n5. It's our lingua [franca].\n6. Worrying is a mother-tongue [activity].",
     ),
-    text("Talk about the listening.", "- How is Lucas different in Portuguese, English and Korean?\n- How does Dana explain her \"different selves\"?\n- Are you a different person in English? How?"),
-    suggested("**Answers:** *Loud and joking in Portuguese, organized in English, very polite in Korean (\"Korean Lucas is the nicest\"). Dana is ironic in Russian and more dramatic in Spanish; she thinks it's mostly habits and memories — she learned Spanish in Barcelona at twenty.*\n\n**Sample opinion:** *Yes — in English I'm more direct and confident.*"),
+    text("Talk about the listening.", "- How is Lucas different in Portuguese, English and Korean?\n- How does Dana explain her \"different selves\"?\n- Which speaker's experience is closer to yours? Why?"),
+    suggested("**Answers:** *Loud and joking in Portuguese, organized in English, very polite in Korean (\"Korean Lucas is the nicest\"). Dana is ironic in Russian and more dramatic in Spanish; she thinks it's mostly habits and memories — she learned Spanish in Barcelona at twenty.*\n\n**Sample opinion:** *Lucas's — like him, I'm far more organized and direct in English than in my first language.*"),
   ]),
 
   section("Word building: language", [
@@ -196,6 +200,7 @@ export default lesson("c1-9.3", "Do we think in words?", () => [
       "Phrase of the day: to have another language is to possess a second soul",
       "🦋 A saying often attributed to Charlemagne — though, like many famous quotes, nobody can prove he said it. Dana would agree with the idea anyway.\n\n*What has English given you that your other languages don't?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- explore words that other languages don't have 🌍\n- find out what science says about language and thought 🧠\n- discuss: *Do I change when I speak another language?* 🎭\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

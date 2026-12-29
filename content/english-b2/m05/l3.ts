@@ -76,6 +76,8 @@ export default lesson("b2-5.3", "Rich and happy?", () => [
       { q: "Her grandfather left her $10,000 — a real ___.", options: ["*windfall", "well-being", "bargain"] },
       { q: "They're not rich, but they're quite well-___.", options: ["*off", "on", "up"] },
     ]),
+    text("Use the new words. 🗣️", "- Is it possible to be well-off and still stuck in the rat race?\n- What gives you the most life satisfaction?\n- How can successful people give something back to their community?"),
+    suggested("**Sample answers:**\n- *Yes — many wealthy people work non-stop.*\n- *Time with family and doing work I care about.*\n- *Mentoring, funding scholarships, volunteering.*"),
   ]),
 
   section("Reading: Can money buy happiness?", [
@@ -114,16 +116,18 @@ export default lesson("b2-5.3", "Rich and happy?", () => [
       "Find words in the article.",
       "1. a short, well-known saying: a [proverb]\n2. on average, typically: on [average]\n3. a situation that seems impossible but is true: a [paradox]\n4. studied something in detail: [analyzed]\n5. very happy: [joyful]\n6. the feeling of having your heart broken: [heartbreak]",
     ),
+    text("Talk about the text.", "- What is the Easterlin paradox? How does the article explain it?\n- What's the difference between spending money on things and on experiences?\n- If you had an extra 100,000 tenge this month, what would make you happiest — and why?"),
+    suggested("**Sample answers:**\n- *Richer people are happier, but when whole countries get richer, happiness doesn't rise much — we compare ourselves with others.*\n- *Experiences make us happier for longer.*\n- *A trip with friends — not another gadget.*"),
   ]),
 
   section("Video: How to buy happiness", [
-    video("Watch: Michael Norton — Can money buy happiness? (TEDxCambridge, 2011). Watch at least the first 8 minutes.", "ZwGEQcFo9RE"),
+    video("Watch: Michael Norton — Can money buy happiness? (TEDxCambridge, 2011). Watch the first 5 minutes.", "ZwGEQcFo9RE"),
     text(
       "After the video: talk about it.",
-      "- What experiments does Norton describe? Which result surprised you?\n- Does it matter whether you spend money on a friend or on a stranger?\n- Which side of today's debate will this talk help? How? ⚖️",
+      "- How does Norton begin his talk? What question does he ask?\n- What does he say about how people usually spend extra money?\n- What do you think his experiments will show? Check at home if you're curious.",
     ),
-    suggested("**Help (answers depend on the video):**\n- *People who spent money on others felt happier than people who spent it on themselves — even small amounts.*\n- *Not much — the important thing is giving, not who it's for. / Spending on friends builds relationships.*\n- *The Proposition side — money can buy happiness if you spend it on others.* ⚖️"),
-    tip("Norton is one of the authors of the $5 / $20 study from the reading. Ask the student to note ONE example from the talk to use as evidence (the E in PEEL) in the debate."),
+    suggested("**Help (answers depend on the video):**\n- *He starts with the idea that money can't buy happiness — and asks if that's really true.*\n- *Mostly on themselves.*\n- *That spending on other people makes us happier.*"),
+    tip("Norton is one of the authors of the $5 / $20 study from the reading. Ask the student to note ONE idea from the first five minutes to use as evidence (the E in PEEL) in the debate. The rest of the talk can be watched at home."),
   ]),
 
   section("Listening: From the bank to the bakery", [
@@ -199,6 +203,7 @@ export default lesson("b2-5.3", "Rich and happy?", () => [
       "Phrase of the day: the best things in life are free",
       "🌅 Friends, love, a sunset, a good conversation… — but is it really true? Free time isn't always free!\n\n*What's the best free thing in your life?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what science says about money and happiness 🔬💰\n- hear how one person swapped a bank for a bakery 🥐\n- hold a real debate: can money buy happiness? ⚖️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

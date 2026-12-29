@@ -73,6 +73,8 @@ export default lesson("b1-8.3", "Robots and right or wrong", () => [
       "🤖 a machine can help a lot": ["checking spelling", "finding the fastest route", "sorting spam emails", "translating a menu"],
       "🧍 a human must decide": ["a prison sentence", "who gets a heart transplant", "whether to start a war", "who gets fired"],
     }),
+    text("Use the new words. 🗣️", "- What's a dilemma you've had recently? What did you decide?\n- If a self-driving car had to choose between two kinds of harm, who should decide?\n- What makes us human beings, not machines? 🤔"),
+    suggested("**Sample answers:**\n- *Go to a friend's party or study for an exam. I studied — and felt bad!*\n- *Engineers and the government together, I think.*\n- *Emotions, mistakes and kindness.*"),
   ]),
 
   section("Reading: Should a machine decide?", [
@@ -109,6 +111,8 @@ export default lesson("b1-8.3", "Robots and right or wrong", () => [
       "Find words in the article.",
       "1. money you borrow from a bank: a [loan]\n2. how someone looks: their [appearance]\n3. people who are trying to get a job: [candidates]\n4. making you believe something easily: [convincing]\n5. the person who is guilty when something goes wrong is “to [blame]”\n6. information about your doctor visits: health [records]",
     ),
+    text("Talk about the text.", "- What are the arguments for machines? What's the problem of bias?\n- In which situations do you trust a computer more than a person? And less?\n- If an AI rejected your job application, what would you do? 🤖⚖️"),
+    suggested("**Sample answers:**\n- *Machines don't get tired or hungry, and they can see tiny details in X-rays. But they learn from old data, so they can repeat old unfair decisions.*\n- *More: for maps and X-rays. Less: for job interviews.*\n- *I'd ask for a real person to read my application.*"),
   ]),
 
   section("Video: The ethical dilemma of self-driving cars", [
@@ -185,6 +189,7 @@ export default lesson("b1-8.3", "Robots and right or wrong", () => [
       "Phrase of the day: a double-edged sword",
       "🗡️ **a double-edged sword** = something that has both good and bad results.\n\n*AI is a double-edged sword: it can save lives, but it can also be unfair.*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- discuss what's right and wrong when machines make decisions 🤖⚖️\n- watch a famous dilemma about self-driving cars 🚗\n- write a for-and-against essay ✍️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

@@ -82,6 +82,8 @@ export default lesson("a2-3.animals", "Amazing animals", () => [
       "Complete.",
       "1. Penguins can't fly, but they can [dive] very deep. 🐧\n2. Cats [hunt] mice at night. 🐭\n3. Birds have [feathers] and wings. 🪶\n4. Some snakes are very [dangerous]. 🐍\n5. Pandas are [rare] — there are only about 2,000 in the wild. 🐼\n6. A parrot has a strong [beak]. 🦜",
     ),
+    text("Use the new words. 🗣️", "- Which animal is more beautiful: a bird with big **wings** or a cat with soft **paws**? Why?\n- Which animal is the best at **climbing**? And at **diving**? 🐒🐬\n- Which animals **hunt** at night? Are they dangerous for people?"),
+    suggested("**Sample answers:**\n- *A bird — its feathers are more colorful.*\n- *Monkeys are the best at climbing. Dolphins and penguins dive very well.*\n- *Owls and wolves hunt at night. Wolves can be dangerous.*"),
   ]),
 
   section("Reading: Nature's strangest talents", [
@@ -123,6 +125,8 @@ export default lesson("a2-3.animals", "Amazing animals", () => [
       ["Baby flamingos are pink.", false],
       ["Sloths can't swim.", false],
     ]),
+    text("Talk about the article.", "- Which animal is the cleverest, in your opinion? The strangest? Why?\n- Which talent do you want to have: three hearts, square poo, a perfect memory for faces… 😄 Why?\n- Which animal from Kazakhstan has an amazing talent? Tell your teacher."),
+    suggested("**Sample answers:**\n- *The octopus is the cleverest — each arm can think! The wombat is the strangest.*\n- *A crow's memory — I always forget names!* 😄\n- *The snow leopard — it can jump 15 meters. / The saiga — it can run 80 km an hour.*"),
   ]),
 
   section("Grammar review: The fastest, the biggest", [
@@ -192,6 +196,7 @@ export default lesson("a2-3.animals", "Amazing animals", () => [
       { q: "There are very few of them = they're…", options: ["*rare", "wild", "dangerous"] },
     ]),
     box("Word of the day: a night owl 🦉", "**a night owl** = a person who likes to stay up late at night\n\n**an early bird** 🐦 = a person who likes to get up early\n\n*I'm a night owl — I can't study before 10 a.m.!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- learn surprising facts about animals 🐙🦦🦥\n- describe animals: *fur, wings, a tail…*\n- compare animals: *faster than, the biggest, as clever as*\n- tell your teacher about your favorite animal\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

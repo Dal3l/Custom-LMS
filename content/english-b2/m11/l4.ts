@@ -81,6 +81,8 @@ export default lesson("b2-11.4", "Practical: A persuasive pitch", () => [
       { q: "If the trial works, we'll ___ up.", options: ["*scale", "grow", "build"] },
       { q: "After the pitch, she ___ questions for ten minutes.", options: ["*took", "made", "did"] },
     ]),
+    text("Use the new words. 🗣️", "- What makes a good slide deck — and a terrible one?\n- Think of a product for your target market. How would you test a prototype?\n- How would you scale up a small local business?"),
+    suggested("**Sample answers:**\n- *Few words, big images; terrible — paragraphs on slides.*\n- *Give 20 students the app for a week and ask for feedback.*\n- *Open online, then in another city.*"),
   ]),
 
   section("Reading: The three-minute pitch", [
@@ -127,6 +129,8 @@ export default lesson("b2-11.4", "Practical: A persuasive pitch", () => [
       "If you don't know, say so and promise to check.",
       "Check that the person is satisfied, then move on.",
     ].join("\n")], "lines"),
+    text("Talk about the text.", "- What's wrong with starting \"Hello, my name is…\"? What should you start with instead?\n- Which tip from the article is the hardest to follow?\n- You're in an elevator with someone who could fund your idea. You have 30 seconds. Go!"),
+    suggested("**Sample answers:**\n- *It's forgettable. Start with a hook: a number, a question or a short story.*\n- *Saying only what matters — I always say too much.*\n- *\"Half of students forget words in a week. Our app sends one word a day, just before you forget it…\"*"),
   ]),
 
   section("Language: Pitching and handling questions", [
@@ -205,6 +209,7 @@ export default lesson("b2-11.4", "Practical: A persuasive pitch", () => [
       "Phrase of the day: practice makes perfect",
       "🎯 You met it in 3.3 — and it's especially true of pitches. Every great three-minute pitch has been practiced many, many times.\n\n*How many times will you practice your next presentation?* 😄",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- learn how to build a short, persuasive pitch 🚀\n- answer difficult questions calmly — even when you don't know the answer 🙋\n- give your own three-minute pitch 🎤\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

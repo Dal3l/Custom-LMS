@@ -66,6 +66,8 @@ export default lesson("a1-4.2", "Smart home", () => [
       ["an air conditioner", "makes the room cool"],
       ["a smart lock", "opens the door with your phone"],
     ]),
+    text("Use the new words. 🗣️", "- What gadgets are in your kitchen?\n- Is there an air conditioner in your home? Is it important in summer? ❄️\n- Where's your phone charger now? 🔌"),
+    suggested("**Sample answers:**\n- *There's a fridge, a cooker and a kettle.*\n- *Yes — it's very important! Summer is very hot.*\n- *It's in my bag. / I don't know!* 😅"),
   ]),
 
   section("Reading: A smart flat", [
@@ -97,8 +99,8 @@ export default lesson("a1-4.2", "Smart home", () => [
       ["There are smart lights in every room.", true],
       ["Pets aren't OK.", false],
     ]),
-    text("Talk to your teacher.", "- Is it a good flat? Why? 👍👎\n- What's the best thing in the flat for you?\n- Is a smart flat expensive? Is it a good idea? 💸"),
-    suggested("**Sample answers:**\n- *Yes, it is. It's modern and nice.* 👍\n- *The smart lights. / The big TV.*\n- *Yes, it's expensive. But it's a good idea.* 💸"),
+    text("Talk to your teacher.", "- Is it a good flat? Why? 👍👎\n- What's the best thing in the flat for you?\n- Which thing in the smart flat do you want in your home? Why? 💡"),
+    suggested("**Sample answers:**\n- *Yes, it is. It's modern and nice.* 👍\n- *The smart lights. / The big TV.*\n- *The robot vacuum — I hate cleaning!*"),
   ]),
 
   section("Grammar: Is there…? Are there any…?", [
@@ -155,6 +157,7 @@ export default lesson("a1-4.2", "Smart home", () => [
       { q: "It washes plates:", options: ["*a dishwasher", "a washing machine", "a microwave"] },
     ]),
     box("Word of the day: Wi-Fi password", "**What's the Wi-Fi password?** 📶 — maybe the most important question in a new home or café! 😄"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name home gadgets\n- ask *Is there…? Are there any…?*\n- say *behind, in front of, between*\n- ask about someone's home\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

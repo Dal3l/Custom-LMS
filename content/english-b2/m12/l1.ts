@@ -107,6 +107,8 @@ export default lesson("b2-12.1", "Despite everything", () => [
       "Find words in the article.",
       "1. made people come: [attracted]\n2. a glass container for jam: a [jar]\n3. worried and nervous: [anxious]\n4. approximately: [roughly]\n5. draw a line through: cross [out]\n6. lasting forever: [permanent]",
     ),
+    text("Talk about the text.", "- What happened in the jam experiment? What is the paradox of choice?\n- Where in your life do you have too much choice?\n- Are you a \"maximizer\" or a \"satisficer\"? Give an example."),
+    suggested("**Sample answers:**\n- *More people stopped at 24 jams, but far fewer bought — too much choice stops us choosing.*\n- *Streaming services — I spend 30 minutes choosing a film!*\n- *A maximizer — I read every review before buying anything.*"),
   ]),
 
   section("Grammar: Although, despite, whereas…", [
@@ -165,12 +167,12 @@ export default lesson("b2-12.1", "Despite everything", () => [
   ]),
 
   section("Video: The paradox of choice", [
-    video("Watch: TED — Barry Schwartz, The paradox of choice. Watch at least the first 8 minutes.", "VO6XEQIsCoM"),
+    video("Watch: TED — Barry Schwartz, The paradox of choice. Watch the first 5 minutes.", "VO6XEQIsCoM"),
     text(
       "After the video: talk about it.",
-      "- What examples of “too much choice” does Schwartz give?\n- Why does he say that more choice can make us feel worse, even when we choose well?\n- Are you a maximizer or a satisficer? Give an example. 😄",
+      "- What is the \"official dogma\" Schwartz talks about at the start?\n- What examples of \"too much choice\" does he give from the supermarket and electronics shop?\n- Where in your life do you have too much choice? 😄",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Hundreds of salad dressings, jeans, phone plans…*\n- *Because we imagine the options we didn't choose and expect too much.*\n- *A satisficer — I buy the first jeans that fit.* 😄"),
+    suggested("**Help (answers depend on the video):**\n- *That more freedom means more welfare, and more choice means more freedom.*\n- *Dozens of salad dressings, many kinds of crackers, stereo systems…*\n- *Streaming services — I scroll for half an hour!* 😄"),
     tip("Schwartz is the psychologist from the reading. Ask the student to summarize with linkers: *Although we have more choice than ever, … Despite…, … whereas…*"),
   ]),
 
@@ -223,6 +225,7 @@ export default lesson("b2-12.1", "Despite everything", () => [
       "Phrase of the day: you can't have your cake and eat it",
       "🍰 You can't have two things that are impossible together — every choice has a trade-off. Daniyar can't have the Seoul salary AND the summer at home.\n\n*What trade-off have you made recently?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why more choice can make us less happy 🤯\n- connect ideas like a B2 writer: although, despite, whereas, so that… 🔗\n- weigh up the pros and cons of a real decision ⚖️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

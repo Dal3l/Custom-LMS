@@ -125,8 +125,8 @@ export default lesson("a1-10.2", "Outfit of the day", () => [
       "Your teacher describes a person's outfit in a photo, a film or a group photo: *She's wearing a red dress and black boots…* — you guess who it is. Then change roles!",
     ),
     suggested("**Sample descriptions (yours):** *She's wearing a long red dress and black boots. She has long dark hair.* — *Is it Taylor Swift?*\n\n**Then the student describes and you guess:** *He's wearing a black hoodie and a cap…*"),
-    text("Talk to your teacher.", "- Is fashion important for you? 🤔\n- Comfortable or stylish — what's more important?\n- Do you buy clothes online or in shops? 🛍️"),
-    suggested("**Sample answers:**\n- *Yes, it is. / No, it isn't.* 🤔\n- *Comfortable! / Stylish.*\n- *Online — it's cheap. / In shops — I can try clothes on.* 🛍️"),
+    text("Talk to your teacher.", "- What do you wear to school or work? And on the weekend? 👟\n- Comfortable or stylish — what's more important?\n- Do you buy clothes online or in shops? 🛍️"),
+    suggested("**Sample answers:**\n- *At school I wear a white shirt and black trousers. On the weekend I wear a hoodie and jeans.*\n- *Comfortable! / Stylish.*\n- *Online — it's cheap. / In shops — I can try clothes on.* 🛍️"),
   ]),
 
   section("Wrap-up", [
@@ -136,6 +136,7 @@ export default lesson("a1-10.2", "Outfit of the day", () => [
       { q: "🇺🇸 pants = 🇬🇧 …", options: ["*trousers", "shorts", "jeans"] },
     ]),
     box("Word of the day: drip", "**drip** 💧😎 = very cool, stylish clothes (slang).\n\n*Your new sneakers? Pure drip!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- name clothes 👕👖👟\n- say what you're wearing: *I'm wearing…*\n- compare *usually* and *today*: *I usually wear jeans, but today I'm wearing a dress.*\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

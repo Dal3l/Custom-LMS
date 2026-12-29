@@ -77,6 +77,8 @@ export default lesson("b2-3.4", "Practical: Brainstorming", () => [
       { q: "We must finish by Friday — that's the ___.", options: ["*deadline", "agenda", "facilitator"] },
       { q: "Is it ___ to open a second shop this year?", options: ["*feasible", "off-topic", "agenda"] },
     ]),
+    text("Use the new words. 🗣️", "- Have you been in a meeting without an agenda? What happened?\n- What makes a good facilitator?\n- Your team suggests a brilliant idea, but it isn't feasible before the deadline. What do you say?"),
+    suggested("**Sample answers:**\n- *Yes — it lasted two hours and decided nothing.*\n- *Someone who keeps time and lets everyone speak.*\n- *\"I love it — let's plan it for the next project.\"*"),
   ]),
 
   section("Reading: Why most brainstorms fail", [
@@ -119,6 +121,8 @@ export default lesson("b2-3.4", "Practical: Brainstorming", () => [
       "Find words in the text.",
       "1. a person with an important job in a company: an [executive]\n2. say that something is bad: [criticize]\n3. looking at different possibilities: [exploring]\n4. not connected with the main subject: [off-topic]\n5. officially say that something is not allowed: [ban]\n6. put together: [combine]",
     ),
+    text("Talk about the text.", "- What were Osborn's four rules? Why do group brainstorms often fail anyway?\n- Have you been in a brainstorm that worked well? What made it work?\n- You're running a brainstorm for a school or work project tomorrow. Which tips from the article will you use?"),
+    suggested("**Sample answers:**\n- *No criticism, quantity, wild ideas, combine ideas. But only one person can speak at a time, so people forget their ideas or decide they aren't good enough — people working alone produce more and better ideas.*\n- *Yes — when we wrote ideas alone first.*\n- *Ten minutes of silent writing first, then share — and the manager speaks last.*"),
   ]),
 
   section("Language: Running a brainstorm", [
@@ -196,6 +200,7 @@ export default lesson("b2-3.4", "Practical: Brainstorming", () => [
       "Phrase of the day: two heads are better than one",
       "🧠🧠 Two people thinking together can solve a problem better than one. (As long as they think alone first! 😉)\n\n*When did working with someone help you solve a problem?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- learn why most brainstorms don't work — and how to fix them 💡\n- suggest ideas, build on other people's ideas and disagree politely 🤝\n- run your own brainstorm 🧠⚡\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

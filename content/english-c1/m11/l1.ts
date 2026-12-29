@@ -71,6 +71,8 @@ export default lesson("c1-11.1", "All things considered…", () => [
       "1. Smartphones have become [ubiquitous] — even shepherds use them.\n2. One broken link in the supply [chain] can stop a whole factory.\n3. Student programs encourage cultural [exchange] between countries.\n4. The internet has turned the world into a global [village].\n5. His views are rather [parochial]: he judges everything by his hometown.\n6. In an [interconnected] world, a crisis in one region quickly spreads.",
     ),
     tip("Pronunciation: *interconNECted, hoMOGenize, cosmoPOLitan, INsular, paROchial, uBIQuitous*. Collocations: *a deeply interconnected world, a cosmopolitan city, fragile supply chains, have a knock-on effect on, become ubiquitous*."),
+    text("Use the new words. 🗣️", "- Is your city cosmopolitan or insular? Give examples.\n- Which jobs in your country are commonly outsourced?\n- What's ubiquitous today that didn't exist twenty years ago?"),
+    suggested("**Sample answers:**\n- *Increasingly cosmopolitan — cafés from everywhere.*\n- *IT support and call centers.*\n- *Smartphones and QR codes.*"),
   ]),
 
   section("Reading: The vanilla crisis", [
@@ -112,6 +114,8 @@ export default lesson("c1-11.1", "All things considered…", () => [
       "Find words and phrases in the column.",
       "1. easily broken or damaged: [fragile]\n2. delayed (two words): held [up]\n3. transfer pollen to a flower so it produces fruit: [pollinate]\n4. smelling sweet and pleasant: [fragrant]\n5. all are sold, none are left (two words): sells [out]\n6. places where fruit trees are grown: [orchards]",
     ),
+    text("Talk about the text.", "- How many countries are \"in\" a slice of Asel's honey cake? What did the vanilla crisis teach her?\n- What everyday product of yours depends on a long global chain?\n- If a key ingredient suddenly tripled in price, how should a small business respond?"),
+    suggested("**Sample answers:**\n- *At least five — honey and flour from Kazakhstan, butter imported, cinnamon from Sri Lanka, vanilla from Madagascar, cocoa from West Africa. How interconnected her bakery is.*\n- *My phone — materials from dozens of countries.*\n- *Find substitutes, be honest with customers and diversify suppliers.*"),
   ]),
 
   section("Grammar: Participles and absolute constructions", [
@@ -152,19 +156,13 @@ export default lesson("c1-11.1", "All things considered…", () => [
   ]),
 
   section("Video: Actually, the world isn't flat", [
-    video("Watch: Pankaj Ghemawat — Actually, the world isn't flat (TED, ~17 minutes).", "KPNn880KWfU"),
-    quiz("Watch and choose.", [
-      { q: "What is Ghemawat's main argument?", options: ["*The world is much less globalized than most people think.", "The world is completely globalized.", "Globalization is ending."] },
-      { q: "How does he support his argument?", options: ["*with data on international calls, travel, investment and trade", "with personal stories only", "with jokes"] },
-      { q: "What does he call people who overestimate globalization?", options: ["*They suffer from “globaloney”.", "globalists", "realists"] },
-      { q: "What does he think about the role of distance and borders?", options: ["*They still matter a lot.", "They don't matter at all.", "Only borders matter."] },
-    ]),
+    video("Watch: Pankaj Ghemawat — Actually, the world isn't flat (TED). Watch the first 5 minutes (the audience quiz).", "KPNn880KWfU"),
     text(
       "After the video: talk about it.",
-      "- Before the talk, how globalized did you think the world was? Did the numbers surprise you?\n- How does his argument connect to Asel's column?\n- How “global” is your own daily life — calls, friends, news, food, money?",
+      "- Before you watch: answer his quiz questions yourself. Then check.\n- Before the talk, how globalized did you think the world was? Did the numbers surprise you?\n- How does his argument connect to Asel's column?\n- How \"global\" is your own daily life — calls, friends, news, food, money?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *I thought it was much more globalized — but most calls, investment and trade are still local.*\n- *Asel's bakery is local, even in a global economy.*\n- *My friends and food are local; my news and entertainment are global.*"),
-    tip("The talk is about 17 minutes. If time is short, watch from the start to around 8 minutes (the quiz and the main data). The audience quiz at the start works well in class: pause and let the student guess first."),
+    suggested("**Help (answers depend on the video):**\n- *I guessed far too high, like most of his audience.*\n- *I thought it was much more globalized — most calls and investment are still local.*\n- *Asel's bakery is local, even in a global economy.*\n- *My friends and food are local; my news and entertainment are global.*"),
+    tip("The audience quiz at the start works well in class: pause and let the student guess first."),
   ]),
 
   section("Listening: Are all cities becoming the same?", [
@@ -216,6 +214,7 @@ export default lesson("c1-11.1", "All things considered…", () => [
       "Phrase of the day: the best of both worlds",
       "🍎 Asel's Aport tart: a local apple, a recipe shaped by many cultures, a little spice from far away.\n\n*What in your life is the best of both worlds — local and global?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover how far your breakfast has traveled 🌍\n- pack more meaning into one sentence: *Having lived abroad… The meeting over, … All things considered, …* 🧳\n- weigh the pros and cons of a global world ⚖️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

@@ -72,6 +72,8 @@ export default lesson("a1-1.3", "My profile", () => [
       a: ["doctor", "nurse", "designer", "driver"],
       an: ["engineer", "artist", "actor", "app developer"],
     }),
+    text("Use the new words. 🗣️", "- What's your mom's or dad's job?\n- Is a doctor's job easy or difficult? And a teacher's? 🩺\n- What's your dream job: an artist, an engineer, a driver…? Why?"),
+    suggested("**Sample answers:**\n- *My mom is a doctor. My dad is an engineer.*\n- *A doctor's job is difficult. A teacher's job is difficult too!*\n- *An artist — I love drawing.*"),
   ]),
 
   section("Vocabulary: Numbers 20–100", [
@@ -164,6 +166,7 @@ export default lesson("a1-1.3", "My profile", () => [
       { q: "A ___ makes apps and websites.", options: ["*developer", "doctor", "driver"] },
     ]),
     box("Word of the day: no cap", "**no cap** = really, it's true! 🧢❌\n\n*This game is the best, no cap.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- read short profiles\n- say your job or what you study\n- count from 20 to 100\n- make your own profile\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

@@ -73,6 +73,8 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       "1. If you want to grow, you need to [delegate] some of your tasks.\n2. Leaders must be held [accountable] for their decisions.\n3. Our new manager is very hands-[off]: she trusts us to organize our own time.\n4. The training aims to [empower] young staff to make decisions.\n5. Don't blame the team — take [ownership] of the mistake.\n6. In an emergency, everyone must follow the chain of [command].",
     ),
     tip("Pronunciation: *DELegate* (verb: /ˈdelɪɡeɪt/, noun: /ˈdelɪɡət/), *microMANage, acCOUNTable, emPOWer, BOTTleneck*. Collocations: *delegate tasks / authority, be held accountable, a major bottleneck, get buy-in from, take full ownership of*."),
+    text("Use the new words. 🗣️", "- Do you prefer a hands-off manager or one who checks everything?\n- How can a leader get buy-in for an unpopular change?\n- How can you be kind without being a pushover?"),
+    suggested("**Sample answers:**\n- *Hands-off, as long as they're available.*\n- *Involve people early and explain the why.*\n- *Be warm with people and firm with standards.*"),
   ]),
 
   section("Reading: What the mountains taught me about leading", [
@@ -113,6 +115,8 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       "Find words and phrases in the column.",
       "1. a deep, narrow valley between mountains: a [gorge]\n2. a kind of bed for carrying an injured person: a [stretcher]\n3. say that someone is wrong: [contradicting]\n4. a meeting after an event to discuss what happened: a [debriefing]\n5. get involved when you're not wanted: [interfere]\n6. stop working or collapse (three words): fall [apart]",
     ),
+    text("Talk about the text.", "- What kind of leader was Ruslan at first? Why was he \"the biggest bottleneck\"?\n- Is it harder to lead people who know more than you or less than you?\n- Describe a leader you've worked or studied with. What did they do that you'd copy — and avoid?"),
+    suggested("**Sample answers:**\n- *He called all the shots and had people redo things his way, so everything depended on him.*\n- *More than you — you have to trust instead of control.*\n- *My coach: she delegated well, but avoided difficult conversations.*"),
   ]),
 
   section("Grammar: Causatives at C1", [
@@ -153,19 +157,13 @@ export default lesson("c1-10.2", "We had them redo it", () => [
   ]),
 
   section("Video: Why good leaders make you feel safe", [
-    video("Watch: Simon Sinek — Why good leaders make you feel safe (TED, ~12 minutes).", "lmyZMtPVodo"),
-    quiz("Watch and choose.", [
-      { q: "What story does Sinek start with?", options: ["*a soldier who risked his life to save others", "a CEO who fired everyone", "a sports team that lost"] },
-      { q: "According to Sinek, what do good leaders create?", options: ["*a circle of safety, so people trust each other", "competition between employees", "strict rules"] },
-      { q: "How does Sinek describe good leaders?", options: ["*They sacrifice their own interests for their people.", "They always protect themselves first.", "They avoid difficult decisions."] },
-      { q: "Which idea from Ruslan's column is closest to Sinek's talk?", options: ["*People speak up only when they feel safe.", "Rescue teams should vote.", "Budgets should be cut."] },
-    ]),
+    video("Watch: Simon Sinek — Why good leaders make you feel safe (TED). Watch the first 5 minutes (the soldier's story).", "lmyZMtPVodo"),
     text(
       "After the video: talk about it.",
-      "- Do you agree that leaders must sacrifice something for their people? What exactly?\n- Have you ever been in a team where you didn't feel safe to speak? What happened?\n- What could a teacher do to make a class feel safe?",
+      "- What story does Sinek start with? Why did the soldier risk his life?\n- Do you agree that leaders must sacrifice something for their people? What exactly?\n- Have you ever been in a team where you didn't feel safe to speak? What happened?\n- What could a teacher do to make a class feel safe?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Yes — they should put their people's safety and growth before their own interests.*\n- *Yes — in my first job nobody questioned the boss, and a big mistake happened.*\n- *Praise effort, react calmly to mistakes, ask quiet students first.*"),
-    tip("The talk is about 12 minutes. If time is short, watch the first 6 minutes in class and the rest at home. The talk has a quick pace and US military vocabulary — pre-teach *Medal of Honor, a convoy, layoffs*."),
+    suggested("**Help (answers depend on the video):**\n- *A soldier who went back under fire to save his people — because he felt they would do the same for him.*\n- *Yes — they should put their people's safety and growth first.*\n- *Yes — in my first job nobody questioned the boss, and a big mistake happened.*\n- *Praise effort, react calmly to mistakes, ask quiet students first.*"),
+    tip("The talk has a quick pace and US military vocabulary — pre-teach *Medal of Honor, a convoy, under fire*. The rest can be watched at home."),
   ]),
 
   section("Listening: The new team lead", [
@@ -217,6 +215,7 @@ export default lesson("c1-10.2", "We had them redo it", () => [
       "Phrase of the day: “You never ask.”",
       "🏔️ Three words changed how Ruslan leads. People tell leaders the truth only when it feels safe.\n\n*Who would you like to ask: “What am I getting wrong?”*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- test what you know about bosses, teams and research 🧑‍💼\n- talk about getting things done through other people: *We had them redo it. I got him to delegate.* 🛠️\n- describe your own leadership style — honestly 🪞\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

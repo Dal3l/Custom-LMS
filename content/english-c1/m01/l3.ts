@@ -72,6 +72,8 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       "Complete with a word from the list above.",
       "1. The more we retell a story, the more we [distort] it.\n2. Our brain doesn't play back memories like a video — it [reconstructs] them.\n3. When we can't remember details, we fill in the [gaps] with what seems likely.\n4. The interview dredged [up] memories she had tried to forget.\n5. That day is etched in my [memory] — I'll never forget it.\n6. He's sure he met the president, but it's probably a [false] memory.",
     ),
+    text("Use the new words. 🗣️", "- What moment is etched in your memory forever?\n- When did you last draw a blank at the worst possible moment?\n- What smell or song makes memories come flooding back?"),
+    suggested("**Sample answers:**\n- *My first day at school — the smell of new books.*\n- *In an exam — I forgot a word I use every day.*\n- *Baursaks frying — I'm instantly at my grandmother's.*"),
   ]),
 
   section("Vocabulary in context: Remember, remind or recall?", [
@@ -128,16 +130,18 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       ["Talarico and Rubin (2003)", "memories faded but confidence stayed high"],
       ["Roediger and McDermott (1995)", "people “heard” a word that wasn't on the list"],
     ]),
+    text("Talk about the text.", "- What did Bartlett find when students retold The War of the Ghosts?\n- If memory is a storyteller, how much should we trust our own memories of important events?\n- Should courts and families take that into account? How?"),
+    suggested("**Sample answers:**\n- *Each retelling made the story shorter and more familiar — the students reshaped it to fit what they expected.*\n- *Enough to live by, but not enough to win an argument!*\n- *Courts should never rely on memory alone; families could simply accept that two versions can both be sincere.*"),
   ]),
 
   section("Video: How reliable is your memory?", [
-    video("Watch: Elizabeth Loftus — How reliable is your memory? (TED). Watch at least the first 10 minutes.", "PB2OegI6wvI"),
+    video("Watch: Elizabeth Loftus — How reliable is your memory? (TED). Watch the first 5 minutes (the Steve Titus case).", "PB2OegI6wvI"),
     text(
       "After the video: talk about it.",
-      "- What real case does Loftus begin with? What went wrong?\n- Which of her experiments from the article does she describe? Did you learn anything new?\n- Loftus says memory works “a little bit more like a Wikipedia page”. What does she mean?\n- Should courts still use eyewitness evidence? With what precautions?",
+      "- What real case does Loftus begin with? What went wrong?\n- How did the victim's certainty grow between the photo line-up and the trial?\n- What does the case suggest about the article's claim that memory is a storyteller?\n- Should courts still use eyewitness evidence? With what precautions?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Steve Titus — he was wrongly convicted after a victim's memory changed; it ruined his life.*\n- *The \"lost in a shopping mall\" study — people remembered events that never happened.*\n- *Memories can be edited by anyone, like a Wikipedia page — they aren't fixed recordings.*\n- *Only with other evidence and careful, neutral questioning.*"),
-    tip("The talk is about 17 minutes — watch the first 10 in class and the rest at home if there's time. Ask the student to retell the first case in 4–5 sentences, using past perfect: *He had been… The victim had…*"),
+    suggested("**Help (answers depend on the video):**\n- *Steve Titus — he was wrongly convicted after a victim's memory changed; it ruined his life.*\n- *From \"he's the closest\" to \"I'm absolutely positive\".*\n- *That memory is rebuilt, not replayed — and confidence isn't accuracy.*\n- *Only with other evidence and careful, neutral questioning.*"),
+    tip("Ask the student to retell the case in 4–5 sentences, using the past perfect: *He had been… The victim had…* The rest of the talk (her experiments) can be watched at home."),
   ]),
 
   section("Listening: The memory detective", [
@@ -165,8 +169,8 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       "Complete the sentences from the podcast.",
       "1. I'd felt [guilty] about it for twenty years.\n2. A vivid memory isn't necessarily an [accurate] one.\n3. Our brain fills in the [gaps] with details that seem likely.\n4. My brother [will] always take the last biscuit.\n5. In ten years, you'll probably have [changed] several details.\n6. Be careful with [leading] questions, especially with children.",
     ),
-    text("Talk about the listening.", "- Why might both Zarina and her brother \"remember\" breaking the vase?\n- Why isn't a vivid memory always accurate?\n- Do you have a memory that your family remembers differently?"),
-    suggested("**Answers:** *They heard the story so often that both placed themselves in it. The brain fills gaps with likely details; every time we recall a memory, we rebuild it — like retelling a joke.*\n\n**Sample opinion:** *Yes — my parents and I disagree about who got lost at the zoo!*"),
+    text("Talk about the listening.", "- Why might both Zarina and her brother \"remember\" breaking the vase?\n- Why isn't a vivid memory always accurate?\n- Which point about how memory works surprised you most? Why?"),
+    suggested("**Answers:** *They heard the story so often that both placed themselves in it. The brain fills gaps with likely details; every time we recall a memory, we rebuild it — like retelling a joke.*\n\n**Sample opinion:** *That we rebuild a memory every time we recall it — so the memories I'm surest about may be the least accurate.*"),
   ]),
 
   section("Module review: perfect forms and habits", [
@@ -201,6 +205,7 @@ export default lesson("c1-1.3", "The unreliable self", () => [
       "Phrase of the day: memory is a storyteller",
       "📖 *“Memory works a little bit more like a Wikipedia page: you can go in there and change it — but so can other people.”* — Elizabeth Loftus, TED\n\n*Which of your memories would you most like to check?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- test your memory — and catch it lying to you 🧠\n- read and hear how scientists showed that memories can be changed, and even invented 🔬\n- discuss: can we trust what we remember? 🤔\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

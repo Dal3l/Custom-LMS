@@ -32,10 +32,10 @@ export default lesson("b1-4.3", "School of the future", () => [
       "Game: Would you rather…? 🏫",
       "Choose — and explain why!\n\n- …have school 4 days a week but 2 hours longer each day, OR 5 normal days?\n- …learn from an AI tutor at home, OR from a strict teacher in class?\n- …have no homework but exams every month, OR homework every day but no exams?\n- …study only subjects you love, OR all subjects equally?\n- …have lessons outside in all weathers, OR always in a classroom?",
     ),
-    suggested("**Sample answers:**\n- *Four longer days — a three-day weekend!*\n- *A strict teacher in class — I need a real person.*\n- *No homework, monthly exams — I can plan my time.*\n- *Only subjects I love — I'd study harder.*\n\n**Ask more:** *Why? What would be the disadvantage?*"),
+    suggested("**Sample answers:**\n- *Four longer days — a three-day weekend!*\n- *A strict teacher in class — I need a real person.*\n- *No homework, monthly exams — I can plan my time.*\n- *Only subjects I love — I'm going to study harder!*\n\n**Ask more:** *Why? What's the disadvantage?*"),
     text(
       "Talk to your teacher.",
-      "- What's one thing you learned at school that you still use every day? And one thing you've never used? 😅\n- Who was the best teacher you ever had? What made them special?\n- If you could change one thing about the schools in your country, what would it be?",
+      "- What's one thing you learned at school that you still use every day? And one thing you've never used? 😅\n- Who was the best teacher you ever had? What made them special?\n- What's one thing you want to change about the schools in your country?",
     ),
     suggested("**Sample answers:**\n- *Reading and basic maths every day. I've never used trigonometry!* 😅\n- *My English teacher — she made every lesson fun and believed in us.*\n- *Less memorizing, more practical skills.*"),
     tip("Let the student tell a real story about a teacher — it brings the topic to life. Note their ideas about changing school: you'll use them later in the design task."),
@@ -78,6 +78,8 @@ export default lesson("b1-4.3", "School of the future", () => [
       "🏫 traditional": ["memorizing facts", "the same lesson for everyone", "sitting in rows", "only written exams", "the teacher talks, students listen"],
       "🚀 future": ["personalized learning", "hands-on projects", "learning outside", "AI tutors", "students lead discussions"],
     }),
+    text("Use the new words. 🗣️", "- Is your school curriculum hands-on or mostly theory? Give an example.\n- Is critical thinking taught at school? Should it be?\n- Why do some students drop out of university? What can help them? 🎓"),
+    suggested("**Sample answers:**\n- *Mostly theory — but in chemistry we do experiments.*\n- *Not really. I think it's the most important skill for the future.*\n- *They choose the wrong course or need to work. Personalized learning and support can help.*"),
   ]),
 
   section("Reading: Five ideas changing schools", [
@@ -124,6 +126,8 @@ export default lesson("b1-4.3", "School of the future", () => [
       "Find words in the article.",
       "1. to influence what something will be like: to [shape]\n2. a person who gives long talks at a university: a [lecturer]\n3. simple buildings that protect you from rain or wind: [shelters]\n4. people who like and defend an idea: [supporters]\n5. collections of a person's work: [portfolios]\n6. companies or people who give others jobs: [employers]",
     ),
+    text("Talk about the text.", "- Which idea is already happening in your school? Which one isn't?\n- Which idea is going to be the most useful for students? Which one is the least realistic?\n- Your school director asks you: *Choose one idea for next year.* Which one do you choose, and how are you going to convince the teachers? 🏫"),
+    suggested("**Sample answers:**\n- *We sometimes do projects, but we don't have a flipped classroom.*\n- *Topics, not just subjects — real problems are mixed. The least realistic: no exams at all.*\n- *The flipped classroom — we're going to watch videos at home and do the practice with the teacher.*"),
   ]),
 
   section("Video: The school of the future", [
@@ -131,7 +135,7 @@ export default lesson("b1-4.3", "School of the future", () => [
     video("Watch: What will schools look like in the future?", "JZlgYiXzu58"),
     text(
       "After the video: talk to your teacher.",
-      "- What did you see in the video that was also in the article?\n- Which idea from the video would you like to try? Which one seems strange? 🤔\n- Would you like to study (or have studied) in a school like this? Why / why not?",
+      "- What did you see in the video that was also in the article?\n- Which idea from the video do you want to try? Which one seems strange? 🤔\n- Do you want to study in a school like this? Why / why not?",
     ),
     suggested("**Help (answers depend on the video):**\n- *Both talked about AI tutors and learning online.*\n- *I'd like to try project-based learning. Classes without teachers seem strange.* 🤔\n- *Yes — it sounds more interesting than a normal school.*"),
   ]),
@@ -195,6 +199,7 @@ export default lesson("b1-4.3", "School of the future", () => [
       "Phrase of the day: You learn something new every day",
       "💡 **You learn something new every day!** — people say it when they discover a surprising fact.\n\n*Forest schools in the snow? Wow — you learn something new every day!*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about how schools are changing around the world 🏫🌍\n- watch a video about the classroom of the future 🎥\n- design your ideal school — and write a proposal ✍️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

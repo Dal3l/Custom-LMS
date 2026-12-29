@@ -66,6 +66,8 @@ export default lesson("a2-11.2", "Whose is it?", () => [
       ["a wooden", "box"],
       ["a plastic", "bag"],
     ]),
+    text("Use the new words. 🗣️", "- Look around your room. What's **made of wood**? What's made of **plastic** or **metal**?\n- Do you wear any jewelry — **a ring**, **a necklace**, **earrings**? Is it **gold** or **silver**?\n- Why are **cotton** clothes good in summer? 👕"),
+    suggested("**Sample answers:**\n- *My desk and my bed are made of wood. My phone case is made of plastic.*\n- *I have silver earrings — a present from my grandma.*\n- *Because cotton is soft and cool.*"),
   ]),
 
   section("Grammar: mine, yours, whose", [
@@ -137,6 +139,7 @@ export default lesson("a2-11.2", "Whose is it?", () => [
       "🗣️ Say it right",
       "**whose** and **who's** sound **the same**: /huːz/ 🤯\n\n*Whose bag is this?* (= it belongs to who?)\n*Who's that?* (= who **is** that?)\n\nThe **w** is silent in both! Not “w-hose” — just /huːz/.",
     ),
+    ...listening("Listen and repeat. 🎧", "Whose bag is this?\n\nWho's that?\n\nWhose phone is ringing?\n\nWho's coming to the party?"),
     quiz("whose or who's? Choose.", [
       { q: "___ phone is ringing?", options: ["*Whose", "Who's"] },
       { q: "___ coming to the party?", options: ["*Who's", "Whose"] },
@@ -171,9 +174,9 @@ export default lesson("a2-11.2", "Whose is it?", () => [
   section("Let's talk: Things that matter", [
     text(
       "Talk to your teacher.",
-      "- What's something you own that's very important to you — not because it's expensive? Why? ❤️\n- Do you share things with your family or flatmates? What's ours, what's mine? 🏠\n- Do you lend your things to friends? What would you never lend? 🙅\n- Have you ever kept something that wasn't yours? 😇😈",
+      "- What's something you own that's very important to you — not because it's expensive? Why? ❤️\n- Do you share things with your family or flatmates? What's ours, what's mine? 🏠\n- Do you lend your things to friends? What do you never lend? 🙅\n- Have you ever kept something that wasn't yours? 😇😈",
     ),
-    suggested("**Sample answers:**\n- *My grandpa's watch — it reminds me of him.* ❤️\n- *Yes — the TV is ours, the phone is mine!* 🏠\n- *Yes. I'd never lend my laptop.* 🙅\n- *Yes — my friend's book. It's still mine now!* 😇😈\n\n**Check:** *mine / yours / ours / theirs*."),
+    suggested("**Sample answers:**\n- *My grandpa's watch — it reminds me of him.* ❤️\n- *Yes — the TV is ours, the phone is mine!* 🏠\n- *Yes. But I never lend my laptop.* 🙅\n- *Yes — my friend's book. It's still mine now!* 😇😈\n\n**Check:** *mine / yours / ours / theirs*."),
     text(
       "Game: Whose is it? 🕵️",
       "Your teacher describes a thing in their home: *It's made of wood. It's old. It was my grandfather's…* — you guess what it is.\n\nThen describe 3 things in your room. Your teacher guesses — and asks: *Whose was it before? Is it yours or your family's?*",
@@ -190,6 +193,7 @@ export default lesson("a2-11.2", "Whose is it?", () => [
       { q: "a wallet made of… 👜", options: ["*leather", "glass", "wool"] },
     ]),
     box("Word of the day: finders keepers", "**Finders keepers!** 😏 = a (not very nice) saying: if you find something, you can keep it.\n\n*— That's my pen! — Finders keepers! — No, give it back!* 😄"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- say *It's mine! Is it yours? Whose is it?* 🔍\n- describe things: *It's made of leather / metal / wool…*\n- solve a mystery: whose things are these? 🕵️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

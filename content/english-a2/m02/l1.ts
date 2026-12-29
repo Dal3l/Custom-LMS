@@ -71,6 +71,8 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       { q: "🇬🇧 a queue = 🇺🇸 …", options: ["*a line", "a row", "a group"] },
       { q: "🇬🇧 have a shower = 🇺🇸 …", options: ["*take a shower", "make a shower", "do a shower"] },
     ]),
+    text("Use the new words. 🗣️", "- What were you doing at 8 o'clock this morning? *I was having a shower / waiting for the bus…*\n- Which job at home do you hate: doing the washing-up or taking out the rubbish? Who usually does it in your family?\n- Do you prefer to chat online or to talk face to face? Why?\n- Where do people often stand in a queue in your city? 😩"),
+    suggested("**Sample answers:**\n- *At 8 I was having breakfast. / I was waiting for the bus in the rain!*\n- *I hate doing the washing-up. My dad usually does it.*\n- *Face to face — but I chat online every evening.*\n- *At the bank and in the supermarket on Saturday.*\n\n**Check:** the student uses 3–4 phrases from the list."),
   ]),
 
   section("Reading: Blackout!", [
@@ -134,6 +136,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       "🗣️ Say it right",
       "In sentences, **was** and **were** are short and weak:\n\n*I* **was** */wəz/ reading.* · *They* **were** */wə/ playing.*\n\nIn short answers they are strong:\n\n*Yes, I* **was** */wɒz/*. · *Yes, they* **were** */wɜː/*.",
     ),
+    ...listening("Listen and repeat. 🎧", "I was reading.\n\nThey were playing.\n\nWas she sleeping? Yes, she was.\n\nWere they working? Yes, they were.\n\nWe were having dinner at eight."),
     quiz("Weak or strong? Choose.", [
       { q: "I was watching TV. → was is…", options: ["*weak /wəz/", "strong /wɒz/"] },
       { q: "Were you sleeping? — Yes, I was. → was is…", options: ["*strong /wɒz/", "weak /wəz/"] },
@@ -162,7 +165,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       ["Mr. Hall was eating a chicken sandwich.", true],
       ["Ms. Park was very hungry, she said.", false],
     ]),
-    text("Talk about the listening.", "- Where was Mr. Hall between 1 and 2? What was he doing?\n- Who ate the cake? How did the detective know?\n- Would you be a good detective? Why? 🕵️"),
+    text("Talk about the listening.", "- Where was Mr. Hall between 1 and 2? What was he doing?\n- Who ate the cake? How did the detective know?\n- Are you a good detective? Did you guess who ate the cake? 🕵️"),
     suggested("**Answers:** *He was having lunch at the café across the street with Jen. Ms. Park ate it — there was chocolate on her keyboard.*\n\n**Sample opinion:** *Yes — I notice small things!*"),
   ]),
 
@@ -195,6 +198,7 @@ export default lesson("a2-2.1", "What were you doing?", () => [
       { q: "She ___ working at 5. She was at home.", options: ["*wasn't", "weren't", "didn't"] },
     ]),
     box("Word of the day: caught red-handed", "**caught red-handed** 🔴✋ = someone saw you while you were doing something wrong.\n\n*Ms. Park was caught red-handed — there was chocolate on her keyboard!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- say what people **were doing** at a moment in the past\n- ask *What were you doing at…?*\n- play detective: find the liar 🕵️\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

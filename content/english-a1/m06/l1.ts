@@ -137,6 +137,7 @@ export default lesson("a1-6.1", "Streamer life", () => [
       { q: "have → he …", options: ["*has", "haves", "have"] },
     ]),
     box("Word of the day: GG", "**GG** = *good game* 🎮🤝 — gamers say it at the end of a game.\n\n*We lost, but GG, everyone!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- talk about streamers and streaming\n- say *he plays, she watches, he has*\n- tell about another person's day\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

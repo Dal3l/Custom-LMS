@@ -174,8 +174,9 @@ export default lesson("a2-2.4", "Revision 1–2", () => [
       "Tell a true story from your life — funny, scary, lucky or strange.\n\n1. **Beginning:** when and where was it? What were you doing? *It was a cold evening. I was…*\n2. **Middle:** what happened? *Suddenly… When… While…*\n3. **End:** how did it end? How did you feel? *In the end… I was so relieved!*\n\nWrite it as a story (80+ words) **or** record a 1–2 minute video, like a “storytime” vlog. 📱",
     ),
     video("Tips: how to tell a story in English (Bob the Canadian).", "NH2GfNTfqsE"),
-    text("Plan your project. Talk to your teacher.", "- Which story will you tell? 🤔\n- Story or video? ✍️🎥\n- What's the title? Make it interesting!"),
+    text("Plan your project. Talk to your teacher.", "- Which story do you want to tell? 🤔\n- Story or video? ✍️🎥\n- What's the title? Make it interesting!"),
     suggested("**Sample answers:**\n- *My story about the day I got lost in Almaty.* 🤔\n- *A video — I can show photos. / A story.* ✍️🎥\n- *\"The worst day in the mountains\"!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- review modules 1 and 2: *Past Simple, irregular verbs, Who…?, Past Continuous, when / while*\n- do tasks like in the **A2 Key** exam — and get points! ⭐\n- start your project: **My story** 🎬\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

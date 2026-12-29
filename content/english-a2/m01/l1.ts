@@ -87,8 +87,8 @@ export default lesson("a2-1.1", "What did you do?", () => [
       {
         read: [
           "## 📸 #MyWeekend",
-          "**dana.k** ⛺ *I went camping with my friends! We walked 12 km to a lake and made a fire. We didn't sleep much — it was cold and a dog barked all night! 😅 But the stars were amazing.* ✨",
-          "**arman.games** 🛋️ *Lazy weekend! I stayed in, had a lie-in and binge-watched a new series — 9 episodes! I didn't cook, I ordered pizza. Twice. 🍕 No regrets.*",
+          "**dana.k** ⛺ *I went camping with my friends! We went hiking — 12 km to a lake — and made a fire. We didn't sleep much — it was cold and a dog barked all night! 😅 But the stars were amazing.* ✨",
+          "**arman.games** 🛋️ *Lazy weekend! I stayed in, had a lie-in and binge-watched a new series — 9 episodes! I didn't cook, I ordered pizza. Twice. 🍕 I just chilled. No regrets.*",
           "**mia_sunny** 👵 *On Saturday I caught up with my best friend at a café. On Sunday I visited my grandparents. Grandma made her famous apple pie — I ate three pieces!* 🥧",
         ].join("\n\n"),
       },
@@ -129,6 +129,7 @@ export default lesson("a2-1.1", "What did you do?", () => [
 
   section("Say it right: did you", [
     box("🗣️ Say it right", "In fast English, **did you** sounds like **“didja”** /dɪdʒə/.\n\n*Did you go out?* → “**Didja** go out?”\n\n*What did you do?* → “What **didja** do?”"),
+    ...listening("Listen and repeat. 🎧", "Did you go out?\n\nWhat did you do?\n\nWhere did you go?\n\nDid you like it?\n\nWho did you meet?\n\nWhen did you get home?"),
     tip("Say the questions slowly, then fast. The student repeats. Make it a race: who can say *What did you do last weekend?* fastest and clearest? 😄"),
     gaps(
       "Write the full words (the slow way).",
@@ -154,8 +155,8 @@ export default lesson("a2-1.1", "What did you do?", () => [
       ["Sara didn't take any photos.", false],
       ["Leo had a lie-in on Saturday.", false],
     ]),
-    text("Talk about the listening.", "- What did Sara do at the weekend? What about Leo?\n- What was the best part of Leo's weekend?\n- Whose weekend is more like your weekends? Why?"),
-    suggested("**Answers:** *Sara went to an Imagine Dragons concert and got home at 2 a.m. Leo stayed at home, cleaned the flat and did the shopping. The best part — a lie-in until 11 on Sunday.*\n\n**Sample opinion:** *Leo's — I usually stay at home and clean!* 😄"),
+    text("Talk about the listening.", "- What did Sara do at the weekend? What about Leo?\n- What was the best part of Leo's weekend?\n- Sara got home at 2 a.m. before Monday. Is it OK for you to go to bed so late? Why / why not?"),
+    suggested("**Answers:** *Sara went to an Imagine Dragons concert and got home at 2 a.m. Leo stayed at home, cleaned the flat and did the shopping. The best part — a lie-in until 11 on Sunday.*\n\n**Sample opinion:** *No — on Monday I'm a zombie! / Yes, sometimes — a concert is more important.* 😄"),
   ]),
 
   section("Video: Last weekend", [
@@ -183,6 +184,7 @@ export default lesson("a2-1.1", "What did you do?", () => [
       { q: "What ___ you do yesterday?", options: ["*did", "do", "were"] },
     ]),
     box("Word of the day: weekend vibes", "**no regrets** 😎 = I'm happy about it, I don't think it was wrong.\n\n*I ate three pieces of pie. No regrets!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about last weekend and holidays\n- ask *Did you…? What did you…?*\n- say *I didn't…*\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

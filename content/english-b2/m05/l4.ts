@@ -131,6 +131,8 @@ export default lesson("b2-5.4", "Practical: Formal emails and complaints", () =>
       "Find formal phrases in the emails.",
       "1. I'm writing because I'm unhappy about… → I am writing to [complain] about…\n2. Also, … → [Furthermore], …\n3. So… → I would [therefore] be grateful if…\n4. Please answer soon. → I look forward to hearing from you at your earliest [convenience].\n5. We're really sorry. → Please accept our sincere [apologies].\n6. Just call me if you need anything. → Please do not [hesitate] to contact me.",
     ),
+    text("Talk about the text.", "- What went wrong with Asel's order? What does she want the company to do?\n- Is the company's reply good enough? Why / why not?\n- What's the last thing you complained about? Did you complain in writing or in person?"),
+    suggested("**Sample answers:**\n- *The oven was two weeks late and damaged, so she lost orders. She wants a replacement and compensation.*\n- *It's polite, but it should offer more for the lost orders.*\n- *A late delivery — I wrote an email and got a discount.*"),
   ]),
 
   section("Language: Formal emails", [
@@ -209,6 +211,7 @@ export default lesson("b2-5.4", "Practical: Formal emails and complaints", () =>
       "Phrase of the day: the customer is always right",
       "🛎️ An old business motto: always try to keep the customer happy. Asel uses it in her bakeries — but she also knows that customers are not ALWAYS right! 😄\n\n*Do you agree with the motto?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- turn informal phrases into polite, formal ones ✉️\n- read a real complaint email — and the company's reply 📨\n- complain on the phone: polite but firm 📞\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

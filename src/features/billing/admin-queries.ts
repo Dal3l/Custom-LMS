@@ -30,8 +30,12 @@ export type TeacherStats = {
   lessonsOpened: number;
   homeworks: number;
   aiRequests: number;
-  /** latest thing they did (lesson, homework, course edit, chat, AI) */
+  /** latest thing they did (on the platform, lesson, homework, course edit, chat, AI) */
   lastActive: string | null;
+  /** last time a page of the platform was open (see PresencePing) */
+  lastSeen: string | null;
+  /** latest work with students: lessons, answers in a lesson, drawing, homework given or checked, words, chat */
+  lastTeaching: string | null;
   lastLesson: string | null;
   lessonsFinished: number;
   liveNow: number;
@@ -68,7 +72,7 @@ export type TeacherActivity = Omit<TeacherStats, "firstClassId"> & {
 
 const EMPTY_STATS: TeacherStats = {
   classes: 0, firstClassId: null, members: 0, lessonsOpened: 0, homeworks: 0, aiRequests: 0,
-  lastActive: null, lastLesson: null, lessonsFinished: 0, liveNow: 0, lessons7: 0, lessons30: 0,
+  lastActive: null, lastSeen: null, lastTeaching: null, lastLesson: null, lessonsFinished: 0, liveNow: 0, lessons7: 0, lessons30: 0,
   lastHomework: null, homeworks30: 0, hwAssigned: 0, hwSubmitted: 0, hwReviewed: 0,
   ownCourses: 0, ownLessons: 0, ownExercises: 0, classAnswers: 0, homeworkAnswers: 0,
   wordsAdded: 0, wordReviews30: 0, chatTeacher: 0, chatStudents: 0, schedules: 0,
@@ -76,10 +80,10 @@ const EMPTY_STATS: TeacherStats = {
 };
 
 /** The latest of two ISO dates (either may be missing). */
-function later(a: string | null, b: string | null) {
-  if (!a) return b;
-  if (!b) return a;
-  return new Date(a) > new Date(b) ? a : b;
+function later(...dates: (string | null)[]): string | null {
+  let best: string | null = null;
+  for (const d of dates) if (d && (!best || new Date(d) > new Date(best))) best = d;
+  return best;
 }
 
 export async function listTeachersForAdmin(): Promise<AdminTeacherRow[]> {
@@ -128,7 +132,9 @@ export async function listTeachersForAdmin(): Promise<AdminTeacherRow[]> {
       activity: {
         ...st,
         lastSignIn: signIn,
-        lastActive: later(st.lastActive, signIn),
+        lastActive: later(st.lastActive, st.lastTeaching, st.lastSeen, signIn),
+        // pages open on the platform; a fresh sign-in counts too
+        lastSeen: later(st.lastSeen, signIn),
         nextStep: nextStep(onboardingSteps(facts))?.key ?? null,
       },
     };

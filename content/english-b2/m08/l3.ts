@@ -113,6 +113,8 @@ export default lesson("b2-8.3", "The placebo effect", () => [
       "Find words in the article.",
       "1. very worried and ready to try anything: [desperate]\n2. become less strong (pain): [ease]\n3. the feeling that you might be sick: [nausea]\n4. a set of actions always done in the same way: a [ritual]\n5. people who practice a type of medicine: [practitioners]\n6. can be cured: [curable]",
     ),
+    text("Talk about the text.", "- What is a placebo? What did Beecher notice?\n- Is it ethical for a doctor to give a placebo? When?\n- Have you ever felt better after a treatment you later doubted? What happened?"),
+    suggested("**Sample answers:**\n- *A fake treatment with no active ingredient — yet patients often feel better.*\n- *Only if it doesn't harm the patient and there's no real medicine.*\n- *My grandma's herbal tea — I'm not sure it works, but I always feel better!*"),
   ]),
 
   section("Video: The power of the placebo effect", [
@@ -197,6 +199,7 @@ export default lesson("b2-8.3", "The placebo effect", () => [
       "Phrase of the day: an apple a day keeps the doctor away",
       "🍎 An old proverb (from Wales, 1860s): healthy habits prevent illness. Is there any evidence? A 2015 study found that apple eaters didn't visit the doctor much less often… but they did use fewer prescription medicines. 😄\n\n*What's your favorite health proverb?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover how fake medicine can make people feel better 💊🧠\n- weigh the evidence for and against alternative medicine 🔬\n- hold a debate: does alternative medicine do more harm than good? ⚖️\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

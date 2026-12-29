@@ -139,6 +139,7 @@ export default lesson("a1-10.4", "Revision 9–10", () => [
     ),
     text("Plan your project. Talk to your teacher.", "- Which places in your city do you want to show? 🏙️\n- Photos or video? 📸🎥\n- What's the best time of day for your stories?"),
     suggested("**Sample answers:**\n- *The park, the old square and my favorite café.* 🏙️\n- *Photos. / Short videos.* 📸🎥\n- *The evening — the lights are beautiful.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- review modules 9 and 10: *directions, next to / opposite, transport, Present Continuous, clothes, weather*\n- check your vocabulary, grammar, reading and listening — get points! ⭐\n- start your project: **Stories from my city** 📱\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

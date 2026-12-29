@@ -121,6 +121,8 @@ export default lesson("c1-10.3", "The quiet leaders", () => [
       "Find words and phrases in the article.",
       "1. able to do something well: [competent]\n2. taking action and suggesting ideas yourself: [proactive]\n3. extremely good, excellent: [outstanding]\n4. unable to make decisions quickly: [indecisive]\n5. praise someone for what they did (two words): give [credit]\n6. telling everyone how good you are: [self-promotion]",
     ),
+    text("Talk about the text.", "- What made Zarina rethink her idea of leadership?\n- What can quiet leaders do that loud ones can't?\n- In your experience, are quiet people overlooked for leadership? What could change that?"),
+    suggested("**Sample answers:**\n- *A listener's email — the best moments in her episodes were when she said almost nothing.*\n- *Listen, notice what's unsaid and let others shine.*\n- *Yes — interviews and meetings reward talking; written input and structured turns would help.*"),
   ]),
 
   section("Word building: Lead, decide, humble", [
@@ -201,6 +203,7 @@ export default lesson("c1-10.3", "The quiet leaders", () => [
       "Phrase of the day: one good question",
       "❓ Bolat changed a student's life by asking one question: *Why do you look so sad?* Quiet leaders often lead with questions, not answers.\n\n*What question would you like someone to ask you?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- discover why some of the most influential people in history were quiet 🤫\n- read and listen about leaders who never shouted 📖🎧\n- decide who can really be called a leader — and build words from *lead, decide, humble* 🧱\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

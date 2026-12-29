@@ -153,6 +153,8 @@ export default lesson("c1-4.2", "You are to report…", () => [
       "Find words and phrases in the blog post.",
       "1. in a way that says sorry: [apologetically]\n2. the limits of what is acceptable: [boundaries]\n3. in an unexpected way that seems strange: [ironically]\n4. too strict, impossible to change: [rigid]\n5. too formal and serious, trying to sound important: [pompous]\n6. enter secretly or quietly (two words): sneak [in]",
     ),
+    text("Talk about the text.", "- What happened in France in 2017? Why does Aliya see this as more than a personal problem?\n- Should the right to switch off be a law, or a matter of company culture?\n- Your manager messages at 11 p.m. \"no rush\". Do you reply? What would you like the rule to be?"),
+    suggested("**Sample answers:**\n- *Larger French companies had to agree on rules about out-of-hours emails. Because nobody feels free to ignore messages individually.*\n- *A law sets the minimum; culture does the rest.*\n- *I'd reply in the morning. Ideally, messages after 8 p.m. would be scheduled for the next day.*"),
   ]),
 
   section("Listening: The first day", [
@@ -204,6 +206,7 @@ export default lesson("c1-4.2", "You are to report…", () => [
       "Phrase of the day: work-life balance",
       "⚖️ The right amount of time for work and for the rest of your life. Kenji's version: *no meetings after two.*\n\n*What's one rule that would improve your work-life balance?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- read about countries that gave workers the right to switch off 📵\n- use formal *be to*: *Employees are to… You are not to… The launch was to have taken place…* 📜\n- explain rules “officially” — and then like a human 🙂\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

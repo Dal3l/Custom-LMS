@@ -72,6 +72,8 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
       "Complete with a word or phrase from the list above.",
       "1. Using the song in an advert without permission would [infringe] the band's copyright.\n2. The university pays for a [license] so students can use the software.\n3. More and more journals now publish research as open [access].\n4. In the early 2000s, illegal [file-sharing] was everywhere.\n5. The author still owns the [copyright] to her first novel.\n6. Patents protect inventions; copyright protects creative work — both are intellectual [property].",
     ),
+    text("Use the new words. 🗣️", "- Where is the line between inspiration and plagiarism?\n- Should famous works enter the public domain sooner?\n- Is it fair to use AI trained on artists' work without a license?"),
+    suggested("**Sample answers:**\n- *Copying the structure is fine; copying the words is not.*\n- *Yes — 70 years after death is too long.*\n- *Not without consent or payment.*"),
   ]),
 
   section("Reading: Metal, music and the mouse click", [
@@ -113,15 +115,17 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
       "Find words and phrases in the article.",
       "1. being passed from person to person: [circulating]\n2. laughed at in an unkind way: [mocked]\n3. a strong desire for more money than you need: [greed]\n4. on a very large scale (two words): on a [massive] scale\n5. something that helps you survive in a difficult situation: a [lifeline]\n6. a decision made by a court: a court [judgment]",
     ),
+    text("Talk about the text.", "- What was Napster, and why did Metallica object so publicly?\n- Was Metallica right — or on the wrong side of history?\n- How do you pay for music now? Do artists get a fair share?"),
+    suggested("**Sample answers:**\n- *A free file-sharing program; an unfinished Metallica song was circulating on it before release.*\n- *Right about artists being paid, wrong about stopping the technology.*\n- *A streaming subscription — artists still get very little per play.*"),
   ]),
 
   section("Video: Laws that choke creativity", [
-    video("Watch: Larry Lessig — Laws that choke creativity (TED). Watch at least the first 10 minutes.", "7Q25-S7jzgs"),
+    video("Watch: Larry Lessig — Laws that choke creativity (TED). Watch the first 5 minutes.", "7Q25-S7jzgs"),
     text(
       "After the video: talk about it.",
-      "- What is Lessig's main argument about copyright and the internet?\n- What examples of “remix culture” does he give? Are they creative or just copying?\n- Is the talk (from 2007) still relevant today, in the age of TikTok and AI?\n- Which side of today's debate does it support? How could the other side answer it?",
+      "- Who was John Philip Sousa, and what was he afraid of?\n- How does Lessig use this old story to talk about the internet?\n- Is the talk (from 2007) still relevant in the age of TikTok and AI?\n- Which side of today's debate does it support? How could the other side answer?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *Copyright laws made for the age of CDs criminalize ordinary creativity online.*\n- *Video remixes and mash-ups — creative, in my view.*\n- *Even more relevant — TikTok and AI are built on remixing.*\n- *It supports the Proposition; the Opposition could say artists still need to be paid.*"),
+    suggested("**Help (answers depend on the video):**\n- *A composer who feared that \"talking machines\" would kill amateur music-making.*\n- *New technology changes culture — and the law has to decide how.*\n- *Even more relevant — TikTok and AI are built on remixing.*\n- *The Proposition; the Opposition could say artists still need to be paid.*"),
     tip("Help the student turn the talk into debate evidence: *Lessig argues that… However, an opponent could say that…* Remind them to hedge (module 3): *It would appear that…*"),
   ]),
 
@@ -208,6 +212,7 @@ export default lesson("c1-8.3", "Who owns ideas?", () => [
       "Phrase of the day: there's no such thing as a free lunch",
       "🍱 Everything has a cost, even if someone else pays it. Leo and Ji-woo would agree: the real question is *who pays, and how?*\n\n*Has today's debate changed your mind?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- hear how a heavy metal band went to war with a teenage programmer — and what happened next 🤘\n- discuss who should own songs, books and scientific knowledge 📚\n- debate: *This house believes that knowledge and music should be free.* ⚖️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

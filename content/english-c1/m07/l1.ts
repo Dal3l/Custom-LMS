@@ -115,6 +115,8 @@ export default lesson("c1-7.1", "What struck me most was…", () => [
       "Find words and phrases in the column.",
       "1. looked quickly: [glanced]\n2. a piece of cloth on which an artist paints: a [canvas]\n3. when you first look: at first [glance]\n4. changed slightly: [shifted]\n5. honestly, really: [genuinely]\n6. a small number: a [handful]",
     ),
+    text("Talk about the text.", "- What did the Smiths find at the Metropolitan Museum? How does Madina's own experience compare?\n- Why do we rush through museums, do you think?\n- Next time you visit a museum, how could you look at art differently?"),
+    suggested("**Sample answers:**\n- *Visitors spent an average of about 27 seconds per work. Madina photographed everything and remembered nothing.*\n- *We want to \"see everything\" and photograph it instead of looking.*\n- *Choose three works and spend five minutes with each — no phone.*"),
   ]),
 
   section("Video: How art can help you analyze", [
@@ -199,6 +201,7 @@ export default lesson("c1-7.1", "What struck me most was…", () => [
       "Phrase of the day: beauty is in the eye of the beholder",
       "👁️ What one person finds beautiful, another may not. Laura and Kenji are a perfect example.\n\n*What do you love that most people don't — or the other way round?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out why most of us look at a painting for less than half a minute 🖼️\n- put the spotlight on one idea: *What struck me most was… All it takes is… It wasn't until… that…* 🔦\n- describe a work of art — and your reaction to it — like a critic 🎭\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

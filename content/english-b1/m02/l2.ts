@@ -159,9 +159,9 @@ export default lesson("b1-2.2", "Breaking news", () => [
     suggested("**Sample report:** *Yesterday morning an 82-year-old grandmother finished the city marathon. She had been training for two years. While she was running the last kilometer, the crowd started cheering. As soon as she crossed the line, she said: \"Age is just a number!\"* 🎙️\n\n**Check:** the Past Simple, the Past Continuous, the Past Perfect and linkers (*as soon as, while, eventually*)."),
     text(
       "Talk to your teacher.",
-      "- Tell a story you've heard recently — from the news, a friend or social media. Was it true? How do you know? 🤔\n- Do you think news today is too negative? Would you read a “good news only” app?\n- Have you ever been a witness to something unusual? What happened?",
+      "- Tell a story you've heard recently — from the news, a friend or social media. Was it true? How do you know? 🤔\n- Do you think news today is too negative? Do you want a “good news only” app?\n- Have you ever been a witness to something unusual? What happened?",
     ),
-    suggested("**Sample answers:**\n- *I read that a dog had found its owner after five years. I checked other sites, and it was true.* 🤔\n- *Yes, too negative. I'd definitely read a good-news app.*\n- *Yes — I saw a man rescue a cat from a tree.*"),
+    suggested("**Sample answers:**\n- *I read that a dog had found its owner after five years. I checked other sites, and it was true.* 🤔\n- *Yes, too negative. I'm going to download a good-news app!*\n- *Yes — I saw a man rescue a cat from a tree.*"),
     tip("In the reporter game, change roles too — you tell a story and make 3 tense mistakes on purpose; the student catches them. *If you have time:* the student invents their own crazy headline for you."),
   ]),
 
@@ -176,6 +176,7 @@ export default lesson("b1-2.2", "Breaking news", () => [
       "Phrase of the day: breaking news",
       "🚨 **breaking news** = very new, important news, happening right now.\n\n*We interrupt this program with breaking news…*",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- understand and retell news stories 📰\n- use three past tenses together to tell a story 🎬\n- link a story with *as soon as, by the time, eventually…* 🔗\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

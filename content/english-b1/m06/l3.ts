@@ -37,7 +37,7 @@ export default lesson("b1-6.3", "Behind the screen", () => [
     ]),
     text(
       "Talk to your teacher.",
-      "- Do you prefer watching films in the original language with subtitles, or dubbed? Why? 🎧\n- Which film or series made you believe something impossible was real?\n- If you could work on a film set, which job would you choose — actor, director, or something behind the camera?",
+      "- Do you prefer watching films in the original language with subtitles, or dubbed? Why? 🎧\n- Which film or series made you believe something impossible was real?\n- Imagine you work on a film set. Which job do you choose — actor, director, or something behind the camera?",
     ),
     suggested("**Sample answers:**\n- *Original with subtitles — the actors' real voices are better.* 🎧\n- *Jurassic Park — the dinosaurs looked so real!*\n- *Something behind the camera — maybe special effects.*"),
     tip("Make it a race: the student answers the emoji quiz as fast as possible. Then ask them to create an emoji puzzle for their favorite film for you to guess."),
@@ -74,6 +74,8 @@ export default lesson("b1-6.3", "Behind the screen", () => [
       "👥 people": ["the director", "a stunt performer", "the cast", "a voice actor", "the producer"],
       "🎬 things": ["the set", "the soundtrack", "subtitles", "the plot", "special effects"],
     }),
+    text("Use the new words. 🗣️", "- Which film has the best soundtrack, in your opinion?\n- Do you prefer subtitles or dubbing? Why?\n- Tell the plot of a film in three sentences — your teacher guesses the film! 🎬"),
+    suggested("**Sample answers:**\n- *Interstellar — the music is amazing.*\n- *Subtitles — you hear the real voices.*\n- *A boy finds out he's a wizard. He goes to a magic school. He fights a dark wizard. — Harry Potter!*"),
   ]),
 
   section("Reading: Five jobs you never see", [
@@ -111,6 +113,8 @@ export default lesson("b1-6.3", "Behind the screen", () => [
       "Find words in the article.",
       "1. the list of names at the end of a film: the [credits]\n2. people who appear in the background of a scene: [extras]\n3. clothes an actor wears in a film: a [costume]\n4. a vegetable that makes a breaking sound: [celery]\n5. big bangs and fire, like a bomb: [explosions]\n6. the people who watch: [viewers]",
     ),
+    text("Talk about the text.", "- Which job from the text is the most dangerous? Which one is the most creative?\n- Do you watch the credits at the end of a film? Why / why not?\n- Which of these jobs is the right one for you, and why? 🎬"),
+    suggested("**Sample answers:**\n- *The stunt performer is the most dangerous. The foley artist is the most creative — celery for broken bones!*\n- *Usually not — but now I'm going to watch them!*\n- *The foley artist — I like experimenting with sounds.*"),
   ]),
 
   section("Video: How movie sounds are made", [
@@ -118,7 +122,7 @@ export default lesson("b1-6.3", "Behind the screen", () => [
     video("Watch: Foley artists — how movie sound effects are made.", "U_tqB4IZvMk"),
     text(
       "After the video: talk to your teacher.",
-      "- Which sound surprised you most? How was it made?\n- Would you like to be a foley artist? Why / why not? 🔊\n- Try it! Make a sound with objects around you — your teacher guesses what it is. 😄",
+      "- Which sound surprised you most? How was it made?\n- Do you want to be a foley artist? Why / why not? 🔊\n- Try it! Make a sound with objects around you — your teacher guesses what it is. 😄",
     ),
     suggested("**Help (answers depend on the video):**\n- *The most surprising sound was… It was made with…*\n- *Yes — it looks creative and fun! / No — it's too much detail for me.* 🔊\n- *Example sounds: crunching paper = fire, tapping fingers = rain, shaking keys = coins.* 😄"),
   ]),
@@ -147,7 +151,7 @@ export default lesson("b1-6.3", "Behind the screen", () => [
       "Complete what Zarina said. Listen again if you need.",
       "1. First, the script is [translated].\n2. So it's [adapted] by a special writer.\n3. Then I'm [given] my lines.\n4. Sometimes a single line is [recorded] twenty times.\n5. I don't know how the story ends until it's [released]!\n6. Last year a little girl was [told] that I was the voice of her favorite princess.",
     ),
-    text("Talk about the listening.", "- How did Zarina start? How is a film dubbed?\n- What's the hardest and the best part of her job?\n- Would you like to be a voice actor? Which character would you dub?"),
+    text("Talk about the listening.", "- How did Zarina start? How is a film dubbed?\n- What's the hardest and the best part of her job?\n- Do you want to be a voice actor? Which character do you want to dub?"),
     suggested("**Answers:** *By accident — a friend asked her to voice a small mouse. The script is translated and adapted to fit lip movements, then she records her lines in a dark studio, one sentence at a time. Hardest: crying and screaming. Best: children's reactions — millions know her voice.*\n\n**Sample opinion:** *Yes — a villain in a cartoon!*"),
   ]),
 
@@ -166,9 +170,9 @@ export default lesson("b1-6.3", "Behind the screen", () => [
   section("Let's talk: Your favorite film", [
     text(
       "Tell your teacher about a film or series you love 🍿",
-      "- What is it called? When was it released? Where was it shot?\n- What's the plot (without spoilers! 🤫)?\n- Who's in the cast? Who's your favorite character?\n- What makes it special — the soundtrack, the special effects, the story?\n- Do you watch it dubbed or with subtitles?\n\nThen your teacher tells you about theirs — ask questions!",
+      "- What is it called? When was it released? Where was it shot?\n- What's the plot (without spoilers! 🤫)?\n- Who's in the cast? Who's your favorite character?\n- What makes it special — the soundtrack, the special effects, the story?\n- Who do you recommend it to — and who isn't it for?\n\nThen your teacher tells you about theirs — ask questions!",
     ),
-    suggested("**Sample answer:** *My favorite series is \"Dark\". It was released in 2017 and it was shot in Germany. It's about a small town where four families discover a secret about time travel. The cast is mostly German actors — my favorite character is Jonas. What makes it special is the story — everything is connected. I watch it with subtitles, because the dubbing isn't good.* 🎬\n\n**Your questions:** *Who would you recommend it to? Did you like the ending?*"),
+    suggested("**Sample answer:** *My favorite series is \"Dark\". It was released in 2017 and it was shot in Germany. It's about a small town where four families discover a secret about time travel. The cast is mostly German actors — my favorite character is Jonas. What makes it special is the story — everything is connected. I watch it with subtitles, because the dubbing isn't good.* 🎬\n\n**Your questions:** *Who do you recommend it to? Did you like the ending?*"),
     tip("Encourage passives naturally: *It was directed by… It was shot in… It's been watched by…* Then a quick debate: *Are films with lots of special effects better or worse than old films?*"),
   ]),
 
@@ -198,6 +202,7 @@ export default lesson("b1-6.3", "Behind the screen", () => [
       "Phrase of the day: spoiler alert!",
       "🤫 **Spoiler alert!** = Warning: I'm going to tell you what happens in the story.\n\n*Spoiler alert — the main character dies at the end!* 😱",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- discover the secret jobs behind films and series 🎬\n- watch how movie sounds are really made 🔊\n- write a review of a film or series you love ⭐\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

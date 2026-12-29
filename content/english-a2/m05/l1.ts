@@ -35,7 +35,7 @@ export default lesson("a2-5.1", "In 2050", () => [
     ),
     text(
       "Talk to your teacher.",
-      "- Would you get into a car with no driver? Why / why not? 🚗\n- Which of these do you want in your life? Which one scares you? 😬\n- What technology did your grandparents not have when they were young? What do they think about it now?\n- What's one thing you want someone to invent — fast? 💡",
+      "- Do you want to ride in a car with no driver? Why / why not? 🚗\n- Which of these do you want in your life? Which one scares you? 😬\n- What technology did your grandparents not have when they were young? What do they think about it now?\n- What's one thing you want someone to invent — fast? 💡",
     ),
     suggested("**Sample answers:**\n- *Yes — it's safer. / No, I don't trust robots.* 🚗\n- *I want smart glasses. Robot doctors scare me.* 😬\n- *They didn't have mobile phones or the internet. Now they love video calls!*\n- *A machine that cleans my room!* 💡"),
     tip("Surprise moment: all four photos are real — self-driving taxis already work in some US cities, drones deliver medicine in Africa. Ask: *So what will be new in 2050?*"),
@@ -75,17 +75,19 @@ export default lesson("a2-5.1", "In 2050", () => [
       "Complete.",
       "1. This car has no driver. It's a [self-driving] car. 🚗\n2. A [drone] brought my pizza — through the window! 🛸🍕\n3. ChatGPT is an example of artificial [intelligence]. 🧠\n4. Solar and wind power are [renewable] energy. ☀️\n5. Will AI [replace] teachers? I hope not! 🔁\n6. Maybe cash will [disappear] — we pay with phones. 💨\n7. Holidays in space: space [tourism] 🚀\n8. The Earth is getting hotter because of climate [change]. 🌍",
     ),
+    text("Use the new words. 🗣️", "- Will people use **self-driving cars** in your city in 2050? Will you?\n- What will **drones** do in the future: bring pizza, help doctors…? 🚁\n- Will **AI** **replace** teachers? Why / why not?\n- What will a **smart city** look like? Will it use **solar power**?"),
+    suggested("**Sample answers:**\n- *Yes, I think people will use them. I'll probably try one!*\n- *Drones will bring food and medicine.*\n- *I don't think AI will replace teachers — students need people.*\n- *A smart city will have electric cars and solar power on every roof.*"),
   ]),
 
   section("Reading: The future — from 1900", [
-    tip("Before reading, ask: *What did people in 1900 think the year 2000 would be like?* Read one prediction at a time and vote: came true or not? 🗳️"),
+    tip("Before reading, ask: *What did people in 1900 think about the year 2000?* Read one prediction at a time and vote: came true or not? 🗳️"),
     trueFalse(
       "Read the article. True or false?",
       [
         ["John Elfreth Watkins wrote his predictions in 1900.", true],
-        ["He thought people would send photos over long distances.", true],
-        ["He thought cars would be more expensive than horses.", false],
-        ["He thought three letters would disappear from the alphabet.", true],
+        ["His prediction: people will send photos over long distances.", true],
+        ["His prediction: cars will be more expensive than horses.", false],
+        ["His prediction: three letters will disappear from the alphabet.", true],
         ["His prediction about mosquitoes came true.", false],
         ["About half of his predictions came true, people say.", true],
       ],
@@ -113,6 +115,8 @@ export default lesson("a2-5.1", "In 2050", () => [
       { q: "“Man will see around the world” is like…", options: ["*video calls", "planes", "photos"] },
       { q: "In 1900, a car was…", options: ["*a toy for rich people", "cheaper than a horse", "very popular"] },
     ]),
+    text("Talk about the article.", "- Which prediction came true? Which one was wrong?\n- Which prediction is the funniest, in your opinion? Why?\n- Make one prediction about the year 2100. Your teacher says: *True or not?* 🔮"),
+    suggested("**Answers:** *Photos over long distances, video calls, cheap cars and ready meals came true. No C, X or Q and no mosquitoes — wrong.*\n\n**Sample answers:**\n- *No C, X or Q — we can't write \"taxi\" without X!* 😄\n- *In 2100 people will live on the Moon. / Robots will cook all our food.*"),
   ]),
 
   section("Grammar: will / won't", [
@@ -149,6 +153,7 @@ export default lesson("a2-5.1", "In 2050", () => [
       "🗣️ Say it right",
       "In speech, **will** is short: *I'll /aɪl/ · you'll · she'll · we'll · it'll /ˈɪtəl/*\n\n**won't** /wəʊnt/ sounds like “**oh**” + nt — not like **want** /wɒnt/!\n\n*I won't go.* = I will not go. · *I want to go.* = I'd like to go. 🤯",
     ),
+    ...listening("Listen and repeat. 🎧", "I'll, you'll, she'll, we'll, it'll.\n\nI won't go.\n\nI want to go.\n\nIt'll be sunny tomorrow.\n\nWe won't be late."),
     quiz("won't or want? Choose what you hear (your teacher says it).", [
       { q: "“I ___ to go.” (I'd like to)", options: ["*want", "won't"] },
       { q: "“I ___ go.” (I will not)", options: ["*won't", "want"] },
@@ -208,6 +213,7 @@ export default lesson("a2-5.1", "In 2050", () => [
       { q: "a car with no driver =", options: ["*a self-driving car", "an electric car", "a smart car"] },
     ]),
     box("Word of the day: sci-fi", "**sci-fi** 🚀👽 = science fiction — films and books about the future, space and technology.\n\n*Video calls were sci-fi in 1900. Now they're normal!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read predictions from 1900 — did they come true? 🔮\n- make predictions: *Robots will… People won't…*\n- imagine your life in 2050 🚀\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

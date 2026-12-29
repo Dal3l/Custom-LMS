@@ -64,10 +64,12 @@ export default lesson("a2-12.2", "Choices", () => [
       "Complete.",
       "1. Let's write the pros and [cons] of each option. 👍👎\n2. Moving to another country is a big [risk/decision], but it's exciting. 🎲\n3. I don't want to [regret] it when I'm 80! 😔\n4. She worked hard and got [into] a great university. 🎓\n5. He traveled a lot, but at 35 he wanted to [settle] down. 🏡\n6. Meeting my best friend was a [turning] point in my life. ↪️\n7. I can't tell you what to do — it's [up] to you. 🫵\n8. Don't be afraid — follow your [dreams]! 🌟",
     ),
+    text("Use the new words. 🗣️", "- What are **the pros and cons** of a big city?\n- Which university do you want to **get into**? What do you need to do?\n- When did you last **change your mind** about something important?"),
+    suggested("**Sample answers:**\n- *Pros: jobs, cafés, cinemas. Cons: traffic and pollution.*\n- *I want to get into a university in Astana. I need good grades.*\n- *I wanted to study law, but I changed my mind — now I want to be a designer.*"),
   ]),
 
   section("Reading: Choose Aliya's path 🛤️", [
-    tip("Read the start, then STOP and vote: *Which option should Aliya choose? Why?* Then read all three endings — which one would you choose for yourself?"),
+    tip("Read the start, then STOP and vote: *Which option should Aliya choose? Why?* Then read all three endings — which one do you want for yourself?"),
     trueFalse(
       "Read the story and the three paths. True or false?",
       [
@@ -143,6 +145,7 @@ export default lesson("a2-12.2", "Choices", () => [
       "🗣️ Say it right",
       "When we correct someone or compare, we stress the **important** (new) word:\n\n— *Are you going to study medicine?*\n— *No, I'm going to study **DESIGN**!* 🎨\n\n— *Is she moving to Almaty?*\n— *No, she's moving to **SEOUL**!*",
     ),
+    ...listening("Listen and repeat. 🎧", "Are you going to study medicine?\n\nNo, I'm going to study design!\n\nIs she moving to Almaty?\n\nNo, she's moving to Seoul!"),
     quiz("Which word is stressed in the answer? Choose.", [
       { q: "— Is the flight on Monday? — No, it's on TUESDAY.", options: ["*Tuesday", "it's", "on"] },
       { q: "— Are you meeting Leo? — No, I'm meeting DANA.", options: ["*Dana", "I'm", "meeting"] },
@@ -198,6 +201,7 @@ export default lesson("a2-12.2", "Choices", () => [
       { q: "It's ___ to you. (you decide)", options: ["*up", "down", "on"] },
     ]),
     box("Word of the day: no regrets", "**no regrets** 😌 = I'm happy with my choices, even the difficult ones.\n\n*Leaving the bank was scary, but no regrets!* (Remember “no regrets” from Module 1? 😉)"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read a story where YOU choose what happens 🛤️\n- talk about decisions that change lives\n- review all the ways to talk about the future 🔮\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

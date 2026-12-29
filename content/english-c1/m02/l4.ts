@@ -209,6 +209,7 @@ export default lesson("c1-2.4", "Revision 1–2", () => [
       "✍️ Project: Should we always play it safe?",
       "Write an **essay** (220–260 words) for your teacher.\n\n**Include:**\n- arguments on both sides, with examples\n- at least two conditionals without *if* (*Had…, Were it not for…, Should…*)\n- the unreal past (*It's high time…, I'd rather…, as if…*)\n- risk vocabulary from module 2\n- a clear conclusion with your own opinion\n\n🎧 Option: record it as a 3-minute talk.",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you've learned in modules 1 and 2 ✅\n- try real **C1 Advanced** task types for points 🎓\n- plan your project essay: *Should we always play it safe?* ✍️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

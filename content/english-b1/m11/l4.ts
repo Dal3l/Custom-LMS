@@ -135,6 +135,7 @@ export default lesson("b1-11.4", "Practical: Giving a presentation", () => [
       "🗣️ Say it right",
       "Good speakers **pause** — it gives the audience time to think.\n\n*Today I'm going to talk about… ⏸️ parks. ⏸️*\n\nStress the **key words**: *We need MORE green SPACES.*\n\nAnd go **down** ↘ at the end of a point — it sounds confident.",
     ),
+    ...listening("Listen and repeat. 🎧", "Today I'm going to talk about… parks.\n\nWe need more green spaces.\n\nThat's my first point."),
     quiz("Where would you pause? Choose the best version.", [
       { q: "My presentation has three parts.", options: ["*My presentation has three parts. ⏸️", "My ⏸️ presentation has ⏸️ three ⏸️ parts."] },
       { q: "First of all, why do we need it?", options: ["*First of all, ⏸️ why do we need it?", "First ⏸️ of ⏸️ all why do we need it?"] },
@@ -169,6 +170,7 @@ export default lesson("b1-11.4", "Practical: Giving a presentation", () => [
       "Phrase of the day: break a leg!",
       "🦵🎭 **Break a leg!** = Good luck! (People say it before a performance or a presentation.)\n\n*“I have my big presentation tomorrow.” — “Break a leg!”* 🍀",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- learn the phrases that make a presentation clear 🗺️\n- listen to a model presentation 🎤\n- give your own 2–3 minute presentation 🌟\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

@@ -52,6 +52,8 @@ export default lesson("a1-7.3", "There's an app for that", () => [
     ]),
     order("Put the steps in order.", ["Search for the app.\nDownload it.\nSign up with your email.\nLog in.\nUse the app!"], "lines"),
     gaps("Complete.", "1. I don't have an account. I want to sign [up].\n2. I can't log [in]. I don't remember my [password].\n3. The app is old. I need to [update] it.\n4. I don't use this app. I can [delete] it. 🗑️"),
+    text("Use the new words. 🗣️", "- Do you read reviews and stars before you download an app? ⭐\n- Is your password easy or difficult? (Don't say it! 😄)\n- What app do you want to delete? Why?"),
+    suggested("**Sample answers:**\n- *Yes — I read reviews. 4 stars or more is OK.*\n- *It's difficult — it has numbers and letters.*\n- *A game — it takes a lot of time.*"),
   ]),
 
   section("Reading: App reviews", [
@@ -120,6 +122,7 @@ export default lesson("a1-7.3", "There's an app for that", () => [
       { q: "It helps you. It's…", options: ["*useful", "useless", "paid"] },
     ]),
     box("Word of the day: app", "**There's an app for that!** 📲 — a popular phrase: today you can find an app for any problem.\n\n*Can't sleep? There's an app for that!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- read app reviews ⭐\n- use app words: *download, log in, share…*\n- recommend an app to a friend\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

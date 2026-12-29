@@ -70,6 +70,8 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
       "Complete with a word from the list above.",
       "1. Many countries have set a net-[zero] target for 2050.\n2. Steel is one of the hardest industries to [decarbonize].\n3. Overfishing has [depleted] the fish stocks in many seas.\n4. In some regions, water [scarcity] is already a daily problem.\n5. New dams helped to stave [off] the crisis for a few years.\n6. The festival claims to be carbon-[neutral], but it's hard to check.",
     ),
+    text("Use the new words. 🗣️", "- Give an example of greenwashing you've noticed.\n- Is it possible for a city like yours to become carbon-neutral? What would it take?\n- Which environmental damage is irreversible, and which can still be repaired?"),
+    suggested("**Sample answers:**\n- *A \"green\" bottle that's still single-use plastic.*\n- *Clean heating instead of coal, and better transport.*\n- *Extinct species are lost; rivers and seas can partly recover.*"),
   ]),
 
   section("Reading: The sea that came back — partly", [
@@ -111,6 +113,8 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
       "Find nouns in the article. Write the noun form.",
       "1. disappear → the [disappearance] of the Aral Sea\n2. expand → the [expansion] of agriculture\n3. cultivate → the [cultivation] of cotton\n4. deteriorate → the [deterioration] of the environment\n5. abandon → the [abandonment] of the southern basin\n6. implement → the [implementation] of a solution",
     ),
+    text("Talk about the text.", "- What happened to the Aral Sea, and what has been achieved in its northern part?\n- Why is the recovery only partial?\n- Who should pay for repairing environmental damage done decades ago?"),
+    suggested("**Sample answers:**\n- *It shrank dramatically after its rivers were diverted; in the north, water levels and fishing have recovered.*\n- *Because the southern part still receives too little water.*\n- *Governments together — the damage crossed borders, so the solution must too.*"),
   ]),
 
   section("Video: Aral Sea — a man-made disaster", [
@@ -195,6 +199,7 @@ export default lesson("c1-6.1", "The reduction of emissions", () => [
       "Phrase of the day: think globally, act locally",
       "🌍 Consider the whole planet, but do something in your own community. The Kokaral dam and Ruslan's teenagers are both examples.\n\n*What could you do locally this month?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what happened to the Aral Sea — and how part of it came back 🌊\n- write and speak in academic style: *the reduction of emissions, a widely held belief, a long-term solution* 📚\n- turn everyday sentences into “scientific” ones — and back again 🔄\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

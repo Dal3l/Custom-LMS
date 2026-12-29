@@ -58,6 +58,8 @@ export default lesson("a1-5.3", "Screen time", () => [
       "👍 Good habit": ["turn off notifications", "no phone at dinner", "read a book in bed"],
       "👎 Bad habit": ["scroll in bed at 2 a.m.", "check the phone every 5 minutes", "use the phone in class"],
     }),
+    text("Use the new words. 🗣️", "- How often do you post on social media? What do you post?\n- Do you like and comment a lot, or do you just scroll? 📱\n- What do you share with your friends: videos, memes, music?"),
+    suggested("**Sample answers:**\n- *I don't post a lot — maybe once a week. Photos of my cat.*\n- *I just scroll!*\n- *Memes and funny videos.*"),
   ]),
 
   section("Reading: My screen time report", [
@@ -122,7 +124,7 @@ export default lesson("a1-5.3", "Screen time", () => [
       "Mini-challenge 🏆",
       "Choose one challenge for this week:\n\n- 📵 no phone at dinner\n- 🌙 no phone after 11 p.m.\n- 🔕 turn off notifications from one app\n\nTell your teacher about it in the next lesson!",
     ),
-    suggested("**Sample answer:** *My challenge: no phone after 11 p.m.* 🌙\n\n**Next lesson ask:** *How was your challenge? Was it easy or difficult?*"),
+    suggested("**Sample answer:** *My challenge: no phone after 11 p.m.* 🌙\n\n**Next lesson ask:** *How is your challenge? Is it easy or difficult?*"),
   ]),
 
   section("Wrap-up", [
@@ -132,6 +134,7 @@ export default lesson("a1-5.3", "Screen time", () => [
       { q: "👆 move down, down, down… =", options: ["*scroll", "post", "share"] },
     ]),
     box("Word of the day: digital detox", "**digital detox** = a time with no phone and no internet 📵🌳\n\n*This weekend I do a digital detox in the mountains!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- read a screen time report\n- say *in the morning, on Monday, at 7*\n- talk about your phone habits 📱\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

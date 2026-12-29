@@ -132,6 +132,8 @@ export default lesson("c1-9.4", "Practical: The tough interview", () => [
       "Find words and phrases in the column.",
       "1. puzzles that test clever thinking: [brainteasers]\n2. say what will happen in the future: [predict]\n3. immediately (three words): on the [spot]\n4. easy to forget: [forgettable]\n5. a nervous feeling in your stomach: [butterflies]\n6. think again about something in order to change it: [rethink]",
     ),
+    text("Talk about the text.", "- Why was Asel never convinced by trick questions? What did Google find?\n- What does a candidate's answer to \"Why did you leave your last job?\" reveal?\n- Ask your teacher one interview question you think actually reveals something useful — then explain why."),
+    suggested("**Sample answers:**\n- *They test performance under pressure more than ability — Google found brainteasers predicted nothing.*\n- *Whether they take responsibility or blame everyone else.*\n- *\"Tell me about a mistake and what you changed afterwards\" — it shows honesty and learning.*"),
   ]),
 
   section("Language: Handling tough questions", [
@@ -212,6 +214,7 @@ export default lesson("c1-9.4", "Practical: The tough interview", () => [
       "Phrase of the day: honesty is disarming",
       "🕊️ An honest answer can make a tough questioner relax. Daniyar's best moment was admitting he hadn't read the email.\n\n*When did honesty help you in a difficult conversation?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what interviewers really listen for 👂\n- buy time, admit weaknesses honestly and turn tricky questions around: *That's a good question — let me think…* 🎯\n- survive a tough interview — with your teacher as the toughest interviewer 😈\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

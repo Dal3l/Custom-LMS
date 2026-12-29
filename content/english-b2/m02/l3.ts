@@ -134,6 +134,8 @@ export default lesson("b2-2.3", "Survivors", () => [
       ].join("\n")],
       "lines",
     ),
+    text("Talk about the text.", "- How did Juliane survive in the rainforest? What had she learned from her parents that helped her?\n- What do you think was the hardest moment for her?\n- If you were lost in a forest with no phone, what would you do first?"),
+    suggested("**Sample answers:**\n- *She followed a stream downhill, as her father had taught her, until she found people.*\n- *Realizing her mother was gone.*\n- *I'd stay calm, look for water and follow it downstream.*"),
   ]),
 
   section("Video: How to stay calm under pressure", [
@@ -204,6 +206,7 @@ export default lesson("b2-2.3", "Survivors", () => [
       "Phrase of the day: where there's a will, there's a way",
       "💪 If you really want to do something, you'll find a way to do it.\n\n*Do you agree — or are some things simply impossible?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- read one of the most incredible survival stories ever told 🌳\n- hear a mountain rescuer explain what really helps people survive 🏔️\n- discuss: is survival about luck, skill — or attitude?\n\nWhich phrase from today will you actually use this week? Use it in a sentence about your own life. 🗣️"),
   ]),
 
   homework(

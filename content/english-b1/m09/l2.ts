@@ -68,6 +68,8 @@ export default lesson("b1-9.2", "He asked me if…", () => [
       "Complete with a word from the list above.",
       "1. Three [candidates] are waiting for their interviews. 👥\n2. My biggest [strength] is that I'm a good listener. 💪\n3. Wear a smart shirt — you want to make a good [impression]. ✨\n4. Good news — I've been [shortlisted] for the job! Only four people left.\n5. My dad [offered] to help me prepare for the interview.\n6. She [refused] to answer the question about her salary.\n7. The teacher [reminded] us to bring our ID cards. 🔔\n8. My friend [warned] me not to talk too much in the interview. ⚠️",
     ),
+    text("Use the new words. 🗣️", "- What's your biggest strength and weakness as a candidate?\n- How can you make a good impression in the first two minutes?\n- Your friend has been shortlisted for a job. What do you remind him to do? Warn him not to do? 💼"),
+    suggested("**Sample answers:**\n- *My strength is that I'm reliable; my weakness is that I'm a bit shy.*\n- *Smile, be on time, make eye contact.*\n- *I'd remind him to research the company and warn him not to be late.*"),
   ]),
 
   section("Listening: The scholarship interview", [
@@ -170,6 +172,7 @@ export default lesson("b1-9.2", "He asked me if…", () => [
       "Phrase of the day: Don't ask!",
       "🙈 **Don't ask!** = It's a bad or funny story — I don't want to talk about it.\n\n*“How was your interview?” — “Don't ask! I called the director by the wrong name.”* 😂",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- report questions: *She asked me **where I lived**.* ❓➡️\n- report requests and advice: *He told me **to wait**. She advised me **to rest**.* 📋\n- have an interview — and then tell someone about it 🎙️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

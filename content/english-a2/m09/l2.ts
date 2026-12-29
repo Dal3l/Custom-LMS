@@ -32,7 +32,7 @@ export default lesson("a2-9.2", "Too much screen time", () => [
     suggested("**Sample answer:** *Sleep — 4. I go to bed too late. Sport — 6. Screen time — 3. Food — 7. Friends and family — 9. Work — 5. Hobbies — 6.* ⚖️\n\n**Your follow-ups:** *Why only 4 for sleep? What's the problem? What's going well?*"),
     text(
       "Talk to your teacher.",
-      "- Which part of your life has the lowest score? Why? 🤔\n- What time did you go to bed yesterday? What were you doing before you slept? 🌙\n- When do you feel the most stressed in your week? 😫\n- What one small change would make your week better?",
+      "- Which part of your life has the lowest score? Why? 🤔\n- What time did you go to bed yesterday? What were you doing before you slept? 🌙\n- When do you feel the most stressed in your week? 😫\n- What one small change can make your week better?",
     ),
     suggested("**Sample answers:**\n- *Sleep — I watch series until 2.* 🤔\n- *At midnight. I was scrolling on my phone.* 🌙\n- *On Monday — so much work!* 😫\n- *Going for a walk every evening.*"),
     tip("Do the wheel yourself too and share your scores — it makes the conversation real. Keep notes: you'll use the student's problems later in the role-play."),
@@ -65,6 +65,8 @@ export default lesson("a2-9.2", "Too much screen time", () => [
       "Complete.",
       "1. I watched a series until 3 a.m. — I stayed [up] too late. 🌙\n2. I [overslept] and missed my bus! ⏰😱\n3. My grandpa takes a [nap] after lunch every day. 🛋️\n4. I sit at my desk all day — I don't get enough [exercise]. 🪑\n5. I used to run, but now I'm out of [shape]. 🫠\n6. You've worked for 5 hours. Take a [break]! ☕\n7. She worked 70 hours a week and [burned/burnt] out. 🔥\n8. My morning [routine]: coffee, shower, a short walk. 🔁",
     ),
+    text("Use the new words. 🗣️", "- Do you **take a nap** after school? How long?\n- How many hours do you **sit** every day? Are you **in shape** or **out of shape**?\n- When do you **take a break** from studying? What do you do in your break?\n- What's your evening **routine**? Is it a good **balance**?"),
+    suggested("**Sample answers:**\n- *No, I don't. / Yes, 20 minutes after lunch.*\n- *About 8 hours! I'm a bit out of shape.*\n- *Every hour — I walk or eat a snack.*\n- *Homework, dinner, a series, bed. Not much sport!*"),
   ]),
 
   section("Listening: Ask the sleep doctor", [
@@ -129,6 +131,7 @@ export default lesson("a2-9.2", "Too much screen time", () => [
       "🗣️ Say it right",
       "**too · to · two** — they can sound the same: /tuː/!\n\n*I've got **two** brothers.* · *It's **too** hot.* · *I want **to** go.* (in fast speech **to** is weak: /tə/)\n\n**enough** — the **gh** sounds like **f**: /ɪˈnʌf/ — like **tough** /tʌf/ and **laugh** /lɑːf/ 😄",
     ),
+    ...listening("Listen and repeat. 🎧", "I've got two brothers.\n\nIt's too hot.\n\nI want to go.\n\nI haven't got enough money.\n\ntough. laugh. enough."),
     quiz("too, to or two? Choose the word you need.", [
       { q: "I have ___ cats.", options: ["*two", "too", "to"] },
       { q: "It's ___ late.", options: ["*too", "two", "to"] },
@@ -165,6 +168,7 @@ export default lesson("a2-9.2", "Too much screen time", () => [
       { q: "It's ___ hot to go outside.", options: ["*too", "two", "enough"] },
     ]),
     box("Word of the day: revenge bedtime procrastination", "**revenge bedtime procrastination** 🌙📱 = staying up too late because it's the only free time you have for yourself.\n\n*I'm so tired — revenge bedtime procrastination again! I watched TikTok until 2.*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- talk about your sleep, sport and screen time 😴🏃📱\n- say *too much, too many, not enough*\n- complain — and find solutions 💡\n\nWhich new word or phrase from today do you want to use this week? Make a sentence with it. 🗣️"),
   ]),
 
   homework(

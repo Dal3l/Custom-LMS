@@ -73,6 +73,8 @@ export default lesson("b1-1.3", "Generation gaps", () => [
       "Complete with a word or phrase from the list above.",
       "1. My grandpa can't use a smartphone, but my little sister is very [tech-savvy]. 📱\n2. Young people today can't [afford] to buy a house.\n3. I don't want to work twelve hours a day. I want a good work-life [balance]. ⚖️\n4. It's a [stereotype] that all old people hate technology.\n5. My parents and I disagree about everything — there's a big generation [gap].\n6. She's 25 and she still lives with her parents. She isn't financially [independent] yet.\n7. You shouldn't look down [on] people who didn't go to university.\n8. I don't agree with everything you said, but you have a [point].",
     ),
+    text("Use the new words. 🗣️", "- Are you a millennial, Gen Z or Gen Alpha? Do you agree with what people say about your generation?\n- Who's the most tech-savvy person in your family? Who's the least?\n- At what age do young people in your country become financially independent? Is it too late? 💸"),
+    suggested("**Sample answers:**\n- *I'm Gen Z. People say we're addicted to phones — partly true!*\n- *My little brother is the most tech-savvy. My grandpa is the least — but he's learning!*\n- *Usually at 22–25, after university. I think it's OK.*"),
   ]),
 
   section("Reading: Three generations, one table", [
@@ -125,9 +127,9 @@ export default lesson("b1-1.3", "Generation gaps", () => [
     video("Watch: Millennials vs Generation Z — how do they compare?", "aqdm6aBUZII"),
     text(
       "After the video: talk to your teacher.",
-      "- Which ideas in the video were true for you or people you know? Which were just stereotypes?\n- Are generations in your country similar to the ones in the video? What's different?\n- Which generation would you like to be part of, if you could choose? Why? 🤔",
+      "- Which ideas in the video were true for you or people you know? Which were just stereotypes?\n- Are generations in your country similar to the ones in the video? What's different?\n- Imagine you can choose your generation. Which one do you choose? Why? 🤔",
     ),
-    suggested("**Help (answers depend on the video):**\n- *The idea that Gen Z prefers texting to calls is true for me. The idea that millennials are lazy is just a stereotype.*\n- *Quite similar, but in my country young people often live with their parents longer.*\n- *I'd choose my grandparents' generation — life was simpler.* 🤔"),
+    suggested("**Help (answers depend on the video):**\n- *The idea that Gen Z prefers texting to calls is true for me. The idea that millennials are lazy is just a stereotype.*\n- *Quite similar, but in my country young people often live with their parents longer.*\n- *My grandparents' generation — life was simpler.* 🤔"),
   ]),
 
   section("Review: the grammar of the module", [
@@ -203,6 +205,7 @@ export default lesson("b1-1.3", "Generation gaps", () => [
       "Phrase of the day: OK, boomer",
       "😏 **OK, boomer** — a joke phrase that young people use when an older person says something old-fashioned.\n\n⚠️ It can sound rude — use it only with friends who have a sense of humor!",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- read about three generations of one family 👵👨👧\n- discuss: is life easier for young people today? 🤔\n- write a short article — like in the B1 Preliminary exam ✍️\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(

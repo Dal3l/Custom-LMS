@@ -144,6 +144,7 @@ export default lesson("a1-2.3", "Lost and found", () => [
       { q: "🇬🇧 lost and found =", options: ["*lost property", "lost house", "find office"] },
     ]),
     box("Word of the day: tracker", "**a tracker** = a small thing for your keys or bag. Your phone shows where it is 📍\n\n*My keys have a tracker, so I never lose them!*"),
+    text("Look back ✅", "What can you do now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet):\n\n- describe a lost thing: color, big / small, new / old\n- ask for help at a lost and found office\n- review *this / that / these / those* and plurals\n\nWhich new word from today do you want to use this week? 🗣️"),
   ]),
 
   homework(

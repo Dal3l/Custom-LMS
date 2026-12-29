@@ -71,6 +71,8 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
       "Complete with a word from the list above.",
       "1. Her little bookshop doesn't make much money — it's a labor of [love].\n2. Great nurses go the extra [mile] for every patient.\n3. Research suggests that [autonomy] — freedom to decide — increases motivation.\n4. It takes years of practice to achieve [mastery] in any skill.\n5. Copying the same numbers into a spreadsheet all day is [soul-destroying].\n6. Volunteering gave her a strong sense of [purpose].",
     ),
+    text("Use the new words. 🗣️", "- Have you ever had a job that felt soul-destroying? What made it so?\n- What's your intrinsic motivation for learning English?\n- When do you go the extra mile — and when do you start clock-watching?"),
+    suggested("**Sample answers:**\n- *Data entry — I was just a cog in the machine.*\n- *I love reading in the original.*\n- *Extra mile for people; clock-watching for paperwork.*"),
   ]),
 
   section("Word building: work words", [
@@ -122,16 +124,18 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
       "Find words in the article.",
       "1. free time: [leisure]\n2. became unclear, mixed together: [blurred]\n3. hidden, existing but not obvious: [latent]\n4. intended to make people react or argue: [provocative]\n5. a situation that seems impossible because it has two opposite facts: a [paradox]\n6. needing attention quickly: [urgent]",
     ),
+    text("Talk about the text.", "- What did Keynes predict in 1930? Why hasn't it come true?\n- Besides money, what does work give people?\n- If you could live comfortably working fifteen hours a week, would you? What would you do with the rest?"),
+    suggested("**Sample answers:**\n- *A fifteen-hour week thanks to technology — but people chose to keep working and consume more.*\n- *Structure, identity, social contact and a sense of purpose.*\n- *Probably — though I suspect I'd fill the time with projects that look a lot like work.*"),
   ]),
 
   section("Video: The puzzle of motivation", [
-    video("Watch: Dan Pink — The puzzle of motivation (TED). Watch at least the first 10 minutes.", "rrkrvAUbU9Y"),
+    video("Watch: Dan Pink — The puzzle of motivation (TED). Watch the first 5 minutes (the candle problem).", "rrkrvAUbU9Y"),
     text(
       "After the video: talk about it.",
-      "- What is the “candle problem”, and what happened when people were offered money?\n- According to Pink, what three things motivate people in creative work?\n- How does the talk connect with the reading — Jahoda's latent functions, or Graeber's pointless jobs?\n- Think of your own work or studies: what motivates you more — rewards or something else?",
+      "- What is the \"candle problem\", and what happened when people were offered money?\n- Why is that result surprising?\n- How does it connect with the reading — Jahoda's latent functions, or Graeber's pointless jobs?\n- Think of your own work or studies: what motivates you more — rewards or something else?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *People must fix a candle to a wall with a box of tacks; those offered money solved it more slowly.*\n- *Autonomy, mastery and purpose.*\n- *Work gives structure and purpose — not just money — like Jahoda's latent functions.*\n- *I'd like more autonomy over my time.*"),
-    tip("Pink's three elements — autonomy, mastery and purpose — map well onto the vocabulary of the lesson. Ask the student to give one example of each from their own life. Note: Pink's talk is from 2009; some of the studies he mentions have been discussed and debated since — a good point for critical thinking."),
+    suggested("**Help (answers depend on the video):**\n- *People must fix a candle to a wall with a box of tacks; those offered money solved it more slowly.*\n- *We expect rewards to make people work better.*\n- *Work gives more than money — structure and purpose, like Jahoda's latent functions.*\n- *I'd like more autonomy over my time.*"),
+    tip("Pink's talk is from 2009; some of the studies he mentions have been discussed and debated since — a good point for critical thinking. His three elements (autonomy, mastery, purpose) come later — the student can watch the rest at home."),
   ]),
 
   section("Listening: The ideal working week", [
@@ -195,6 +199,7 @@ export default lesson("c1-4.3", "Is work good for us?", () => [
       "Phrase of the day: work to live, or live to work?",
       "⚖️ Do you work so that you can enjoy your life — or is work the center of your life? Asel's answer: *the ideal week is the one where the hours mean something.*\n\n*Which are you — and which would you like to be?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- find out what work gives us — besides money 💼\n- hear three very different people describe their ideal working week 🗓️\n- design the ideal working week of 20 years from now 🔮\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

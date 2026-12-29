@@ -72,6 +72,8 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       "Complete with a word from the list above.",
       "1. Gig work can be [precarious]: no contract, no sick pay.\n2. Machines are best at [mundane] tasks that follow clear steps.\n3. After the factory closed, she decided to [reskill] as a nurse.\n4. Self-service checkouts have [displaced] many cashiers.\n5. Our office now works on a [hybrid] model: three days in, two at home.\n6. Some teaching methods have become [outmoded].",
     ),
+    text("Use the new words. 🗣️", "- Is the gig economy freedom or precarious work in disguise?\n- Do you have a side hustle — or would you like one?\n- Which mundane tasks in your work would you happily automate?"),
+    suggested("**Sample answers:**\n- *Both — freedom for some, insecurity for most.*\n- *I translate in the evenings.*\n- *Scheduling meetings and writing reports.*"),
   ]),
 
   section("Reading: Will a robot take your job?", [
@@ -113,16 +115,18 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       "Find words and phrases in the column.",
       "1. jobs, professions (formal): [occupations]\n2. the state of no longer existing (about animals or jobs): [extinction]\n3. a change from one situation to another: [transition]\n4. not caring about something: [indifference]\n5. careful because you don't trust something: [wary]\n6. bringing good results: paying [off]",
     ),
+    text("Talk about the text.", "- What did Frey and Osborne's 2013 study estimate? Why does Kenji think the question is more complicated?\n- Which parts of your own work or studies are most \"automatable\"?\n- If AI took over half your current tasks, how would you want to spend the time it freed up?"),
+    suggested("**Sample answers:**\n- *How easily hundreds of US occupations could be automated — but tasks change more often than whole jobs disappear.*\n- *Routine reports and translation drafts.*\n- *On the human side — talking to clients, mentoring juniors.*"),
   ]),
 
   section("Video: Will automation take away all our jobs?", [
-    video("Watch: David Autor — Will automation take away all our jobs? (TED). Watch at least the first 10 minutes.", "th3nnEpITz0"),
+    video("Watch: David Autor — Will automation take away all our jobs? (TED). Watch the first 5 minutes.", "th3nnEpITz0"),
     text(
       "After the video: talk about it.",
-      "- How does Autor explain the ATM paradox? Is it the same as in Kenji's column?\n- What does he mean when he says machines complement human work?\n- Is he more optimistic or more worried than Kenji? Give examples.\n- What questions would you ask him about AI today?",
+      "- What puzzle does Autor start with? How do ATMs and bank tellers fit in?\n- Is his starting point more optimistic or more worried than Kenji's column?\n- What questions would you ask him about AI today?",
     ),
-    suggested("**Help (answers depend on the video):**\n- *ATMs didn't kill bank teller jobs — banks opened more branches and tellers did more customer service.*\n- *Machines take over routine tasks and make human skills more valuable.*\n- *He's mostly optimistic — he believes new kinds of work appear.*\n- *\"Is AI different from earlier machines?\"*"),
-    tip("Ask the student to summarize one argument from the talk using the grammar of the lesson: *According to Autor, routine jobs are bound to… / New kinds of work are likely to…* The talk is from 2016 — invite the student to discuss whether AI changes his argument."),
+    suggested("**Help (answers depend on the video):**\n- *Why, after so much automation, there are still so many jobs. ATMs didn't kill bank teller jobs — banks opened more branches.*\n- *More optimistic.*\n- *\"Is AI different from earlier machines?\"*"),
+    tip("Ask the student to summarize the ATM example using the grammar of the lesson: *Tellers were bound to disappear, but… / New kinds of work are likely to…* The talk is from 2016 — discuss whether AI changes the argument."),
   ]),
 
   section("Grammar: The future — how sure and how soon?", [
@@ -197,6 +201,7 @@ export default lesson("c1-4.1", "We're on the verge of…", () => [
       "Phrase of the day: future-proof",
       "🛡️ Able to stay useful as things change: *How can we future-proof our skills?*\n\n*What's one skill you think is completely future-proof?*",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- meet some jobs that no longer exist — and think about which ones are next 🤖\n- talk about the future precisely: *We're on the verge of… Prices are set to… This is bound to…* 🔮\n- make a forecast for your own profession 📈\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

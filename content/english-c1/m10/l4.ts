@@ -189,6 +189,7 @@ export default lesson("c1-10.4", "Revision 9–10", () => [
       "✍️ Project: a formal letter / e-mail",
       "Write a **formal letter or e-mail** (220–260 words) to an organization — a city council, a university, a company, a transport operator — about a problem that affects you.\n\n**Include:**\n- a clear reason for writing\n- the problem, with specific details\n- one or two practical suggestions\n- the benefits of your suggestions\n- at least three passives (*It has been noticed that…*) and one causative (*have the timetable changed*)\n- a polite, firm ending\n\n🎧 Option: record it as a 2-minute voice message to the organization.",
     ),
+    text("Look back ✅", "How confident do you feel now? Rate each 😀 / 🙂 / 😕 and say why:\n\n- check what you've learned in modules 9 and 10 ✅\n- try all four parts of Use of English and Listening Part 1 🎓\n- plan your project: a **formal letter** with a complaint and a suggestion ✍️\n\nWhich expression from today is the most useful for you? Use it in a sentence about your own life or work. 🗣️"),
   ]),
 
   homework(

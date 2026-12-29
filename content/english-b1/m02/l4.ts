@@ -167,7 +167,7 @@ export default lesson("b1-2.4", "Revision 1–2", () => [
   section("Speaking Parts 3–4: Discuss", [
     text(
       "Part 3: Plan together 🗣️",
-      "A friend is moving to a new city where they don't know anyone. Talk with your teacher about these ideas. Which **two** will help most?\n\n- 🏃 join a sports club\n- 📝 sign up for a language course\n- 🎉 go to parties and talk to strangers\n- 💻 use an app to meet people\n- 🤝 volunteer for a charity\n\n*Useful: What about…? I think … would be better because… That's a good point, but…*",
+      "A friend is moving to a new city where they don't know anyone. Talk with your teacher about these ideas. Which **two** will help most?\n\n- 🏃 join a sports club\n- 📝 sign up for a language course\n- 🎉 go to parties and talk to strangers\n- 💻 use an app to meet people\n- 🤝 volunteer for a charity\n\n*Useful: What about…? I think … is better because… That's a good point, but…*",
     ),
     suggested("**Sample discussion:** *What about joining a sports club? It's a good way to meet people regularly. — That's true, but a language course might be better — everyone there is new too. — Going to parties and talking to strangers is a bit scary for most people. — I agree. So let's choose the sports club and volunteering — you meet kind people with the same interests.*\n\n**Useful:** *What about…? How do you feel about…? I'm not sure about… Shall we choose…?*"),
     text(
@@ -191,6 +191,7 @@ export default lesson("b1-2.4", "Revision 1–2", () => [
       "🎬 Project: A story that changed me",
       "Prepare a story (written or a video) about a moment that changed you — a trip, a meeting, a mistake, a concert, a decision.\n\n**Use:**\n- the three past tenses (*was doing / did / had done*)\n- 3+ linkers (*as soon as, by the time, eventually…*)\n- the Present Perfect to say how it affects you now (*Since then, I've been…*)\n\n📝 Written: 150+ words · 🎥 Video: 2–3 minutes",
     ),
+    text("Look back ✅", "How confident are you now? Say 😀 (easy), 🙂 (OK) or 😕 (not yet) for each:\n\n- check what you've learned in modules 1 and 2 ✅\n- try tasks like in the **Cambridge B1 Preliminary** exam 🎓\n- start your project: *A story that changed me* 📖\n\nWhich new word or phrase from today will you actually use this week? Make a sentence about your life with it. 🗣️"),
   ]),
 
   homework(
