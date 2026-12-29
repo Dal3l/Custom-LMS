@@ -364,6 +364,11 @@ function PaymentDialog({
 const DAY = 24 * 60 * 60 * 1000;
 
 /** How long ago the teacher did something: fresh (≤ 7 days), recent (≤ 30), old, or never. */
+/** A lesson is open and the teacher worked with students in the last hour. */
+function teachingNow(iso: string | null) {
+  return !!iso && Date.now() - new Date(iso).getTime() < 60 * 60 * 1000;
+}
+
 function freshness(iso: string | null) {
   if (!iso) return "never" as const;
   const days = (Date.now() - new Date(iso).getTime()) / DAY;
@@ -502,11 +507,14 @@ function Activity({
             ? t("lastSignIn", { date: date(a.lastSignIn) })
             : t("neverSignedIn")}
         </span>
-        {a.liveNow > 0 && (
-          <Badge className="bg-red-100 text-red-700 hover:bg-red-100">
-            {t("liveNow")}
-          </Badge>
-        )}
+        {a.liveNow > 0 &&
+          (teachingNow(a.lastTeaching) ? (
+            <Badge className="bg-red-100 text-red-700 hover:bg-red-100">
+              {t("liveNow")}
+            </Badge>
+          ) : (
+            <Badge variant="outline">{t("lessonLeftOpen")}</Badge>
+          ))}
       </span>
       <span>{items.join(" · ")}</span>
       <span className="flex flex-wrap items-center gap-2">

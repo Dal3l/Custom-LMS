@@ -133,8 +133,9 @@ export async function listTeachersForAdmin(): Promise<AdminTeacherRow[]> {
         ...st,
         lastSignIn: signIn,
         lastActive: later(st.lastActive, st.lastTeaching, st.lastSeen, signIn),
-        // pages open on the platform; a fresh sign-in counts too
-        lastSeen: later(st.lastSeen, signIn),
+        // pages open on the platform; a sign-in or anything they did counts too
+        // (so it's never earlier than their last work)
+        lastSeen: later(st.lastSeen, signIn, st.lastTeaching, st.lastActive),
         nextStep: nextStep(onboardingSteps(facts))?.key ?? null,
       },
     };
