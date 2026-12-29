@@ -420,6 +420,8 @@ function Activity({
         [t("d.lessons7"), a.lessons7],
         [t("d.lessons30"), a.lessons30],
         [t("d.lastLesson"), when(a.lastLesson)],
+        [t("d.lastTeaching"), when(a.lastTeaching)],
+        [t("d.lastSeen"), when(a.lastSeen)],
         [t("d.schedules"), a.schedules],
       ],
     },
@@ -484,9 +486,15 @@ function Activity({
           aria-hidden="true"
         />
         <span>
-          {a.lastActive
-            ? t("lastActive", { date: when(a.lastActive) })
+          {a.lastSeen
+            ? t("lastSeen", { date: when(a.lastSeen) })
             : t("neverActive")}
+        </span>
+        <span>
+          ·{" "}
+          {a.lastTeaching
+            ? t("lastTeaching", { date: when(a.lastTeaching) })
+            : t("neverTaught")}
         </span>
         <span className="text-muted-foreground">
           ·{" "}
